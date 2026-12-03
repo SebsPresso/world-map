@@ -37,14 +37,19 @@ L1 建模层 ──► L2 设计层 ──► L3 实现层 ──► L4 运营�
 
 ## 路由图
 
-VitePress 顶部导航 = **8 项**：
+VitePress 顶部导航 = **7 项**（5 个直达 ＋ 2 个下拉）：
 
 ```
-首页  ─►  L1 建模层  ─►  L2 设计层  ─►  L3 实现层  ─►
-        L4 运营层  ─►  L5 演化层  ─►  业务主题  ─►  写作范式
+首页 ─► 基石·世界观 ─► 艺术基础 ─► 思想 ─► ✍️写作范式
+          品牌设计 ▾
+          工程 ▾
 ```
 
-每个 L 层侧边栏 = **7 组（structures + overview + X 个 topic groups + cases + source）**
+- **品牌设计 ▾**（8 项）全部落在 `brand-design/` 一个目录内
+- **工程 ▾**（9 项）横跨 9 个顶层目录：L1–L5 五层 ＋ 业务主题 ＋ 工程协作 ＋ 实践指引
+
+L1–L5 每层侧边栏 = **7–8 组**（structures + overview + X 个 topic groups + cases + source）：
+`modeling` / `design` / `implementation` 各 8 组，`operation` / `evolution` 各 7 组。
 
 完整路由：
 ```
@@ -70,8 +75,8 @@ VitePress 顶部导航 = **8 项**：
 ├── /implementation/  # 实现层（控制律的物理实现）
 │   ├── /01-overview/
 │   ├── /02-code/        # 代码（离散、时滞、自动机、错误处理）
-│   ├── /03-testing/     # 测试（测试金字塔、契约、Test Doubles）
 │   ├── /03-events/      # 事件驱动（Schema 演化、CDC、确定性流）
+│   ├── /03-testing/     # 测试（测试金字塔、契约、Test Doubles）
 │   ├── /04-deployment/  # 部署（CI/CD、构建系统、依赖、Code Review）
 │   ├── /05-observability/ # 可观测（日志/指标/链路、信息论、维纳滤波）
 │   ├── /06-cases/
@@ -92,6 +97,13 @@ VitePress 顶部导航 = **8 项**：
 │   ├── /04-organization/ # 组织（康威、Team Topology、知识共享）
 │   ├── /05-cases/
 │   └── /06-source/
+├── /aesthetics/      # 艺术基础（26 个子目录：分组目录与平铺正文混排）
+├── /brand-design/    # 品牌设计（5 个子目录：B1–B4 + 系统骨架）
+├── /thought/         # 思想
+├── /worldview/       # 基石 · 世界观
+├── /book-guides/     # 实践指引（读书与部署指南）
+├── /engineering-collab/ # 工程协作
+├── /distillation/    # 源典精读成稿（思想与系统观，对外发布）
 ├── /themes/             # 跨方法论综合（9 业务主题）
 │   ├── /system-stability        # 系统稳定性
 │   ├── /architecture-evolution  # 架构演进
@@ -104,11 +116,22 @@ VitePress 顶部导航 = **8 项**：
 │   ├── /ai-engineering          # AI 工程化
 │   └── /cross-source-index      # 四源对位索引
 └── /meta/               # 元文档区
-    ├── /writing-style/  # 写作范式（6 段升格、Type A/B/C/D）
-    ├── /git-workflow/   # commit 规范（Conventional Commits 中文版）
-    ├── /ai-collaboration/ # AI 协作约定（drafts 不入 git/build）
-    └── /evolution-log/  # 骨架演进日志
+    ├── /writing-style/       # 写作范式（6 段升格、Type A/B/C/D）
+    ├── /git-workflow/        # commit 规范（Conventional Commits 中文版）
+    ├── /versioning/          # 版本约定与发布流程
+    ├── /github-pages/        # CI/CD 与 GitHub Pages 发布
+    ├── /evolution-log/       # 骨架演进日志
+    ├── /conventions/         # 文档撰写约定
+    ├── /ai-collaboration/    # AI 协作约定（drafts 不入 git/build）
+    ├── /source-engineering/  # 工程源典 AI 蒸馏工作台（不入 build）
+    ├── /proposals/           # 骨架设计提案史 v2–v4（不入 build）
+    ├── /brand-vi-research/   # 品牌研究工作台
+    └── /aesthetics-research/ # 美学研究工作台
 ```
+
+不进 build 的目录：`notes/`（原书阅读原料）、`meta/source-engineering/`、`meta/proposals/`、
+`meta/ai-collaboration/drafts/`、`.tmp/`。
+不进导航的目录：`output/`、`public/`、`scripts/`、`reports/`。
 
 ## 业务主题（9 + 索引）
 
