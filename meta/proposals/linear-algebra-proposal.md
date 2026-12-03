@@ -62,7 +62,7 @@ Linear Algebra 新增：
 ## 产出清单
 
 - /home/ubuntu/world-map/notes/linear-algebra/（16 章 dump + 5 批论断，drafts 不入 git）
-- /home/ubuntu/world-map/meta/linear-algebra-proposal.md（本文件，AI 协作记忆）
+- /home/ubuntu/world-map/meta/proposals/linear-algebra-proposal.md（本文件，AI 协作记忆）
 - 7 主文档段 5 收尾补强 + 段 6 失效模式 V2.9 加
 
 ## V2.x 自评（Linear Algebra 后）

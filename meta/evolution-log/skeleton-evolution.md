@@ -138,12 +138,12 @@ last_updated: 2026-06-23
   - B7 演化：Mike §11.2 β = (XᵀX)⁻¹Xᵀy 圣杯 + §12 多元共线性 = 演化路径退化
 - V2 框架对位 6 维齐全（系统/业务/规模/时间/人/数学 = 饱和）
 - **未触发骨架重构**——所有论断都嵌入 7 节点，无新姿态
-- 详见 `meta/linear-algebra-proposal.md`
+- 详见 `meta/proposals/linear-algebra-proposal.md`
 
 ### 阶段 8：骨架斟酌（2026-06-24）
 
 - 触发：用户原话"骨架不是一成不变的，事实上你可以不断斟酌这个问题"
-- 实施：完整骨架审视——写 `meta/skeleton-review-2026-06-24.md`
+- 实施：完整骨架审视——写 `meta/proposals/skeleton-review-2026-06-24.md`
 - 审视发现：
   - 6 维齐全无新姿态
   - 3 对节点耦合度 > 5（B7↔B5=14、B3↔B4=9、B5↔B6=9）——健康耦合非冗余
@@ -180,7 +180,7 @@ last_updated: 2026-06-23
 - V2 框架对位 7 维齐全（系统/业务/规模/时间/人/数学/哲学）
 - **首次引入"哲学校准层"角色类型**
 - **骨架不再假装"工程实践 = 哲学真理"**——这是 V2 框架的哲学成熟
-- 详见 `meta/berkeley-proposal.md`
+- 详见 `meta/proposals/berkeley-proposal.md`
 
 ---
 

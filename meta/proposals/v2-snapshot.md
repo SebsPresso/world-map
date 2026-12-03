@@ -158,7 +158,7 @@ V2 的每个主文档/每个素材必须能过这 4 个硬约束：
 
 ## 六、工作节奏（v0）
 
-- 第一轮：写 meta/v2-snapshot.md + v2-principles/
+- 第一轮：写 meta/proposals/v2-snapshot.md + v2-principles/
   README.md + B2 一篇（B2 用来验证范本）
 - 第二轮：用户审。审的是"理解对不对"，不是
   "范本字对不对"
@@ -203,7 +203,7 @@ V2 的每个主文档/每个素材必须能过这 4 个硬约束：
 **V2.1 修订**：已直接读控制论原书 §1.4-1.7、
 §3.7、§4.6-4.9、§6.1-6.7、§9.1、§18，
 发现 2 处引文错误 + 6 处实质性补强，
-详见 meta/v2.1-proposal.md。
+详见 meta/proposals/v2.1-proposal.md。
 
 迭代节奏：每写完 1 篇主文档，回头改这里 1-3 处。
 每消化 1 批老素材，回头改这里 1-3 处。
@@ -214,7 +214,7 @@ V2 的每个主文档/每个素材必须能过这 4 个硬约束：
 
 ### 已完成
 
-- meta/v2-snapshot.md（本文件，元层快照）
+- meta/proposals/v2-snapshot.md（本文件，元层快照）
 - v2-principles/README.md（V2 宪法）
 - v2-principles/principle-01-what-is-it.md（B1）
 - v2-principles/principle-02-model-not-reality.md（B2）
@@ -223,7 +223,7 @@ V2 的每个主文档/每个素材必须能过这 4 个硬约束：
 - v2-principles/principle-05-feedback.md（B5）
 - v2-principles/principle-06-tradeoff.md（B6）
 - v2-principles/principle-07-evolution.md（B7）
-- meta/v2-mapping-table.md（181 老文件对位总表）
+- meta/proposals/v2-mapping-table.md（181 老文件对位总表）
 
 ### 7 节点骨架（v1，已收敛）
 
@@ -292,7 +292,7 @@ V2.0 完成后，用户指示"读自己写的主文档"以
   - 6 处实质性补强（B1/B2/B3/B5/B6/B7）
   - 0 处骨架需要拆/并
 
-详见 meta/v2.1-proposal.md。
+详见 meta/proposals/v2.1-proposal.md。
 
 ### 已完成改动
 
@@ -343,7 +343,7 @@ V2.0 完成后，用户指示"读自己写的主文档"以
 
 V2.1 完成后，按 V2.1 提出的"重读原书其他章节"
 继续读控制论 §10-12、§13-21 共 12 章。结果发现
-7 个新发现（详见 meta/v2.2-proposal.md）。
+7 个新发现（详见 meta/proposals/v2.2-proposal.md）。
 
 ### 已完成改动
 
@@ -885,7 +885,7 @@ V2 框架在 5 本原书之上形成**完整对位**：
 ### 产出清单
 
 - /home/ubuntu/world-map/notes/clean-coder/（15 章 dump + 5 批论断）
-- /home/ubuntu/world-map/meta/v2.8-proposal.md（4535 字节）
+- /home/ubuntu/world-map/meta/proposals/v2.8-proposal.md（4535 字节）
 - 7 主文档段 5 收尾补强 + 段 6 失效模式 V2.8 加
 
 ### V2.8 自评

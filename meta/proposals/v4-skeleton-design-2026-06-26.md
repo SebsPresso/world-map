@@ -191,7 +191,7 @@ last_updated: 2026-06-26
 
 ### 阶段 A：拆分骨架（当前）
 
-- [x] 骨架审视报告（meta/v4-skeleton-review-2026-06-26.md）
+- [x] 骨架审视报告（meta/proposals/v4-skeleton-review-2026-06-26.md）
 - [ ] 骨架设计文档（本文件）
 - [ ] 边灌注边迭代的元方法论
 

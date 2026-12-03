@@ -67,7 +67,7 @@ V2.9 Linear Algebra 完成后（2026-06-24），骨架 6 维齐全、承载力�
 
 ## 骨架等级重评
 
-按 meta/six-books-foundation-analysis.md 的"骨架权重"指标重新排序：
+按 meta/proposals/six-books-foundation-analysis.md 的"骨架权重"指标重新排序：
 
 | 等级 | 原书 | 角色 |
 |---|---|---|
@@ -98,7 +98,7 @@ V2.9 Linear Algebra 完成后（2026-06-24），骨架 6 维齐全、承载力�
 ## 产出清单
 
 - /home/ubuntu/world-map/notes/berkeley/（绪论 + 第一部 dump + 3 批论断，drafts 不入 git）
-- /home/ubuntu/world-map/meta/berkeley-proposal.md（本文件，AI 协作记忆）
+- /home/ubuntu/world-map/meta/proposals/berkeley-proposal.md（本文件，AI 协作记忆）
 - 7 主文档段 4 / 段 5 收尾 / 段 6 补强（B4 段 6 加新失效模式）
 
 ## V2.x 自评（贝克莱后）

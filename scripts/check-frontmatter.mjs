@@ -16,8 +16,10 @@
  * 排除：
  *   - meta/ai-collaboration/drafts/（草稿区）
  *   - meta/source/（AI 工作台）
- *   - v2-principles/（V2 骨架独立生长，老 schema 不适用）
- *   - meta/v2-*.md / meta/v2.*.md（V2 元文档）
+ *   - meta/proposals/（骨架设计提案史，v2–v4 迭代留痕，非正文）
+ *   - notes/（原书解析笔记）
+ *   - book/（原始书库）
+ *   - reports/（报告产出）
  *   - README.md
  *
  * 退出码：
@@ -202,6 +204,7 @@ function walk(dir, fileList = []) {
 if (full.includes('node_modules') || full.includes('.git')) continue
     if (full.includes(`${sep}drafts${sep}`)) continue
     if (full.includes(`${sep}meta${sep}source${sep}`)) continue
+    if (full.includes(`${sep}meta${sep}proposals${sep}`)) continue
     if (full.includes(`${sep}notes${sep}`)) continue
     if (full.includes(`${sep}book${sep}`)) continue
     if (full.includes(`${sep}reports${sep}`)) continue
@@ -209,9 +212,6 @@ if (full.includes('node_modules') || full.includes('.git')) continue
     if (stat.isDirectory()) {
       walk(full, fileList)
     } else if (name.endsWith('.md')) {
-      // V2 元文档豁免（meta/v2-*.md / meta/v2.*.md）
-      const rel = relative(ROOT, full)
-      if (rel.startsWith(`meta${sep}v2-`) || rel.startsWith(`meta${sep}v2.`)) continue
       fileList.push(full)
     }
   }
