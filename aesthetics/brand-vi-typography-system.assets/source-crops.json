@@ -1,0 +1,140 @@
+{
+  "created_at": "2026-10-14",
+  "crops": [
+    {
+      "image": "volvo-roles.png",
+      "source_file": "【必看170】volvo沃尔沃-VIS规范.pdf",
+      "source_sha256": "242960723a6fca4634cf06d5944cc9abba842f3b4ca2aae40bd41b8a2572264a",
+      "physical_page": 21,
+      "crop_at_120dpi": [
+        779,
+        130,
+        1330,
+        711
+      ],
+      "render_dpi": 240,
+      "image_sha256": "9803c75f842a8754d604e61c3dfed82b4517de9216ae22e67f330df1d78abe99",
+      "use": "原手册局部截取，无内容重绘或颜色改动"
+    },
+    {
+      "image": "volvo-spacing.png",
+      "source_file": "【必看170】volvo沃尔沃-VIS规范.pdf",
+      "source_sha256": "242960723a6fca4634cf06d5944cc9abba842f3b4ca2aae40bd41b8a2572264a",
+      "physical_page": 21,
+      "crop_at_120dpi": [
+        81,
+        89,
+        746,
+        401
+      ],
+      "render_dpi": 240,
+      "image_sha256": "3f7782d92a5d0d35533d37b10ed2650d7cd4f4f8c8e2d3cfdf329231360bf196",
+      "use": "原手册局部截取，无内容重绘或颜色改动"
+    },
+    {
+      "image": "volvo-office.png",
+      "source_file": "【必看170】volvo沃尔沃-VIS规范.pdf",
+      "source_sha256": "242960723a6fca4634cf06d5944cc9abba842f3b4ca2aae40bd41b8a2572264a",
+      "physical_page": 21,
+      "crop_at_120dpi": [
+        87,
+        467,
+        642,
+        724
+      ],
+      "render_dpi": 240,
+      "image_sha256": "ea3e0caae3bdb4a6f510b6748e6636248e12e7b82bb03d3ebc3e867262c49a9a",
+      "use": "原手册局部截取，无内容重绘或颜色改动"
+    },
+    {
+      "image": "volvo-chinese.png",
+      "source_file": "【必看170】volvo沃尔沃-VIS规范.pdf",
+      "source_sha256": "242960723a6fca4634cf06d5944cc9abba842f3b4ca2aae40bd41b8a2572264a",
+      "physical_page": 22,
+      "crop_at_120dpi": [
+        665,
+        181,
+        1377,
+        321
+      ],
+      "render_dpi": 240,
+      "image_sha256": "bc660db21a2d22acad0533e75d41986c04d3cd8d087efd9bf41aa4357b7c036d",
+      "use": "原手册局部截取，无内容重绘或颜色改动"
+    },
+    {
+      "image": "nio-weights.png",
+      "source_file": "蔚来_主品牌_完整版_视觉识别系统_v1.4 (2019年中文版).pdf",
+      "source_sha256": "7d4c825706093c14fe7b95aa6794299b5b1a2f0bafcf094e73f67fc315319f61",
+      "physical_page": 265,
+      "crop_at_120dpi": [
+        53,
+        105,
+        806,
+        870
+      ],
+      "render_dpi": 240,
+      "image_sha256": "7807ed36ed50056af0020dd3b5b03457334d091b297aca09a213722be3a388e3",
+      "use": "原手册局部截取，无内容重绘或颜色改动"
+    },
+    {
+      "image": "huawei-trigger.png",
+      "source_file": "【必看175】华为Huawei视觉识别手册2.0（134p）.pdf",
+      "source_sha256": "78f3353c61800b30bd3dddaa7c54b6fed98b953b64292e983ee52f6115929ee4",
+      "physical_page": 67,
+      "crop_at_120dpi": [
+        60,
+        119,
+        434,
+        581
+      ],
+      "render_dpi": 240,
+      "image_sha256": "d5193a96bb2468f07cb7432e33e232932adb9ad72367a1e04d3dab4f02da5db5",
+      "use": "原手册局部截取，无内容重绘或颜色改动"
+    },
+    {
+      "image": "huawei-fonts.png",
+      "source_file": "【必看175】华为Huawei视觉识别手册2.0（134p）.pdf",
+      "source_sha256": "78f3353c61800b30bd3dddaa7c54b6fed98b953b64292e983ee52f6115929ee4",
+      "physical_page": 67,
+      "crop_at_120dpi": [
+        448,
+        191,
+        1035,
+        669
+      ],
+      "render_dpi": 240,
+      "image_sha256": "692361a6715a5e838443cb0590ce59ca7494b3997a60ffb442cb5064e66fcb1e",
+      "use": "原手册局部截取，无内容重绘或颜色改动"
+    },
+    {
+      "image": "aesthetics/03-applications/vi-rules-handoff.assets/wps-recipe.png",
+      "source_file": "【必看152】星巴克 Starbucks识别VI手册1.0版.pdf",
+      "source_sha256": "d98c8fe438e7b27785ff6e7f5f384af81e9b5356d32d5fac5584b8ea714bb99e",
+      "physical_page": 6,
+      "crop_at_150dpi": [
+        103,
+        147,
+        1540,
+        691
+      ],
+      "render_dpi": 225,
+      "image_sha256": "b79e59bcb13e39268adc012ab3cb36c7540aa262954d0abd5d0db502bd47b5b0",
+      "use": "WPS颜色参照与条件原页截取，无内容重绘或颜色改动"
+    },
+    {
+      "image": "aesthetics/03-applications/vi-rules-handoff.assets/wps-conditions.png",
+      "source_file": "【必看152】星巴克 Starbucks识别VI手册1.0版.pdf",
+      "source_sha256": "d98c8fe438e7b27785ff6e7f5f384af81e9b5356d32d5fac5584b8ea714bb99e",
+      "physical_page": 6,
+      "crop_at_150dpi": [
+        108,
+        149,
+        582,
+        669
+      ],
+      "render_dpi": 225,
+      "image_sha256": "4d110fdce9e8d9e974b5b98a7cd9a95ab18aff23da1b59b679f8ef98f5201049",
+      "use": "WPS颜色参照与条件原页截取，无内容重绘或颜色改动"
+    }
+  ]
+}

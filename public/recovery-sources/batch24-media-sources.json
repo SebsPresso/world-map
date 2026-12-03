@@ -1,0 +1,80 @@
+{
+  "checked_date": "2026-11-11",
+  "recovered_on": "2026-11-12",
+  "web_reaccessed": false,
+  "case": {
+    "id": "UWE24-JDW",
+    "author": "JD de Wit",
+    "title": "A GIRL IS A GOD",
+    "institution": "University of the West of England (UWE Bristol)",
+    "archive_year": 2024,
+    "degree": "MA Fine Art: Printmaking",
+    "status": "completed_limited_visual_process_analysis",
+    "selection_basis": "2024 Agassi Book Arts Prize，官方明确单作；非仅编辑选取",
+    "process_depth": "D3",
+    "process_limit": "作者回顾性工序说明；无切版前后同物配准，不是D4",
+    "proposed_slug": "a-girl-is-a-god",
+    "new_institution_against_batch23": true,
+    "image_count": 3,
+    "independent_states_count": null,
+    "repository_images_added": false
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://showcase.uwe.ac.uk/2024/multidisciplinary-print-ma/julia-de-wit-2443/",
+      "type": "official_graduate_profile",
+      "read_method": "web open全文，共75行，重点10–55与59–66行；随后按图链下载并用view_image逐图查看",
+      "facts": ["显示名JD de Wit；2024 MA Fine Art: Printmaking", "页脚明确graduate profiles", "A GIRL IS A GOD媒介蚀刻、综合媒介拼贴", "Heart Home为蚀刻、拼贴、缝合，21×29.7cm"],
+      "limits": ["页面题名与URL名字不同，采用显示名", "同页其他作品不能自动视为获奖系列组成", "没有完整毕业展或制作过程照片"]
+    },
+    {
+      "id": "S2",
+      "url": "https://www.bookarts.uwe.ac.uk/octnovnews24/",
+      "type": "official_award_and_attributed_artist_statement",
+      "read_method": "web open共158行；重点142–146行2024 Agassi段",
+      "facts": ["2024 Agassi奖明确针对A GIRL IS A GOD", "作者称先用一块铜版做初始作，再将版分切用于余下蚀刻", "作者称用旧铜版和珐琅做仿胶带", "亲近感为作者意图而非测得结果"],
+      "limits": ["作者自述非独立工序验证", "未证明仿胶带与切分版来自同一块铜版", "未知背后装配与承重", "图被标作detail，不是全展"]
+    },
+    {
+      "id": "S3",
+      "url": "https://www.bookarts.uwe.ac.uk/meir-agassi/",
+      "type": "official_award_archive_candidate_check",
+      "read_method": "web open共253行，重点53、63–70、85–92行",
+      "facts": ["Sadie Pedersen Sharp为2026奖作者，copystates为作品名", "页面只明确MA学生及2026奖，未明确个人毕业届别", "JD 2024奖及过程自述与同期新闻一致"],
+      "limits": ["此源主要用于候选核查；不与同期新闻视为两份独立工序证据", "2009设奖时degree show表述不能单独证明2026个人已毕业"]
+    }
+  ],
+  "images": [
+    {
+      "id": "I1", "source": "S1",
+      "url": "https://showcase.uwe.ac.uk/wp-content/uploads/2024/08/string-rotated.jpg",
+      "historical_bytes": 117931,
+      "viewed": true,
+      "view_method": "tools.view_image全图",
+      "observations": "黑色独立字母由紫色线绳串联，两端安全别针，整体弧形下垂；完整题句可读，浅色空白占据大部分画面",
+      "limits": "材质、字母制作、实际承重未知；非整展图"
+    },
+    {
+      "id": "I2", "source": "S1",
+      "url": "https://showcase.uwe.ac.uk/wp-content/uploads/2024/08/heartfirecollage-rotated.jpg",
+      "historical_bytes": 630625,
+      "viewed": true,
+      "view_method": "web图链抓取先报Internal Error，随后urllib成功下载并tools.view_image全图",
+      "observations": "Heart Home：红线矩形环绕灰黑图面，中央浅色圆内心脏形象，侧脸般轮廓与火焰样线形；纸缘及层次可见",
+      "limits": "同页关联比较，不擅认系列成员或制作阶段；无背面与同版配准"
+    },
+    {
+      "id": "I3", "source": "S2",
+      "url": "https://www.bookarts.uwe.ac.uk/image/news/octnovnews24/jdagassi24.jpg",
+      "historical_bytes": 374897,
+      "viewed": true,
+      "view_method": "tools.view_image全图",
+      "observations": "白砖背景前，深色矩形与较小灰色矩形叠层，浅蓝线迹沿内片四周；圆区内两个人物，上缘白色带状物与下方阴影",
+      "limits": "校方标为作品局部；材质认定来自作者自述，照片不证明固定方式和承重"
+    }
+  ],
+  "candidate_update": {"id":"UWE26-SPS","author":"Sadie Pedersen Sharp","title":"copystates","status":"candidate_uncompleted","reason":"奖项和MA在读已核，个人毕业身份及届别仍未核，未新增到完成数","images_visually_reviewed":false},
+  "inference_boundaries": ["三图不是同物三阶段，不排制作时间线", "切母版改变可生成单位为基于作者陈述的分析，不宣称绝对不可逆", "胶带形状、材料与固定功能分开", "没有观众研究，不认定亲近感已经发生"],
+  "recovery_note": "由原研究者历史工具对象恢复；删除已失效旧local_path，将bytes明确改标historical_bytes；未恢复图片二进制。"
+}

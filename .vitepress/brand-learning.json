@@ -1,0 +1,393 @@
+{
+  "work": {
+    "inquiry": {
+      "title": "建立与重写任务",
+      "link": "/brand-design/inquiry",
+      "question": "对象遇到什么困难，品牌可以承担哪种回应？",
+      "input": "目标、场景、已有事实与尚待确认的疑问",
+      "output": "有来源的任务表述、竞争解释与待核问题",
+      "ready": "能区分观察、解释与承诺，并指出什么发现会改变题目。",
+      "summary": "从事件与对象经验取得依据，比较问题解释，必要时改变题目。",
+      "next": [
+        {
+          "when": "原始材料零散或存在多种竞争解释，需取证诊断",
+          "to": "diagnose"
+        },
+        {
+          "when": "任务已有依据，需要确定表达关系与取舍",
+          "to": "tone"
+        },
+        {
+          "when": "已有值得试做的问题或机会",
+          "to": "explore"
+        }
+      ]
+    },
+    "diagnose": {
+      "title": "研究取证与诊断回返",
+      "link": "/brand-design/diagnose",
+      "question": "零散材料或模糊反馈背后，哪种竞争解释真正成立？",
+      "input": "访谈/留言原话、痕迹观察、现有流程条件或测试反馈",
+      "output": "拆分地位的原材料表、竞争解释（E1–E3）与回返派单",
+      "ready": "至少写出2种竞争解释，并说明本轮选择依据与待核阻塞项。",
+      "summary": "剥离事实与主观愿望，用竞争解释和单变量对照定位真正问题。",
+      "next": [
+        {
+          "when": "诊断发现原题目问错或承诺超出能力",
+          "to": "inquiry"
+        },
+        {
+          "when": "已锁定优先阻碍，需转化为方向与调性取舍",
+          "to": "tone"
+        },
+        {
+          "when": "诊断定位到联合配置或规则冲突",
+          "to": "recompose"
+        }
+      ]
+    },
+    "tone": {
+      "title": "建立方向与取舍",
+      "link": "/brand-design/tone",
+      "question": "表达希望建立什么关系，冲突时优先保住什么？",
+      "input": "当前任务、品牌承诺、已有认知或待比较的作品",
+      "output": "可用于比较的方向依据、主次性格分工、三通道校准与退让边界",
+      "ready": "能用一个实际冲突说明取舍，且完成语言、视觉与后台行为的对齐检查。",
+      "summary": "将任务发展为关系动词、主次性格三档与冲突退让铁律。",
+      "next": [
+        {
+          "when": "方向依赖的对象或承诺缺少事实依据",
+          "to": "diagnose"
+        },
+        {
+          "when": "方向暂定，需要打开不同机制的表达候选",
+          "to": "explore"
+        },
+        {
+          "when": "已有参照，需要解构其作用关系",
+          "to": "deconstruct"
+        },
+        {
+          "when": "已有样稿，需要判断方向是否传达",
+          "to": "validate"
+        }
+      ]
+    },
+    "explore": {
+      "title": "打开候选与试验",
+      "link": "/brand-design/explore",
+      "question": "从什么问题、材料或规则出发，能生成不同机制的候选？",
+      "input": "暂定问题、对象材料、已有资产或一次值得研究的发现",
+      "output": "探索问题、试验记录、不同机制的候选与选择理由",
+      "ready": "候选差异能落到作用方式，并保留生成条件与未解决的问题。",
+      "summary": "按未知选择材料、叙事、视角、规则或参照等方法，边做边发现。",
+      "next": [
+        {
+          "when": "候选依赖某个参照关系，需要弄清条件",
+          "to": "deconstruct"
+        },
+        {
+          "when": "机制值得发展，需要自己的语言或视觉素材实现",
+          "to": "substitute"
+        },
+        {
+          "when": "已有可比较作品或规则原型",
+          "to": "validate"
+        },
+        {
+          "when": "试验改变了对问题的理解",
+          "to": "inquiry"
+        }
+      ]
+    },
+    "deconstruct": {
+      "title": "分析参照与解释作用",
+      "link": "/brand-design/deconstruct",
+      "question": "参照中的什么关系值得研究，作用依赖哪些条件？",
+      "input": "参照、试验结果或作品，以及一个明确研究问题",
+      "output": "关系假设、条件、来源与反事实对照记录",
+      "ready": "能说明保留什么、为何保留，以及哪些结果会使解释失效。",
+      "summary": "分析元素、角色和关系条件，用反事实变化对照修订解释。",
+      "next": [
+        {
+          "when": "关系可试迁移，需要新的素材实现",
+          "to": "substitute"
+        },
+        {
+          "when": "作用解释需要作品或对象反馈区分",
+          "to": "validate"
+        },
+        {
+          "when": "发现与原方向发生冲突",
+          "to": "tone"
+        },
+        {
+          "when": "分析仍没有打开候选",
+          "to": "explore"
+        }
+      ]
+    },
+    "substitute": {
+      "title": "发展自己的素材实现",
+      "link": "/brand-design/substitute",
+      "question": "哪些自己的文字、材料、图像或行为能使关系发生？",
+      "input": "关系假设、材料发现或候选机制，以及可用的品牌素材",
+      "output": "有来源的小稿、语言/视觉资产实现差异与当前取舍",
+      "ready": "已有作品承载关键内容，并说明各实现的所得与代价。",
+      "summary": "将假设做成自己的语言与视觉资产，在内容与细部中发展实现。",
+      "next": [
+        {
+          "when": "换入真实内容后需要共同安排四角色与提炼规则",
+          "to": "recompose"
+        },
+        {
+          "when": "候选只有参数差别，需要新的机制",
+          "to": "explore"
+        },
+        {
+          "when": "已有作品，需要比较理解与形式品质",
+          "to": "validate"
+        },
+        {
+          "when": "实现暴露了方向或承诺矛盾",
+          "to": "tone"
+        }
+      ]
+    },
+    "recompose": {
+      "title": "组织内容与联合配置",
+      "link": "/brand-design/recompose",
+      "question": "各项资产怎样共同承载归属、性格、阅读和行动？",
+      "input": "候选或已有资产、完整内容与目标使用条件",
+      "output": "联合稿、困难内容变体、四角色×五要素配置规则与例外",
+      "ready": "用变化内容检查过冲突，能指出规则适用范围和未覆盖条件。",
+      "summary": "在真实内容中处理四角色与冲突，从对照稿提炼五要素条件规则。",
+      "next": [
+        {
+          "when": "配置已有样稿，需要观看或使用结果",
+          "to": "validate"
+        },
+        {
+          "when": "某项素材在组合中持续失效",
+          "to": "substitute"
+        },
+        {
+          "when": "所有可行配置都违背优先任务",
+          "to": "tone"
+        },
+        {
+          "when": "主要未知是目标介质打样或交付他人接手",
+          "to": "handoff"
+        }
+      ]
+    },
+    "validate": {
+      "title": "比较作品与诊断修订",
+      "link": "/brand-design/validate",
+      "question": "目前需要判断什么，哪种结果会改变选择？",
+      "input": "具体判断、作品或原型、比较条件与目标对象",
+      "output": "观察或品评记录、支持范围与下一次修改",
+      "ready": "结果对应具体条件，能据此决定修改、保留或继续取得依据。",
+      "summary": "按方向、阅读、识别、使用与制作分别取证，并定位受影响的决定。",
+      "next": [
+        {
+          "when": "反馈含混或动摇了对困难的理解，需深入诊断",
+          "to": "diagnose"
+        },
+        {
+          "when": "判断标准需要重新取舍",
+          "to": "tone"
+        },
+        {
+          "when": "问题落在素材与细部实现",
+          "to": "substitute"
+        },
+        {
+          "when": "问题落在联合配置或长内容变化",
+          "to": "recompose"
+        },
+        {
+          "when": "验证通过，准备实体打样校准与资产包交付",
+          "to": "handoff"
+        }
+      ]
+    },
+    "handoff": {
+      "title": "校准实现与资产交付",
+      "link": "/brand-design/handoff",
+      "question": "作品怎样在目标介质、开发工具与团队接手条件中可靠实现？",
+      "input": "联合稿、来源、目标输出条件与接手任务",
+      "output": "1:1校样矩阵、四件套标准交付包、盲测记录与冻结状态标注",
+      "ready": "能区分L-Complete与E-Complete，非原设计者盲测可独立产出合格稿件。",
+      "summary": "完成跨介质打样校准，封装分级资产包、模板、规则卡与治理台账。",
+      "next": [
+        {
+          "when": "已交付上线，转入日常运营一致性门禁与长期演化",
+          "to": "govern"
+        },
+        {
+          "when": "制作结果改变了素材关系，需重修资产",
+          "to": "substitute"
+        },
+        {
+          "when": "盲测接手时暴露了配置规则缺口",
+          "to": "recompose"
+        }
+      ]
+    },
+    "govern": {
+      "title": "日常门禁与治理演化",
+      "link": "/brand-design/govern",
+      "question": "日常运营如何1分钟防走样？遇到新场景如何管例外与版本升级？",
+      "input": "冻结版资产与规则、日常高频产出需求、六维运营监测反馈",
+      "output": "1分钟门禁自检记录、例外登记单、六维健康度巡检与版本升级决定",
+      "ready": "日常稿件有门禁、新场景例外有边界、异常反馈能精准回退至B1–B4模块。",
+      "summary": "用1分钟门禁卡、受控例外协议与六维巡检驱动品牌系统可持续运行。",
+      "next": [
+        {
+          "when": "六维监测发现理解偏差或履约异常，需诊断原因",
+          "to": "diagnose"
+        },
+        {
+          "when": "高频例外验证有效，需吸收进标准联合配置规则",
+          "to": "recompose"
+        },
+        {
+          "when": "业务战略或受众发生根本变化，需重开任务界定",
+          "to": "inquiry"
+        }
+      ]
+    }
+  },
+  "guide": {
+    "start": "start",
+    "questions": {
+      "start": {
+        "prompt": "现在最需要推进哪类判断？",
+        "hint": "按手头困难选择。已有的依据可以直接使用，新发现可以让你换入口。",
+        "options": [
+          {
+            "label": "W1/W2：题目、痛点依据或方向调性还拿不准",
+            "question": "intent"
+          },
+          {
+            "label": "W3：需要发展创意机制、语言或视觉资产",
+            "question": "making"
+          },
+          {
+            "label": "W4/W5：已有作品，准备配置规则、交付或日常运营维护",
+            "question": "result"
+          }
+        ]
+      },
+      "intent": {
+        "prompt": "题目或方向卡在哪里？",
+        "hint": "区分缺少任务界定、缺少研究诊断和缺少调性取舍。",
+        "options": [
+          {
+            "label": "对象、困难或承诺主要靠猜测，需要界定或重写任务",
+            "work": "inquiry"
+          },
+          {
+            "label": "有一堆零散访谈/材料或模糊反馈，需要提炼竞争解释",
+            "work": "diagnose"
+          },
+          {
+            "label": "任务已有依据，但调性只有形容词、表达优先级不清楚",
+            "work": "tone"
+          }
+        ]
+      },
+      "making": {
+        "prompt": "目前的表达困难是什么？",
+        "hint": "参照、试验和素材都可以成为起点。",
+        "options": [
+          {
+            "label": "想法很窄，想打开不同作用机制",
+            "work": "explore"
+          },
+          {
+            "label": "有参照或现象，解释不清其作用条件",
+            "work": "deconstruct"
+          },
+          {
+            "label": "有关系或机制，缺少自己的语言/视觉素材实现",
+            "work": "substitute"
+          },
+          {
+            "label": "单项资产已有，放入真实长内容后互相冲突",
+            "work": "recompose"
+          }
+        ]
+      },
+      "result": {
+        "prompt": "已有作品或系统还需要解决什么？",
+        "hint": "版式规则、验证修订、打样交付与日常治理各有专责模块。",
+        "options": [
+          {
+            "label": "新内容或另一触点使版面配置失效，需要定系统规则",
+            "work": "recompose"
+          },
+          {
+            "label": "不知道怎样比较候选、取反馈与修改下一稿",
+            "work": "validate"
+          },
+          {
+            "label": "需要制作1:1校样、封装四件套交付包移交团队",
+            "work": "handoff"
+          },
+          {
+            "label": "已上线运营，需要1分钟门禁防走样、管例外与版本演化",
+            "work": "govern"
+          }
+        ]
+      }
+    }
+  },
+  "groups": [
+    {
+      "title": "W1 界定：题目与方向",
+      "items": [
+        "inquiry",
+        "tone"
+      ]
+    },
+    {
+      "title": "W2 洞察：研究与诊断",
+      "items": [
+        "diagnose"
+      ]
+    },
+    {
+      "title": "W3 创造：探索与实现",
+      "items": [
+        "explore",
+        "deconstruct",
+        "substitute"
+      ]
+    },
+    {
+      "title": "W4 落地：配置、验证与交付",
+      "items": [
+        "recompose",
+        "validate",
+        "handoff"
+      ]
+    },
+    {
+      "title": "W5 经营：日常门禁与持续演化",
+      "items": [
+        "govern"
+      ]
+    }
+  ],
+  "legacyPrefixes": [
+    "/aesthetics/brand-",
+    "/aesthetics/material-vi-derivation",
+    "/aesthetics/commercial-art-development",
+    "/aesthetics/03-applications/brand-vi",
+    "/aesthetics/03-applications/vi-rules-handoff",
+    "/aesthetics/03-applications/digital-surface",
+    "/aesthetics/01-learning/rules-to-practice"
+  ]
+}

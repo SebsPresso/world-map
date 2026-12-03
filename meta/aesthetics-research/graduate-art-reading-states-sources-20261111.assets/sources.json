@@ -1,0 +1,293 @@
+{
+  "scope": "第十四批三篇有限深读；来源条数含未读入口与未采用肖像，不是独立证言数。",
+  "completed_new_cases": 3,
+  "cumulative_cases": 56,
+  "cumulative_institutions": 35,
+  "source_count": 19,
+  "images_visually_reviewed_in_cases": 9,
+  "interactive_scope": "RISD当前网页一次生成操作与部分屏幕检视；不是独立作品照片，未打印、下载或全组合测试。",
+  "archive_year_distribution": {
+    "2022": 9,
+    "2023": 9,
+    "2024": 15,
+    "2025": 14,
+    "2026": 5
+  },
+  "unknown_graduation_years": 4,
+  "year_limits": "52篇按毕业或官方目录归档；西美两例、NID与汪芷伊准确个人毕业年待核。汪2026赛事关联与转载本科不替校方个人记录；Michaelis年份冲突、QUT交叉身份链保留。",
+  "sources": [
+    {
+      "id": "R01",
+      "url": "https://publications.risd.edu/grad-show-2024-graphic-design/gabriel-drozdov",
+      "kind": "official_graduation",
+      "read": "网页全文索引，重点项目介绍及PDF入口",
+      "supports": "2024官方毕业展示、作者与项目对应",
+      "limits": "未核奖项；其他项目不移植为本作",
+      "case": "this-is-for-you",
+      "checked_date": "2026-11-11",
+      "word_limit": 200
+    },
+    {
+      "id": "R02",
+      "url": "https://thisisforyou.gabrieldrozdov.com/",
+      "kind": "author_page",
+      "read": "网页正文首页、版本日志；CUA实际首页图像和向右进入动作",
+      "supports": "2024-05日志分内容/界面/打印；当前显示17 May 2024；首页题名、卡片与黑底文字区",
+      "limits": "非历史代码核验，不证明持续维护；未测Images切换、移动端、无障碍",
+      "case": "this-is-for-you",
+      "checked_date": "2026-11-11",
+      "word_limit": 200
+    },
+    {
+      "id": "R03",
+      "url": "https://thisisforyou.gabrieldrozdov.com/print/",
+      "kind": "author_tool",
+      "read": "前言定点；CUA取消第2–10章，保留1章，裁切标记关闭，一次生成完成；查看封面、二维码对页及第2章引言页；读取生成页heading结构",
+      "supports": "选择后第2–10章标题引言保留而细分标题消失；第2章页脚30/31可见",
+      "limits": "未打印或保存PDF，不声称全部组合正确；未逐页全读；不等于2024提交版",
+      "case": "this-is-for-you",
+      "checked_date": "2026-11-11",
+      "word_limit": 200
+    },
+    {
+      "id": "R04",
+      "url": "https://publications.risd.edu/sites/default/files/2024-05/gdrozdov_thesis.pdf",
+      "kind": "unread_pdf",
+      "read": "网页工具返回Content length is too large:39565578",
+      "supports": null,
+      "limits": "全文与图像未读，不判断提交版内容",
+      "case": "this-is-for-you",
+      "checked_date": "2026-11-11",
+      "word_limit": 200
+    },
+    {
+      "id": "R05",
+      "url": "https://github.com/gabrieldrozdov/this-is-for-you/commits/main/",
+      "kind": "unread_history",
+      "read": "网页工具返回Failed to fetch restricted URL",
+      "supports": null,
+      "limits": "未取得历史diff或代码，不做版本一致性结论",
+      "case": "this-is-for-you",
+      "checked_date": "2026-11-11",
+      "word_limit": 200
+    },
+    {
+      "url": "https://banhua.xafa.edu.cn/info/1082/3325.htm",
+      "kind": "学校官方展览网页",
+      "read_method": "web open全页文本；urllib读取HTML提取作品图片src",
+      "read_range": "全页303行，重点L18-35及L136-148",
+      "supports": [
+        "毕业展身份",
+        "网页发布日期",
+        "尺寸和材料登记",
+        "作者创作说明"
+      ],
+      "does_not_support": [
+        "奖项级别",
+        "实际学位授予",
+        "具体展期",
+        "工艺先后"
+      ],
+      "id": "X01",
+      "case": "wanshou-film-studio",
+      "checked_date": "2026-11-11",
+      "word_limit": 200
+    },
+    {
+      "image_number_web_order": 1,
+      "url": "https://banhua.xafa.edu.cn/__local/7/25/D6/63161F4C13B94F0AFE8C228E46E_9A4E50FE_3F8FA.png",
+      "web_url": "https://banhua.xafa.edu.cn/__local/7/25/D6/63161F4C13B94F0AFE8C228E46E_9A4E50FE_3F8FA.png?e=.png",
+      "kind": "学校官方作品图",
+      "read_method": "urllib下载PNG；view_image直接观看全幅",
+      "pixel_dimensions": [
+        1080,
+        122
+      ],
+      "download_bytes": 260346,
+      "observed": "正面头饰人物、两手姿态、圆形装饰及鸟状形；窄横带中有竖细线，未确认均为折痕。",
+      "not_verified": "实物页序、单层材料归属及图面人物神话名称",
+      "id": "X02",
+      "case": "wanshou-film-studio",
+      "checked_date": "2026-11-11",
+      "word_limit": 200
+    },
+    {
+      "image_number_web_order": 2,
+      "url": "https://banhua.xafa.edu.cn/__local/A/A3/02/3B64C97D9DB9BBF6AAD921BE77C_DEA1DBA6_4093D.png",
+      "web_url": "https://banhua.xafa.edu.cn/__local/A/A3/02/3B64C97D9DB9BBF6AAD921BE77C_DEA1DBA6_4093D.png?e=.png",
+      "kind": "学校官方作品图",
+      "read_method": "urllib下载PNG；view_image直接观看全幅",
+      "pixel_dimensions": [
+        1080,
+        122
+      ],
+      "download_bytes": 264509,
+      "observed": "青蓝圆弧、动物状形、灰白衣褶及彩色兽面状形，最右红黑剪影；无可读对白。",
+      "not_verified": "实物页序、单层材料归属及图面人物神话名称",
+      "id": "X03",
+      "case": "wanshou-film-studio",
+      "checked_date": "2026-11-11",
+      "word_limit": 200
+    },
+    {
+      "image_number_web_order": 3,
+      "url": "https://banhua.xafa.edu.cn/__local/B/84/9F/9C04E4E765EC30B1CA2EE59C695_11F659C0_44554.png",
+      "web_url": "https://banhua.xafa.edu.cn/__local/B/84/9F/9C04E4E765EC30B1CA2EE59C695_11F659C0_44554.png?e=.png",
+      "kind": "学校官方作品图",
+      "read_method": "urllib下载PNG；view_image直接观看全幅",
+      "pixel_dimensions": [
+        1080,
+        134
+      ],
+      "download_bytes": 279892,
+      "observed": "树下门龛状暗空间、浅色岩形、黑鸟群，右边人物手脸局部；鸟姿态有变。",
+      "not_verified": "实物页序、单层材料归属及图面人物神话名称",
+      "id": "X04",
+      "case": "wanshou-film-studio",
+      "checked_date": "2026-11-11",
+      "word_limit": 200
+    },
+    {
+      "image_number_web_order": 4,
+      "url": "https://banhua.xafa.edu.cn/__local/3/08/B5/F5BA7DAED7301917FA8D298F85B_719DE162_3439F.png",
+      "web_url": "https://banhua.xafa.edu.cn/__local/3/08/B5/F5BA7DAED7301917FA8D298F85B_719DE162_3439F.png?e=.png",
+      "kind": "学校官方作品图",
+      "read_method": "urllib下载PNG；view_image直接观看全幅",
+      "pixel_dimensions": [
+        1080,
+        114
+      ],
+      "download_bytes": 213919,
+      "observed": "金黄大人物、柱式建筑与小黄人、岛水、剖面苹果；尺度不统一。",
+      "not_verified": "实物页序、单层材料归属及图面人物神话名称",
+      "id": "X05",
+      "case": "wanshou-film-studio",
+      "checked_date": "2026-11-11",
+      "word_limit": 200
+    },
+    {
+      "image_number_web_order": 5,
+      "url": "https://banhua.xafa.edu.cn/__local/4/28/8A/1E1EB68E55CBDF4600C43DD61A2_05B593A6_36593.png",
+      "web_url": "https://banhua.xafa.edu.cn/__local/4/28/8A/1E1EB68E55CBDF4600C43DD61A2_05B593A6_36593.png?e=.png",
+      "kind": "学校官方作品图",
+      "read_method": "urllib下载PNG；view_image直接观看全幅",
+      "pixel_dimensions": [
+        1080,
+        114
+      ],
+      "download_bytes": 222611,
+      "observed": "黄绿植物果物形、抱膝状黄人、黑鸟、双金黄坐像、右缘鱼。",
+      "not_verified": "实物页序、单层材料归属及图面人物神话名称",
+      "id": "X06",
+      "case": "wanshou-film-studio",
+      "checked_date": "2026-11-11",
+      "word_limit": 200
+    },
+    {
+      "image_number_web_order": 6,
+      "url": "https://banhua.xafa.edu.cn/__local/9/3D/B6/1C28F5D3CD09432B5E0ABC90B5F_3CA6A11F_474F7.png",
+      "web_url": "https://banhua.xafa.edu.cn/__local/9/3D/B6/1C28F5D3CD09432B5E0ABC90B5F_3CA6A11F_474F7.png?e=.png",
+      "kind": "学校官方作品图",
+      "read_method": "urllib下载PNG；view_image直接观看全幅",
+      "pixel_dimensions": [
+        1080,
+        152
+      ],
+      "download_bytes": 292087,
+      "observed": "鱼群悬于灰山、叶间有框小景、黄人伸展与大蓝形、右侧人群。",
+      "not_verified": "实物页序、单层材料归属及图面人物神话名称",
+      "id": "X07",
+      "case": "wanshou-film-studio",
+      "checked_date": "2026-11-11",
+      "word_limit": 200
+    },
+    {
+      "url": "https://www.sohu.com/a/908557793_119659",
+      "read_method": "仅搜索片段，未打开全文",
+      "use": "仅线索，不作独立验证",
+      "id": "X08",
+      "case": "wanshou-film-studio",
+      "checked_date": "2026-11-11",
+      "word_limit": 200
+    },
+    {
+      "url": "https://zxys.tjarts.edu.cn/info/1311/8181.htm",
+      "tier": "school_primary",
+      "read_method": "web open rendered text; image links clicked",
+      "read_scope": "全页355行，重点99–124及180–205",
+      "claims": [
+        "作者与奖项",
+        "组作品年份尺寸指导教师",
+        "作者材料行为说明"
+      ],
+      "word_limit": 200,
+      "id": "T01",
+      "case": "rice-water-wax",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "url": "https://www.sohu.com/a/1079983341_121118939",
+      "tier": "secondary_republication",
+      "read_method": "web open text",
+      "read_scope": "全页201行，重点114本科身份及对应配图31",
+      "claims": [
+        "本科标签，二级来源"
+      ],
+      "word_limit": 200,
+      "id": "T02",
+      "case": "rice-water-wax",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "url": "https://zxys.tjarts.edu.cn/__local/6/9A/CF/2B56731F4CD349BFBAC96A8F384_E92E7DF0_4D9F4.png",
+      "dimensions": "378×504",
+      "actual_read_method": "browser screenshot",
+      "scope": "整张静态图片",
+      "observation": "海边人物照片，首次部分灰块；不用于作品结构",
+      "id": "T03",
+      "case": "rice-water-wax",
+      "checked_date": "2026-11-11",
+      "word_limit": 200
+    },
+    {
+      "url": "https://zxys.tjarts.edu.cn/__local/F/D2/77/2390EB4F5B5EBCC27CDA9DB0299_BEBC2ED1_23867.png",
+      "dimensions": "554×369",
+      "actual_read_method": "browser screenshot + urllib download + view_image",
+      "scope": "整张静态图片",
+      "observation": "砖墙横框、密集规则浅色点粒；人物形态与环形小物可见，材质和用途不认定",
+      "id": "T04",
+      "case": "rice-water-wax",
+      "checked_date": "2026-11-11",
+      "word_limit": 200
+    },
+    {
+      "url": "https://zxys.tjarts.edu.cn/__local/3/5F/A3/D379592F080664758678BB920DE_A4988D84_2D6D4.png",
+      "dimensions": "554×416",
+      "actual_read_method": "browser screenshot + urllib download + view_image",
+      "scope": "整张静态图片",
+      "observation": "横框斜视细长颗粒网格，字迹不可辨；不据反光确定镜面",
+      "id": "T05",
+      "case": "rice-water-wax",
+      "checked_date": "2026-11-11",
+      "word_limit": 200
+    },
+    {
+      "url": "https://q9.itc.cn/q_70/images03/20260923/88c664d7516c4f069e6c6b6dfea1a0af.jpeg",
+      "dimensions": "1080×620",
+      "actual_read_method": "web clicked known image URL + urllib download + view_image",
+      "scope": "整张静态图片",
+      "observation": "后方横框、左侧白色俯身轮状形态、低砖台、右侧暗色台柜；三标题映射和白色材质未证实",
+      "id": "T06",
+      "case": "rice-water-wax",
+      "checked_date": "2026-11-11",
+      "word_limit": 200
+    }
+  ],
+  "unverified": [
+    "RISD校方PDF与历史代码未读",
+    "西美实物折页、印版、制作顺序和奖项未核",
+    "天美水写与蜡封动态未看、三标题未与照片逐一配对",
+    "无受众研究或疗愈效果证据"
+  ],
+  "copyright_scope": "未复制来源图像或长段正文；来源事实压缩于案例身份与证言，其余为标明的自有观察和分析。"
+}

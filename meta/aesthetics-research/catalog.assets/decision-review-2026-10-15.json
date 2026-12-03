@@ -1,0 +1,54 @@
+{
+  "date": "2026-10-15",
+  "scope": "有条件的设计取舍、当前依据及自主课题接续",
+  "source_work": "复读既有报告与局部复看记录；未新增全库复核、读者比较或材料实验",
+  "documents": [
+    {
+      "path": "aesthetics/brand-vi-working-conclusions.md",
+      "archive": "meta/aesthetics-research/history.assets/aesthetics-brand-vi-working-conclusions-before-decision-review-2026-10-15.txt",
+      "before_sha256": "c47ac5de9e1b7124b5236a7a13aa0a458970e5aeadd4a01477f000c495ad6fe4",
+      "decision": "七条判断从原则说明改为有条件的取舍；表达、身份、内容、生产及执行分开，保留原七条标题锚点。",
+      "after_sha256": "f16ee28973a0420b00ed230aa087077c2fe8d72c5141a85bcd9dd04428b5db21"
+    },
+    {
+      "path": "aesthetics/03-applications/brand-vi.md",
+      "archive": "meta/aesthetics-research/history.assets/aesthetics-03-applications-brand-vi-before-decision-review-2026-10-15.txt",
+      "before_sha256": "ffc1971c85a0f83e5b196dac88b1c04f33ea23ea06a0fda03e221eafa0c4e78d",
+      "decision": "取消从认可样稿直接进入长文排版的默认路径；按当前主要未知选择理解、归属、内容或接手任务，并说明结果回返。",
+      "after_sha256": "0c099b264b9b3026b1e92d63913d9b857704cdaf078faa2b5ab266feaf6894ce"
+    },
+    {
+      "path": "aesthetics/01-learning/independent-project.md",
+      "archive": "meta/aesthetics-research/history.assets/aesthetics-01-learning-independent-project-before-decision-review-2026-10-15.txt",
+      "before_sha256": "2431673938e2ec1eddb3a6bed41ad2ae0510204d52c1db69a820ec4d5b65ba00",
+      "decision": "用修补样稿的作者检查及内容修订串起发现、选择、下一课题；保留过程记录唯一维护职责，未执行分支明示。",
+      "after_sha256": "9e75e3ee51fb75eb511c184201bcc1d69ff8cd9cccbb8cd570501165970e0069"
+    },
+    {
+      "path": "aesthetics/brand-vi-framework.md",
+      "archive": "meta/aesthetics-research/history.assets/aesthetics-brand-vi-framework-before-decision-review-2026-10-15.txt",
+      "before_sha256": "328ac3e3ff1c72950e79fa4e7c90117b0b0021c27d5382e753724371468d7123",
+      "decision": "改写交齐检查：产物覆盖、作者校样、实际理解、接手及生产分别登记，按阶段范围留责任。",
+      "after_sha256": "0f82b37e37752fd10323583b9241593cf6ef7841799ea007db8bce0f0be46f9e"
+    },
+    {
+      "path": "aesthetics/index.md",
+      "archive": "meta/aesthetics-research/history.assets/aesthetics-index-before-decision-review-2026-10-15.txt",
+      "before_sha256": "4dffd75b733906f9fed9f9bd7c3e8f6ee03ef7e27d8e69839440fcb37fbb0158",
+      "decision": "首见观察允许经验没有变化，不预先要求读者得到设计者的感受。",
+      "after_sha256": "79731ad17f24a4776c8ec229a7b0bd48f9b44b24567f103521bc6754e50e874f"
+    },
+    {
+      "path": "meta/brand-vi-research/conclusion-evidence.md",
+      "archive": "meta/aesthetics-research/history.assets/meta-brand-vi-research-conclusion-evidence-before-decision-review-2026-10-15.txt",
+      "before_sha256": "4c731a3754a9e7dc30452a0d7ebe2dcf84f8d723d49ac4dbd07ae067bebf32a8",
+      "decision": "更新七条依据的当前使用，接入后续局部复看及会改变选择的发现；区分来源事实、方法归纳和实际效果。",
+      "after_sha256": "3e16345357ac7c2bbe55228552136c756f1c5b729644c0b44aeadb742ef94ac2"
+    }
+  ],
+  "maintenance": [
+    "meta/aesthetics-research/index.md",
+    "meta/aesthetics-research/open-questions.md"
+  ],
+  "effects": "作者编辑与页面检查；实际学习、无提示理解、归属、实物和接手效果仍待相应证据"
+}

@@ -1,0 +1,333 @@
+{
+  "date": "2026-10-16",
+  "scope": "品牌设计知识正文补强；执行与迁移暂缓",
+  "before": [
+    {
+      "path": "aesthetics/brand-capabilities/research-strategy.md",
+      "snapshot": "before/aesthetics/brand-capabilities/research-strategy.md.txt",
+      "sha256": "7efb20a83bd826bb2be569fb40773cb64c58f8e87a893577edb4d4be1c50a7bf",
+      "after_sha256": "78509558b897f62e4a2828ec1484caaaa77f733c73ccd95f7f0d93a21317e8f3",
+      "changed": true
+    },
+    {
+      "path": "aesthetics/brand-capabilities/strategy-to-concept.md",
+      "snapshot": "before/aesthetics/brand-capabilities/strategy-to-concept.md.txt",
+      "sha256": "8ad4b45ecd019ab9224507a72d16020cc5beec0e51534c10945f0175569344aa",
+      "after_sha256": "098ac6dbaa13c527a401d05e0ed260afea16cc4eab7977b9b097c16174bdac44",
+      "changed": true
+    },
+    {
+      "path": "aesthetics/brand-capabilities/logo-wordmark-craft.md",
+      "snapshot": "before/aesthetics/brand-capabilities/logo-wordmark-craft.md.txt",
+      "sha256": "a53a6570a9e2c6052c99d6070c67310437cfae8de90c76057eeb526ba9e6d589",
+      "after_sha256": "67e81a9525dbefb7c27809402b2645b6a115f1c4b993e21c3942c7c3748a0a05",
+      "changed": true
+    },
+    {
+      "path": "aesthetics/brand-capabilities/evaluation-selection.md",
+      "snapshot": "before/aesthetics/brand-capabilities/evaluation-selection.md.txt",
+      "sha256": "194a0b00b6690b972bba2070d3246087c370bbe8ee8fbe501e682e27f410e56c",
+      "after_sha256": "f3771410f29a55ce9c144bd69108201d3d1ea635ade7b5878e59a62208e9636e",
+      "changed": true
+    },
+    {
+      "path": "aesthetics/brand-capabilities/production-handoff.md",
+      "snapshot": "before/aesthetics/brand-capabilities/production-handoff.md.txt",
+      "sha256": "589a4a4597c90df78b017cddf23ba7152a3372dce85e3fa2af9202bda01f0dd0",
+      "after_sha256": "67e596d8d5782bc595bd1c3498129033ce30d3acc7902aaac8bb9f3c68eeec7c",
+      "changed": true
+    },
+    {
+      "path": "aesthetics/brand-capabilities/end-to-end-validation.md",
+      "snapshot": "before/aesthetics/brand-capabilities/end-to-end-validation.md.txt",
+      "sha256": "1ff704ee1d553dff5eaa5876a65d77c3e6a0f9cdd655ce3ccdabeeb293b90e2a",
+      "after_sha256": "be08a8c648574a8caed3bf75086621784d6672330375144b57129c0351695fe6",
+      "changed": true
+    },
+    {
+      "path": "aesthetics/brand-capabilities/index.md",
+      "snapshot": "before/aesthetics/brand-capabilities/index.md.txt",
+      "sha256": "05d17c93286c860c8f9e5df1de22645f398f62b49e3f5092691d5bc99adb251b",
+      "after_sha256": "f9e9f1bcf997512b0a16beb247668f08cc33fa023bcc5d275db2d5288dbc79c7",
+      "changed": true
+    },
+    {
+      "path": "aesthetics/brand-vi-framework.md",
+      "snapshot": "before/aesthetics/brand-vi-framework.md.txt",
+      "sha256": "b0c4febcbd9068d974dc58b45e87a9df807e89c4319b778cdbadbd10b13cb0cf",
+      "after_sha256": "be6b434115e871fe28435ee05a2464863b73c6bf4baf6717a17c4b103e7b3ef9",
+      "changed": true
+    },
+    {
+      "path": "aesthetics/brand-vi-operation-library.md",
+      "snapshot": "before/aesthetics/brand-vi-operation-library.md.txt",
+      "sha256": "1c125dcde82926a1c71725617573c158c6ef826abcfad039062a83ab486527d8",
+      "after_sha256": "bb254e69103f6979fcfdea6318b21094e4088ff6abd4e980e9854cd8ee89af0b",
+      "changed": true
+    },
+    {
+      "path": "aesthetics/03-applications/brand-vi.md",
+      "snapshot": "before/aesthetics/03-applications/brand-vi.md.txt",
+      "sha256": "5ece5db75bb718ad944e15ab91375980a9447a4927e0dbc53e24544d8ce57b23",
+      "after_sha256": "63ff7feeb476aeec8bdc45e434c5bb921ba07b362b32f46eb5daafff80f25fe3",
+      "changed": true
+    },
+    {
+      "path": "aesthetics/00-structures/index.md",
+      "snapshot": "before/aesthetics/00-structures/index.md.txt",
+      "sha256": "e77f4616864656c821d980566d3d9b5eecefbaa45af1b8d972de6825831d3ae3",
+      "after_sha256": "a6f3514c9182810d3576b6d3cff9e39afdbae061add1687843cc23f2d75dd989",
+      "changed": true
+    },
+    {
+      "path": "aesthetics/00-structures/content-map.md",
+      "snapshot": "before/aesthetics/00-structures/content-map.md.txt",
+      "sha256": "d596fb9c4dd62b52df539ce8218f2ff85dfe6daa839bcfccff72c0fc8b488d92",
+      "after_sha256": "87e867ee4132f4cf593cccf9f64c5001db4a292454547ccbf2fb682cf8544bb0",
+      "changed": true
+    },
+    {
+      "path": "aesthetics/00-structures/form-relations.md",
+      "snapshot": "before/aesthetics/00-structures/form-relations.md.txt",
+      "sha256": "01d4e165222f75bd74485b09d4d784e970026d4462b4f990982a64d44746e0a4",
+      "after_sha256": "268cab751b4268d3019b862e189909760d4736e05d359c5534c58048655a2815",
+      "changed": true
+    },
+    {
+      "path": "aesthetics/00-structures/medium-generation.md",
+      "snapshot": "before/aesthetics/00-structures/medium-generation.md.txt",
+      "sha256": "f561337553d6acf6e48a86d7057b76ffbb30a2082d70dbb10289e0ed50d172c1",
+      "after_sha256": "0524489d8daaae39c15b10a86ebb838584f4cb396d9800d381961f390cb82086",
+      "changed": true
+    },
+    {
+      "path": "aesthetics/00-structures/context-interpretation.md",
+      "snapshot": "before/aesthetics/00-structures/context-interpretation.md.txt",
+      "sha256": "f7c0c143a64c6946a3a794c84a95c4909c93561deb165c7ec6a017256dfe5cf0",
+      "after_sha256": "952e3fffc700915566620013af66860264c1371ef8c33985623c317089b60182",
+      "changed": true
+    },
+    {
+      "path": "aesthetics/00-structures/conception-creation.md",
+      "snapshot": "before/aesthetics/00-structures/conception-creation.md.txt",
+      "sha256": "ae888add790d28a0a53a43fc8e29f511f00dd27d18ccb8351f6134e5697c0dc7",
+      "after_sha256": "49a03bba8e02435c329fe517ae03f31e5c2bf3176347c157e02adad5edd7b40f",
+      "changed": true
+    },
+    {
+      "path": "aesthetics/00-structures/critique-development.md",
+      "snapshot": "before/aesthetics/00-structures/critique-development.md.txt",
+      "sha256": "b882747ef929b01c3f9a9eb92ed316973cb7950fbddd71a48940550906a272dc",
+      "after_sha256": "94cb998ec782b5cf6a4de657ae6a723ca6e662aab8e34659e55fda95f17bb1ae",
+      "changed": true
+    },
+    {
+      "path": "aesthetics/brand-tone-strategy.md",
+      "snapshot": "before/aesthetics/brand-tone-strategy.md.txt",
+      "sha256": "a1bd4e296129f3fbbc0c4b8fdea5274dd77b3b9c97f2732c5c03b7bb90004364",
+      "after_sha256": "2f1a02f7d247c4fcd47671065c22a7139c5443e19fc0d01fdbf26f4e68bfc000",
+      "changed": true
+    },
+    {
+      "path": "aesthetics/index.md",
+      "snapshot": "before/aesthetics/index.md.txt",
+      "sha256": "2bcf27358050e04b66d677d822cbbaa8cefcc921019082db4702b85c4a00904b",
+      "after_sha256": "12f993e3c9108ae3cfd96af430f8ee8c6f08d58093cf871274f33b0f8bec6e75",
+      "changed": true
+    },
+    {
+      "path": "meta/brand-vi-research/index.md",
+      "snapshot": "before/meta/brand-vi-research/index.md.txt",
+      "sha256": "b740d243045b6193d0d10ad081e863243b2d205965199c0ca8fcf10b56d85542",
+      "after_sha256": "0aaafffd401e70cea78e118b21b6f4829b8b7f1660e390f7bdf326362705e03c",
+      "changed": true
+    },
+    {
+      "path": "meta/evolution-log/index.md",
+      "snapshot": "before/meta/evolution-log/index.md.txt",
+      "sha256": "6be8f26ffac026214e7817b8b614a83a7c41c55087661be94055dcbd747697aa",
+      "after_sha256": "43eb286a33994bbb4076df97e0d93f78f6b4122e16d4611e0a456e8a72496694",
+      "changed": true
+    },
+    {
+      "path": ".vitepress/config.mts",
+      "snapshot": "before/.vitepress/config.mts.txt",
+      "sha256": "b61db4dd4a705e374f01c020ae10ecc9bec4ca73485a1a7f7e319d6da909cc74",
+      "after_sha256": "135dd4b6f576053a42ec0bb0d313e7081ff9e56d6309cc48d14ed6520224ae71",
+      "changed": true
+    }
+  ],
+  "protected": {
+    "meta/brand-vi-research/world-map-brand-round1.assets/screen-check-initial.json": "33bc8c430f82c2da9f67a243e5cd77a841970aa69355a235d3738b7d27f12130",
+    "meta/brand-vi-research/world-map-brand-round1.assets/studio.htm": "b67d7328739cf65cab0e28f482df098a6de4be9e733b5f6725466ee3b50b57c0",
+    "meta/brand-vi-research/world-map-brand-round1.assets/integration-manifest.json": "41a4cce1d51643c5a0495afbed27250340537caadf0f206ee2c6f0a64ed9a0ab",
+    "meta/brand-vi-research/world-map-brand-round1.assets/handoff.json": "2b4af895caaaded895c52cea636a751d11f15742a2b78f5c58fb776b1da4c864",
+    "meta/brand-vi-research/world-map-brand-round1.assets/world-map-public-brand-v0.1.zip": "0e7f83bee297fb09e7c1eafc4f58a6c43df2afde3cff5d4a99e44cebd13219e9",
+    "meta/brand-vi-research/world-map-brand-round1.assets/route-c-initial.png": "72798ec21fd2bc9ae4255f511f39be7a4c6d5b538fb98e8fcf7e2ad8da7fc5ad",
+    "meta/brand-vi-research/world-map-brand-round1.assets/world-map-public-brand-v0.2.zip": "bcfe2e000178a655c706eb6fcf41f65796d620b520cdb975683709080ab0e59e",
+    "meta/brand-vi-research/world-map-brand-round1.assets/brief.json": "039fdd74149a565725b8d8b8f81c37d332942ab1be0a6f3c9a4bc222dc4b1641",
+    "meta/brand-vi-research/world-map-brand-round1.assets/mark-c-small.svg": "82dabf3a8d4aa2979914c63846a0c7265bea02d656d57e0b90087d0720b628a1",
+    "meta/brand-vi-research/world-map-brand-round1.assets/method-trace.json": "9b061beb7500868e7164a284d5d823708bb003fe404be4aeede3d45296c90d60",
+    "meta/brand-vi-research/world-map-brand-round1.assets/studio-personal-initial.htm": "9d5671fa0eeefab1557ef622b9049d305e87d0d214d8d60df12ece8796b72288",
+    "meta/brand-vi-research/world-map-brand-round1.assets/mark-b-mono.svg": "14c368b666f32335a2806714523a23ad1d4b954d11f9a22d018caf81a892653c",
+    "meta/brand-vi-research/world-map-brand-round1.assets/check-study.py": "8eebec83a5c197fba889bd6dba189ecba029369d38fa6fd729759f8e3fb3b5a7",
+    "meta/brand-vi-research/world-map-brand-round1.assets/overview-initial.png": "2a4f95debb0395949657967fac73e00674f326b81c421f59e83c6de5387b1ca7",
+    "meta/brand-vi-research/world-map-brand-round1.assets/build-study.py": "aee340fdbea9a2cf15dfc4e81ea971cd5d149f300833b9c5e114550208d600cb",
+    "meta/brand-vi-research/world-map-brand-round1.assets/wordmark-c.svg": "ce08741e049ef8ba8ac08bfa53f8898e564808c857d447687f3ca57866fb5b72",
+    "meta/brand-vi-research/world-map-brand-round1.assets/owner-feedback-2026-10-16.json": "728a37051a9e5c0ef86d21308e30ca6cb2493054810320444c8be6f27f4e84d9",
+    "meta/brand-vi-research/world-map-brand-round1.assets/route-b.png": "d7b7a64f5760e548c24bff29249900502c6abc7d195d1d9f9ca9ca640a90cc71",
+    "meta/brand-vi-research/world-map-brand-round1.assets/route-c.png": "f67780ed39f7aceb89f76b4c732dfb0e4553b3d4a3de923a17140e274212e26f",
+    "meta/brand-vi-research/world-map-brand-round1.assets/wordmark-b.svg": "c9466d56786741c222d2f32ed37423167ea3880d8280170119ee0f6419f0d81f",
+    "meta/brand-vi-research/world-map-brand-round1.assets/observed-breakpoints.json": "00bde07f2e96457c94966de8e5d430903f930bce01db8a5baabcea3172525080",
+    "meta/brand-vi-research/world-map-brand-round1.assets/route-a.png": "d44dea87d30f3b988d5e53381fb9a5c66ebba9a008e9eb7e74bf4bdc3d27634e",
+    "meta/brand-vi-research/world-map-brand-round1.assets/wordmark-a.svg": "e147af91f29b1a4dc631cb992d346d87db5a63d4ea1527e6d3cc444ab737bf7e",
+    "meta/brand-vi-research/world-map-brand-round1.assets/comparison-overview.png": "3c54abf23dcb3938641ef8de1756c15434689d7da1915f140b32b4bd58ae4f98",
+    "meta/brand-vi-research/world-map-brand-round1.assets/hero-a-390.png": "ac4a27f83b6ffce861be11275913e6d60c77156abb83772b97c9cb3cca07c684",
+    "meta/brand-vi-research/world-map-brand-round1.assets/route-b-initial.png": "167f3cb3e003fb3cf11fd41ec1dbca87abcec0c4ce186e7b169a02304a6bb0e5",
+    "meta/brand-vi-research/world-map-brand-round1.assets/case-report-v0.2.txt": "7936843202675b56642e93bb02871a7ece8b3320b7b533fba4fd7789ed237ce0",
+    "meta/brand-vi-research/world-map-brand-round1.assets/artifact-manifest.json": "c37e568dd4741330ba8759d698e71b5d5bc1547d8d139865b4404f5a77b9b2c4",
+    "meta/brand-vi-research/world-map-brand-round1.assets/semantic-crop-initial.json": "1607c57f68a28b48a331b9d3c2fc844d48ddeb5635e613b84e58f4bc365f2433",
+    "meta/brand-vi-research/world-map-brand-round1.assets/case-report-v0.1.txt": "f1a35243b51f5a1a1abfabb9ec81c6048cd6a5b882592d043c8c92f07f138b87",
+    "meta/brand-vi-research/world-map-brand-round1.assets/mark-b-reverse.svg": "acd701e56837ee31612d04b2c4e47de49187ef7cd44b0d6f66965e62cc1a399f",
+    "meta/brand-vi-research/world-map-brand-round1.assets/hero-b.png": "6ceeaa27531158ab5b0a702567bf74bb83210fe17933c9d59fe4bc87b967a295",
+    "meta/brand-vi-research/world-map-brand-round1.assets/research.json": "e6a809e3176206847f48b538edba02b33492923ea685fc772753bff0c49cd800",
+    "meta/brand-vi-research/world-map-brand-round1.assets/hero-c.png": "941ae8090ff93e96905d73902495f7e914a80ff92729b13310adf7d2652116cd",
+    "meta/brand-vi-research/world-map-brand-round1.assets/wordmark-b-reverse.svg": "416d75add4bc43ccc43c96b063541fd3d3fd128622ee73a35802085210e4f0d5",
+    "meta/brand-vi-research/world-map-brand-round1.assets/hero-a.png": "99d657e6e4efa2d0122cc609fb31f62915d987d468043e995eb4e028f5e882b8",
+    "meta/brand-vi-research/world-map-brand-round1.assets/decision.json": "d6f6a432c4a06bc75865b56971e51c7c208ac60508553edeac089092ce1af2f2",
+    "meta/brand-vi-research/world-map-brand-round1.assets/tokens.json": "95038e36f98a4b1706bcf33b18a2c1e21dda64200e9f6fc6aa8aa538497f30f8",
+    "meta/brand-vi-research/world-map-brand-round1.assets/hero-b-390.png": "f93e67f05cc0d7e2efaf0bb80c4fac0dacd6c3a642b3a2d41e88f19a83ea29d6",
+    "meta/brand-vi-research/world-map-brand-round1.assets/HANDOFF.txt": "8180eda8810a93011c02fb6d838ad5897a4f04244371eeb837797720719833a7",
+    "meta/brand-vi-research/world-map-brand-round1.assets/screen-check.json": "7e4f0db767541448f83d68c5d471678d51d9014888d190a8465d1a5c81e310d2",
+    "meta/brand-vi-research/world-map-brand-round1.assets/mark-a.svg": "025db6710a8df89bff89450731f17bce6eda67968b580c1d9fe042e5eb14d167",
+    "meta/brand-vi-research/world-map-brand-round1.assets/hero-c-390.png": "c1f0eb0fb6331a6e43c9ed187c355b652b6bfd9d1cc1969d9c5e2526ca14de6d",
+    "meta/brand-vi-research/world-map-brand-round1.assets/route-a-initial.png": "6fa06ad685b876e6366a50a4d71f56ccc7483d1ed07b7b7de370bd0ae70b7a09",
+    "meta/brand-vi-research/world-map-brand-round1.assets/mark-c.svg": "259ccf0f8a34f98b4a68f3082a49a2cc7fb715d96e804ba7c093343924e20b1b",
+    "meta/brand-vi-research/world-map-brand-round1.assets/mark-b.svg": "2be44ec4dccf5f0888fdb55482d78c2215d5310d512ff827d62dd94e1aa9cfef",
+    "meta/brand-vi-research/world-map-brand-round1.assets/feedback-before-2026-10-16/handoff.json.txt": "fdd4c36e2d9e1b4f1f01c29182273cfae0e142234a3af5c7300221154d3cb02c",
+    "meta/brand-vi-research/world-map-brand-round1.assets/feedback-before-2026-10-16/HANDOFF.txt.txt": "4bfd11c5dab138e6abc549751433c31622fea1443b8c0dcd7d0e5878780574cd",
+    "meta/brand-vi-research/world-map-brand-round1.assets/feedback-before-2026-10-16/decision.json.txt": "9936f9ac7a200e81fab1ac96adddfcf45b66814f9c2b5176e6e7aed197b8c2ff",
+    "meta/brand-vi-research/world-map-brand-round1.assets/feedback-before-2026-10-16/studio.htm.txt": "493d171dba7b8a4a11c187ecf4ef86950278adbe25a456685e3f503754742b56",
+    "meta/brand-vi-research/world-map-brand-round1.assets/feedback-before-2026-10-16/artifact-manifest.json.txt": "3ebf68091d9396de22a92adc8aa39e5581b1c4abcd94f5a4b16a58d154cfa80d",
+    "meta/brand-vi-research/world-map-brand-round1.assets/feedback-before-2026-10-16/build-study.py.txt": "3058a3ae2fb8354b6b1469e9dc40cbf0821fcaaca1176814821f6aa133ca1149",
+    "meta/brand-vi-research/world-map-brand-round1.assets/feedback-before-2026-10-16/world-map-brand-round1.md.txt": "f1a35243b51f5a1a1abfabb9ec81c6048cd6a5b882592d043c8c92f07f138b87",
+    "meta/brand-vi-research/world-map-brand-round1.assets/before/.vitepress/config.mts.txt": "1ef945cfc01244581d7172c4db13f600a7090bd9c4981dcff083f33ad05f2569",
+    "meta/brand-vi-research/world-map-brand-round1.assets/before/aesthetics/brand-vi-exploration-process.md.txt": "7ffdf44837c06bf69e53ae53c9d19ce2beac0f92b0b0d14c65362b08b461c474",
+    "meta/brand-vi-research/world-map-brand-round1.assets/before/aesthetics/brand-vi-framework.md.txt": "c679c0deb910eb0c3f35318940c0337d89829776cd26b6ea3dacba8f50d5cea6",
+    "meta/brand-vi-research/world-map-brand-round1.assets/before/aesthetics/brand-vi-operation-library.md.txt": "5d5bacf8406f6b87b6049f553ac603e78b88f064c839a0bb78cf6a7a050de455",
+    "meta/brand-vi-research/world-map-brand-round1.assets/before/meta/brand-vi-research/index.md.txt": "a0191a1930d85694ee472b74d5a3d16c9f2568bd5889b57350bc01539fda6f94",
+    "meta/brand-vi-research/world-map-brand-round1.assets/before/meta/evolution-log/index.md.txt": "a4f90a5020cf307f4d4874a51897faa697282bb083c12d56e9a902eb7f84207b",
+    "meta/brand-vi-research/world-map-brand-round1.assets/before/meta/aesthetics-research/content-register.md.txt": "82099202b353cb7f023a4eef87c0ec9f048df24755b9a00ff81ce9bb94ab6f0c",
+    "meta/brand-vi-research/world-map-brand-round1.assets/before/meta/aesthetics-research/open-questions.md.txt": "d0db36f38e7f388e4018f3fd54e10b56950359d82e349eba56f807d97cab8506",
+    "meta/brand-vi-research/world-map-brand-round1.assets/before/meta/aesthetics-research/catalog.assets/documents.json.txt": "308f1529d5cc30db6f109485c906676e67dfabe8409a00b1a6f9a1e15aa5b07c",
+    "meta/brand-vi-research/world-map-brand-round1.assets/before/aesthetics/brand-capabilities/strategy-to-concept.md.txt": "0557bbcefc7df31aafff2434fa0217c84c36c0c3e914fc726ec0bae0d7260011",
+    "meta/brand-vi-research/world-map-brand-round1.assets/before/aesthetics/brand-capabilities/end-to-end-validation.md.txt": "443a1476db1eef1e3f4e8ff51074d0521496338a68187e60dbb50bbdc99fa22d",
+    "meta/brand-vi-research/world-map-brand-round1.assets/before/aesthetics/brand-capabilities/production-handoff.md.txt": "1102667616d6f64285e3e57d5ef93d50c87abcade8db9f8dc3caa80b0f57403e",
+    "meta/brand-vi-research/world-map-brand-round1.assets/before/aesthetics/brand-capabilities/research-strategy.md.txt": "71c0653810655dd64303b78962923428a6e86d146ad1b44376cfb21756e824ab",
+    "meta/brand-vi-research/world-map-brand-round1.assets/before/aesthetics/brand-capabilities/index.md.txt": "10671efb54881672ee7cee197d7891bb251b31e540864f6c032f13d9764a749b",
+    "meta/brand-vi-research/world-map-brand-round1.assets/before/aesthetics/brand-capabilities/logo-wordmark-craft.md.txt": "84d7a4584bb5e91c8963c382fa5d6772c7c176538b2e5ac11529ae6d5c0a945a",
+    "meta/brand-vi-research/world-map-brand-round1.assets/before/aesthetics/brand-capabilities/system-transfer.md.txt": "e473f9313560898ce10dbd4f92fe28d6ee4c5e4bb51d391923502074a03899cb",
+    "meta/brand-vi-research/world-map-brand-round1.assets/before/aesthetics/brand-capabilities/evaluation-selection.md.txt": "17f67313891efe44d9033cb3b5c2eb137cb941bdf9ad9e57e8b1ea56b6fde05b",
+    "meta/brand-vi-research/world-map-brand-round1.assets/before/aesthetics/brand-capabilities/agent-execution.md.txt": "830910149207aa4f298439f31d08667348b0ae5d355d60b63f7afc3895ff08cf",
+    "meta/brand-vi-research/world-map-brand-round1.assets/before/aesthetics/00-structures/conception-creation.md.txt": "bdc634c54bd2eb3f67cb4cd3a35f67d1df8b8847c81fcd1d11cd2925b7c50b43",
+    "meta/brand-vi-research/world-map-brand-round1.assets/before/aesthetics/00-structures/context-interpretation.md.txt": "4c68db82ced649c981d813883005fa9b275b52efebd73d05e70b19776939f66e",
+    "meta/brand-vi-research/world-map-brand-round1.assets/before/aesthetics/00-structures/critique-development.md.txt": "2a9aba3b766a79f7f6250b03e838c67a4b0ff96d71cc07d869ee62189cbb5e77",
+    "meta/brand-vi-research/world-map-brand-round1.assets/before/aesthetics/02-methods/translation-generation.md.txt": "6c11a07e522b96ac0122b9a0c4ee0d18b309a5f99bb8af4d99b9790e47e10c06",
+    "meta/brand-vi-research/world-map-brand-round1.assets/before/aesthetics/02-methods/critique-transfer.md.txt": "24c58fa984b3f4cbff3dc652feb97d8aef6782cc269f4650b1f54d5cb09d0deb",
+    "meta/brand-vi-research/world-map-brand-round1.assets/before/aesthetics/03-applications/brand-vi.md.txt": "ba2681d5723ac2fe8ff6a0ee5b8c507c19987b645dec8167f6481dbec2282395",
+    "meta/brand-vi-research/world-map-brand-round1.assets/before/aesthetics/brand-capabilities/concept-selection.assets/method-calls.json.txt": "4121f8e44e65e8b13fca58a040a8bd949bb07f61a49a2964f57dfa9f5df1d299",
+    "meta/brand-vi-research/world-map-c-live.assets/engineering-change-management-1440.png": "4b0cee81e9a6df58333e621de8e627391269542b5f95543a904ff24599459ccd",
+    "meta/brand-vi-research/world-map-c-live.assets/engineering-reading-dark-1440.png": "9f9a0ffaa1cff6ace71b5ab1cc9f9c0e754e6cf759d238a70a4834a46bc9aa08",
+    "meta/brand-vi-research/world-map-c-live.assets/preservation.json": "8f35bbf32e9db0a5fa08432924a797e98e17360ca1ef9c68d19ce1dcde7b64c2",
+    "meta/brand-vi-research/world-map-c-live.assets/engineering-390.png": "576b94ed563afa3c06a5eb2488601263453b072bfd637c6c2fcdba26712ab13f",
+    "meta/brand-vi-research/world-map-c-live.assets/aesthetics-brand-creative-mechanisms-390.png": "0402bc1d38cbfe9aed07d0794a79ccafcef42b8ade4964a4e099ac2916d1f3e6",
+    "meta/brand-vi-research/world-map-c-live.assets/home-390.png": "c7f5d960bf06903196facbcd30d23e6536fd9f19ea0046a90c45c2ca0b425873",
+    "meta/brand-vi-research/world-map-c-live.assets/aesthetics-1440.png": "d360f95a0bb742c02a4f295b28a02876fd194d50c1224a4725dd4eee01a54123",
+    "meta/brand-vi-research/world-map-c-live.assets/home-1440.png": "82de8d4679b5bb52e8a689d4e855c36ecd75aea2192fc3d67189ad766c3bfe03",
+    "meta/brand-vi-research/world-map-c-live.assets/home-dark-1440.png": "addc9389b38864d0527f3a43d6bd6aaf8dcdd89b643836825f9e256c4572a849",
+    "meta/brand-vi-research/world-map-c-live.assets/engineering-1440.png": "26f1358fca01f9b6157c264e217d81f30325a6dc6a40937adb98d7c627980ad2",
+    "meta/brand-vi-research/world-map-c-live.assets/thought-1440.png": "4e0dfbdb55d8fe9fc41b1353a99b76c129467ba822a25bc5424691fbcb228cde",
+    "meta/brand-vi-research/world-map-c-live.assets/independent-review.txt": "8fcfa845b1218e6d96c9420cd9d6fdd0c65430b4cbade4c2bfc50138ba902c34",
+    "meta/brand-vi-research/world-map-c-live.assets/engineering-change-management-390.png": "25532873d66efb5183b30b6093f197655eaedaba8fa432212d961be878f679df",
+    "meta/brand-vi-research/world-map-c-live.assets/screen-check.json": "00faea83311ba74059b67b815a64a59dd3fff8f7cf631ba614701beb25eb4bf4",
+    "meta/brand-vi-research/world-map-c-live.assets/thought-390.png": "3999d8f7128ce9bf878c5480a32f7e40d07102c9372154ab6934c5be3558b0b7",
+    "meta/brand-vi-research/world-map-c-live.assets/execution.json": "d86c6352d75b89cd42e992c6d26576f18df44de0dc0763a8b85f9ffc773dc875",
+    "meta/brand-vi-research/world-map-c-live.assets/aesthetics-390.png": "e44e8a336bd70fda114582b5f6727f4ddb20643b93ee9af7026de5dbab498168",
+    "meta/brand-vi-research/world-map-c-live.assets/aesthetics-brand-creative-mechanisms-1440.png": "d567d2cefe1a2eeb3d333b166d9927062bace68e6243bc3cdf430611294706e7",
+    "meta/brand-vi-research/world-map-c-live.assets/before/index.md.txt": "1d744d19f4670d37755b96146e31a3a7ed0cf4f949a222c4746a29002c6a8858",
+    "meta/brand-vi-research/world-map-c-live.assets/before/.vitepress/config.mts.txt": "1d1d436c3bcd0e8df9ad8f7ca9f41d26b63964da3bcb4797ac336d4b0734ebaa",
+    "meta/brand-vi-research/world-map-c-live.assets/before/thought/index.md.txt": "3310ea79f3f6acedefd7fce9c7f60bb5a36d891d678cdd34a2e701272fe22294",
+    "meta/brand-vi-research/world-map-c-live.assets/before/aesthetics/index.md.txt": "f23f8f3563b0e9e1595a2e1573fb015f29b52e959aaf19ed5bad17a3d31c593f",
+    "meta/brand-vi-research/world-map-c-live.assets/before/aesthetics/brand-vi-operation-library.md.txt": "408b2d036ba2b7986dbf5b5ff5c348ca4368a9a3ce3880bc43ef56d7c461cf5b",
+    "meta/brand-vi-research/world-map-c-live.assets/before/engineering/index.md.txt": "cad9006115a28f6701e51500024103c062ea6b25d4adb2ef2ef1418aed1b5e5d",
+    "meta/brand-vi-research/world-map-c-live.assets/before/.vitepress/theme/Layout.vue.txt": "9b5de3088807defa1dc87ef8fb598adbd5e51b31e1579e8366f9ba2546a5caa0",
+    "meta/brand-vi-research/world-map-c-live.assets/before/.vitepress/theme/index.ts.txt": "bd862a1e8c40b7a6b0956b806f21a6a5b47a0c27a7b85d5209c892e6069fefcc",
+    "meta/brand-vi-research/world-map-c-live.assets/before/.vitepress/theme/home.css.txt": "d3025d083d25382312398f25b2027f39748491ce512c77691f64686354ecb62e",
+    "meta/brand-vi-research/world-map-c-live.assets/before/meta/brand-vi-research/index.md.txt": "c67b8918452b346df20a4747866bc3208366c331f91cba75c8ce04b77af11bf6",
+    "meta/brand-vi-research/world-map-c-live.assets/before/meta/evolution-log/index.md.txt": "258bea68b23b7553b6e11b39264961fcba29eae84d6db314c6937c6d6f25738b",
+    "meta/brand-vi-research/world-map-c-live.assets/before/aesthetics/brand-capabilities/system-transfer.md.txt": "d1ad0bc0b4b77f956d13ecb887c7f6f8d93b9cbc8b1e4b0a4a98d53685f42f39",
+    "meta/brand-vi-research/world-map-c-live.assets/before/aesthetics/brand-capabilities/evaluation-selection.md.txt": "774f203e4dcb296b9793455dfd0f969138906ebbd4c1c5483d9094cf43451df4",
+    "meta/brand-vi-research/world-map-c-live.assets/before/aesthetics/00-structures/form-relations.md.txt": "bbf495948c9a5ccd1a3d3f37bdebaa87719b848818727b7c7267084845911196",
+    "meta/brand-vi-research/world-map-c-live.assets/before/aesthetics/00-structures/conception-creation.md.txt": "bdf808eab68a09fd2f18687ba37169e9ae6e3bb2fb0534e94ab8fa848bfcde56",
+    "meta/brand-vi-research/world-map-c-live.assets/before/aesthetics/00-structures/critique-development.md.txt": "26b62b7765ec8400ff7378c04e98bdc83c20ee9c3ea210f81779350f0406d6b5",
+    "meta/brand-vi-research/world-map-c-live.assets/before/aesthetics/02-methods/translation-generation.md.txt": "565831c4d3cc0c656592106ab1b5fff1f9b0f20dbebf93fb198803be5bd48235",
+    "meta/brand-vi-research/world-map-c-live.assets/before/aesthetics/03-applications/digital-surface.md.txt": "76cf158da74cb684b58023fb082ef5ca839ce1833a82cbc4a7ba523323c6e257",
+    "aesthetics/brand-capabilities/agent-execution.md": "77040ee92171e671265667c79470379a7566221a9c21564c2bd7d52f30352f10",
+    "aesthetics/brand-capabilities/system-transfer.md": "431e3c584dd7c824048a80023362042d2ad480ca5105adbe010ebce819c2207d",
+    "aesthetics/brand-capabilities/concept-selection.assets/method-calls.json": "b470434f2b10f9138425c07ae9868fc60e18d76997628635c8da568cd7e92023"
+  },
+  "new_files": [
+    {
+      "path": "aesthetics/brand-form-critique.md",
+      "sha256": "6f9af84559ee537fd4e87b33d012c6fa88694bd4da1fb906ad3f187b9944dcea"
+    },
+    {
+      "path": "aesthetics/brand-architecture.md",
+      "sha256": "be4f31bf9c66db9cb9c4963337c9bf234591332c9f493f95381d8a8a9a81479e"
+    },
+    {
+      "path": "aesthetics/brand-verbal-identity.md",
+      "sha256": "45f011bc82d1e70bd6c19ede7e8dcd4f34abd148a8ab671f8714c036c882b10e"
+    },
+    {
+      "path": "aesthetics/brand-experience-maintenance.md",
+      "sha256": "c673c3a3e8c3f661a7dc07b65beaf35b439b496065152f2942629739bb6e52aa"
+    },
+    {
+      "path": "meta/brand-vi-research/brand-knowledge-deepening.md",
+      "sha256": "6498d8b07a60f8086834bf0b3d172f3eb4b55709426fd5694215709cb2b7b1b4"
+    },
+    {
+      "path": "aesthetics/brand-design-foundations.assets/composition-critique.svg",
+      "sha256": "edb7eb5dafb876f5c8965c96b46e4286bb97d238b10f6a20a25971cb1234c22c"
+    },
+    {
+      "path": "aesthetics/brand-design-foundations.assets/optical-spacing.svg",
+      "sha256": "53563e429be8ccd9bb805e35a7dba48d3aa3fbfe9fcd4863442be49e988e2b2a"
+    },
+    {
+      "path": "aesthetics/brand-design-foundations.assets/brand-relationships.svg",
+      "sha256": "05ed9db81c1804689a56d72cda22143f536911d8e765288a8517b062aba7ac8a"
+    },
+    {
+      "path": "aesthetics/brand-design-foundations.assets/build-figures.py",
+      "sha256": "feaa949495da7f65a29d14afd8a77703f1584899fd0f300a33ccf3857ae5f25c"
+    }
+  ],
+  "changes": {
+    "existing_files_changed": 22,
+    "new_knowledge_topics": 4,
+    "expanded_capabilities": 6,
+    "original_svg_figures": 3,
+    "sidebar": "existing groups only; top nav unchanged",
+    "agent_and_transfer": "deferred; original topic and interface files unchanged"
+  },
+  "verification": {
+    "frontmatter": "497 files passed",
+    "deadlinks": "536 files, 4656 links, zero deadlinks",
+    "semantic": "zero errors, one existing warning",
+    "rendering": "22 page/width combinations passed; images and bounds checked",
+    "built_links": "26 pages, 3889 links and anchors, zero failures",
+    "preservation": "protected hashes unchanged; top navigation unchanged; 14 operation cards retained"
+  }
+}

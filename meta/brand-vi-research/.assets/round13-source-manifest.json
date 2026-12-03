@@ -1,0 +1,886 @@
+{
+  "schema_version": 1,
+  "date": "2026-10-11",
+  "round": 13,
+  "completion_status": "stage_results_library_in_progress",
+  "method": "Preserves explicit agent/root actual visual scope declarations. Preparation, source extraction, and validation are not visual reading. Contact-sheet and enlarged scopes remain distinct. Publication of these records does not prove full-document reading or independent outcomes.",
+  "reports": [
+    "meta/brand-vi-research/round13-information-breadth.md"
+  ],
+  "local_sources": [
+    {
+      "catalog_id": "1235",
+      "title": "gamescom Brand Manual, March/June 2024",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1235】科隆游戏展 gamescom.pdf",
+      "total_pages": 95,
+      "visually_checked_pages": [
+        3,
+        28,
+        44,
+        45,
+        59,
+        60
+      ],
+      "contact_sheet_pages": [
+        3,
+        28,
+        44,
+        45,
+        59,
+        60
+      ],
+      "full_page_zoom_pages": [
+        28,
+        60
+      ],
+      "contact_sheet_path": "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round13\\information\\31d7211968ee64d1\\contact-sheet.jpg",
+      "full_page_zoom_files": [
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round13\\information\\31d7211968ee64d1\\zoom-page-028.png",
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round13\\information\\31d7211968ee64d1\\zoom-page-060.png"
+      ],
+      "inspection_method": "先依据全页文字抽取和目录结构筛选信息页；pdf_scan.py联系表按页缩略图实际核看版面；随后Poppler -scale-to 2200逐页输出并实际打开原PDF放大页检查文字、图例和注释。联系表缩略核看与放大原页分开记录。",
+      "findings": "第28物理页题为Wayfinding & hall plan，展示2023年展会分区的斜视场馆图、展区色块、入口和德英双语地点名；第60页说明各展区图案颜色跟随分区颜色，以便把版式图案与分区识别联系起来。手册内嵌地图标注Stand Juni 2023，因此地图是2023实例，不是2024实地状态。没有寻路任务或观众理解测试。",
+      "source_identity": "封面为gamescom Brand Manual March 2024，页眉注明Brand Manual June 2024；第28页地图自身标为gamescom 23.–27.08.2023、Stand Juni 2023。PDF元数据为Adobe InDesign 19.4。",
+      "content_screening": "已抽取95页文字并筛读目录、Wayfinding and hall plan及Pattern colors；联系表看3、28、44、45、59、60页，放大原页看28、60页。保留理由：本册少有地把活动区域地图色彩与识别图案作明确交叉引用，且可分清手册版本与嵌入地图的年份。",
+      "report": "meta/brand-vi-research/round13-information-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "catalog_id": "688",
+      "title": "Rio 2016 Pictogram Application Guide, March 2014",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 688】里约 奥运会视觉VI.pdf",
+      "total_pages": 15,
+      "visually_checked_pages": [
+        2,
+        3,
+        4,
+        7,
+        8,
+        10,
+        12,
+        14
+      ],
+      "contact_sheet_pages": [
+        2,
+        3,
+        4,
+        7,
+        8,
+        10,
+        12,
+        14
+      ],
+      "full_page_zoom_pages": [
+        2,
+        7
+      ],
+      "contact_sheet_path": "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round13\\information\\4c4db91c60cd6eb6\\contact-sheet.jpg",
+      "full_page_zoom_files": [
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round13\\information\\4c4db91c60cd6eb6\\zoom-page-002.png",
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round13\\information\\4c4db91c60cd6eb6\\zoom-page-007.png"
+      ],
+      "inspection_method": "先依据全页文字抽取和目录结构筛选信息页；pdf_scan.py联系表按页缩略图实际核看版面；随后Poppler -scale-to 2200逐页输出并实际打开原PDF放大页检查文字、图例和注释。联系表缩略核看与放大原页分开记录。",
+      "findings": "第2物理页区分standard pictograms与free pictogram：前者用于信息/机构性用途、标识和地图等，当纹理或背景图降低图标辨识度时将standard pictogram置于seal中，且仅建议用于缩小尺寸的复制品。第7页将奥运项目图标排成竖向与横向网格，文字要求跨语言沿用葡萄牙语字母顺序；这是文件规定的序列规则，不是跨语理解测试。",
+      "source_identity": "封面为Rio 2016 Olympic Games—Rio 2016 Pictogram Application Guide，March 2014；第15页署名Rio 2016 Organising Committee for the Olympic and Paralympic Games。",
+      "content_screening": "已抽取15页文字并按目录、standard/free pictogram、seal、grid及nomenclature段落筛读；联系表看2、3、4、7、8、10、12、14页，放大原页看2、7页。保留理由：图标类型、受限于缩小尺寸复制品的seal应用与跨语列表次序在同一短指南中可对照。",
+      "report": "meta/brand-vi-research/round13-information-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "catalog_id": "653",
+      "title": "Application of the Y Graphic Standards for Resident Camps and Conference Centers, revised 2012",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 653】YMCA 图形标准VI指南.pdf",
+      "total_pages": 37,
+      "visually_checked_pages": [
+        2,
+        5,
+        7,
+        8,
+        24,
+        25,
+        28,
+        32,
+        37
+      ],
+      "contact_sheet_pages": [
+        2,
+        5,
+        7,
+        8,
+        24,
+        25,
+        28,
+        32,
+        37
+      ],
+      "full_page_zoom_pages": [
+        24,
+        25
+      ],
+      "contact_sheet_path": "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round13\\information\\a161fb11dfbcfa08\\contact-sheet.jpg",
+      "full_page_zoom_files": [
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round13\\information\\a161fb11dfbcfa08\\zoom-page-024.png",
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round13\\information\\a161fb11dfbcfa08\\zoom-page-025.png"
+      ],
+      "inspection_method": "先依据全页文字抽取和目录结构筛选信息页；pdf_scan.py联系表按页缩略图实际核看版面；随后Poppler -scale-to 2200逐页输出并实际打开原PDF放大页检查文字、图例和注释。联系表缩略核看与放大原页分开记录。",
+      "findings": "第24物理页把标识设计例外限于租赁或政府土地且须遵守政府标识法规的营地；第25页说明已在现场的历史标识可保留，并将入口标识排除在legacy条件之外，替换后的新标识应遵守品牌规则。照片包含自然材料标牌与历史建筑场景。它讨论的是品牌系统与场地法规、遗产物件之间的边界，不是完整营地寻路图或可读性测试。",
+      "source_identity": "封面署名YMCA of the USA，标题Application of the Y Graphic Standards for Resident Camps and Conference Centers；封面修订日期06.06.2012。",
+      "content_screening": "已抽取37页文字并按目录、signage、legacy signage及camp property规则筛读；联系表看2、5、7、8、24、25、28、32、37页，放大原页看24、25页。保留理由：指南把地权、政府法规、既存遗产标牌和品牌替换纳入同一组实际边界条件。",
+      "report": "meta/brand-vi-research/round13-information-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "catalog_id": "382",
+      "title": "Collège de France, Charte graphique 2023",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 382】college-de-france-V3-web.pdf",
+      "total_pages": 18,
+      "visually_checked_pages": [
+        2,
+        7,
+        10,
+        12,
+        14,
+        16,
+        18
+      ],
+      "contact_sheet_pages": [
+        2,
+        7,
+        10,
+        12,
+        14,
+        16,
+        18
+      ],
+      "full_page_zoom_pages": [
+        12,
+        16
+      ],
+      "contact_sheet_path": "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round13\\information\\0d03c9601af14c23\\contact-sheet.jpg",
+      "full_page_zoom_files": [
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round13\\information\\0d03c9601af14c23\\zoom-page-012.png",
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round13\\information\\0d03c9601af14c23\\zoom-page-016.png"
+      ],
+      "inspection_method": "先依据全页文字抽取和目录结构筛选信息页；pdf_scan.py联系表按页缩略图实际核看版面；随后Poppler -scale-to 2200逐页输出并实际打开原PDF放大页检查文字、图例和注释。联系表缩略核看与放大原页分开记录。",
+      "findings": "第12物理页用课程/研讨会海报示范日期、时间、地点、题名、发言人和跨机构署名的并置；左页保留主视觉，右侧内容按日期和场次组织。第16页把传播品尺寸与内容任务相连，例如A5册页可容纳4–12页，另有A5双面传单和课程内容模板。页面示例包括真实讲座信息，也混用模板说明。",
+      "source_identity": "封面标为Collège de France Charte graphique 2023；官方学院站仍托管同名V3外部视觉章程PDF，创作软件元数据为Adobe InDesign 19.0。",
+      "content_screening": "已抽取18页文字并按目录中的Affiches、Programmes、web、multimedia等章节筛读；联系表看2、7、10、12、14、16、18页，放大原页看12、16页。保留理由：同一公共教育机构将讲座海报、册页和节目单的内容长度/格式选择直接连接。",
+      "report": "meta/brand-vi-research/round13-information-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "catalog_id": "671",
+      "title": "RMIT Brand Guidelines, February 2022",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 671】皇家墨尔本理工大学RMIT University.pdf",
+      "total_pages": 95,
+      "visually_checked_pages": [
+        3,
+        13,
+        45,
+        48,
+        60,
+        72,
+        83,
+        95
+      ],
+      "contact_sheet_pages": [
+        3,
+        13,
+        45,
+        48,
+        60,
+        72,
+        83,
+        95
+      ],
+      "full_page_zoom_pages": [
+        48,
+        60
+      ],
+      "contact_sheet_path": "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round13\\information\\cea0f8a5b8453a78\\contact-sheet.jpg",
+      "full_page_zoom_files": [
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round13\\information\\cea0f8a5b8453a78\\zoom-page-048.png",
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round13\\information\\cea0f8a5b8453a78\\zoom-page-060.png"
+      ],
+      "inspection_method": "先依据全页文字抽取和目录结构筛选信息页；pdf_scan.py联系表按页缩略图实际核看版面；随后Poppler -scale-to 2200逐页输出并实际打开原PDF放大页检查文字、图例和注释。联系表缩略核看与放大原页分开记录。",
+      "findings": "第48物理页把RMIT Open Day 2021活动标题、日期、校园地点和网址保留在两张构图不同的海报上，图像变化而活动信息锚点维持同一位置。第60页以网格、字级和可扩展文字框说明内容变长时怎样加宽文字区；示例把workshops、lectures、院系、日期与地点按层次堆叠。此处是设计规则和样张，并非2021活动效果评估。",
+      "source_identity": "封面与页眉均标RMIT Brand Guidelines February 2022；官方RMIT Agent Digital Toolkit也设有RMIT Brand Guideline入口。",
+      "content_screening": "已抽取95页文字并按目录、grid、content breakdown、events及templates筛读；联系表看3、13、45、48、60、72、83、95页，放大原页看48、60页。保留理由：固定活动信息与变动图像并置，另有网格示范长文本如何扩展而非打散整套版面。",
+      "report": "meta/brand-vi-research/round13-information-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "catalog_id": "486",
+      "title": "South East Technological University Brand Guidelines, version 1, May 2022",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 486】South East Technological University大学-品牌VI手册.pdf",
+      "total_pages": 49,
+      "visually_checked_pages": [
+        2,
+        3,
+        21,
+        22,
+        23,
+        30,
+        34,
+        35,
+        46,
+        49
+      ],
+      "contact_sheet_pages": [
+        2,
+        3,
+        21,
+        22,
+        23,
+        30,
+        34,
+        35,
+        46,
+        49
+      ],
+      "full_page_zoom_pages": [
+        23,
+        30
+      ],
+      "contact_sheet_path": "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round13\\information\\128e25905994a7b6\\contact-sheet.jpg",
+      "full_page_zoom_files": [
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round13\\information\\128e25905994a7b6\\zoom-page-023.png",
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round13\\information\\128e25905994a7b6\\zoom-page-030.png"
+      ],
+      "inspection_method": "先依据全页文字抽取和目录结构筛选信息页；pdf_scan.py联系表按页缩略图实际核看版面；随后Poppler -scale-to 2200逐页输出并实际打开原PDF放大页检查文字、图例和注释。联系表缩略核看与放大原页分开记录。",
+      "findings": "第23物理页的Colour Accessibility矩阵把样色、前景圆点及大/小字类别放在表格中，按手册所列阈值打勾；因此是规范作者对组合的分类，不是我们独立计算的对比率或阅读测试。第30页用SETU Open Days作排版样例，但正文为占位伪拉丁文字，只可观察字级/构图，不代表真实活动通知。",
+      "source_identity": "封面标Brand Guidelines Version 1 / May 2022；目录列出Colour Accessibility、Typography及Fonts in Use章节。",
+      "content_screening": "已抽取49页文字并按目录、colour combinations/accessibility、Fonts in Use及Brand in Action筛读；联系表看2、3、21、22、23、30、34、35、46、49页，放大原页看23、30页。保留理由：提供一个颜色分类表与排版样张的对照，且能标清图中正文是占位文本。",
+      "report": "meta/brand-vi-research/round13-information-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "catalog_id": "588",
+      "title": "Florida Atlantic University Visual Standards and Messaging Manual, updated January 2024",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 588】florida-atlantic-univ.pdf",
+      "total_pages": 45,
+      "visually_checked_pages": [
+        3,
+        6,
+        8,
+        12,
+        15,
+        28,
+        34,
+        40,
+        43,
+        45
+      ],
+      "contact_sheet_pages": [
+        3,
+        6,
+        8,
+        12,
+        15,
+        28,
+        34,
+        40,
+        43,
+        45
+      ],
+      "full_page_zoom_pages": [
+        15,
+        40
+      ],
+      "contact_sheet_path": "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round13\\information\\2db81fd100c03fd5\\contact-sheet.jpg",
+      "full_page_zoom_files": [
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round13\\information\\2db81fd100c03fd5\\zoom-page-015.png",
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round13\\information\\2db81fd100c03fd5\\zoom-page-040.png"
+      ],
+      "inspection_method": "先依据全页文字抽取和目录结构筛选信息页；pdf_scan.py联系表按页缩略图实际核看版面；随后Poppler -scale-to 2200逐页输出并实际打开原PDF放大页检查文字、图例和注释。联系表缩略核看与放大原页分开记录。",
+      "findings": "第15物理页把机构语气拆为Aim to Inspire、Be Direct、Be Confident、Draw Connections四条行为原则及简短解释。第40页把视频信息传达纳入审批、视觉标识、编辑规则和字幕/转录要求，并展示片尾图形及场景字幕条。它记录的是组织的制作与审查政策，不能证明所有已发布视频都遵守，也没有字幕可读性的测试。",
+      "source_identity": "封面题为Florida Atlantic University Visual Standards and Messaging Manual，Updated January 2024；目录把Video & Broadcast/Media列为应用章节。",
+      "content_screening": "已抽取45页文字并按目录、voice、messaging、video/broadcast字幕及多格式规定筛读；联系表看3、6、8、12、15、28、34、40、43、45页，放大原页看15、40页。保留理由：把文字语气、视频审批和字幕供给连成机构传播的治理流程。",
+      "report": "meta/brand-vi-research/round13-information-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "catalog_id": "762",
+      "title": "University of Oxford visual identity guidelines (local PDF titled Oxford blue)",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 762】牛津Oxford Blue.pdf",
+      "total_pages": 33,
+      "visually_checked_pages": [
+        2,
+        5,
+        13,
+        14,
+        15,
+        17,
+        18,
+        23,
+        25,
+        27,
+        31,
+        33
+      ],
+      "contact_sheet_pages": [
+        2,
+        5,
+        13,
+        14,
+        15,
+        17,
+        18,
+        23,
+        25,
+        27,
+        31,
+        33
+      ],
+      "full_page_zoom_pages": [
+        14,
+        17
+      ],
+      "contact_sheet_path": "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round13\\information\\490d4c0f01d331a9\\contact-sheet.jpg",
+      "full_page_zoom_files": [
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round13\\information\\490d4c0f01d331a9\\zoom-page-014.png",
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round13\\information\\490d4c0f01d331a9\\zoom-page-017.png"
+      ],
+      "inspection_method": "先依据全页文字抽取和目录结构筛选信息页；pdf_scan.py联系表按页缩略图实际核看版面；随后Poppler -scale-to 2200逐页输出并实际打开原PDF放大页检查文字、图例和注释。联系表缩略核看与放大原页分开记录。",
+      "findings": "第14物理页展示课程、研究、新闻和活动类宣传品中的Oxford标识实例；第17页给出外部导向牌照片，包含入口字样、方向箭头和无障碍图标，但文字要求到Estates Services另查External Sign Design Guidelines。它只是身份指南中的导视入口案例，不覆盖完整校园标牌规范。",
+      "source_identity": "第2页题为University of Oxford visual identity guidelines，但本地封面及页脚出现非官方第三方站点文字且未标版本日期；未确认文件副本来源。正文将其作为本地样本观察，不当作当前官方版。Oxford当前官网另有更新的品牌指南入口。",
+      "content_screening": "已抽取33页文字并按目录、communication materials、wayfinding/signage及external sign guidance筛读；联系表看2、5、13、14、15、17、18、23、25、27、31、33页，放大原页看14、17页。保留理由：页面明确把VI案例与独立Estate signage规范分工，可用来界定“识别样例不等于寻路系统”。",
+      "report": "meta/brand-vi-research/round13-information-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "catalog_id": "830",
+      "title": "Baidu Map Detail Page Visual Design Specification 0.8 / Baidu Map Design System",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 830】百度地图详情页视觉设计规范0.8.pdf",
+      "total_pages": 47,
+      "visually_checked_pages": [
+        3,
+        12,
+        13,
+        14,
+        18,
+        20,
+        24,
+        30,
+        36,
+        41,
+        47
+      ],
+      "contact_sheet_pages": [
+        3,
+        12,
+        13,
+        14,
+        18,
+        20,
+        24,
+        30,
+        36,
+        41,
+        47
+      ],
+      "full_page_zoom_pages": [
+        12,
+        24
+      ],
+      "contact_sheet_path": "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round13\\information\\100197ef58e1a9c7\\contact-sheet.jpg",
+      "full_page_zoom_files": [
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round13\\information\\100197ef58e1a9c7\\zoom-page-012.png",
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round13\\information\\100197ef58e1a9c7\\zoom-page-024.png"
+      ],
+      "inspection_method": "先依据全页文字抽取和目录结构筛选信息页；pdf_scan.py联系表按页缩略图实际核看版面；随后Poppler -scale-to 2200逐页输出并实际打开原PDF放大页检查文字、图例和注释。联系表缩略核看与放大原页分开记录。",
+      "findings": "第12物理页把地图详情顶栏拆为系统状态栏、左侧返回/关闭、居中标题和右侧操作；可用文字替代图标，操作超过两项收进更多。第24页将POI名称、距离/片区、标签、评分价格、经营状态与促销信息分层，再把附近、导航、电话、收藏等动作置于下一段。中文文本层编码乱码，具体规则依据放大图中可辨标注；它不是道路路径设计或成功率研究。",
+      "source_identity": "本地文件名标注《百度地图详情页视觉设计规范0.8》；PDF页面显示BAIDU MAP DESIGN SYSTEM，p.3文本层出现交互/视觉岗位及双月更新说明，但部分中文编码异常。",
+      "content_screening": "已抽取47页文字并按详情页导航栏、POI信息和操作注释筛读；联系表看3、12、13、14、18、20、24、30、36、41、47页，放大原页看12、24页。保留理由：将动作入口数量与业务信息组块写入地图POI详情页规格。",
+      "report": "meta/brand-vi-research/round13-information-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "catalog_id": "921",
+      "title": "Paris 2024 Olympic and Paralympic Venues: Data Sheet",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 921】Paris-Press_Kit_Competition_Venues_06.pdf",
+      "total_pages": 74,
+      "visually_checked_pages": [
+        2,
+        3,
+        4,
+        6,
+        8,
+        19,
+        28,
+        38,
+        47,
+        56,
+        65,
+        74
+      ],
+      "contact_sheet_pages": [
+        2,
+        3,
+        4,
+        6,
+        8,
+        19,
+        28,
+        38,
+        47,
+        56,
+        65,
+        74
+      ],
+      "full_page_zoom_pages": [
+        8,
+        28
+      ],
+      "contact_sheet_path": "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round13\\information\\1c5b9f976b020a9a\\contact-sheet.jpg",
+      "full_page_zoom_files": [
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round13\\information\\1c5b9f976b020a9a\\zoom-page-008.png",
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round13\\information\\1c5b9f976b020a9a\\zoom-page-028.png"
+      ],
+      "inspection_method": "先依据全页文字抽取和目录结构筛选信息页；pdf_scan.py联系表按页缩略图实际核看版面；随后Poppler -scale-to 2200逐页输出并实际打开原PDF放大页检查文字、图例和注释。联系表缩略核看与放大原页分开记录。",
+      "findings": "第8、28物理页分别对应Champ-de-Mars和Invalides，采用稳定的三段式事实单页：地点背景和赛事叙述、奥运/残奥项目清单、蓝底Practical Info侧栏中的距村庄距离、交通、附近场馆、容量、旅游点与赛后用途。第4页另有场馆总图。它是面向媒体/公众的信息事实表，不是到场指路的连续路径或观众测试。",
+      "source_identity": "文件封面/页脚署名PARIS 2024，标题Olympic and Paralympic Venues: Data Sheet；官方Paris 2024 pressroom保存同名场馆文件下载页。",
+      "content_screening": "已抽取74页文字并按目录、venues、getting there、capacity、legacy字段筛读；联系表看2、3、4、6、8、19、28、38、47、56、65、74页，放大原页看8、28页。保留理由：在不同场馆间复用同一信息模板，适于比较背景、项目和到达/位置资料的层级。",
+      "report": "meta/brand-vi-research/round13-information-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "catalog_id": "928",
+      "title": "Paris 2024 Olympic Competition Schedule by Session v.8, as of 03 June 2024",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 928】Paris-Press_kit_Olympic_Games_competition_schedule_06.pdf",
+      "total_pages": 111,
+      "visually_checked_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        52,
+        74,
+        92,
+        111
+      ],
+      "contact_sheet_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        52,
+        74,
+        92,
+        111
+      ],
+      "full_page_zoom_pages": [
+        1,
+        92
+      ],
+      "contact_sheet_path": "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round13\\information\\8f9eae81afc46b51\\contact-sheet.jpg",
+      "full_page_zoom_files": [
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round13\\information\\8f9eae81afc46b51\\zoom-page-001.png",
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round13\\information\\8f9eae81afc46b51\\zoom-page-092.png"
+      ],
+      "inspection_method": "先依据全页文字抽取和目录结构筛选信息页；pdf_scan.py联系表按页缩略图实际核看版面；随后Poppler -scale-to 2200逐页输出并实际打开原PDF放大页检查文字、图例和注释。联系表缩略核看与放大原页分开记录。",
+      "findings": "第1物理页把场馆/运动项目列在横轴日期日程矩阵之前，单元填比赛时段，并以色块区别部分场次；页眉标为03/06/2024并提示日程可能调整。第92页转成网球场次记录，按日期、场次代码、时段和球场列出所有可能项目，同时注明最终场地和出场顺序可到当日更改。页脚有C1-INTERNAL标识，故作为版本化工作资料阅读，不宣称是最终面向观众的公开版。",
+      "source_identity": "文件名及首页标明Paris 2024 Olympic Competition Schedule by session v.8、As of 03/06/2024；Paris 2024官方pressroom提供相同标题的v.8 PDF下载。",
+      "content_screening": "已抽取111页文字并按首页矩阵、具体赛事时间表、修改说明及选定网球页筛读；联系表看1、2、3、4、5、52、74、92、111页，放大原页看1、92页。保留理由：对照总览矩阵和单项目时段表，观察密集赛程怎样从总览转成可执行时段记录，同时记录版本与调整提示。",
+      "report": "meta/brand-vi-research/round13-information-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "catalog_id": "545",
+      "title": "G7-Gipfel 2015 Design-Manual, status 5 November 2014",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 545】G7-Gipfel-Design-Manual.pdf",
+      "total_pages": 22,
+      "visually_checked_pages": [
+        2,
+        3,
+        4,
+        11,
+        12,
+        13,
+        14,
+        15,
+        17,
+        18,
+        22
+      ],
+      "contact_sheet_pages": [
+        2,
+        3,
+        4,
+        11,
+        12,
+        13,
+        14,
+        15,
+        17,
+        18,
+        22
+      ],
+      "full_page_zoom_pages": [
+        13,
+        14
+      ],
+      "contact_sheet_path": "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round13\\information\\89c433f8766b1892\\contact-sheet.jpg",
+      "full_page_zoom_files": [
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round13\\information\\89c433f8766b1892\\zoom-page-013.png",
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round13\\information\\89c433f8766b1892\\zoom-page-014.png"
+      ],
+      "inspection_method": "先依据全页文字抽取和目录结构筛选信息页；pdf_scan.py联系表按页缩略图实际核看版面；随后Poppler -scale-to 2200逐页输出并实际打开原PDF放大页检查文字、图例和注释。联系表缩略核看与放大原页分开记录。",
+      "findings": "第13物理页把记者资料袋的封面和尺寸标注、政府基础设计与G7识别并置；第14页展示A4册子封面及DIN长传单，文字要求沿用联邦政府设计规则，徽标须从渐层背景中保持前景关系。正文用了占位段落，因此说明的是模板和生产参数，不是会议事实内容的编辑层级。",
+      "source_identity": "封面题G7-Gipfel 2015 Design-Manual，Stand 5. November 2014；第2页署名Presse- und Informationsamt der Bundesregierung。",
+      "content_screening": "已抽取22页文字并按目录、print media、press folder、brochure/flyer及尺寸标注筛读；联系表看2、3、4、11、12、13、14、15、17、18、22页，放大原页看13、14页。保留理由：可区分政府基本设计继承、峰会标记加入、媒介尺寸生产模板与真实信息正文四个层面。",
+      "report": "meta/brand-vi-research/round13-information-breadth.md",
+      "round_role": "new_source_sample"
+    }
+  ],
+  "web_sources": [
+    {
+      "url": "https://www.gamescom.global/en/info/hall-plan",
+      "source_role": "gamescom official current hall-plan page; confirms an official live hall-plan resource, not the embedded 2023 sheet in the local 2024 Brand Manual.",
+      "images_checked": [],
+      "access_limits": "Opened the official HTML page; the retrievable response exposed only its title, not the map image. No remote image pixels checked. The manuscript relies on local PDF renders for visual observations."
+    },
+    {
+      "url": "https://library.olympics.com/digitalCollection/DigitalCollectionAttachmentDownloadHandler.ashx?documentId=166476&parentDocumentId=166475&skipCopyright=true&skipWatermark=true",
+      "source_role": "IOC library Rio 2016 National Olympic Committee Transport Info Kit; official adjacent source describing sporting pictograms in signage/ticket/venue contexts, distinct from the selected Pictogram Application Guide.",
+      "images_checked": [],
+      "access_limits": "Search result supplied text excerpts and image descriptions; the remote PDF was not opened or visually reviewed. Not used as exact-version confirmation."
+    },
+    {
+      "url": "https://www.college-de-france.fr/sites/default/files/media/document/2023-11/Charte-externe-V3-web.pdf",
+      "source_role": "Official Collège de France-hosted Charte graphique 2023, same title and 18-page pagination as the selected local PDF.",
+      "images_checked": [],
+      "access_limits": "Opened the official PDF and confirmed title/content/pagination through extracted text. Remote page pixels were not independently inspected; detailed visual observations come from the local rendered pages."
+    },
+    {
+      "url": "https://www.rmit.edu.au/rmit-agent-portal/for-agents/agent-digital-toolkit",
+      "source_role": "RMIT official Agent Digital Toolkit page, which links its RMIT Brand Guideline.",
+      "images_checked": [],
+      "access_limits": "Opened page text and confirmed a brand-guideline resource is offered; remote page images were not visually inspected."
+    },
+    {
+      "url": "https://www.rmit.edu.au/assets/au/en/staff/documents/service-connect/facilities-technology/digital-services-and-brand/brand-templates/2022/rmit-brand-guidelines-february-2022.pdf",
+      "source_role": "Official RMIT-hosted February 2022 Brand Guidelines PDF; linked from the official Agent Digital Toolkit and matching the selected local document title/date.",
+      "images_checked": [],
+      "access_limits": "The official source was opened from the toolkit link; the web reader did not expose parsed PDF content in this pass. No remote PDF pages visually inspected; local pages 48 and 60 were checked."
+    },
+    {
+      "url": "https://www.fau.edu/public-affairs/documents/visual-standards-manual.pdf",
+      "source_role": "Official-domain URL indexed for Florida Atlantic Visual Standards and Messaging Manual; search result contains the video/broadcast chapter text matching the local January 2024 copy.",
+      "images_checked": [],
+      "access_limits": "Direct open returned an internal error. This route was not verified as currently accessible, and no remote PDF pages were inspected; local pages 15 and 40 support the analysis."
+    },
+    {
+      "url": "https://www.fau.edu/university-communications/branding/visual-standards/",
+      "source_role": "Florida Atlantic University current official visual-standards page, used to verify the current institutional branding site.",
+      "images_checked": [],
+      "access_limits": "Opened the current HTML page; it supplies visual-brand identity information but does not expose the local January 2024 messaging/video section. No remote image pixels inspected."
+    },
+    {
+      "url": "https://www.ox.ac.uk/about/the-university/brand",
+      "source_role": "University of Oxford current official brand entry point; confirms present online brand resource only, not the provenance of the local undated PDF copy.",
+      "images_checked": [],
+      "access_limits": "Opened current page text. It does not authenticate the local file, which carries third-party footer text and no clear version date. No remote images inspected."
+    },
+    {
+      "url": "https://press.paris2024.org/assets/paris-2024-press-kit-olympic-and-paralympic-competition-venues-07-2024-pdf-e9276-7578a.html",
+      "source_role": "Paris 2024 pressroom URL returned by search for the venue data sheet; considered for official archive provenance.",
+      "images_checked": [],
+      "access_limits": "Opening the URL redirected to a Wiztrust landing page rather than the venue PDF/download page. Search-index text remains, but current official archive access and remote visuals were not verified."
+    },
+    {
+      "url": "https://press.paris2024.org/download-pdf/6661bccf5209ddf4bf0acc45",
+      "source_role": "Paris 2024 pressroom URL indexed under the exact Olympic Competition Schedule by session v.8 title.",
+      "images_checked": [],
+      "access_limits": "Search returned the matching schedule title and content, but opening the URL now redirects to a third-party Wiztrust landing page. The local PDF supplies all page observations; official remote file and visuals could not be rechecked."
+    },
+    {
+      "url": "https://api.map.baidu.com/lbsapi/static/doc/Webpackage_API_Guide_v1.0.pdf",
+      "source_role": "Baidu Maps official Webpackage API Guide, adjacent evidence for a list-result to detail-page interaction path; not the selected 0.8 visual specification.",
+      "images_checked": [],
+      "access_limits": "Opened the official 14-page PDF text and saw extracted descriptions of search-list/detail examples, but no remote page screenshot was independently inspected. It is contextual only, not identity/version confirmation for the local design spec."
+    }
+  ],
+  "topic_evidence": {
+    "information": {
+      "schema_version": 1,
+      "round": "round13-information-breadth",
+      "date": "2026-10-11",
+      "review_scope": "12份本地PDF均先以pdf_scan.py抽取全文并按目录/相关内容筛查；按内容选取分布页生成联系表并实际核看，再用Poppler -scale-to 2200输出放大原页并实际核读。以下页码均为PDF physical page number；visually_checked_pages为联系表页与放大原页之并集。联系表缩略观察与放大原页分别列明，不把纯渲染计作检查。"
+    }
+  },
+  "independent_audits": [
+    {
+      "report": "meta/brand-vi-research/round13-audit.md",
+      "evidence": {
+        "schema_version": 1,
+        "round": "round13-independent-audit",
+        "date": "2026-10-11",
+        "review_scope": "对round13-information-breadth中的12份本地PDF各独立打开一张2200像素长边的整页PNG；物理页码、图像路径与页级发现逐项记录。此次为单页抽查，不重开联系表，也不重做整本审查。发现Rio 2016 Pictogram Application Guide物理页2的一处适用尺寸限定遗漏；其余11份在本次单页范围内无需修订。",
+        "local_sources": [
+          {
+            "catalog_id": "1235",
+            "title": "gamescom Brand Manual, March/June 2024",
+            "source_id": "31d7211968ee64d1",
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1235】科隆游戏展 gamescom.pdf",
+            "total_pages": 95,
+            "visually_checked_pages": {
+              "contact_sheet_pages": [],
+              "individually_opened_pages": [
+                28
+              ],
+              "individually_opened_image_files": [
+                "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round13\\information\\31d7211968ee64d1\\zoom-page-028.png"
+              ]
+            },
+            "inspection_method": "独立审计时通过view_image实际打开round13已有Poppler -scale-to 2200整页PNG；本次每份原PDF各看一张单页图，不重开联系表，不作整本复核。",
+            "findings": "展示gamescom展馆分区图，标题/图中标注为2023展期且图纸自标Stand Juni 2023；页内同时有分区色块和图例。复核支持正文区分2023嵌入示例与手册2024版本。",
+            "source_identity": "封面为gamescom Brand Manual March 2024，页眉注明Brand Manual June 2024；第28页地图自身标为gamescom 23.–27.08.2023、Stand Juni 2023。PDF元数据为Adobe InDesign 19.4。",
+            "content_screening": "本次独立抽查范围限于PDF物理页28；图像来自本地原件的整页渲染。round13主轮更广的文字筛读和联系表范围见原round13 evidence.json，本次不重复声称复核。",
+            "required_report_correction": null
+          },
+          {
+            "catalog_id": "688",
+            "title": "Rio 2016 Pictogram Application Guide, March 2014",
+            "source_id": "4c4db91c60cd6eb6",
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 688】里约 奥运会视觉VI.pdf",
+            "total_pages": 15,
+            "visually_checked_pages": {
+              "contact_sheet_pages": [],
+              "individually_opened_pages": [
+                2
+              ],
+              "individually_opened_image_files": [
+                "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round13\\information\\4c4db91c60cd6eb6\\zoom-page-002.png"
+              ]
+            },
+            "inspection_method": "独立审计时通过view_image实际打开round13已有Poppler -scale-to 2200整页PNG；本次每份原PDF各看一张单页图，不重开联系表，不作整本复核。",
+            "findings": "页面左列列出标准运动图标，右列说明：纹理或背景图降低图标辨识度时，将standard pictogram置于seal中；并明确该应用仅建议用于缩小尺寸的复制品。正文需补回尺寸限制并收窄触发条件。",
+            "source_identity": "封面为Rio 2016 Olympic Games—Rio 2016 Pictogram Application Guide，March 2014；第15页署名Rio 2016 Organising Committee for the Olympic and Paralympic Games。",
+            "content_screening": "本次独立抽查范围限于PDF物理页2；图像来自本地原件的整页渲染。round13主轮更广的文字筛读和联系表范围见原round13 evidence.json，本次不重复声称复核。",
+            "required_report_correction": "补充“该应用仅建议用于缩小尺寸的复制品”，并把触发条件写为会降低图标辨识度的纹理或背景图。"
+          },
+          {
+            "catalog_id": "653",
+            "title": "Application of the Y Graphic Standards for Resident Camps and Conference Centers, revised 2012",
+            "source_id": "a161fb11dfbcfa08",
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 653】YMCA 图形标准VI指南.pdf",
+            "total_pages": 37,
+            "visually_checked_pages": {
+              "contact_sheet_pages": [],
+              "individually_opened_pages": [
+                24
+              ],
+              "individually_opened_image_files": [
+                "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round13\\information\\a161fb11dfbcfa08\\zoom-page-024.png"
+              ]
+            },
+            "inspection_method": "独立审计时通过view_image实际打开round13已有Poppler -scale-to 2200整页PNG；本次每份原PDF各看一张单页图，不重开联系表，不作整本复核。",
+            "findings": "正文例外适用于租赁或政府土地上的营地，且须遵守政府标识法规；图示为自然环境中的木质标牌。与round13陈述一致。",
+            "source_identity": "封面署名YMCA of the USA，标题Application of the Y Graphic Standards for Resident Camps and Conference Centers；封面修订日期06.06.2012。",
+            "content_screening": "本次独立抽查范围限于PDF物理页24；图像来自本地原件的整页渲染。round13主轮更广的文字筛读和联系表范围见原round13 evidence.json，本次不重复声称复核。",
+            "required_report_correction": null
+          },
+          {
+            "catalog_id": "382",
+            "title": "Collège de France, Charte graphique 2023",
+            "source_id": "0d03c9601af14c23",
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 382】college-de-france-V3-web.pdf",
+            "total_pages": 18,
+            "visually_checked_pages": {
+              "contact_sheet_pages": [],
+              "individually_opened_pages": [
+                12
+              ],
+              "individually_opened_image_files": [
+                "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round13\\information\\0d03c9601af14c23\\zoom-page-012.png"
+              ]
+            },
+            "inspection_method": "独立审计时通过view_image实际打开round13已有Poppler -scale-to 2200整页PNG；本次每份原PDF各看一张单页图，不重开联系表，不作整本复核。",
+            "findings": "课程/研讨会海报样张同时展示日期、时段、题名与发言人等字段，多个场次在版面中分组排列。支持round13对信息层级的描述。",
+            "source_identity": "封面标为Collège de France Charte graphique 2023；官方学院站仍托管同名V3外部视觉章程PDF，创作软件元数据为Adobe InDesign 19.0。",
+            "content_screening": "本次独立抽查范围限于PDF物理页12；图像来自本地原件的整页渲染。round13主轮更广的文字筛读和联系表范围见原round13 evidence.json，本次不重复声称复核。",
+            "required_report_correction": null
+          },
+          {
+            "catalog_id": "671",
+            "title": "RMIT Brand Guidelines, February 2022",
+            "source_id": "cea0f8a5b8453a78",
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 671】皇家墨尔本理工大学RMIT University.pdf",
+            "total_pages": 95,
+            "visually_checked_pages": {
+              "contact_sheet_pages": [],
+              "individually_opened_pages": [
+                48
+              ],
+              "individually_opened_image_files": [
+                "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round13\\information\\cea0f8a5b8453a78\\zoom-page-048.png"
+              ]
+            },
+            "inspection_method": "独立审计时通过view_image实际打开round13已有Poppler -scale-to 2200整页PNG；本次每份原PDF各看一张单页图，不重开联系表，不作整本复核。",
+            "findings": "两张RMIT Open Day 2021海报共用活动题名、日期、地点及网址锚点，背景摄影和构图不同。支持round13的模板观察。",
+            "source_identity": "封面与页眉均标RMIT Brand Guidelines February 2022；官方RMIT Agent Digital Toolkit也设有RMIT Brand Guideline入口。",
+            "content_screening": "本次独立抽查范围限于PDF物理页48；图像来自本地原件的整页渲染。round13主轮更广的文字筛读和联系表范围见原round13 evidence.json，本次不重复声称复核。",
+            "required_report_correction": null
+          },
+          {
+            "catalog_id": "486",
+            "title": "South East Technological University Brand Guidelines, version 1, May 2022",
+            "source_id": "128e25905994a7b6",
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 486】South East Technological University大学-品牌VI手册.pdf",
+            "total_pages": 49,
+            "visually_checked_pages": {
+              "contact_sheet_pages": [],
+              "individually_opened_pages": [
+                23
+              ],
+              "individually_opened_image_files": [
+                "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round13\\information\\128e25905994a7b6\\zoom-page-023.png"
+              ]
+            },
+            "inspection_method": "独立审计时通过view_image实际打开round13已有Poppler -scale-to 2200整页PNG；本次每份原PDF各看一张单页图，不重开联系表，不作整本复核。",
+            "findings": "页面为颜色组合与大/小字类别的检查矩阵，含前景样点和勾选标记；该页本身是手册分类，不构成独立对比率复算。与正文限制一致。",
+            "source_identity": "封面标Brand Guidelines Version 1 / May 2022；目录列出Colour Accessibility、Typography及Fonts in Use章节。",
+            "content_screening": "本次独立抽查范围限于PDF物理页23；图像来自本地原件的整页渲染。round13主轮更广的文字筛读和联系表范围见原round13 evidence.json，本次不重复声称复核。",
+            "required_report_correction": null
+          },
+          {
+            "catalog_id": "588",
+            "title": "Florida Atlantic University Visual Standards and Messaging Manual, updated January 2024",
+            "source_id": "2db81fd100c03fd5",
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 588】florida-atlantic-univ.pdf",
+            "total_pages": 45,
+            "visually_checked_pages": {
+              "contact_sheet_pages": [],
+              "individually_opened_pages": [
+                15
+              ],
+              "individually_opened_image_files": [
+                "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round13\\information\\2db81fd100c03fd5\\zoom-page-015.png"
+              ]
+            },
+            "inspection_method": "独立审计时通过view_image实际打开round13已有Poppler -scale-to 2200整页PNG；本次每份原PDF各看一张单页图，不重开联系表，不作整本复核。",
+            "findings": "FAU语气指南列出Aim to Inspire、Be Direct、Be Confident和Draw Connections四项，并各配一条解释。与正文一致。",
+            "source_identity": "封面题为Florida Atlantic University Visual Standards and Messaging Manual，Updated January 2024；目录把Video & Broadcast/Media列为应用章节。",
+            "content_screening": "本次独立抽查范围限于PDF物理页15；图像来自本地原件的整页渲染。round13主轮更广的文字筛读和联系表范围见原round13 evidence.json，本次不重复声称复核。",
+            "required_report_correction": null
+          },
+          {
+            "catalog_id": "762",
+            "title": "University of Oxford visual identity guidelines (local PDF titled Oxford blue)",
+            "source_id": "490d4c0f01d331a9",
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 762】牛津Oxford Blue.pdf",
+            "total_pages": 33,
+            "visually_checked_pages": {
+              "contact_sheet_pages": [],
+              "individually_opened_pages": [
+                14
+              ],
+              "individually_opened_image_files": [
+                "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round13\\information\\490d4c0f01d331a9\\zoom-page-014.png"
+              ]
+            },
+            "inspection_method": "独立审计时通过view_image实际打开round13已有Poppler -scale-to 2200整页PNG；本次每份原PDF各看一张单页图，不重开联系表，不作整本复核。",
+            "findings": "页面展示Oxford标志在brochure/prospectus、newsletter/leaflet等传播品中的使用实例；此页未给出完整校园导向规范。正文使用物理页17讨论另行引用的标识指南，不冲突。",
+            "source_identity": "第2页题为University of Oxford visual identity guidelines，但本地封面及页脚出现非官方第三方站点文字且未标版本日期；未确认文件副本来源。正文将其作为本地样本观察，不当作当前官方版。Oxford当前官网另有更新的品牌指南入口。",
+            "content_screening": "本次独立抽查范围限于PDF物理页14；图像来自本地原件的整页渲染。round13主轮更广的文字筛读和联系表范围见原round13 evidence.json，本次不重复声称复核。",
+            "required_report_correction": null
+          },
+          {
+            "catalog_id": "830",
+            "title": "Baidu Map Detail Page Visual Design Specification 0.8 / Baidu Map Design System",
+            "source_id": "100197ef58e1a9c7",
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 830】百度地图详情页视觉设计规范0.8.pdf",
+            "total_pages": 47,
+            "visually_checked_pages": {
+              "contact_sheet_pages": [],
+              "individually_opened_pages": [
+                12
+              ],
+              "individually_opened_image_files": [
+                "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round13\\information\\100197ef58e1a9c7\\zoom-page-012.png"
+              ]
+            },
+            "inspection_method": "独立审计时通过view_image实际打开round13已有Poppler -scale-to 2200整页PNG；本次每份原PDF各看一张单页图，不重开联系表，不作整本复核。",
+            "findings": "百度地图通用导航栏示意把标题、左侧返回/关闭与右侧操作区分开；注释限制左侧操作，并规定右侧图标优先、最多两个，文字入口亦有限。与正文一致。",
+            "source_identity": "本地文件名标注《百度地图详情页视觉设计规范0.8》；PDF页面显示BAIDU MAP DESIGN SYSTEM，p.3文本层出现交互/视觉岗位及双月更新说明，但部分中文编码异常。",
+            "content_screening": "本次独立抽查范围限于PDF物理页12；图像来自本地原件的整页渲染。round13主轮更广的文字筛读和联系表范围见原round13 evidence.json，本次不重复声称复核。",
+            "required_report_correction": null
+          },
+          {
+            "catalog_id": "921",
+            "title": "Paris 2024 Olympic and Paralympic Venues: Data Sheet",
+            "source_id": "1c5b9f976b020a9a",
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 921】Paris-Press_Kit_Competition_Venues_06.pdf",
+            "total_pages": 74,
+            "visually_checked_pages": {
+              "contact_sheet_pages": [],
+              "individually_opened_pages": [
+                8
+              ],
+              "individually_opened_image_files": [
+                "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round13\\information\\1c5b9f976b020a9a\\zoom-page-008.png"
+              ]
+            },
+            "inspection_method": "独立审计时通过view_image实际打开round13已有Poppler -scale-to 2200整页PNG；本次每份原PDF各看一张单页图，不重开联系表，不作整本复核。",
+            "findings": "Champ-de-Mars Arena数据页采用双栏场馆介绍与赛事信息，右侧蓝色Practical Info栏列出距离、交通、邻近赛场、容量和旅游点等字段。与正文一致。",
+            "source_identity": "文件封面/页脚署名PARIS 2024，标题Olympic and Paralympic Venues: Data Sheet；官方Paris 2024 pressroom保存同名场馆文件下载页。",
+            "content_screening": "本次独立抽查范围限于PDF物理页8；图像来自本地原件的整页渲染。round13主轮更广的文字筛读和联系表范围见原round13 evidence.json，本次不重复声称复核。",
+            "required_report_correction": null
+          },
+          {
+            "catalog_id": "928",
+            "title": "Paris 2024 Olympic Competition Schedule by Session v.8, as of 03 June 2024",
+            "source_id": "8f9eae81afc46b51",
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 928】Paris-Press_kit_Olympic_Games_competition_schedule_06.pdf",
+            "total_pages": 111,
+            "visually_checked_pages": {
+              "contact_sheet_pages": [],
+              "individually_opened_pages": [
+                1
+              ],
+              "individually_opened_image_files": [
+                "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round13\\information\\8f9eae81afc46b51\\zoom-page-001.png"
+              ]
+            },
+            "inspection_method": "独立审计时通过view_image实际打开round13已有Poppler -scale-to 2200整页PNG；本次每份原PDF各看一张单页图，不重开联系表，不作整本复核。",
+            "findings": "赛程v8首页为横向日期矩阵，左侧按场馆和项目分区，黄/金色区分奖牌场次；页首注明截至2024-06-03并提醒赛程可能变更，页脚保留C1-INTERNAL。与正文一致。",
+            "source_identity": "文件名及首页标明Paris 2024 Olympic Competition Schedule by session v.8、As of 03/06/2024；Paris 2024官方pressroom提供相同标题的v.8 PDF下载。",
+            "content_screening": "本次独立抽查范围限于PDF物理页1；图像来自本地原件的整页渲染。round13主轮更广的文字筛读和联系表范围见原round13 evidence.json，本次不重复声称复核。",
+            "required_report_correction": null
+          },
+          {
+            "catalog_id": "545",
+            "title": "G7-Gipfel 2015 Design-Manual, status 5 November 2014",
+            "source_id": "89c433f8766b1892",
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 545】G7-Gipfel-Design-Manual.pdf",
+            "total_pages": 22,
+            "visually_checked_pages": {
+              "contact_sheet_pages": [],
+              "individually_opened_pages": [
+                13
+              ],
+              "individually_opened_image_files": [
+                "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round13\\information\\89c433f8766b1892\\zoom-page-013.png"
+              ]
+            },
+            "inspection_method": "独立审计时通过view_image实际打开round13已有Poppler -scale-to 2200整页PNG；本次每份原PDF各看一张单页图，不重开联系表，不作整本复核。",
+            "findings": "记者资料袋展开刀模标注各版面尺寸，并示范G7峰会标识与联邦政府基础设计的结合；文案为占位内容。与正文一致。",
+            "source_identity": "封面题G7-Gipfel 2015 Design-Manual，Stand 5. November 2014；第2页署名Presse- und Informationsamt der Bundesregierung。",
+            "content_screening": "本次独立抽查范围限于PDF物理页13；图像来自本地原件的整页渲染。round13主轮更广的文字筛读和联系表范围见原round13 evidence.json，本次不重复声称复核。",
+            "required_report_correction": null
+          }
+        ],
+        "web_sources": []
+      }
+    }
+  ],
+  "totals": {
+    "local_source_files": 12,
+    "new_source_files": 12,
+    "recovered_and_rechecked_files": 0,
+    "unique_cited_web_urls": 11
+  }
+}

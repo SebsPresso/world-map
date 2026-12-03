@@ -1,0 +1,281 @@
+{
+  "read_date": "2026-10-15",
+  "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc",
+  "document_id": "RZdQd9RAKoCRcnxIVS1cJO52nge",
+  "revision_id": 5,
+  "content_sha256": "c71e3d06630da7629188673165e47b735775bca8b96782d7df4dc54c7b73c4a6",
+  "revision_checked_again_this_round": true,
+  "scope": {
+    "entry_bodies_read_this_round": 23,
+    "also_in_previous_round_19": 6,
+    "additional_to_previous_round_19": 17,
+    "original_images_visually_reviewed": false,
+    "theory_attributions_verified_comprehensively": false,
+    "reader_or_field_testing_performed": false
+  },
+  "body_hash_definition": "SHA-256 of UTF-8 lines after each h3 and before next h3 or h2, excluding the h3 line; maintains cache extraction identity only",
+  "entries": [
+    {
+      "line": "感知与身体",
+      "chapter": "Chapter 3.1 | 身体本体与生长",
+      "title": "眼睛 Eye",
+      "block_id": "doxcnXWyhwt0Pjz9wAUqbdq3z0b",
+      "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnXWyhwt0Pjz9wAUqbdq3z0b",
+      "body_read_this_round": true,
+      "also_body_read_in_previous_system_round": false,
+      "source_body_sha256": "491de9452fca4391ccc1ddd9d94f0f03d10639d5f46ca5d98d1756bc3875a0ed"
+    },
+    {
+      "line": "感知与身体",
+      "chapter": "Chapter 3.1 | 身体本体与生长",
+      "title": "皮肤 Skin",
+      "block_id": "doxcnEU72UTrebF8Eq3fnDf6fRb",
+      "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnEU72UTrebF8Eq3fnDf6fRb",
+      "body_read_this_round": true,
+      "also_body_read_in_previous_system_round": false,
+      "source_body_sha256": "a019070e38f11fc66d1acf33a4750db3e5dff74b1b3bf59137f1429c411bed44"
+    },
+    {
+      "line": "感知与身体",
+      "chapter": "Chapter 3.2 | 环绕、支撑与替代",
+      "title": "眼镜 Glasses",
+      "block_id": "doxcncBtQZaxX6FOTGlh1b8Hbud",
+      "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcncBtQZaxX6FOTGlh1b8Hbud",
+      "body_read_this_round": true,
+      "also_body_read_in_previous_system_round": true,
+      "source_body_sha256": "9008a72cc293d95a5c166b7166de9679956a2dc6945afce4389ad4ad851d9572"
+    },
+    {
+      "line": "感知与身体",
+      "chapter": "Chapter 3.4 | 遮蔽与拟像",
+      "title": "手套 Gloves",
+      "block_id": "doxcn6kkYjrPlHIEcotnKtDRLXf",
+      "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcn6kkYjrPlHIEcotnKtDRLXf",
+      "body_read_this_round": true,
+      "also_body_read_in_previous_system_round": false,
+      "source_body_sha256": "b2e1f30494dfd95a37baee6d4d5585645a858a13ee2e0161877f0931aa74fa64"
+    },
+    {
+      "line": "感知与身体",
+      "chapter": "Chapter 3.5 | 感知与媒介",
+      "title": "投影仪 Projector",
+      "block_id": "doxcnrOUWIDcONFMf6nuhhszirf",
+      "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnrOUWIDcONFMf6nuhhszirf",
+      "body_read_this_round": true,
+      "also_body_read_in_previous_system_round": false,
+      "source_body_sha256": "6f95215933c0cc9162607ad9e1adb48789860e36f984c5fbd3b0d3bf92591939"
+    },
+    {
+      "line": "感知与身体",
+      "chapter": "Chapter 3.5 | 感知与媒介",
+      "title": "凸面镜 Convex Mirror",
+      "block_id": "doxcn0ynFLWR3KJ3mjbli4l8ovd",
+      "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcn0ynFLWR3KJ3mjbli4l8ovd",
+      "body_read_this_round": true,
+      "also_body_read_in_previous_system_round": false,
+      "source_body_sha256": "27787d86650bd6f0a88bcc8ce207a1b96cd3081c9f5e4e3f73a1021bfb74ed35"
+    },
+    {
+      "line": "感知与身体",
+      "chapter": "Chapter 3.5 | 感知与媒介",
+      "title": "放大镜 Magnifier",
+      "block_id": "doxcnYjZsGG75dl6ZiZjOWnjtMf",
+      "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnYjZsGG75dl6ZiZjOWnjtMf",
+      "body_read_this_round": true,
+      "also_body_read_in_previous_system_round": false,
+      "source_body_sha256": "d9a27c4c57cc613056d3178d2afbc362c8736dfaf2584bfabbf099e164915c74"
+    },
+    {
+      "line": "感知与身体",
+      "chapter": "Chapter 3.6 | 社会与连接",
+      "title": "耳机 Headphones",
+      "block_id": "doxcnAWiJK2XBtZZ1Za6tDwgBgc",
+      "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnAWiJK2XBtZZ1Za6tDwgBgc",
+      "body_read_this_round": true,
+      "also_body_read_in_previous_system_round": true,
+      "source_body_sha256": "e4f3dfec35267dafa306def714093f823ef71b52165aaa0b3a5f4aca74f8e231"
+    },
+    {
+      "line": "维护与劳动",
+      "chapter": "Chapter 2.3 | 人工循环",
+      "title": "洗衣机 Washing Machine",
+      "block_id": "doxcnRw7aCXoeyJvIEGbeVB4y7t",
+      "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnRw7aCXoeyJvIEGbeVB4y7t",
+      "body_read_this_round": true,
+      "also_body_read_in_previous_system_round": true,
+      "source_body_sha256": "6e4b06c1ed67fcb5bde811c24e1db6da68317865939ed4f7a719d714d1f52f19"
+    },
+    {
+      "line": "维护与劳动",
+      "chapter": "Chapter 2.3 | 人工循环",
+      "title": "打印机 Printer",
+      "block_id": "doxcnsQUe3MId7qdNy1KrAPhoKe",
+      "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnsQUe3MId7qdNy1KrAPhoKe",
+      "body_read_this_round": true,
+      "also_body_read_in_previous_system_round": false,
+      "source_body_sha256": "b41970314d89b18a5aeeaf75053774e7ac13390ac9be816dae0b76484487b835"
+    },
+    {
+      "line": "维护与劳动",
+      "chapter": "Chapter 2.5 | 痕迹的断裂与重组",
+      "title": "抹布 Rag",
+      "block_id": "doxcnmpSp0PooKccqvyldEYDVlf",
+      "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnmpSp0PooKccqvyldEYDVlf",
+      "body_read_this_round": true,
+      "also_body_read_in_previous_system_round": false,
+      "source_body_sha256": "942e84efa5d215f324ba8cc5c1f27fe1bd0f6b472aee9a1c431db2a98648f460"
+    },
+    {
+      "line": "维护与劳动",
+      "chapter": "Chapter 2.5 | 痕迹的断裂与重组",
+      "title": "扫把 Broom",
+      "block_id": "doxcnJPx79TNPDNLGzQOCgmavfg",
+      "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnJPx79TNPDNLGzQOCgmavfg",
+      "body_read_this_round": true,
+      "also_body_read_in_previous_system_round": false,
+      "source_body_sha256": "78d005e41a11b85541807c006f02bc1cc86c280d90805e0dac554dc965cb9f31"
+    },
+    {
+      "line": "维护与劳动",
+      "chapter": "Chapter 3.2 | 环绕、支撑与替代",
+      "title": "针线 Needle Thread",
+      "block_id": "doxcnkZS0hfb3s21l0UmRX7DUbc",
+      "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnkZS0hfb3s21l0UmRX7DUbc",
+      "body_read_this_round": true,
+      "also_body_read_in_previous_system_round": false,
+      "source_body_sha256": "6cec9db9260e5f44a30fbb569b8fcaa7cd6dec422516a05df9d8bbde5ff38db8"
+    },
+    {
+      "line": "维护与劳动",
+      "chapter": "Chapter 3.3 | 重塑与规训",
+      "title": "围裙 Apron",
+      "block_id": "doxcngcTvYXkFlsyonhRQxzJebY",
+      "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcngcTvYXkFlsyonhRQxzJebY",
+      "body_read_this_round": true,
+      "also_body_read_in_previous_system_round": true,
+      "source_body_sha256": "072aa1ea89e8f620abefbae63f43f19d5252f574a18f373b39c12c9299041f33"
+    },
+    {
+      "line": "维护与劳动",
+      "chapter": "Chapter 3.6 | 社会与连接",
+      "title": "充电线 Charging Cable",
+      "block_id": "doxcnWd5uIznPJ4N6fDSxOwTBkd",
+      "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnWd5uIznPJ4N6fDSxOwTBkd",
+      "body_read_this_round": true,
+      "also_body_read_in_previous_system_round": false,
+      "source_body_sha256": "5e146ba0eb080531837dd6f15678c3f5f6afafc81e87da3531077df3eb58f55a"
+    },
+    {
+      "line": "生命与环境",
+      "chapter": "Chapter 2.2 | 自然界转化",
+      "title": "雨 Rain",
+      "block_id": "doxcniOuz6BXOjIZaiefrDdxfKv",
+      "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcniOuz6BXOjIZaiefrDdxfKv",
+      "body_read_this_round": true,
+      "also_body_read_in_previous_system_round": false,
+      "source_body_sha256": "07c459d839c26aa54afe255c507db04e8509908df95b45bc994be76b73da2243"
+    },
+    {
+      "line": "生命与环境",
+      "chapter": "Chapter 2.2 | 自然界转化",
+      "title": "河流 River",
+      "block_id": "doxcnGpkHUup522PFlGF7CkOL5c",
+      "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnGpkHUup522PFlGF7CkOL5c",
+      "body_read_this_round": true,
+      "also_body_read_in_previous_system_round": false,
+      "source_body_sha256": "26e432d95d3b638956e0e1f8390da3d3e99b37f3580c3f7848af8b412368dd0f"
+    },
+    {
+      "line": "生命与环境",
+      "chapter": "Chapter 2.2 | 自然界转化",
+      "title": "泥土 Soil",
+      "block_id": "doxcnjinohkii2CUkyx9h1Kb65g",
+      "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnjinohkii2CUkyx9h1Kb65g",
+      "body_read_this_round": true,
+      "also_body_read_in_previous_system_round": true,
+      "source_body_sha256": "522cf5ed5c6d186a75d7abe53d57d5cc908fedb16af9a911faa05c3a70974ce4"
+    },
+    {
+      "line": "生命与环境",
+      "chapter": "Chapter 2.2 | 自然界转化",
+      "title": "霉菌 Mold",
+      "block_id": "doxcnu2w1ny7sWdSAei18aPSFpe",
+      "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnu2w1ny7sWdSAei18aPSFpe",
+      "body_read_this_round": true,
+      "also_body_read_in_previous_system_round": false,
+      "source_body_sha256": "bfb5c06692862e36b5404690b0a6f618c2a918621338f81772c1d428706df949"
+    },
+    {
+      "line": "生命与环境",
+      "chapter": "Chapter 2.2 | 自然界转化",
+      "title": "风 Wind",
+      "block_id": "doxcnPiSbjGfJrc4txeFy8slRDb",
+      "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnPiSbjGfJrc4txeFy8slRDb",
+      "body_read_this_round": true,
+      "also_body_read_in_previous_system_round": false,
+      "source_body_sha256": "04d74489bda4dfb813b9b513cbd54ee24734002008c1c495e90a8a74c38bf6ae"
+    },
+    {
+      "line": "生命与环境",
+      "chapter": "Chapter 2.2 | 自然界转化",
+      "title": "阳光 Sunlight",
+      "block_id": "doxcnYZ8nAF3Jql5otlsbb7aFth",
+      "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnYZ8nAF3Jql5otlsbb7aFth",
+      "body_read_this_round": true,
+      "also_body_read_in_previous_system_round": false,
+      "source_body_sha256": "107c3e47f940a2164cd6e9096fcba73a010d8e8feae663fed94205b4977c9b0a"
+    },
+    {
+      "line": "生命与环境",
+      "chapter": "Chapter 2.2 | 自然界转化",
+      "title": "树 Tree",
+      "block_id": "doxcnRbTtiNaJEUqfdeadDLTazc",
+      "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnRbTtiNaJEUqfdeadDLTazc",
+      "body_read_this_round": true,
+      "also_body_read_in_previous_system_round": true,
+      "source_body_sha256": "b977646eae8984f27a06335e02164ad151855b6fec3469c64b4b507e7ccf82bb"
+    },
+    {
+      "line": "生命与环境",
+      "chapter": "Chapter 2.2 | 自然界转化",
+      "title": "草 Grass",
+      "block_id": "doxcn0HYd9EFGwySK26VCmhDnOg",
+      "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcn0HYd9EFGwySK26VCmhDnOg",
+      "body_read_this_round": true,
+      "also_body_read_in_previous_system_round": false,
+      "source_body_sha256": "78f1895c753d80f28dd882f2bb1ef210649da3308a3fac3c287ee2c38e6e4b58"
+    }
+  ],
+  "primary_checks": [
+    {
+      "work": "Finger Gloves",
+      "source": "Arter collection text on Google Arts & Culture",
+      "url": "https://artsandculture.google.com/asset/finger-gloves-rebecca-horn/zwELgy0mTVgyyQ?hl=en",
+      "read_scope": "文字记录的结构、接触距离、佩戴及移动；未作作品图像细读和现场体验",
+      "limit": "记录题年1973与飞书1972不同，版本关系未确定，正文不统一题年"
+    },
+    {
+      "work": "Manifesto for Maintenance Art 1969",
+      "source": "Queens Museum hosted original scan",
+      "url": "https://queensmuseum.org/wp-content/uploads/2016/04/Ukeles-Manifesto-for-Maintenance-Art-1969_5-pages.pdf",
+      "read_scope": "PDF第1—4页正文视觉核对，第5页装裱总览；艺术家主张与展览提案",
+      "local_source_sha256": "fb1254666bab2c3d43337bb1030ac6eb90a95e9e83f51513bbed1a368d6a550b",
+      "limit": "提案不自动证明后来实施与社会环境成效"
+    },
+    {
+      "work": "Wind Arbor",
+      "source": "Ned Kahn studio",
+      "url": "https://nedkahn.com/portfolio/wind-arbor",
+      "read_scope": "工作室文字的风驱动构件与条件响应",
+      "limit": "不采用构件数量、量化节能及总体生态效益主张"
+    },
+    {
+      "work": "Grass Cocoon",
+      "source": "Jeanne K Simmons artist statement hosted by BIMA",
+      "url": "https://www.biartmuseum.org/wp-content/uploads/2023/08/Simmons-Jeanne.pdf",
+      "read_scope": "PDF第1页艺术家自述，第2页配图总览；未逐件细读图像和核定其作品身份",
+      "limit": "不以文字代替图像细读；未证明活体共生或环境改善",
+      "local_source_sha256": "3c91385636e54b4ca3f9c23fbfb9b8ef78d2527ebfda623a68915132d3818bdb"
+    }
+  ]
+}

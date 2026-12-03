@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 350" role="img" aria-labelledby="title desc">
+  <title id="title">两种修订呈现</title><desc id="desc">左侧当前结论居前并可转到历史，右侧翻起补片可以同时查看旧判断和使它改变的观察，两种方式都保留历史。</desc>
+  <rect width="840" height="350" rx="16" fill="#f5f2eb"/>
+  <g font-family="system-ui, sans-serif" fill="#263e3c">
+    <text x="30" y="37" font-size="18" font-weight="600">修补与关系 · 比较当前使用与理由回查</text>
+    <rect x="30" y="63" width="375" height="249" rx="10" fill="#fffdfa"/>
+    <rect x="435" y="63" width="375" height="249" rx="10" fill="#fffdfa"/>
+    <text x="50" y="94" font-size="16">A 当前结论居前</text><text x="455" y="94" font-size="16">B 翻起补片回查</text>
+    <rect x="54" y="118" width="327" height="110" rx="4" fill="#dbe8df" stroke="#6a8a79"/>
+    <text x="72" y="151" font-size="16">两面文字透叠时增加衬底</text>
+    <text x="72" y="185" font-size="14">先找到本轮可用的操作</text>
+    <path d="M72 209 H213" stroke="#53776a"/>
+    <text x="72" y="265" font-size="15">另页回查：旧判断与依据 →</text>
+    <rect x="459" y="118" width="327" height="164" rx="4" fill="#efe7d6" stroke="#ad977a"/>
+    <text x="477" y="154" font-size="15">原判断：透明让内容更清楚</text>
+    <text x="477" y="188" font-size="15">观察：两面文字发生透叠</text>
+    <path d="M459 219 H786 L760 291 L475 291 Z" fill="#dbe8df" stroke="#6a8a79"/>
+    <path d="M459 219 H786" stroke="#6a8a79" stroke-width="2" stroke-dasharray="4 5"/>
+    <text x="478" y="259" font-size="15">修订：为透叠条件增加衬底</text>
+    <text x="30" y="334" font-size="12" fill="#6d716c">本项目原创教学示意 · 两种信息取得方式均待任务比较</text>
+  </g>
+</svg>

@@ -1,0 +1,82 @@
+# ============================================
+# World Map · .gitignore
+# ============================================
+
+# === 构建产物 ===
+node_modules/
+.vitepress/dist/
+.vitepress/cache/
+.vitepress/.vitepress/
+.vitepress/.vite/
+.pnpm-store/
+coverage/
+
+# === 系统/IDE 文件 ===
+.DS_Store
+Thumbs.db
+.playwright-mcp/
+*.log
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# === 临时文件 ===
+*.tmp
+*.bak
+*.orig
+*.rej
+.tmp/
+.cache/
+
+# === 原始书库（不入 git） ===
+# book/ 是阅读原料，体积大且含版权材料
+# AI 工作时直接读本地，不需进 git
+book/
+
+# === 版权书稿原文（不入 git） ===
+# 与上方「原始书库」同一原则：原文留在本地，仓库只留蒸馏产物。
+# notes/ 仍保留公有领域原文（老子 / 康德 / 维特根斯坦 / 实用主义 / Berkeley）
+# 与全部蒸馏笔记（*reading-notes.md / round1-theses-*.md / analysis-*.md），
+# 只排除以下商业出版物的逐字原文。
+# 注意：.gitignore 只认行首 #，行尾 # 是字面量，注释必须另起一行。
+#
+# 《Software Engineering at Google》O'Reilly
+notes/se-at-g/ch*.txt
+# 《Clean Coder》Robert C. Martin
+notes/clean-coder/ch*.md
+notes/clean-coder/appendix-a-tools.md
+# Cohen《Linear Algebra for Data Science》
+notes/linear-algebra/ch*.md
+# INCOSE《Systems Engineering Handbook》
+notes/se-handbook/
+# Dawson《Thinking in Systems and Mental Models》
+notes/thinking-in-systems/
+# 钱学森《论系统工程（新世纪版）》
+notes/qian-system-engineering/
+# 海德格尔《存在与时间》陈嘉映译本
+notes/heidegger/full-dump.md
+
+# === 环境变量 / 本地凭证（不入 git） ===
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# === AI 草稿区（不入 git） ===
+# drafts/ 是 AI 多轮阅读的工作底稿，非正式产物
+# 升级到 L 层后留底，不入版本控制
+meta/ai-collaboration/drafts/
+
+# === Python / 临时脚本 ===
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# === VitePress build 警告 ===
+# 注意：以下目录虽然被 srcExclude 排除（不展示在 wiki），
+# 但仍保留在 git 中作为 AI 工作台——不要加进 .gitignore：
+#   - meta/source/    ← AI 蒸馏工作台（4 源典）
+#   - meta/ai-collaboration/drafts/ ← 已在上方排除

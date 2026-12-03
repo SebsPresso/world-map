@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 320" role="img" aria-labelledby="title desc">
+  <title id="title">两种开启方式</title><desc id="desc">左侧信封由一个开口整体显露消息，右侧两个窗口让收件人选择先看问题还是背景。</desc>
+  <rect width="840" height="320" rx="16" fill="#f5f2eb"/>
+  <g font-family="system-ui, sans-serif" fill="#263e3c">
+    <text x="30" y="37" font-size="18" font-weight="600">容纳与边界 · 改变谁能选择开启</text>
+    <rect x="30" y="63" width="375" height="220" rx="10" fill="#fffdfa"/>
+    <rect x="435" y="63" width="375" height="220" rx="10" fill="#fffdfa"/>
+    <text x="50" y="92" font-size="16">A 整体开启</text><text x="455" y="92" font-size="16">B 分别开启</text>
+    <rect x="71" y="128" width="290" height="116" rx="4" fill="#e2ece6" stroke="#54766b" stroke-width="2"/>
+    <path d="M71 128 L216 107 L361 128" fill="#ded5c4" stroke="#9a896f" stroke-width="2"/>
+    <text x="91" y="171" font-size="18">先选一个问题</text><text x="91" y="208" font-size="16">其他内容稍后展开</text>
+    <rect x="476" y="128" width="290" height="116" rx="4" fill="#e2ece6" stroke="#54766b" stroke-width="2"/>
+    <rect x="490" y="143" width="120" height="85" rx="3" fill="#fffdfa" stroke="#9a896f"/>
+    <rect x="630" y="143" width="120" height="85" rx="3" fill="#e4dccb" stroke="#9a896f"/>
+    <path d="M630 143 L750 228" stroke="#b6a58a"/>
+    <text x="507" y="188" font-size="17">问题</text><text x="658" y="188" font-size="17">背景</text>
+    <text x="50" y="267" font-size="14">一次动作显露整条消息</text><text x="455" y="267" font-size="14">先选择一部分，再决定是否继续</text>
+    <text x="30" y="306" font-size="12" fill="#6d716c">本项目原创教学示意 · 实际操作与观看所得待纸样比较</text>
+  </g>
+</svg>

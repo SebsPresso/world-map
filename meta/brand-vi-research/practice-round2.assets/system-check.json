@@ -1,0 +1,2817 @@
+{
+  "scope": "rendered geometry, content correspondence and local interaction; not audience or physical production validation",
+  "states": 96,
+  "measurements": [
+    {
+      "width": 736,
+      "long": false,
+      "scene": "info",
+      "name": "连续响应",
+      "family": "response",
+      "appearance": "light",
+      "height": 801,
+      "escaped": [],
+      "textEscapes": [],
+      "graphicChecks": [
+        {
+          "height": 190,
+          "lineCount": 17,
+          "minGap": 6.1
+        }
+      ],
+      "scrollOverflow": false,
+      "footerVisible": true,
+      "sampleId": null,
+      "reference": null,
+      "recordFields": [],
+      "signatureSizes": []
+    },
+    {
+      "width": 736,
+      "long": false,
+      "scene": "info",
+      "name": "样品索引",
+      "family": "index",
+      "appearance": "light",
+      "height": 754,
+      "escaped": [],
+      "textEscapes": [],
+      "graphicChecks": [
+        {
+          "height": 130,
+          "lineCount": 9,
+          "minGap": 9.3
+        }
+      ],
+      "scrollOverflow": false,
+      "footerVisible": true,
+      "sampleId": null,
+      "reference": null,
+      "recordFields": [],
+      "signatureSizes": []
+    },
+    {
+      "width": 736,
+      "long": false,
+      "scene": "sample",
+      "name": "连续响应",
+      "family": "response",
+      "appearance": "light",
+      "height": 719,
+      "escaped": [],
+      "textEscapes": [],
+      "graphicChecks": [
+        {
+          "height": 230,
+          "lineCount": 17,
+          "minGap": 7.3
+        }
+      ],
+      "scrollOverflow": false,
+      "footerVisible": true,
+      "sampleId": "MS / M-01",
+      "reference": null,
+      "recordFields": [
+        "材料",
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "signatureSizes": []
+    },
+    {
+      "width": 736,
+      "long": false,
+      "scene": "sample",
+      "name": "样品索引",
+      "family": "index",
+      "appearance": "light",
+      "height": 681,
+      "escaped": [],
+      "textEscapes": [],
+      "graphicChecks": [
+        {
+          "height": 156,
+          "lineCount": 9,
+          "minGap": 11.2
+        }
+      ],
+      "scrollOverflow": false,
+      "footerVisible": true,
+      "sampleId": "MS / M-01",
+      "reference": null,
+      "recordFields": [
+        "材料",
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "signatureSizes": []
+    },
+    {
+      "width": 736,
+      "long": false,
+      "scene": "project",
+      "name": "连续响应",
+      "family": "response",
+      "appearance": "light",
+      "height": 886,
+      "escaped": [],
+      "textEscapes": [],
+      "graphicChecks": [
+        {
+          "height": 96,
+          "lineCount": 13,
+          "minGap": 4.3
+        },
+        {
+          "height": 96,
+          "lineCount": 13,
+          "minGap": 4.1
+        },
+        {
+          "height": 96,
+          "lineCount": 13,
+          "minGap": 6
+        }
+      ],
+      "scrollOverflow": false,
+      "footerVisible": true,
+      "sampleId": null,
+      "reference": "拟定索引 MS / M-01；材料来源、尺寸、光照及观察记录待补。",
+      "recordFields": [],
+      "signatureSizes": [],
+      "referenceMatches": true
+    },
+    {
+      "width": 736,
+      "long": false,
+      "scene": "project",
+      "name": "样品索引",
+      "family": "index",
+      "appearance": "light",
+      "height": 1032,
+      "escaped": [],
+      "textEscapes": [],
+      "graphicChecks": [
+        {
+          "height": 48,
+          "lineCount": 5,
+          "minGap": 8.1
+        },
+        {
+          "height": 48,
+          "lineCount": 5,
+          "minGap": 6.3
+        },
+        {
+          "height": 48,
+          "lineCount": 5,
+          "minGap": 8.6
+        }
+      ],
+      "scrollOverflow": false,
+      "footerVisible": true,
+      "sampleId": null,
+      "reference": "拟定索引 MS / M-01；材料来源、尺寸、光照及观察记录待补。",
+      "recordFields": [],
+      "signatureSizes": [],
+      "referenceMatches": true
+    },
+    {
+      "width": 736,
+      "long": false,
+      "scene": "assets",
+      "name": "连续响应",
+      "family": "response",
+      "appearance": "light",
+      "height": 772,
+      "escaped": [],
+      "textEscapes": [],
+      "graphicChecks": [
+        {
+          "height": 100,
+          "lineCount": 13,
+          "minGap": 4.5
+        }
+      ],
+      "scrollOverflow": false,
+      "footerVisible": true,
+      "sampleId": null,
+      "reference": null,
+      "recordFields": [],
+      "signatureSizes": [
+        16,
+        24,
+        48
+      ]
+    },
+    {
+      "width": 736,
+      "long": false,
+      "scene": "assets",
+      "name": "样品索引",
+      "family": "index",
+      "appearance": "light",
+      "height": 772,
+      "escaped": [],
+      "textEscapes": [],
+      "graphicChecks": [
+        {
+          "height": 100,
+          "lineCount": 9,
+          "minGap": 7.1
+        }
+      ],
+      "scrollOverflow": false,
+      "footerVisible": true,
+      "sampleId": null,
+      "reference": null,
+      "recordFields": [],
+      "signatureSizes": [
+        16,
+        24,
+        48
+      ]
+    },
+    {
+      "width": 736,
+      "long": true,
+      "scene": "info",
+      "name": "连续响应",
+      "family": "response",
+      "appearance": "light",
+      "height": 864,
+      "escaped": [],
+      "textEscapes": [],
+      "graphicChecks": [
+        {
+          "height": 190,
+          "lineCount": 17,
+          "minGap": 6.1
+        }
+      ],
+      "scrollOverflow": false,
+      "footerVisible": true,
+      "sampleId": null,
+      "reference": null,
+      "recordFields": [],
+      "signatureSizes": []
+    },
+    {
+      "width": 736,
+      "long": true,
+      "scene": "info",
+      "name": "样品索引",
+      "family": "index",
+      "appearance": "light",
+      "height": 804,
+      "escaped": [],
+      "textEscapes": [],
+      "graphicChecks": [
+        {
+          "height": 130,
+          "lineCount": 9,
+          "minGap": 9.3
+        }
+      ],
+      "scrollOverflow": false,
+      "footerVisible": true,
+      "sampleId": null,
+      "reference": null,
+      "recordFields": [],
+      "signatureSizes": []
+    },
+    {
+      "width": 736,
+      "long": true,
+      "scene": "sample",
+      "name": "连续响应",
+      "family": "response",
+      "appearance": "light",
+      "height": 764,
+      "escaped": [],
+      "textEscapes": [],
+      "graphicChecks": [
+        {
+          "height": 230,
+          "lineCount": 17,
+          "minGap": 7.3
+        }
+      ],
+      "scrollOverflow": false,
+      "footerVisible": true,
+      "sampleId": "MS-PAPER-FIBER-TRIAL-2026-10-01",
+      "reference": null,
+      "recordFields": [
+        "材料",
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "signatureSizes": []
+    },
+    {
+      "width": 736,
+      "long": true,
+      "scene": "sample",
+      "name": "样品索引",
+      "family": "index",
+      "appearance": "light",
+      "height": 726,
+      "escaped": [],
+      "textEscapes": [],
+      "graphicChecks": [
+        {
+          "height": 156,
+          "lineCount": 9,
+          "minGap": 11.2
+        }
+      ],
+      "scrollOverflow": false,
+      "footerVisible": true,
+      "sampleId": "MS-PAPER-FIBER-TRIAL-2026-10-01",
+      "reference": null,
+      "recordFields": [
+        "材料",
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "signatureSizes": []
+    },
+    {
+      "width": 736,
+      "long": true,
+      "scene": "project",
+      "name": "连续响应",
+      "family": "response",
+      "appearance": "light",
+      "height": 942,
+      "escaped": [],
+      "textEscapes": [],
+      "graphicChecks": [
+        {
+          "height": 96,
+          "lineCount": 13,
+          "minGap": 4.3
+        },
+        {
+          "height": 96,
+          "lineCount": 13,
+          "minGap": 4.1
+        },
+        {
+          "height": 96,
+          "lineCount": 13,
+          "minGap": 6
+        }
+      ],
+      "scrollOverflow": false,
+      "footerVisible": true,
+      "sampleId": null,
+      "reference": "拟定索引 MS-PAPER-FIBER-TRIAL-2026-10-01；材料来源、尺寸、光照及观察记录待补。",
+      "recordFields": [],
+      "signatureSizes": [],
+      "referenceMatches": true
+    },
+    {
+      "width": 736,
+      "long": true,
+      "scene": "project",
+      "name": "样品索引",
+      "family": "index",
+      "appearance": "light",
+      "height": 1114,
+      "escaped": [],
+      "textEscapes": [],
+      "graphicChecks": [
+        {
+          "height": 48,
+          "lineCount": 5,
+          "minGap": 8.1
+        },
+        {
+          "height": 48,
+          "lineCount": 5,
+          "minGap": 6.3
+        },
+        {
+          "height": 48,
+          "lineCount": 5,
+          "minGap": 8.6
+        }
+      ],
+      "scrollOverflow": false,
+      "footerVisible": true,
+      "sampleId": null,
+      "reference": "拟定索引 MS-PAPER-FIBER-TRIAL-2026-10-01；材料来源、尺寸、光照及观察记录待补。",
+      "recordFields": [],
+      "signatureSizes": [],
+      "referenceMatches": true
+    },
+    {
+      "width": 736,
+      "long": true,
+      "scene": "assets",
+      "name": "连续响应",
+      "family": "response",
+      "appearance": "light",
+      "height": 772,
+      "escaped": [],
+      "textEscapes": [],
+      "graphicChecks": [
+        {
+          "height": 100,
+          "lineCount": 13,
+          "minGap": 4.5
+        }
+      ],
+      "scrollOverflow": false,
+      "footerVisible": true,
+      "sampleId": null,
+      "reference": null,
+      "recordFields": [],
+      "signatureSizes": [
+        16,
+        24,
+        48
+      ]
+    },
+    {
+      "width": 736,
+      "long": true,
+      "scene": "assets",
+      "name": "样品索引",
+      "family": "index",
+      "appearance": "light",
+      "height": 772,
+      "escaped": [],
+      "textEscapes": [],
+      "graphicChecks": [
+        {
+          "height": 100,
+          "lineCount": 9,
+          "minGap": 7.1
+        }
+      ],
+      "scrollOverflow": false,
+      "footerVisible": true,
+      "sampleId": null,
+      "reference": null,
+      "recordFields": [],
+      "signatureSizes": [
+        16,
+        24,
+        48
+      ]
+    },
+    {
+      "width": 460,
+      "long": false,
+      "scene": "info",
+      "name": "连续响应",
+      "family": "response",
+      "appearance": "light",
+      "height": 851,
+      "escaped": [],
+      "textEscapes": [],
+      "graphicChecks": [
+        {
+          "height": 190,
+          "lineCount": 17,
+          "minGap": 6.1
+        }
+      ],
+      "scrollOverflow": false,
+      "footerVisible": true,
+      "sampleId": null,
+      "reference": null,
+      "recordFields": [],
+      "signatureSizes": []
+    },
+    {
+      "width": 460,
+      "long": false,
+      "scene": "info",
+      "name": "样品索引",
+      "family": "index",
+      "appearance": "light",
+      "height": 791,
+      "escaped": [],
+      "textEscapes": [],
+      "graphicChecks": [
+        {
+          "height": 130,
+          "lineCount": 9,
+          "minGap": 9.3
+        }
+      ],
+      "scrollOverflow": false,
+      "footerVisible": true,
+      "sampleId": null,
+      "reference": null,
+      "recordFields": [],
+      "signatureSizes": []
+    },
+    {
+      "width": 460,
+      "long": false,
+      "scene": "sample",
+      "name": "连续响应",
+      "family": "response",
+      "appearance": "light",
+      "height": 901,
+      "escaped": [],
+      "textEscapes": [],
+      "graphicChecks": [
+        {
+          "height": 132,
+          "lineCount": 17,
+          "minGap": 4.3
+        }
+      ],
+      "scrollOverflow": false,
+      "footerVisible": true,
+      "sampleId": "MS / M-01",
+      "reference": null,
+      "recordFields": [
+        "材料",
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "signatureSizes": []
+    },
+    {
+      "width": 460,
+      "long": false,
+      "scene": "sample",
+      "name": "样品索引",
+      "family": "index",
+      "appearance": "light",
+      "height": 867,
+      "escaped": [],
+      "textEscapes": [],
+      "graphicChecks": [
+        {
+          "height": 96,
+          "lineCount": 9,
+          "minGap": 6.8
+        }
+      ],
+      "scrollOverflow": false,
+      "footerVisible": true,
+      "sampleId": "MS / M-01",
+      "reference": null,
+      "recordFields": [
+        "材料",
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "signatureSizes": []
+    },
+    {
+      "width": 460,
+      "long": false,
+      "scene": "project",
+      "name": "连续响应",
+      "family": "response",
+      "appearance": "light",
+      "height": 1157,
+      "escaped": [],
+      "textEscapes": [],
+      "graphicChecks": [
+        {
+          "height": 54,
+          "lineCount": 7,
+          "minGap": 5.5
+        },
+        {
+          "height": 54,
+          "lineCount": 7,
+          "minGap": 4.7
+        },
+        {
+          "height": 54,
+          "lineCount": 7,
+          "minGap": 6.6
+        }
+      ],
+      "scrollOverflow": false,
+      "footerVisible": true,
+      "sampleId": null,
+      "reference": "拟定索引 MS / M-01；材料来源、尺寸、光照及观察记录待补。",
+      "recordFields": [],
+      "signatureSizes": [],
+      "referenceMatches": true
+    },
+    {
+      "width": 460,
+      "long": false,
+      "scene": "project",
+      "name": "样品索引",
+      "family": "index",
+      "appearance": "light",
+      "height": 1086,
+      "escaped": [],
+      "textEscapes": [],
+      "graphicChecks": [
+        {
+          "height": 48,
+          "lineCount": 5,
+          "minGap": 8.1
+        },
+        {
+          "height": 48,
+          "lineCount": 5,
+          "minGap": 6.3
+        },
+        {
+          "height": 48,
+          "lineCount": 5,
+          "minGap": 8.6
+        }
+      ],
+      "scrollOverflow": false,
+      "footerVisible": true,
+      "sampleId": null,
+      "reference": "拟定索引 MS / M-01；材料来源、尺寸、光照及观察记录待补。",
+      "recordFields": [],
+      "signatureSizes": [],
+      "referenceMatches": true
+    },
+    {
+      "width": 460,
+      "long": false,
+      "scene": "assets",
+      "name": "连续响应",
+      "family": "response",
+      "appearance": "light",
+      "height": 1088,
+      "escaped": [],
+      "textEscapes": [],
+      "graphicChecks": [
+        {
+          "height": 100,
+          "lineCount": 13,
+          "minGap": 4.5
+        }
+      ],
+      "scrollOverflow": false,
+      "footerVisible": true,
+      "sampleId": null,
+      "reference": null,
+      "recordFields": [],
+      "signatureSizes": [
+        16,
+        24,
+        48
+      ]
+    },
+    {
+      "width": 460,
+      "long": false,
+      "scene": "assets",
+      "name": "样品索引",
+      "family": "index",
+      "appearance": "light",
+      "height": 1088,
+      "escaped": [],
+      "textEscapes": [],
+      "graphicChecks": [
+        {
+          "height": 100,
+          "lineCount": 9,
+          "minGap": 7.1
+        }
+      ],
+      "scrollOverflow": false,
+      "footerVisible": true,
+      "sampleId": null,
+      "reference": null,
+      "recordFields": [],
+      "signatureSizes": [
+        16,
+        24,
+        48
+      ]
+    },
+    {
+      "width": 460,
+      "long": true,
+      "scene": "info",
+      "name": "连续响应",
+      "family": "response",
+      "appearance": "light",
+      "height": 897,
+      "escaped": [],
+      "textEscapes": [],
+      "graphicChecks": [
+        {
+          "height": 190,
+          "lineCount": 17,
+          "minGap": 6.1
+        }
+      ],
+      "scrollOverflow": false,
+      "footerVisible": true,
+      "sampleId": null,
+      "reference": null,
+      "recordFields": [],
+      "signatureSizes": []
+    },
+    {
+      "width": 460,
+      "long": true,
+      "scene": "info",
+      "name": "样品索引",
+      "family": "index",
+      "appearance": "light",
+      "height": 837,
+      "escaped": [],
+      "textEscapes": [],
+      "graphicChecks": [
+        {
+          "height": 130,
+          "lineCount": 9,
+          "minGap": 9.3
+        }
+      ],
+      "scrollOverflow": false,
+      "footerVisible": true,
+      "sampleId": null,
+      "reference": null,
+      "recordFields": [],
+      "signatureSizes": []
+    },
+    {
+      "width": 460,
+      "long": true,
+      "scene": "sample",
+      "name": "连续响应",
+      "family": "response",
+      "appearance": "light",
+      "height": 942,
+      "escaped": [],
+      "textEscapes": [],
+      "graphicChecks": [
+        {
+          "height": 132,
+          "lineCount": 17,
+          "minGap": 4.3
+        }
+      ],
+      "scrollOverflow": false,
+      "footerVisible": true,
+      "sampleId": "MS-PAPER-FIBER-TRIAL-2026-10-01",
+      "reference": null,
+      "recordFields": [
+        "材料",
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "signatureSizes": []
+    },
+    {
+      "width": 460,
+      "long": true,
+      "scene": "sample",
+      "name": "样品索引",
+      "family": "index",
+      "appearance": "light",
+      "height": 908,
+      "escaped": [],
+      "textEscapes": [],
+      "graphicChecks": [
+        {
+          "height": 96,
+          "lineCount": 9,
+          "minGap": 6.8
+        }
+      ],
+      "scrollOverflow": false,
+      "footerVisible": true,
+      "sampleId": "MS-PAPER-FIBER-TRIAL-2026-10-01",
+      "reference": null,
+      "recordFields": [
+        "材料",
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "signatureSizes": []
+    },
+    {
+      "width": 460,
+      "long": true,
+      "scene": "project",
+      "name": "连续响应",
+      "family": "response",
+      "appearance": "light",
+      "height": 1224,
+      "escaped": [],
+      "textEscapes": [],
+      "graphicChecks": [
+        {
+          "height": 54,
+          "lineCount": 7,
+          "minGap": 5.5
+        },
+        {
+          "height": 54,
+          "lineCount": 7,
+          "minGap": 4.7
+        },
+        {
+          "height": 54,
+          "lineCount": 7,
+          "minGap": 6.6
+        }
+      ],
+      "scrollOverflow": false,
+      "footerVisible": true,
+      "sampleId": null,
+      "reference": "拟定索引 MS-PAPER-FIBER-TRIAL-2026-10-01；材料来源、尺寸、光照及观察记录待补。",
+      "recordFields": [],
+      "signatureSizes": [],
+      "referenceMatches": true
+    },
+    {
+      "width": 460,
+      "long": true,
+      "scene": "project",
+      "name": "样品索引",
+      "family": "index",
+      "appearance": "light",
+      "height": 1128,
+      "escaped": [],
+      "textEscapes": [],
+      "graphicChecks": [
+        {
+          "height": 48,
+          "lineCount": 5,
+          "minGap": 8.1
+        },
+        {
+          "height": 48,
+          "lineCount": 5,
+          "minGap": 6.3
+        },
+        {
+          "height": 48,
+          "lineCount": 5,
+          "minGap": 8.6
+        }
+      ],
+      "scrollOverflow": false,
+      "footerVisible": true,
+      "sampleId": null,
+      "reference": "拟定索引 MS-PAPER-FIBER-TRIAL-2026-10-01；材料来源、尺寸、光照及观察记录待补。",
+      "recordFields": [],
+      "signatureSizes": [],
+      "referenceMatches": true
+    },
+    {
+      "width": 460,
+      "long": true,
+      "scene": "assets",
+      "name": "连续响应",
+      "family": "response",
+      "appearance": "light",
+      "height": 1088,
+      "escaped": [],
+      "textEscapes": [],
+      "graphicChecks": [
+        {
+          "height": 100,
+          "lineCount": 13,
+          "minGap": 4.5
+        }
+      ],
+      "scrollOverflow": false,
+      "footerVisible": true,
+      "sampleId": null,
+      "reference": null,
+      "recordFields": [],
+      "signatureSizes": [
+        16,
+        24,
+        48
+      ]
+    },
+    {
+      "width": 460,
+      "long": true,
+      "scene": "assets",
+      "name": "样品索引",
+      "family": "index",
+      "appearance": "light",
+      "height": 1088,
+      "escaped": [],
+      "textEscapes": [],
+      "graphicChecks": [
+        {
+          "height": 100,
+          "lineCount": 9,
+          "minGap": 7.1
+        }
+      ],
+      "scrollOverflow": false,
+      "footerVisible": true,
+      "sampleId": null,
+      "reference": null,
+      "recordFields": [],
+      "signatureSizes": [
+        16,
+        24,
+        48
+      ]
+    },
+    {
+      "width": 320,
+      "long": false,
+      "scene": "info",
+      "name": "连续响应",
+      "family": "response",
+      "appearance": "light",
+      "height": 984,
+      "escaped": [],
+      "textEscapes": [],
+      "graphicChecks": [
+        {
+          "height": 190,
+          "lineCount": 17,
+          "minGap": 6.1
+        }
+      ],
+      "scrollOverflow": false,
+      "footerVisible": true,
+      "sampleId": null,
+      "reference": null,
+      "recordFields": [],
+      "signatureSizes": []
+    },
+    {
+      "width": 320,
+      "long": false,
+      "scene": "info",
+      "name": "样品索引",
+      "family": "index",
+      "appearance": "light",
+      "height": 924,
+      "escaped": [],
+      "textEscapes": [],
+      "graphicChecks": [
+        {
+          "height": 130,
+          "lineCount": 9,
+          "minGap": 9.3
+        }
+      ],
+      "scrollOverflow": false,
+      "footerVisible": true,
+      "sampleId": null,
+      "reference": null,
+      "recordFields": [],
+      "signatureSizes": []
+    },
+    {
+      "width": 320,
+      "long": false,
+      "scene": "sample",
+      "name": "连续响应",
+      "family": "response",
+      "appearance": "light",
+      "height": 901,
+      "escaped": [],
+      "textEscapes": [],
+      "graphicChecks": [
+        {
+          "height": 132,
+          "lineCount": 17,
+          "minGap": 4.3
+        }
+      ],
+      "scrollOverflow": false,
+      "footerVisible": true,
+      "sampleId": "MS / M-01",
+      "reference": null,
+      "recordFields": [
+        "材料",
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "signatureSizes": []
+    },
+    {
+      "width": 320,
+      "long": false,
+      "scene": "sample",
+      "name": "样品索引",
+      "family": "index",
+      "appearance": "light",
+      "height": 867,
+      "escaped": [],
+      "textEscapes": [],
+      "graphicChecks": [
+        {
+          "height": 96,
+          "lineCount": 9,
+          "minGap": 6.9
+        }
+      ],
+      "scrollOverflow": false,
+      "footerVisible": true,
+      "sampleId": "MS / M-01",
+      "reference": null,
+      "recordFields": [
+        "材料",
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "signatureSizes": []
+    },
+    {
+      "width": 320,
+      "long": false,
+      "scene": "project",
+      "name": "连续响应",
+      "family": "response",
+      "appearance": "light",
+      "height": 1260,
+      "escaped": [],
+      "textEscapes": [],
+      "graphicChecks": [
+        {
+          "height": 54,
+          "lineCount": 7,
+          "minGap": 5.5
+        },
+        {
+          "height": 54,
+          "lineCount": 7,
+          "minGap": 4.7
+        },
+        {
+          "height": 54,
+          "lineCount": 7,
+          "minGap": 6.6
+        }
+      ],
+      "scrollOverflow": false,
+      "footerVisible": true,
+      "sampleId": null,
+      "reference": "拟定索引 MS / M-01；材料来源、尺寸、光照及观察记录待补。",
+      "recordFields": [],
+      "signatureSizes": [],
+      "referenceMatches": true
+    },
+    {
+      "width": 320,
+      "long": false,
+      "scene": "project",
+      "name": "样品索引",
+      "family": "index",
+      "appearance": "light",
+      "height": 1164,
+      "escaped": [],
+      "textEscapes": [],
+      "graphicChecks": [
+        {
+          "height": 48,
+          "lineCount": 5,
+          "minGap": 8.1
+        },
+        {
+          "height": 48,
+          "lineCount": 5,
+          "minGap": 6.3
+        },
+        {
+          "height": 48,
+          "lineCount": 5,
+          "minGap": 8.6
+        }
+      ],
+      "scrollOverflow": false,
+      "footerVisible": true,
+      "sampleId": null,
+      "reference": "拟定索引 MS / M-01；材料来源、尺寸、光照及观察记录待补。",
+      "recordFields": [],
+      "signatureSizes": [],
+      "referenceMatches": true
+    },
+    {
+      "width": 320,
+      "long": false,
+      "scene": "assets",
+      "name": "连续响应",
+      "family": "response",
+      "appearance": "light",
+      "height": 1088,
+      "escaped": [],
+      "textEscapes": [],
+      "graphicChecks": [
+        {
+          "height": 100,
+          "lineCount": 13,
+          "minGap": 4.5
+        }
+      ],
+      "scrollOverflow": false,
+      "footerVisible": true,
+      "sampleId": null,
+      "reference": null,
+      "recordFields": [],
+      "signatureSizes": [
+        16,
+        24,
+        48
+      ]
+    },
+    {
+      "width": 320,
+      "long": false,
+      "scene": "assets",
+      "name": "样品索引",
+      "family": "index",
+      "appearance": "light",
+      "height": 1088,
+      "escaped": [],
+      "textEscapes": [],
+      "graphicChecks": [
+        {
+          "height": 100,
+          "lineCount": 9,
+          "minGap": 7.2
+        }
+      ],
+      "scrollOverflow": false,
+      "footerVisible": true,
+      "sampleId": null,
+      "reference": null,
+      "recordFields": [],
+      "signatureSizes": [
+        16,
+        24,
+        48
+      ]
+    },
+    {
+      "width": 320,
+      "long": true,
+      "scene": "info",
+      "name": "连续响应",
+      "family": "response",
+      "appearance": "light",
+      "height": 1077,
+      "escaped": [],
+      "textEscapes": [],
+      "graphicChecks": [
+        {
+          "height": 190,
+          "lineCount": 17,
+          "minGap": 6.1
+        }
+      ],
+      "scrollOverflow": false,
+      "footerVisible": true,
+      "sampleId": null,
+      "reference": null,
+      "recordFields": [],
+      "signatureSizes": []
+    },
+    {
+      "width": 320,
+      "long": true,
+      "scene": "info",
+      "name": "样品索引",
+      "family": "index",
+      "appearance": "light",
+      "height": 1017,
+      "escaped": [],
+      "textEscapes": [],
+      "graphicChecks": [
+        {
+          "height": 130,
+          "lineCount": 9,
+          "minGap": 9.3
+        }
+      ],
+      "scrollOverflow": false,
+      "footerVisible": true,
+      "sampleId": null,
+      "reference": null,
+      "recordFields": [],
+      "signatureSizes": []
+    },
+    {
+      "width": 320,
+      "long": true,
+      "scene": "sample",
+      "name": "连续响应",
+      "family": "response",
+      "appearance": "light",
+      "height": 966,
+      "escaped": [],
+      "textEscapes": [],
+      "graphicChecks": [
+        {
+          "height": 132,
+          "lineCount": 17,
+          "minGap": 4.3
+        }
+      ],
+      "scrollOverflow": false,
+      "footerVisible": true,
+      "sampleId": "MS-PAPER-FIBER-TRIAL-2026-10-01",
+      "reference": null,
+      "recordFields": [
+        "材料",
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "signatureSizes": []
+    },
+    {
+      "width": 320,
+      "long": true,
+      "scene": "sample",
+      "name": "样品索引",
+      "family": "index",
+      "appearance": "light",
+      "height": 932,
+      "escaped": [],
+      "textEscapes": [],
+      "graphicChecks": [
+        {
+          "height": 96,
+          "lineCount": 9,
+          "minGap": 6.9
+        }
+      ],
+      "scrollOverflow": false,
+      "footerVisible": true,
+      "sampleId": "MS-PAPER-FIBER-TRIAL-2026-10-01",
+      "reference": null,
+      "recordFields": [
+        "材料",
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "signatureSizes": []
+    },
+    {
+      "width": 320,
+      "long": true,
+      "scene": "project",
+      "name": "连续响应",
+      "family": "response",
+      "appearance": "light",
+      "height": 1369,
+      "escaped": [],
+      "textEscapes": [],
+      "graphicChecks": [
+        {
+          "height": 54,
+          "lineCount": 7,
+          "minGap": 5.5
+        },
+        {
+          "height": 54,
+          "lineCount": 7,
+          "minGap": 4.7
+        },
+        {
+          "height": 54,
+          "lineCount": 7,
+          "minGap": 6.6
+        }
+      ],
+      "scrollOverflow": false,
+      "footerVisible": true,
+      "sampleId": null,
+      "reference": "拟定索引 MS-PAPER-FIBER-TRIAL-2026-10-01；材料来源、尺寸、光照及观察记录待补。",
+      "recordFields": [],
+      "signatureSizes": [],
+      "referenceMatches": true
+    },
+    {
+      "width": 320,
+      "long": true,
+      "scene": "project",
+      "name": "样品索引",
+      "family": "index",
+      "appearance": "light",
+      "height": 1273,
+      "escaped": [],
+      "textEscapes": [],
+      "graphicChecks": [
+        {
+          "height": 48,
+          "lineCount": 5,
+          "minGap": 8.1
+        },
+        {
+          "height": 48,
+          "lineCount": 5,
+          "minGap": 6.3
+        },
+        {
+          "height": 48,
+          "lineCount": 5,
+          "minGap": 8.6
+        }
+      ],
+      "scrollOverflow": false,
+      "footerVisible": true,
+      "sampleId": null,
+      "reference": "拟定索引 MS-PAPER-FIBER-TRIAL-2026-10-01；材料来源、尺寸、光照及观察记录待补。",
+      "recordFields": [],
+      "signatureSizes": [],
+      "referenceMatches": true
+    },
+    {
+      "width": 320,
+      "long": true,
+      "scene": "assets",
+      "name": "连续响应",
+      "family": "response",
+      "appearance": "light",
+      "height": 1088,
+      "escaped": [],
+      "textEscapes": [],
+      "graphicChecks": [
+        {
+          "height": 100,
+          "lineCount": 13,
+          "minGap": 4.5
+        }
+      ],
+      "scrollOverflow": false,
+      "footerVisible": true,
+      "sampleId": null,
+      "reference": null,
+      "recordFields": [],
+      "signatureSizes": [
+        16,
+        24,
+        48
+      ]
+    },
+    {
+      "width": 320,
+      "long": true,
+      "scene": "assets",
+      "name": "样品索引",
+      "family": "index",
+      "appearance": "light",
+      "height": 1088,
+      "escaped": [],
+      "textEscapes": [],
+      "graphicChecks": [
+        {
+          "height": 100,
+          "lineCount": 9,
+          "minGap": 7.2
+        }
+      ],
+      "scrollOverflow": false,
+      "footerVisible": true,
+      "sampleId": null,
+      "reference": null,
+      "recordFields": [],
+      "signatureSizes": [
+        16,
+        24,
+        48
+      ]
+    },
+    {
+      "width": 736,
+      "long": false,
+      "scene": "info",
+      "name": "连续响应",
+      "family": "response",
+      "appearance": "dark",
+      "height": 801,
+      "escaped": [],
+      "textEscapes": [],
+      "graphicChecks": [
+        {
+          "height": 190,
+          "lineCount": 17,
+          "minGap": 6.1
+        }
+      ],
+      "scrollOverflow": false,
+      "footerVisible": true,
+      "sampleId": null,
+      "reference": null,
+      "recordFields": [],
+      "signatureSizes": []
+    },
+    {
+      "width": 736,
+      "long": false,
+      "scene": "info",
+      "name": "样品索引",
+      "family": "index",
+      "appearance": "dark",
+      "height": 754,
+      "escaped": [],
+      "textEscapes": [],
+      "graphicChecks": [
+        {
+          "height": 130,
+          "lineCount": 9,
+          "minGap": 9.3
+        }
+      ],
+      "scrollOverflow": false,
+      "footerVisible": true,
+      "sampleId": null,
+      "reference": null,
+      "recordFields": [],
+      "signatureSizes": []
+    },
+    {
+      "width": 736,
+      "long": false,
+      "scene": "sample",
+      "name": "连续响应",
+      "family": "response",
+      "appearance": "dark",
+      "height": 719,
+      "escaped": [],
+      "textEscapes": [],
+      "graphicChecks": [
+        {
+          "height": 230,
+          "lineCount": 17,
+          "minGap": 7.3
+        }
+      ],
+      "scrollOverflow": false,
+      "footerVisible": true,
+      "sampleId": "MS / M-01",
+      "reference": null,
+      "recordFields": [
+        "材料",
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "signatureSizes": []
+    },
+    {
+      "width": 736,
+      "long": false,
+      "scene": "sample",
+      "name": "样品索引",
+      "family": "index",
+      "appearance": "dark",
+      "height": 681,
+      "escaped": [],
+      "textEscapes": [],
+      "graphicChecks": [
+        {
+          "height": 156,
+          "lineCount": 9,
+          "minGap": 11.2
+        }
+      ],
+      "scrollOverflow": false,
+      "footerVisible": true,
+      "sampleId": "MS / M-01",
+      "reference": null,
+      "recordFields": [
+        "材料",
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "signatureSizes": []
+    },
+    {
+      "width": 736,
+      "long": false,
+      "scene": "project",
+      "name": "连续响应",
+      "family": "response",
+      "appearance": "dark",
+      "height": 886,
+      "escaped": [],
+      "textEscapes": [],
+      "graphicChecks": [
+        {
+          "height": 96,
+          "lineCount": 13,
+          "minGap": 4.3
+        },
+        {
+          "height": 96,
+          "lineCount": 13,
+          "minGap": 4.1
+        },
+        {
+          "height": 96,
+          "lineCount": 13,
+          "minGap": 6
+        }
+      ],
+      "scrollOverflow": false,
+      "footerVisible": true,
+      "sampleId": null,
+      "reference": "拟定索引 MS / M-01；材料来源、尺寸、光照及观察记录待补。",
+      "recordFields": [],
+      "signatureSizes": [],
+      "referenceMatches": true
+    },
+    {
+      "width": 736,
+      "long": false,
+      "scene": "project",
+      "name": "样品索引",
+      "family": "index",
+      "appearance": "dark",
+      "height": 1032,
+      "escaped": [],
+      "textEscapes": [],
+      "graphicChecks": [
+        {
+          "height": 48,
+          "lineCount": 5,
+          "minGap": 8.1
+        },
+        {
+          "height": 48,
+          "lineCount": 5,
+          "minGap": 6.3
+        },
+        {
+          "height": 48,
+          "lineCount": 5,
+          "minGap": 8.6
+        }
+      ],
+      "scrollOverflow": false,
+      "footerVisible": true,
+      "sampleId": null,
+      "reference": "拟定索引 MS / M-01；材料来源、尺寸、光照及观察记录待补。",
+      "recordFields": [],
+      "signatureSizes": [],
+      "referenceMatches": true
+    },
+    {
+      "width": 736,
+      "long": false,
+      "scene": "assets",
+      "name": "连续响应",
+      "family": "response",
+      "appearance": "dark",
+      "height": 772,
+      "escaped": [],
+      "textEscapes": [],
+      "graphicChecks": [
+        {
+          "height": 100,
+          "lineCount": 13,
+          "minGap": 4.5
+        }
+      ],
+      "scrollOverflow": false,
+      "footerVisible": true,
+      "sampleId": null,
+      "reference": null,
+      "recordFields": [],
+      "signatureSizes": [
+        16,
+        24,
+        48
+      ]
+    },
+    {
+      "width": 736,
+      "long": false,
+      "scene": "assets",
+      "name": "样品索引",
+      "family": "index",
+      "appearance": "dark",
+      "height": 772,
+      "escaped": [],
+      "textEscapes": [],
+      "graphicChecks": [
+        {
+          "height": 100,
+          "lineCount": 9,
+          "minGap": 7.1
+        }
+      ],
+      "scrollOverflow": false,
+      "footerVisible": true,
+      "sampleId": null,
+      "reference": null,
+      "recordFields": [],
+      "signatureSizes": [
+        16,
+        24,
+        48
+      ]
+    },
+    {
+      "width": 736,
+      "long": true,
+      "scene": "info",
+      "name": "连续响应",
+      "family": "response",
+      "appearance": "dark",
+      "height": 864,
+      "escaped": [],
+      "textEscapes": [],
+      "graphicChecks": [
+        {
+          "height": 190,
+          "lineCount": 17,
+          "minGap": 6.1
+        }
+      ],
+      "scrollOverflow": false,
+      "footerVisible": true,
+      "sampleId": null,
+      "reference": null,
+      "recordFields": [],
+      "signatureSizes": []
+    },
+    {
+      "width": 736,
+      "long": true,
+      "scene": "info",
+      "name": "样品索引",
+      "family": "index",
+      "appearance": "dark",
+      "height": 804,
+      "escaped": [],
+      "textEscapes": [],
+      "graphicChecks": [
+        {
+          "height": 130,
+          "lineCount": 9,
+          "minGap": 9.3
+        }
+      ],
+      "scrollOverflow": false,
+      "footerVisible": true,
+      "sampleId": null,
+      "reference": null,
+      "recordFields": [],
+      "signatureSizes": []
+    },
+    {
+      "width": 736,
+      "long": true,
+      "scene": "sample",
+      "name": "连续响应",
+      "family": "response",
+      "appearance": "dark",
+      "height": 764,
+      "escaped": [],
+      "textEscapes": [],
+      "graphicChecks": [
+        {
+          "height": 230,
+          "lineCount": 17,
+          "minGap": 7.3
+        }
+      ],
+      "scrollOverflow": false,
+      "footerVisible": true,
+      "sampleId": "MS-PAPER-FIBER-TRIAL-2026-10-01",
+      "reference": null,
+      "recordFields": [
+        "材料",
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "signatureSizes": []
+    },
+    {
+      "width": 736,
+      "long": true,
+      "scene": "sample",
+      "name": "样品索引",
+      "family": "index",
+      "appearance": "dark",
+      "height": 726,
+      "escaped": [],
+      "textEscapes": [],
+      "graphicChecks": [
+        {
+          "height": 156,
+          "lineCount": 9,
+          "minGap": 11.2
+        }
+      ],
+      "scrollOverflow": false,
+      "footerVisible": true,
+      "sampleId": "MS-PAPER-FIBER-TRIAL-2026-10-01",
+      "reference": null,
+      "recordFields": [
+        "材料",
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "signatureSizes": []
+    },
+    {
+      "width": 736,
+      "long": true,
+      "scene": "project",
+      "name": "连续响应",
+      "family": "response",
+      "appearance": "dark",
+      "height": 942,
+      "escaped": [],
+      "textEscapes": [],
+      "graphicChecks": [
+        {
+          "height": 96,
+          "lineCount": 13,
+          "minGap": 4.3
+        },
+        {
+          "height": 96,
+          "lineCount": 13,
+          "minGap": 4.1
+        },
+        {
+          "height": 96,
+          "lineCount": 13,
+          "minGap": 6
+        }
+      ],
+      "scrollOverflow": false,
+      "footerVisible": true,
+      "sampleId": null,
+      "reference": "拟定索引 MS-PAPER-FIBER-TRIAL-2026-10-01；材料来源、尺寸、光照及观察记录待补。",
+      "recordFields": [],
+      "signatureSizes": [],
+      "referenceMatches": true
+    },
+    {
+      "width": 736,
+      "long": true,
+      "scene": "project",
+      "name": "样品索引",
+      "family": "index",
+      "appearance": "dark",
+      "height": 1114,
+      "escaped": [],
+      "textEscapes": [],
+      "graphicChecks": [
+        {
+          "height": 48,
+          "lineCount": 5,
+          "minGap": 8.1
+        },
+        {
+          "height": 48,
+          "lineCount": 5,
+          "minGap": 6.3
+        },
+        {
+          "height": 48,
+          "lineCount": 5,
+          "minGap": 8.6
+        }
+      ],
+      "scrollOverflow": false,
+      "footerVisible": true,
+      "sampleId": null,
+      "reference": "拟定索引 MS-PAPER-FIBER-TRIAL-2026-10-01；材料来源、尺寸、光照及观察记录待补。",
+      "recordFields": [],
+      "signatureSizes": [],
+      "referenceMatches": true
+    },
+    {
+      "width": 736,
+      "long": true,
+      "scene": "assets",
+      "name": "连续响应",
+      "family": "response",
+      "appearance": "dark",
+      "height": 772,
+      "escaped": [],
+      "textEscapes": [],
+      "graphicChecks": [
+        {
+          "height": 100,
+          "lineCount": 13,
+          "minGap": 4.5
+        }
+      ],
+      "scrollOverflow": false,
+      "footerVisible": true,
+      "sampleId": null,
+      "reference": null,
+      "recordFields": [],
+      "signatureSizes": [
+        16,
+        24,
+        48
+      ]
+    },
+    {
+      "width": 736,
+      "long": true,
+      "scene": "assets",
+      "name": "样品索引",
+      "family": "index",
+      "appearance": "dark",
+      "height": 772,
+      "escaped": [],
+      "textEscapes": [],
+      "graphicChecks": [
+        {
+          "height": 100,
+          "lineCount": 9,
+          "minGap": 7.1
+        }
+      ],
+      "scrollOverflow": false,
+      "footerVisible": true,
+      "sampleId": null,
+      "reference": null,
+      "recordFields": [],
+      "signatureSizes": [
+        16,
+        24,
+        48
+      ]
+    },
+    {
+      "width": 460,
+      "long": false,
+      "scene": "info",
+      "name": "连续响应",
+      "family": "response",
+      "appearance": "dark",
+      "height": 851,
+      "escaped": [],
+      "textEscapes": [],
+      "graphicChecks": [
+        {
+          "height": 190,
+          "lineCount": 17,
+          "minGap": 6.1
+        }
+      ],
+      "scrollOverflow": false,
+      "footerVisible": true,
+      "sampleId": null,
+      "reference": null,
+      "recordFields": [],
+      "signatureSizes": []
+    },
+    {
+      "width": 460,
+      "long": false,
+      "scene": "info",
+      "name": "样品索引",
+      "family": "index",
+      "appearance": "dark",
+      "height": 791,
+      "escaped": [],
+      "textEscapes": [],
+      "graphicChecks": [
+        {
+          "height": 130,
+          "lineCount": 9,
+          "minGap": 9.3
+        }
+      ],
+      "scrollOverflow": false,
+      "footerVisible": true,
+      "sampleId": null,
+      "reference": null,
+      "recordFields": [],
+      "signatureSizes": []
+    },
+    {
+      "width": 460,
+      "long": false,
+      "scene": "sample",
+      "name": "连续响应",
+      "family": "response",
+      "appearance": "dark",
+      "height": 901,
+      "escaped": [],
+      "textEscapes": [],
+      "graphicChecks": [
+        {
+          "height": 132,
+          "lineCount": 17,
+          "minGap": 4.3
+        }
+      ],
+      "scrollOverflow": false,
+      "footerVisible": true,
+      "sampleId": "MS / M-01",
+      "reference": null,
+      "recordFields": [
+        "材料",
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "signatureSizes": []
+    },
+    {
+      "width": 460,
+      "long": false,
+      "scene": "sample",
+      "name": "样品索引",
+      "family": "index",
+      "appearance": "dark",
+      "height": 867,
+      "escaped": [],
+      "textEscapes": [],
+      "graphicChecks": [
+        {
+          "height": 96,
+          "lineCount": 9,
+          "minGap": 6.8
+        }
+      ],
+      "scrollOverflow": false,
+      "footerVisible": true,
+      "sampleId": "MS / M-01",
+      "reference": null,
+      "recordFields": [
+        "材料",
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "signatureSizes": []
+    },
+    {
+      "width": 460,
+      "long": false,
+      "scene": "project",
+      "name": "连续响应",
+      "family": "response",
+      "appearance": "dark",
+      "height": 1157,
+      "escaped": [],
+      "textEscapes": [],
+      "graphicChecks": [
+        {
+          "height": 54,
+          "lineCount": 7,
+          "minGap": 5.5
+        },
+        {
+          "height": 54,
+          "lineCount": 7,
+          "minGap": 4.7
+        },
+        {
+          "height": 54,
+          "lineCount": 7,
+          "minGap": 6.6
+        }
+      ],
+      "scrollOverflow": false,
+      "footerVisible": true,
+      "sampleId": null,
+      "reference": "拟定索引 MS / M-01；材料来源、尺寸、光照及观察记录待补。",
+      "recordFields": [],
+      "signatureSizes": [],
+      "referenceMatches": true
+    },
+    {
+      "width": 460,
+      "long": false,
+      "scene": "project",
+      "name": "样品索引",
+      "family": "index",
+      "appearance": "dark",
+      "height": 1086,
+      "escaped": [],
+      "textEscapes": [],
+      "graphicChecks": [
+        {
+          "height": 48,
+          "lineCount": 5,
+          "minGap": 8.1
+        },
+        {
+          "height": 48,
+          "lineCount": 5,
+          "minGap": 6.3
+        },
+        {
+          "height": 48,
+          "lineCount": 5,
+          "minGap": 8.6
+        }
+      ],
+      "scrollOverflow": false,
+      "footerVisible": true,
+      "sampleId": null,
+      "reference": "拟定索引 MS / M-01；材料来源、尺寸、光照及观察记录待补。",
+      "recordFields": [],
+      "signatureSizes": [],
+      "referenceMatches": true
+    },
+    {
+      "width": 460,
+      "long": false,
+      "scene": "assets",
+      "name": "连续响应",
+      "family": "response",
+      "appearance": "dark",
+      "height": 1088,
+      "escaped": [],
+      "textEscapes": [],
+      "graphicChecks": [
+        {
+          "height": 100,
+          "lineCount": 13,
+          "minGap": 4.5
+        }
+      ],
+      "scrollOverflow": false,
+      "footerVisible": true,
+      "sampleId": null,
+      "reference": null,
+      "recordFields": [],
+      "signatureSizes": [
+        16,
+        24,
+        48
+      ]
+    },
+    {
+      "width": 460,
+      "long": false,
+      "scene": "assets",
+      "name": "样品索引",
+      "family": "index",
+      "appearance": "dark",
+      "height": 1088,
+      "escaped": [],
+      "textEscapes": [],
+      "graphicChecks": [
+        {
+          "height": 100,
+          "lineCount": 9,
+          "minGap": 7.1
+        }
+      ],
+      "scrollOverflow": false,
+      "footerVisible": true,
+      "sampleId": null,
+      "reference": null,
+      "recordFields": [],
+      "signatureSizes": [
+        16,
+        24,
+        48
+      ]
+    },
+    {
+      "width": 460,
+      "long": true,
+      "scene": "info",
+      "name": "连续响应",
+      "family": "response",
+      "appearance": "dark",
+      "height": 897,
+      "escaped": [],
+      "textEscapes": [],
+      "graphicChecks": [
+        {
+          "height": 190,
+          "lineCount": 17,
+          "minGap": 6.1
+        }
+      ],
+      "scrollOverflow": false,
+      "footerVisible": true,
+      "sampleId": null,
+      "reference": null,
+      "recordFields": [],
+      "signatureSizes": []
+    },
+    {
+      "width": 460,
+      "long": true,
+      "scene": "info",
+      "name": "样品索引",
+      "family": "index",
+      "appearance": "dark",
+      "height": 837,
+      "escaped": [],
+      "textEscapes": [],
+      "graphicChecks": [
+        {
+          "height": 130,
+          "lineCount": 9,
+          "minGap": 9.3
+        }
+      ],
+      "scrollOverflow": false,
+      "footerVisible": true,
+      "sampleId": null,
+      "reference": null,
+      "recordFields": [],
+      "signatureSizes": []
+    },
+    {
+      "width": 460,
+      "long": true,
+      "scene": "sample",
+      "name": "连续响应",
+      "family": "response",
+      "appearance": "dark",
+      "height": 942,
+      "escaped": [],
+      "textEscapes": [],
+      "graphicChecks": [
+        {
+          "height": 132,
+          "lineCount": 17,
+          "minGap": 4.3
+        }
+      ],
+      "scrollOverflow": false,
+      "footerVisible": true,
+      "sampleId": "MS-PAPER-FIBER-TRIAL-2026-10-01",
+      "reference": null,
+      "recordFields": [
+        "材料",
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "signatureSizes": []
+    },
+    {
+      "width": 460,
+      "long": true,
+      "scene": "sample",
+      "name": "样品索引",
+      "family": "index",
+      "appearance": "dark",
+      "height": 908,
+      "escaped": [],
+      "textEscapes": [],
+      "graphicChecks": [
+        {
+          "height": 96,
+          "lineCount": 9,
+          "minGap": 6.8
+        }
+      ],
+      "scrollOverflow": false,
+      "footerVisible": true,
+      "sampleId": "MS-PAPER-FIBER-TRIAL-2026-10-01",
+      "reference": null,
+      "recordFields": [
+        "材料",
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "signatureSizes": []
+    },
+    {
+      "width": 460,
+      "long": true,
+      "scene": "project",
+      "name": "连续响应",
+      "family": "response",
+      "appearance": "dark",
+      "height": 1224,
+      "escaped": [],
+      "textEscapes": [],
+      "graphicChecks": [
+        {
+          "height": 54,
+          "lineCount": 7,
+          "minGap": 5.5
+        },
+        {
+          "height": 54,
+          "lineCount": 7,
+          "minGap": 4.7
+        },
+        {
+          "height": 54,
+          "lineCount": 7,
+          "minGap": 6.6
+        }
+      ],
+      "scrollOverflow": false,
+      "footerVisible": true,
+      "sampleId": null,
+      "reference": "拟定索引 MS-PAPER-FIBER-TRIAL-2026-10-01；材料来源、尺寸、光照及观察记录待补。",
+      "recordFields": [],
+      "signatureSizes": [],
+      "referenceMatches": true
+    },
+    {
+      "width": 460,
+      "long": true,
+      "scene": "project",
+      "name": "样品索引",
+      "family": "index",
+      "appearance": "dark",
+      "height": 1128,
+      "escaped": [],
+      "textEscapes": [],
+      "graphicChecks": [
+        {
+          "height": 48,
+          "lineCount": 5,
+          "minGap": 8.1
+        },
+        {
+          "height": 48,
+          "lineCount": 5,
+          "minGap": 6.3
+        },
+        {
+          "height": 48,
+          "lineCount": 5,
+          "minGap": 8.6
+        }
+      ],
+      "scrollOverflow": false,
+      "footerVisible": true,
+      "sampleId": null,
+      "reference": "拟定索引 MS-PAPER-FIBER-TRIAL-2026-10-01；材料来源、尺寸、光照及观察记录待补。",
+      "recordFields": [],
+      "signatureSizes": [],
+      "referenceMatches": true
+    },
+    {
+      "width": 460,
+      "long": true,
+      "scene": "assets",
+      "name": "连续响应",
+      "family": "response",
+      "appearance": "dark",
+      "height": 1088,
+      "escaped": [],
+      "textEscapes": [],
+      "graphicChecks": [
+        {
+          "height": 100,
+          "lineCount": 13,
+          "minGap": 4.5
+        }
+      ],
+      "scrollOverflow": false,
+      "footerVisible": true,
+      "sampleId": null,
+      "reference": null,
+      "recordFields": [],
+      "signatureSizes": [
+        16,
+        24,
+        48
+      ]
+    },
+    {
+      "width": 460,
+      "long": true,
+      "scene": "assets",
+      "name": "样品索引",
+      "family": "index",
+      "appearance": "dark",
+      "height": 1088,
+      "escaped": [],
+      "textEscapes": [],
+      "graphicChecks": [
+        {
+          "height": 100,
+          "lineCount": 9,
+          "minGap": 7.1
+        }
+      ],
+      "scrollOverflow": false,
+      "footerVisible": true,
+      "sampleId": null,
+      "reference": null,
+      "recordFields": [],
+      "signatureSizes": [
+        16,
+        24,
+        48
+      ]
+    },
+    {
+      "width": 320,
+      "long": false,
+      "scene": "info",
+      "name": "连续响应",
+      "family": "response",
+      "appearance": "dark",
+      "height": 984,
+      "escaped": [],
+      "textEscapes": [],
+      "graphicChecks": [
+        {
+          "height": 190,
+          "lineCount": 17,
+          "minGap": 6.1
+        }
+      ],
+      "scrollOverflow": false,
+      "footerVisible": true,
+      "sampleId": null,
+      "reference": null,
+      "recordFields": [],
+      "signatureSizes": []
+    },
+    {
+      "width": 320,
+      "long": false,
+      "scene": "info",
+      "name": "样品索引",
+      "family": "index",
+      "appearance": "dark",
+      "height": 924,
+      "escaped": [],
+      "textEscapes": [],
+      "graphicChecks": [
+        {
+          "height": 130,
+          "lineCount": 9,
+          "minGap": 9.3
+        }
+      ],
+      "scrollOverflow": false,
+      "footerVisible": true,
+      "sampleId": null,
+      "reference": null,
+      "recordFields": [],
+      "signatureSizes": []
+    },
+    {
+      "width": 320,
+      "long": false,
+      "scene": "sample",
+      "name": "连续响应",
+      "family": "response",
+      "appearance": "dark",
+      "height": 901,
+      "escaped": [],
+      "textEscapes": [],
+      "graphicChecks": [
+        {
+          "height": 132,
+          "lineCount": 17,
+          "minGap": 4.3
+        }
+      ],
+      "scrollOverflow": false,
+      "footerVisible": true,
+      "sampleId": "MS / M-01",
+      "reference": null,
+      "recordFields": [
+        "材料",
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "signatureSizes": []
+    },
+    {
+      "width": 320,
+      "long": false,
+      "scene": "sample",
+      "name": "样品索引",
+      "family": "index",
+      "appearance": "dark",
+      "height": 867,
+      "escaped": [],
+      "textEscapes": [],
+      "graphicChecks": [
+        {
+          "height": 96,
+          "lineCount": 9,
+          "minGap": 6.9
+        }
+      ],
+      "scrollOverflow": false,
+      "footerVisible": true,
+      "sampleId": "MS / M-01",
+      "reference": null,
+      "recordFields": [
+        "材料",
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "signatureSizes": []
+    },
+    {
+      "width": 320,
+      "long": false,
+      "scene": "project",
+      "name": "连续响应",
+      "family": "response",
+      "appearance": "dark",
+      "height": 1260,
+      "escaped": [],
+      "textEscapes": [],
+      "graphicChecks": [
+        {
+          "height": 54,
+          "lineCount": 7,
+          "minGap": 5.5
+        },
+        {
+          "height": 54,
+          "lineCount": 7,
+          "minGap": 4.7
+        },
+        {
+          "height": 54,
+          "lineCount": 7,
+          "minGap": 6.6
+        }
+      ],
+      "scrollOverflow": false,
+      "footerVisible": true,
+      "sampleId": null,
+      "reference": "拟定索引 MS / M-01；材料来源、尺寸、光照及观察记录待补。",
+      "recordFields": [],
+      "signatureSizes": [],
+      "referenceMatches": true
+    },
+    {
+      "width": 320,
+      "long": false,
+      "scene": "project",
+      "name": "样品索引",
+      "family": "index",
+      "appearance": "dark",
+      "height": 1164,
+      "escaped": [],
+      "textEscapes": [],
+      "graphicChecks": [
+        {
+          "height": 48,
+          "lineCount": 5,
+          "minGap": 8.1
+        },
+        {
+          "height": 48,
+          "lineCount": 5,
+          "minGap": 6.3
+        },
+        {
+          "height": 48,
+          "lineCount": 5,
+          "minGap": 8.6
+        }
+      ],
+      "scrollOverflow": false,
+      "footerVisible": true,
+      "sampleId": null,
+      "reference": "拟定索引 MS / M-01；材料来源、尺寸、光照及观察记录待补。",
+      "recordFields": [],
+      "signatureSizes": [],
+      "referenceMatches": true
+    },
+    {
+      "width": 320,
+      "long": false,
+      "scene": "assets",
+      "name": "连续响应",
+      "family": "response",
+      "appearance": "dark",
+      "height": 1088,
+      "escaped": [],
+      "textEscapes": [],
+      "graphicChecks": [
+        {
+          "height": 100,
+          "lineCount": 13,
+          "minGap": 4.5
+        }
+      ],
+      "scrollOverflow": false,
+      "footerVisible": true,
+      "sampleId": null,
+      "reference": null,
+      "recordFields": [],
+      "signatureSizes": [
+        16,
+        24,
+        48
+      ]
+    },
+    {
+      "width": 320,
+      "long": false,
+      "scene": "assets",
+      "name": "样品索引",
+      "family": "index",
+      "appearance": "dark",
+      "height": 1088,
+      "escaped": [],
+      "textEscapes": [],
+      "graphicChecks": [
+        {
+          "height": 100,
+          "lineCount": 9,
+          "minGap": 7.2
+        }
+      ],
+      "scrollOverflow": false,
+      "footerVisible": true,
+      "sampleId": null,
+      "reference": null,
+      "recordFields": [],
+      "signatureSizes": [
+        16,
+        24,
+        48
+      ]
+    },
+    {
+      "width": 320,
+      "long": true,
+      "scene": "info",
+      "name": "连续响应",
+      "family": "response",
+      "appearance": "dark",
+      "height": 1077,
+      "escaped": [],
+      "textEscapes": [],
+      "graphicChecks": [
+        {
+          "height": 190,
+          "lineCount": 17,
+          "minGap": 6.1
+        }
+      ],
+      "scrollOverflow": false,
+      "footerVisible": true,
+      "sampleId": null,
+      "reference": null,
+      "recordFields": [],
+      "signatureSizes": []
+    },
+    {
+      "width": 320,
+      "long": true,
+      "scene": "info",
+      "name": "样品索引",
+      "family": "index",
+      "appearance": "dark",
+      "height": 1017,
+      "escaped": [],
+      "textEscapes": [],
+      "graphicChecks": [
+        {
+          "height": 130,
+          "lineCount": 9,
+          "minGap": 9.3
+        }
+      ],
+      "scrollOverflow": false,
+      "footerVisible": true,
+      "sampleId": null,
+      "reference": null,
+      "recordFields": [],
+      "signatureSizes": []
+    },
+    {
+      "width": 320,
+      "long": true,
+      "scene": "sample",
+      "name": "连续响应",
+      "family": "response",
+      "appearance": "dark",
+      "height": 966,
+      "escaped": [],
+      "textEscapes": [],
+      "graphicChecks": [
+        {
+          "height": 132,
+          "lineCount": 17,
+          "minGap": 4.3
+        }
+      ],
+      "scrollOverflow": false,
+      "footerVisible": true,
+      "sampleId": "MS-PAPER-FIBER-TRIAL-2026-10-01",
+      "reference": null,
+      "recordFields": [
+        "材料",
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "signatureSizes": []
+    },
+    {
+      "width": 320,
+      "long": true,
+      "scene": "sample",
+      "name": "样品索引",
+      "family": "index",
+      "appearance": "dark",
+      "height": 932,
+      "escaped": [],
+      "textEscapes": [],
+      "graphicChecks": [
+        {
+          "height": 96,
+          "lineCount": 9,
+          "minGap": 6.9
+        }
+      ],
+      "scrollOverflow": false,
+      "footerVisible": true,
+      "sampleId": "MS-PAPER-FIBER-TRIAL-2026-10-01",
+      "reference": null,
+      "recordFields": [
+        "材料",
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "signatureSizes": []
+    },
+    {
+      "width": 320,
+      "long": true,
+      "scene": "project",
+      "name": "连续响应",
+      "family": "response",
+      "appearance": "dark",
+      "height": 1369,
+      "escaped": [],
+      "textEscapes": [],
+      "graphicChecks": [
+        {
+          "height": 54,
+          "lineCount": 7,
+          "minGap": 5.5
+        },
+        {
+          "height": 54,
+          "lineCount": 7,
+          "minGap": 4.7
+        },
+        {
+          "height": 54,
+          "lineCount": 7,
+          "minGap": 6.6
+        }
+      ],
+      "scrollOverflow": false,
+      "footerVisible": true,
+      "sampleId": null,
+      "reference": "拟定索引 MS-PAPER-FIBER-TRIAL-2026-10-01；材料来源、尺寸、光照及观察记录待补。",
+      "recordFields": [],
+      "signatureSizes": [],
+      "referenceMatches": true
+    },
+    {
+      "width": 320,
+      "long": true,
+      "scene": "project",
+      "name": "样品索引",
+      "family": "index",
+      "appearance": "dark",
+      "height": 1273,
+      "escaped": [],
+      "textEscapes": [],
+      "graphicChecks": [
+        {
+          "height": 48,
+          "lineCount": 5,
+          "minGap": 8.1
+        },
+        {
+          "height": 48,
+          "lineCount": 5,
+          "minGap": 6.3
+        },
+        {
+          "height": 48,
+          "lineCount": 5,
+          "minGap": 8.6
+        }
+      ],
+      "scrollOverflow": false,
+      "footerVisible": true,
+      "sampleId": null,
+      "reference": "拟定索引 MS-PAPER-FIBER-TRIAL-2026-10-01；材料来源、尺寸、光照及观察记录待补。",
+      "recordFields": [],
+      "signatureSizes": [],
+      "referenceMatches": true
+    },
+    {
+      "width": 320,
+      "long": true,
+      "scene": "assets",
+      "name": "连续响应",
+      "family": "response",
+      "appearance": "dark",
+      "height": 1088,
+      "escaped": [],
+      "textEscapes": [],
+      "graphicChecks": [
+        {
+          "height": 100,
+          "lineCount": 13,
+          "minGap": 4.5
+        }
+      ],
+      "scrollOverflow": false,
+      "footerVisible": true,
+      "sampleId": null,
+      "reference": null,
+      "recordFields": [],
+      "signatureSizes": [
+        16,
+        24,
+        48
+      ]
+    },
+    {
+      "width": 320,
+      "long": true,
+      "scene": "assets",
+      "name": "样品索引",
+      "family": "index",
+      "appearance": "dark",
+      "height": 1088,
+      "escaped": [],
+      "textEscapes": [],
+      "graphicChecks": [
+        {
+          "height": 100,
+          "lineCount": 9,
+          "minGap": 7.2
+        }
+      ],
+      "scrollOverflow": false,
+      "footerVisible": true,
+      "sampleId": null,
+      "reference": null,
+      "recordFields": [],
+      "signatureSizes": [
+        16,
+        24,
+        48
+      ]
+    }
+  ],
+  "errors": [],
+  "failed": [],
+  "passed": true
+}

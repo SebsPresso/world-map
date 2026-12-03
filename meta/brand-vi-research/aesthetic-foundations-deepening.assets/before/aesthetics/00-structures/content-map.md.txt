@@ -1,0 +1,196 @@
+---
+title: 美学内容归位与补充顺序
+type: overview
+layer: aesthetics
+group: aesthetics-skeleton
+status: mature
+confidence: ★★★☆☆
+source: 现有美学文章与研究实践档案
+last_updated: 2026-10-16
+related:
+  - /aesthetics/00-structures/
+  - /aesthetics/00-structures/learning-path
+  - /meta/brand-vi-research/
+---
+
+# 美学内容归位与补充顺序
+
+明确现有文章在认知地图中的职责，将下一轮阅读与写作集中到学习衔接和实际能力缺口。
+
+> 置信度：★★★☆☆（综合推断）。现有主题文章接入节点职责与学习交接，六节点纳入已有方法、作品分析及适用条件。本文维护归位关系与下一缺口；具体目录与登记范围由完整文档目录负责。
+
+## 新内容从哪项认识继续长出
+
+把文章放入节点只是定位。读者需要能跟随一个问题，看见上游认识在哪里不够用，随后用新知识作一次选择。下面按能力的连接维护现有内容。
+
+| 上一步已经得到什么 | 新的未知从哪里出现 | 这一层展开什么 | 带走什么再继续 |
+|---|---|---|---|
+| 指出一处细节和感受 | 第一眼与复看、移动后的所得不同 | [审美经验](/aesthetics/aesthetic-experience)：时间、身体与行动 | 带条件的记录和可追问的问题 |
+| 做出一张变化小稿 | 说不清面积、边缘或邻接怎样作用 | 明暗、色彩与[A2关系](./form-relations) | 关系解释与另一张对照 |
+| 看懂可见关系 | 不知道材料或工具怎样产生它 | 肌理与[A3媒介](./medium-generation) | 过程样本、限制或新问题 |
+| 有形式或过程解释 | 来处、题名、历史或场所改变理解 | [形式与意味](/aesthetics/form-meaning)、[A4语境](./context-interpretation) | 解释依据及受影响的选择 |
+| 找到值得发展的关系 | 不知道怎样组织人遇到作品 | [整体经验](/aesthetics/realm-conception)、[A5构想](./conception-creation) | 竞争候选与呈现理由 |
+| 已有样稿与反馈 | 需要分辨哪些成立、哪些要改 | [A6批评](./critique-development)与批评方法 | 修改位置、保留条件与下一动作 |
+
+这些连接可以逆向进入。制作意外先留下样本，文化议题先进入研究；赏析也可以止于一份更清楚、有依据的理解。需要创作时，再把这一理解发展为候选。
+
+日常物件沿[属性与处境](/aesthetics/02-methods/object-relations)进入这些连接：封口、耗损和补片先作为可观察的作用，再研究谁能开启、谁决定保留、改变理由怎样取得。[三个练习](/aesthetics/01-learning/objects-to-inquiry)把它们接到小样、角色与呈现比较；原文、转化和核查由[采纳记录](/meta/aesthetics-research/mindmap-intake)保存。
+
+## 从研究领域扩充知识
+
+[研究领域与认知路径](./research-fields)将物件放回空间、生命环境、时间、记忆、身体、感知身份与交换协作的联系。它组织值得持续认识的世界关系，六节点组织怎样观察、解释、创造和判断；一个领域通过多个节点深入，同一个节点也在不同领域重访。
+
+扩充时先留下知识联系：对象怎样作用，人怎样使用和维护，哪些历史与约定参与解释，相关者在意什么。再把新的认识带回课题，判断需要改变哪项节点职责、方法或作品选择。[体系扩读](/meta/aesthetics-research/mindmap-system-reading)保留十六章与这些领域的来源关系。
+
+| 领域中的当前缺口 | 先积累什么知识 | 随后怎样返回骨架 |
+|---|---|---|
+| 声音、感知中介与身体使用 | 作品配置、移动聆听、使用者描述及相关理论命题 | A1／A2／A3重查经验、关系与呈现 |
+| 维护、劳动、交换与公共生活 | 一套安排的来处、相关者、持续动作与共同约定 | A3／A4／A6重查运行、解释与评价 |
+| 材料、生命与环境过程 | 过程边界、条件、状态变化和资源去向 | A3及A5重查实际机制与创作设定 |
+| 虚构传记、未来情境与主体转换 | 叙事设定、关系变化、立场与可能后果 | A4／A5／A6重查情境、候选与讨论方式 |
+
+本轮已形成[感知与身体](/aesthetics/perception-body-mediation)、[维护与劳动](/aesthetics/maintenance-labor)、[生命与环境](/aesthetics/life-environment)三篇专题：分别接行动反馈、持续分工和过程边界；[深读审视](/meta/aesthetics-research/mindmap-three-lines)记录它们如何改变节点交接。现场行动、实际分配和环境影响继续待研究。新增专题应形成可使用的推导，原记录、未核理论与候选各保留当前范围；领域图随新材料修改，已有三个物件主题继续作为局部实践入口。
+
+### VI专项怎样继续接上
+
+重量、面积与空间进入[字体角色](/aesthetics/brand-vi-typography-system)；角色与内容进入[联合样稿](/aesthetics/01-learning/rules-to-practice)；样稿遇到新工具、输出和执行者，再长出[规则与交接](../03-applications/vi-rules-handoff)。资产、组合和适配沿这个依赖继续深入，品牌依据与评价条件在VI任务中明确。
+
+## 每一层怎样向读者展开
+
+| 文档层 | 首先让读者看见什么 | 何时展开下一层 |
+|---|---|---|
+| 总览 | 三种进入状态与第一项动作 | 选定当前问题后进入单元或节点 |
+| 节点 | 一张图或具体处境、核心认识、小练习与继续条件 | 本轮留下产物后，按未知选专题 |
+| 专题 | 这次为什么需要它、先取哪种关系 | 一项解释还不够时，再展开更多案例与来源 |
+| 方法与武器库 | 当前困难、适用条件、动作及回返位置 | 做出候选后进入整件作品比较 |
+| 学习单元与工作台 | 第一轮产物，以及下一轮增加的责任 | 能支持一次决定时展开新内容或条件 |
+| 研究与维护 | 原事实、来源范围、历史判断和未决项 | 需要核对、修正或补新证据时回查 |
+
+骨架解释共同认识，专题负责完整推导，方法页维护操作条件。其他页引用这些位置并补本轮连接，避免到处复制同一结论。案例的关键图与观察位置留在学习正文，完整报告和数值清单通过后层回查。
+
+折叠用于可选专项、完整索引与研究范围。核心问题、推导理由、起步动作和继续条件保持可见。增加链接以后，还要读一遍上下段：读者是否知道为什么现在需要点开它，读后应回来改变什么？
+
+## 归位后的使用入口
+
+首次学习完成[第一轮观察与改变](/aesthetics/01-learning/relations-to-expression#第一轮-先完成一次观察与改变)，再选择专题或课题分支。已有作品按[六类问题](./#六类认知问题)定位困难。下表用于回查，读者按问题选用；具体理论和验证缺口由[台账](/meta/aesthetics-research/open-questions)维护。
+
+## 基础专题与解释专题
+
+| 现有文章 | 主归属 | 在学习中承担什么 | 接下来补什么 |
+|---|---|---|---|
+| [审美经验](/aesthetics/aesthetic-experience) | A1，联系A3与A4 | 注意、复看、行动与问题形成 | 参与和复看练习待执行，经验理论按Q01继续对读 |
+| [明度与明暗结构](/aesthetics/value-tonal-structure) | A2，联系A1与A3 | 关系小稿及空间比较 | 接入语言转化与下一单元 |
+| [色彩关系](/aesthetics/color-relations-perception) | A2，联系A1与A3 | 相对知觉与画面组织 | 接入共同课题与条件比较 |
+| [肌理与物质感知](/aesthetics/texture-material-perception) | A3，联系A1与A2 | 外观、生成与输出试验 | 接入表达候选，分开各类验证 |
+| [形式与意味](/aesthetics/form-meaning) | A2与A4，联系A3 | 关系、材料过程与来处共同解释选择 | 新方法进入艺术课题，形式理论按Q02继续对读 |
+| [境界与意境](/aesthetics/realm-conception) | A4，联系A1与A3 | 空间、时间、身体与整体经验 | 呈现与时间练习待执行，解释传统按Q03继续对读 |
+| [商业艺术广域赏析](/aesthetics/commercial-art-development) | A4与A3 | 跨对象与媒介的比较 | 按具体问题编排对读入口 |
+| [感知与身体](/aesthetics/perception-body-mediation) | A1与A3，联系A2与A4 | 行动、反馈与中介怎样组织经验 | 补不同身体和任务的实际记录 |
+| [维护与劳动](/aesthetics/maintenance-labor) | A3与A4，联系A6 | 持续投入、分工与决定权 | 补相关者叙述、工作安排与去向 |
+| [生命与环境](/aesthetics/life-environment) | A3与A5，联系A6 | 形象、条件响应与环境判断分别展开 | 补机制、时间范围与过程资料 |
+
+## VI应用与武器库
+
+| 现有文章 | 内容职责 | 主要连接 |
+|---|---|---|
+| [品牌调性](/aesthetics/brand-tone-strategy) | 品牌任务、立场与表达边界 | A1、A4、A5 |
+| [品牌感知方向](/aesthetics/brand-sensory-direction) | 从意图到体验、关系与操作 | A2、A3、A5 |
+| [VI设计骨架](/aesthetics/brand-vi-framework) | 专项范围、依赖与交付检查 | A4、A5、A6 |
+| [资产推导](/aesthetics/brand-vi-asset-derivation) | 资产角色、配套与联合试作 | A2、A3、A5 |
+| [形式品评](/aesthetics/brand-form-critique) | 观看顺序、重量、节奏、细部与整体取舍 | A2、A5、A6 |
+| [品牌关系与命名](/aesthetics/brand-architecture) | 栏目、服务、背书、合作及名称角色 | A4、A5 |
+| [语言与信息主张](/aesthetics/brand-verbal-identity) | 主张、证明、语气与行动的配合 | A1、A4、A5 |
+| [体验与维护](/aesthetics/brand-experience-maintenance) | 接触过程、实际承接与持续工作 | A1、A3、A6 |
+| [字体与排版系统](/aesthetics/brand-vi-typography-system) | 六条推导路线、参数分支与困难输入 | A2、A3、A5 |
+| [组合与变化规则](/aesthetics/brand-vi-composition-rules) | 跨内容、任务和条件的变化 | A2、A5、A6 |
+| [切入点与设计方法](/aesthetics/brand-vi-design-reasoning) | 入口与方法的总导航 | A1、A4、A5 |
+| [启发式路由](/aesthetics/brand-vi-thinking-routes) | 生成候选与决定换路 | A1、A4、A5 |
+| [策略与操作卡](/aesthetics/brand-vi-operation-library) | 实施、扩展和比较产物 | A2、A3、A5 |
+| [阶段性判断](/aesthetics/brand-vi-working-conclusions) | 有条件的判断及未知 | A4、A6 |
+| [探索与迭代流程](/aesthetics/brand-vi-exploration-process) | 在项目中推进与回返 | A5、A6 |
+| [材料VI推导](/aesthetics/material-vi-derivation) | 材料线索到系统的教学案例 | A1、A2、A3、A5、A6 |
+| [VI品读方法](/aesthetics/brand-vi-appreciating-method) | 问题阅读、来源与自己的判断 | A1、A4、A6 |
+
+方法总导航帮助找入口，路由生成选择，操作卡实施，处境条目处理实际困难，VI骨架检查覆盖，探索流程安排推进，判断页与依据表支持回查。具体方法向其他创作迁移时记录评价目标与条件变化。
+
+## 研究与实践档案
+
+### 新VI研究的回流位置
+
+| 新所得 | 主归属与联系 | 使用入口 |
+|---|---|---|
+| 色彩编码、基材、工艺及对应参照 | A3，联系A2和A5 | [规则与输出配方](/aesthetics/03-applications/vi-rules-handoff) |
+| 文件身份、角色、权限和引用目标 | A4，联系A3和A6 | 同一工作台的角色与回程 |
+| 条件规则、受控模板、实物配方的选择 | A5，联系A3 | M10与联合样稿 |
+| 分类留出失败、数值误读、分母与版本修正 | A6，联系A4 | M15、[回流采纳](/meta/aesthetics-research/vi-intake)与证据台账 |
+| 原报告、事前预判及过程记录 | 研究资产，沿用各自取证范围 | 回流记录的快照清单 |
+| 从局部读解到候选、接手、修改 | 四段学习责任 | [新贯通单元](/aesthetics/01-learning/rules-to-practice) |
+
+新资料优先改变已有接口。报告快照的文件数单独登记，归位不能把它们转成独立品牌、总体统计或已完成教学。
+
+| 入口 | 职责 |
+|---|---|
+| [VI研究档案](/meta/brand-vi-research/)、[全库品读计划](/meta/brand-vi-research/appreciation-plan) | 来源、阅读范围、批次、版本与调查进度 |
+| [处境条目](/meta/brand-vi-research/situation-entries)、[结论依据表](/meta/brand-vi-research/conclusion-evidence) | 问题、处理候选、支持、例外与待复核项 |
+| [第一轮试作](/meta/brand-vi-research/practice-round1)、[第二轮试作](/meta/brand-vi-research/practice-round2)、[纸的图形语言](/meta/brand-vi-research/paper-graphic-language) | 语言转化、资产配套与跨触点反馈 |
+| [颗粒感研究](/meta/brand-vi-research/grain-perception-study) | 意图与实际知觉错位，尺度及生成条件比较 |
+| [WorldMap切入点](/meta/brand-vi-research/world-map-vi-entry-study)、[系统试作](/meta/brand-vi-research/world-map-vi-system-study) | 从立场与关系进入表达候选 |
+| [入口引导](/meta/brand-vi-research/world-map-entry-guidance-study)、[比例与适配](/meta/brand-vi-research/world-map-hero-proportion-study) | 反馈诊断、关系修改及页面条件检验 |
+
+原始过程继续保存失败、候选、改动理由和分工。核心页按具体问题链接档案，研究批次通过研究入口访问。
+
+## 后续检验从哪个缺口继续生长
+
+归属只解决从哪里找，推导审查才决定正文怎样变。以下认识已经进入原段的选择逻辑，并带到依赖它的应用与练习。
+
+| 原来容易跨越的判断 | 新理解怎样改变选择 | 从骨架到实际使用 |
+|---|---|---|
+| 材料只实现已有意图 | 意外响应也可提出新方向，比较实现原目标与发展新问题 | A3→A5→[艺术课题](/aesthetics/03-applications/art-practice) |
+| 语境作为背景补充 | 新资料改变注意、解释及素材，保留竞争理解 | A4→A5→自己的课题候选 |
+| 固定参数就能保持统一 | 先明确角色关系，再依真实变化调整实现 | [字体系统](/aesthetics/brand-vi-typography-system)→[规则工作台](/aesthetics/03-applications/vi-rules-handoff)→[贯通单元](/aesthetics/01-learning/rules-to-practice) |
+| 检查表未通过就改作品 | 先用成立与困难样本反查判据，区分局部能力与完整任务 | A6→M11—M15→规则检验与回写 |
+| 产生了动作就说明方法有效 | 先辨认触发机会，再检查执行、结果、理由与代价 | [品读方法](/aesthetics/brand-vi-appreciating-method)→M15→实际任务 |
+
+每条改变都要回写当前前提、推导与产物，随后更新引用。历史仍供复查，读者面对的是修订后的理解。原文下载与具体审查在[维护档案](/meta/aesthetics-research/#整体重写与推导审查)，实际学习和接手效果继续记录。
+
+## 文章之间怎样保持推导关系
+
+| 上一步产物 | 下一未知 | 专题负责什么 | 操作与继续 |
+|---|---|---|---|
+| 一个带条件的感受 | 哪项关系参与它 | 明暗、色彩、肌理分别解释具体贡献 | M01—M05作比较，再回完整对象 |
+| 一项关系及新资料 | 为什么值得这样用 | 经验、意味、整体呈现分别展开注意、解释与相遇 | 自选两候选，增加取舍责任 |
+| 品牌任务及入口 | 凭什么选择这种姿态 | 调性选择关系与边界，感知方向比较显现方式 | S卡制作方向，真实内容对读 |
+| 选定关系及真实内容 | 哪项资产承担什么 | 资产解释构造、呼应、互补与联动 | A卡制作联合稿 |
+| 联合稿和困难输入 | 变化后如何延续 | 组合解释让位与条件，交接检查实际继续 | E卡、新输入与接手，结果回写 |
+
+入口库维护生成关系与方法候选，路由帮助选动作，卡片维护制作步骤，流程安排每轮未知及继续条件。过程字段由[自主课题](/aesthetics/01-learning/independent-project)集中维护。各篇只写相邻一步需要增加的决定，完整推导在负责它的专题展开。
+
+审查记录、逐篇决定和旧稿下载见[维护档案](/meta/aesthetics-research/#剩余文章的连续性审查)。
+
+品牌创作的能力缺口由[品牌能力补充计划](/aesthetics/brand-capabilities/)接住。[物件关系与创作机制](/aesthetics/brand-creative-mechanisms)已补角色研究、关系转译、生成语法、分项评价与agent记录接口；五项形成首轮草案，三项继续占位，实际检验和专项缺口各自维护。
+
+## 优先补齐的接口
+
+现有内容的日常调用已收敛到[十五个方法接口](/aesthetics/02-methods/)和[VI](/aesthetics/03-applications/brand-vi)、[艺术](/aesthetics/03-applications/art-practice)、[数字表面](/aesthetics/03-applications/digital-surface)工作台。每份文章及研究记录见[完整目录](/meta/aesthetics-research/content-register)，本节维护需要继续取得的学习或实践结果。
+
+| 顺序 | 关键缺口 | 最小可用成果 |
+|---|---|---|
+| 与练习并行 | 教学案例的身份、版本与页码校准 | 选用案例能追溯到原资料，争议判断保留状态 |
+| 起步路径 | 从感受到观察、从观察到问题 | 一份观察记录与问题形成单元 |
+| 起步路径 | 形式基础到表达语言 | 同一意图的竞争候选与实际比较 |
+| 起步路径 | 综合组织、批评与修订 | 关系重组、讨论记录与一次实质修改 |
+| 贯通课题 | 语境与解释进入选择 | 竞争解释及其对创作的影响 |
+| 贯通课题 | 时间、身体、声音及交互媒介 | 一项静态分析覆盖不到的短实验 |
+| 持续研究 | 开放构想、系列与个人方向 | 从意外或已有作品形成下一课题 |
+
+明暗、色彩、肌理已有较多储备；前几项工作侧重连接。其他媒介、语境和持续创作需要新的作品、资料与实践。按课题暴露的缺口补充，再将有效的比较与方法回写骨架。
+
+## 相关链接
+
+- [美学认知骨架](./)
+- [渐进学习路径](./learning-path)
+- [从观察到表达的学习单元](/aesthetics/01-learning/relations-to-expression)
+- [美学专题与进展](/aesthetics/)
+- [VI研究档案](/meta/brand-vi-research/)
+- [完整文档目录](/meta/aesthetics-research/content-register)
+- [问题与证据台账](/meta/aesthetics-research/open-questions)

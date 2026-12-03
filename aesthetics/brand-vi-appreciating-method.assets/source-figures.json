@@ -1,0 +1,152 @@
+[
+  {
+    "name": "dubai",
+    "source": "/Users/lisonghao/Downloads/【刘sir】1000+品牌手册阅览室/1.【总包】1000+品牌手册合集/【手册VI 547】dubai-v3.pdf",
+    "sha256": "f753a79960c3e9674b84d6a9456d1b44b48316f4fafd42b2c9e70922dc513c4e",
+    "md5": "0a50fa96e58d8025c9f2e7bfd960097b",
+    "physical_page": 22,
+    "whole_dpi": 150,
+    "font_rows": 19,
+    "asset": "aesthetics/brand-vi-appreciating-method.assets/dubai-spacing.png",
+    "crop_dpi": 600,
+    "crop_px": [
+      2056,
+      5953,
+      12852,
+      3470
+    ],
+    "asset_sha256": "170a738ab9b41070ae5b53ff2a94563c1adcb0c52c401e5985ce29f626dc7e2d",
+    "checked_on": "2026-10-15",
+    "scope": "整页定位与所列局部复看；没有复核整册",
+    "forensic_crop_dimensions": [
+      12852,
+      3470
+    ],
+    "forensic_crop_sha256": "b5f89c7d07fd09f1fce9ef18a571af50e293e2183b895f080bd006b3e5b946e7",
+    "published_dimensions": [
+      2000,
+      540
+    ],
+    "source_physical_pages": 51
+  },
+  {
+    "name": "kans",
+    "source": "/Users/lisonghao/Downloads/【刘sir】1000+品牌手册阅览室/1.【总包】1000+品牌手册合集/【手册VI 1003】韩束VIS系统.pdf",
+    "sha256": "219aaf8ba4c0e961de637e4a0e80e78baccd8b6ebe165c1303544240bcb71504",
+    "md5": "2b9587f1ece9a6ad227a1bbadbb73c3d",
+    "physical_page": 12,
+    "whole_dpi": 150,
+    "font_rows": 17,
+    "asset": "aesthetics/brand-vi-appreciating-method.assets/kans-use-cases.png",
+    "crop_dpi": 600,
+    "crop_px": [
+      1628,
+      999,
+      4504,
+      2053
+    ],
+    "asset_sha256": "ba1410014a8a3b8b142fa330776333a2a7429c5950500210be84f76f6bf039f0",
+    "checked_on": "2026-10-15",
+    "scope": "整页定位与所列局部复看；没有复核整册",
+    "forensic_crop_dimensions": [
+      4504,
+      2053
+    ],
+    "forensic_crop_sha256": "94f41f66555a5ee9503538dee8d82dbc72f79c1eeee833dee9028a7df1d8e83b",
+    "published_dimensions": [
+      2000,
+      912
+    ],
+    "source_physical_pages": 51
+  },
+  {
+    "name": "yadea",
+    "source": "/Users/lisonghao/Downloads/【刘sir】1000+品牌手册阅览室/1.【总包】1000+品牌手册合集/【手册VI 854】雅迪电动车VIS手册_version+4.0_A+基础系统.pdf",
+    "sha256": "cc7fc7db023ca6861d4a2c802f1b8a9ebfa8bea272591751d7285cb189299732",
+    "md5": "3b3f57d0cb3c0c908698d715567fc877",
+    "physical_page": 22,
+    "whole_dpi": 150,
+    "font_rows": 23,
+    "asset": "aesthetics/brand-vi-appreciating-method.assets/yadea-italic.png",
+    "crop_dpi": 600,
+    "crop_px": [
+      768,
+      3574,
+      4430,
+      916
+    ],
+    "asset_sha256": "938053e5310cb33b98990ea4b5b275188b4f473fd6b872e7318f01108669278c",
+    "checked_on": "2026-10-15",
+    "scope": "整页定位与所列局部复看；没有复核整册",
+    "forensic_crop_dimensions": [
+      4430,
+      916
+    ],
+    "forensic_crop_sha256": "0925d78f95d7914f77df8e3a2a545ad2de193405b1221d8549c2ae9277f75b2a",
+    "published_dimensions": [
+      2000,
+      414
+    ],
+    "source_physical_pages": 44
+  },
+  {
+    "name": "tesla",
+    "source": "/Users/lisonghao/Downloads/【刘sir】1000+品牌手册阅览室/2.【笔记同款】热门品牌手册/S023-Tesla特斯拉VI手册/TeslaGuidelines.pdf",
+    "sha256": "894dbbed35f08f04c6cfd2bd146b2967cb474fd29e2f54a9b6a6eedf27f05035",
+    "md5": "dd241e40744503712372eb92f614d225",
+    "physical_page": 9,
+    "whole_dpi": 150,
+    "font_rows": 34,
+    "asset": "aesthetics/brand-vi-appreciating-method.assets/tesla-combinations.png",
+    "crop_dpi": 600,
+    "crop_px": [
+      1382,
+      911,
+      3238,
+      1551
+    ],
+    "asset_sha256": "9418061f589c404204999d306a6659fbfbca8e695a09d6c355768085165c0135",
+    "checked_on": "2026-10-15",
+    "scope": "整页定位与所列局部复看；没有复核整册",
+    "forensic_crop_dimensions": [
+      3238,
+      1551
+    ],
+    "forensic_crop_sha256": "8b76975b1f5d9f68f4dfa8d1d9f5d869483845fe300809f7628a4a50316583eb",
+    "published_dimensions": [
+      2000,
+      958
+    ],
+    "source_physical_pages": 22
+  },
+  {
+    "name": "tesla",
+    "source": "/Users/lisonghao/Downloads/【刘sir】1000+品牌手册阅览室/2.【笔记同款】热门品牌手册/S023-Tesla特斯拉VI手册/TeslaGuidelines.pdf",
+    "sha256": "894dbbed35f08f04c6cfd2bd146b2967cb474fd29e2f54a9b6a6eedf27f05035",
+    "md5": "dd241e40744503712372eb92f614d225",
+    "physical_page": 9,
+    "whole_dpi": 150,
+    "font_rows": 34,
+    "asset": "aesthetics/brand-vi-appreciating-method.assets/tesla-count.png",
+    "crop_dpi": 600,
+    "crop_px": [
+      1397,
+      4970,
+      3468,
+      376
+    ],
+    "asset_sha256": "e1b6c648868f335c7a177d815b835ce02476f2820dfa57ed03e05011508dabda",
+    "checked_on": "2026-10-15",
+    "scope": "整页定位与所列局部复看；没有复核整册",
+    "forensic_crop_dimensions": [
+      3468,
+      376
+    ],
+    "forensic_crop_sha256": "2f675b0a2474f23d64bd442508acea0fa66c0cc24215046046786e8e2c6ef8be",
+    "published_dimensions": [
+      2000,
+      217
+    ],
+    "source_physical_pages": 22
+  }
+]

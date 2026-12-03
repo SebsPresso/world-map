@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>World Map · 开口的彩色与表面试作</title>
+  <style>
+    :root { color-scheme: light; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #f3f0e8; color: #252932; font-family: "PingFang SC", "Microsoft YaHei", Arial, sans-serif; }
+    .wm-color { position: relative; isolation: isolate; overflow: hidden; min-height: clamp(640px,64vw,920px); background: #2635a8; color: #f5f3e8; }
+    .wm-surface { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 60% 50%; z-index: -1; }
+    .wm-header { display: flex; align-items: center; justify-content: space-between; gap: 20px; margin: 0 clamp(28px,4vw,64px); padding: 30px 0 24px; border-bottom: 1px solid #f5f3e84d; }
+    .wm-wordmark { font-size: 18px; font-weight: 500; letter-spacing: -.7px; }
+    .wm-copy { position: relative; width: 48%; padding: clamp(90px,9vw,150px) 0 130px; margin-left: clamp(28px,4vw,64px); }
+    .wm-eyebrow { margin: 0 0 26px; font-size: 12px; letter-spacing: .16em; color: #f0f0e7; }
+    h1 { margin: 0; font-size: clamp(40px,5.2vw,76px); line-height: 1.22; letter-spacing: -.055em; font-weight: 500; }
+    h1 span { display: block; }
+    .wm-desc { margin: 30px 0 28px; max-width: 330px; font-size: 14px; line-height: 1.9; color: #f0f0e7; }
+    .wm-start { display: inline-flex; align-items: center; justify-content: space-between; gap: 28px; min-height: 44px; border-bottom: 1px solid #f5f3e8; text-decoration: none; color: inherit; font-size: 14px; }
+    .wm-start span { font-size: 21px; font-weight: 400; }
+    .wm-routes { position: absolute; bottom: 0; left: clamp(28px,4vw,64px); right: clamp(28px,4vw,64px); display: grid; grid-template-columns: repeat(3,1fr); border-top: 1px solid #f5f3e84d; }
+    .wm-routes a { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; padding: 24px 0; min-height: 72px; text-decoration: none; color: inherit; font-size: 14px; }
+    .wm-routes a + a { padding-left: 24px; border-left: 1px solid #f5f3e84d; }
+    .wm-routes small { color: #f0f0e7; font-size: 11px; }
+    a:focus-visible { outline: 2px solid currentColor; outline-offset: 5px; }
+    .wm-applications { padding: 36px clamp(28px,4vw,64px) 48px; }
+    .wm-study-label { margin: 0 0 20px; font-size: 12px; font-weight: 400; color: #64695f; }
+    .wm-covers { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+    .wm-cover { min-height: 275px; position: relative; isolation: isolate; overflow: hidden; background: #2635a8; color: #f5f3e8; padding: 24px; display: flex; flex-direction: column; }
+    .wm-cover img { position: absolute; inset: 0; z-index: -1; width: 100%; height: 100%; object-fit: cover; object-position: 25% 50%; }
+    .wm-cover:nth-child(2) img { object-position: 50% 95%; }
+    .wm-cover-brand { font-size: 13px; font-weight: 500; letter-spacing: -.4px; }
+    .wm-cover-index { font: 11px/1.5 Menlo, Consolas, monospace; margin-top: 18px; }
+    .wm-cover h2 { font-size: clamp(25px,3.2vw,44px); font-weight: 500; letter-spacing: -.04em; line-height: 1.3; margin: auto 0 10px; }
+    .wm-cover p { font-size: 12px; line-height: 1.7; margin: 0; max-width: 280px; }
+    .wm-reading { padding-top: 38px; margin-top: 32px; position: relative; }
+    .wm-reading-rule { height: 1px; background: linear-gradient(to right,#293ccf 0 47%,transparent 47% 51%,#293ccf 51% 100%); }
+    .wm-reading-rule::after { content: ""; display: block; margin-left: 48%; width: 2%; height: 4px; transform: translateY(-1.5px); background: #c8d68a; }
+    .wm-reading header { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; font-size: 13px; margin: 22px 0 28px; }
+    .wm-reading header span { color: #63685f; font-size: 11px; }
+    .wm-reading-content { max-width: 580px; }
+    .wm-reading h2 { font-size: clamp(26px,3.6vw,46px); letter-spacing: -.035em; font-weight: 500; line-height: 1.3; margin: 0 0 18px; }
+    .wm-reading p { font-size: 14px; line-height: 1.9; margin: 0; }
+    @media (max-width: 580px) {
+      .wm-color { min-height: 810px; }
+      .wm-surface { inset: auto 0 0; height: 450px; object-position: 72% 50%; mask-image: linear-gradient(to bottom, transparent, #000 25%, #000 70%, transparent 99%); }
+      .wm-header { padding-top: 24px; margin: 0 24px; }
+      .wm-wordmark { font-size: 16px; }
+      .wm-copy { width: auto; margin: 0 24px; padding: 62px 0 0; }
+      .wm-eyebrow { font-size: 11px; margin-bottom: 21px; }
+      h1 { font-size: clamp(35px,10vw,50px); }
+      .wm-desc { margin-top: 24px; max-width: 290px; font-size: 13px; }
+      .wm-start { font-size: 13px; }
+      .wm-routes { left: 24px; right: 24px; }
+      .wm-routes a { display: block; padding: 19px 0; font-size: 12px; }
+      .wm-routes a + a { padding-left: 13px; }
+      .wm-routes small { display: block; font-size: 11px; margin-top: 5px; }
+      .wm-applications { padding: 28px 24px 36px; }
+      .wm-covers { grid-template-columns: 1fr; }
+      .wm-cover { min-height: 260px; padding: 20px; }
+      .wm-cover h2 { font-size: 29px; }
+      .wm-cover:nth-child(2) img { object-position: 25% 90%; }
+      .wm-reading header { flex-wrap: wrap; }
+      .wm-reading p { font-size: 13px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="wm-color" aria-label="World Map 的 Hero 彩色与表面试作">
+    <img class="wm-surface" src="hero-color-background.png" alt="" aria-hidden="true">
+    <header class="wm-header"><span class="wm-wordmark">World Map</span></header>
+    <div class="wm-copy">
+      <p class="wm-eyebrow">感知 / 追问 / 实践</p>
+      <h1><span>建立自己的</span><span>理解。</span></h1>
+      <p class="wm-desc">以世界观为基石，沿美学、思想与工程，<br>把知识逐渐组织成自己的体系。</p>
+      <a class="wm-start" href="/worldview/">从基石开始 <span aria-hidden="true">↗</span></a>
+    </div>
+    <nav class="wm-routes" aria-label="三个阅读入口">
+      <a href="/aesthetics/">美学 <small>感知与判断</small></a>
+      <a href="/thought/">思想 <small>追问与论证</small></a>
+      <a href="/engineering/">工程 <small>实践与演化</small></a>
+    </nav>
+  </main>
+  <section class="wm-applications" aria-label="章节封面与正文适配试作">
+    <h2 class="wm-study-label">章节封面</h2>
+    <div class="wm-covers">
+      <article class="wm-cover">
+        <img src="hero-color-background.png" alt="" aria-hidden="true">
+        <span class="wm-cover-brand">World Map</span>
+        <span class="wm-cover-index">AESTHETICS / MATERIAL</span>
+        <h2>肌理与<br>物质感知</h2>
+        <p>材料、作用与观看尺度，<br>共同塑造我们读到的表面。</p>
+      </article>
+      <article class="wm-cover">
+        <img src="hero-color-background.png" alt="" aria-hidden="true">
+        <span class="wm-cover-brand">World Map</span>
+        <span class="wm-cover-index">AESTHETICS / COLOR</span>
+        <h2>色彩关系</h2>
+        <p>颜色在相邻、面积与光线中，<br>获得具体的职责。</p>
+      </article>
+    </div>
+    <article class="wm-reading" aria-label="正文开篇试作">
+      <div class="wm-reading-rule" aria-hidden="true"></div>
+      <header><strong class="wm-cover-brand">World Map</strong><span>美学 / 形式基础</span></header>
+      <div class="wm-reading-content">
+        <h2>从观看到审美判断</h2>
+        <p>先设定一种材料怎样经历作用、留下痕迹，再决定怎样用光与观看尺度呈现这些痕迹。材料、作用、时间、尺度、光与分布，需要围绕同一个表达目标配合。</p>
+      </div>
+    </article>
+  </section>
+  <script>
+    document.querySelectorAll('a').forEach(link => link.addEventListener('click', event => event.preventDefault()));
+  </script>
+</body>
+</html>

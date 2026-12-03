@@ -1,0 +1,34 @@
+{
+  "version": "0.2",
+  "status": "prepared_for_next_execution",
+  "task_and_scope": "以公共知识品牌简报v0.2接续；三套完整保留，C为用户当前视觉偏好；后续比较兼顾公共入口与实际阅读",
+  "actual_inputs": {
+    "brief": "brief.json",
+    "decision": "decision.json",
+    "methods": "method-trace.json",
+    "screen_checks": "screen-check.json",
+    "design_source": "studio.htm",
+    "tokens": "tokens.json",
+    "owner_feedback": "owner-feedback-2026-10-16.json"
+  },
+  "decisions_to_preserve": [
+    "三个入口并行，不画为固定序列",
+    "问题入口回应真实内容",
+    "当前认识与依据明确，版本装饰不冒充实际记录",
+    "2026-10-16用户认可三套并要求全部保留；C目前视觉与设计感最强；B为此前作者结构判断"
+  ],
+  "editable": "在当前目标与事实范围内改标识、参数、布局和比较方式，记录影响",
+  "on_scope_change": "回简报修改依据及优先级；保留旧样稿与局部已获支持关系",
+  "next_use": {
+    "consumer": null,
+    "actual_usage_confirmed": false,
+    "expected_artifact": "同条件下的观察记录、选择或修订及其影响范围"
+  },
+  "unresolved": [
+    "真实公共读者分布与优先问题",
+    "第一眼自由描述和品牌辨认",
+    "连续阅读与方法实际帮助",
+    "核心标识的原创性精修及字体交付",
+    "独立agent接续与真实发布后的使用"
+  ]
+}

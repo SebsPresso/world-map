@@ -1,0 +1,411 @@
+{
+  "scope": "第十一批四篇与暂缓入口；28条去重来源记录，图像可单列或作为页面子证据。来源数不是独立证言数。",
+  "completed_new_cases": 4,
+  "cumulative_cases": 47,
+  "cumulative_institutions": 28,
+  "images_visually_reviewed_in_cases": 8,
+  "additional_candidate_images_visually_reviewed": 3,
+  "source_count": 28,
+  "archive_year_distribution": {
+    "2022": 9,
+    "2023": 8,
+    "2024": 13,
+    "2025": 12,
+    "2026": 3
+  },
+  "year_limits": "45篇按毕业或官方目录归档，另西美两例届别未知；Michaelis2022/2023冲突保留。",
+  "sources": [
+    {
+      "id": "AN01",
+      "case": "left-handed-snail",
+      "url": "https://www.ecole-mopa.fr/en/article/making-of-du-film-de-fin-detudes-l-escargot-gaucher",
+      "kind": "official_graduation_and_creator_interview",
+      "read": "Graduation identification and selected creator production paragraphs; no video or rig inspected.",
+      "result": "read",
+      "word_limit": 200,
+      "direct_quote_words": 0,
+      "limits": "Promotional institutional page; transcript and its repeated editorial summary are same source. No rig, full film, or making-of video inspection.",
+      "budget_scope": "Short source facts are concentrated in case opening; remaining argument is project analysis. No direct quotation. Cross-page repetitions must be read cumulatively, not as fresh allowances.",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "AN02",
+      "case": "left-handed-snail",
+      "url": "https://www.ecole-mopa.fr/data/uploads/2025-2026/MAKING%20OF%2024_25/Escargot/ESC_Photo%201.png",
+      "kind": "official_still_image",
+      "read": "1920x804 pixels via local download and view_image",
+      "result": "viewed",
+      "word_limit": 200,
+      "direct_quote_words": 0,
+      "limits": "Group composition only; not motion or production intermediate.",
+      "budget_scope": "Short source facts are concentrated in case opening; remaining argument is project analysis. No direct quotation. Cross-page repetitions must be read cumulatively, not as fresh allowances.",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "AN03",
+      "case": "left-handed-snail",
+      "url": "https://www.ecole-mopa.fr/data/uploads/2025-2026/MAKING%20OF%2024_25/Escargot/ESC_Photo%202.png.png",
+      "kind": "official_still_image",
+      "read": "1920x803 pixels via local download and view_image",
+      "result": "viewed",
+      "word_limit": 200,
+      "direct_quote_words": 0,
+      "limits": "Close composition; cannot identify protagonist or establish same-shot chronology.",
+      "budget_scope": "Short source facts are concentrated in case opening; remaining argument is project analysis. No direct quotation. Cross-page repetitions must be read cumulatively, not as fresh allowances.",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "AN04",
+      "case": "the-last-drop",
+      "url": "https://diploma.mome.hu/2024/ma/tokes-anna-livia",
+      "kind": "official_graduation_and_creator_abstract",
+      "read": "Extracted lines 23–57",
+      "result": "read",
+      "word_limit": 200,
+      "direct_quote_words": 0,
+      "limits": "MA2024 identity confirmed; thesis abstract only, not thesis argument or full film.",
+      "budget_scope": "Short source facts are concentrated in case opening; remaining argument is project analysis. No direct quotation. Cross-page repetitions must be read cumulatively, not as fresh allowances.",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "AN05",
+      "case": "the-last-drop",
+      "url": "https://ceeanimation.eu/projects/the-last-drop/",
+      "kind": "creator_development_statement",
+      "read": "Full page; adopted lines 39–46 and development status 79–81",
+      "result": "read",
+      "word_limit": 200,
+      "direct_quote_words": 0,
+      "limits": "Development intention, not finished film verification; page footer not project year.",
+      "budget_scope": "Short source facts are concentrated in case opening; remaining argument is project analysis. No direct quotation. Cross-page repetitions must be read cumulatively, not as fresh allowances.",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "AN06",
+      "case": "the-last-drop",
+      "url": "https://filmfestival.dk/moed-filmskaberen-anna-toekes/",
+      "kind": "festival_creator_interview",
+      "read": "Lines 17–26, Danish text",
+      "result": "read",
+      "word_limit": 200,
+      "direct_quote_words": 0,
+      "limits": "Author purpose does not demonstrate audience safety; header event year not publication date.",
+      "budget_scope": "Short source facts are concentrated in case opening; remaining argument is project analysis. No direct quotation. Cross-page repetitions must be read cumulatively, not as fresh allowances.",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "AN07",
+      "case": "the-last-drop",
+      "url": "https://diploma.mome.hu/2024/ma/works_web/tokes_anna_livia_0_20240611-120710.jpg",
+      "kind": "official_poster",
+      "read": "727x1024 pixels via local download and view_image",
+      "result": "viewed",
+      "word_limit": 200,
+      "direct_quote_words": 0,
+      "limits": "Poster composition, not a shot in film.",
+      "budget_scope": "Short source facts are concentrated in case opening; remaining argument is project analysis. No direct quotation. Cross-page repetitions must be read cumulatively, not as fresh allowances.",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "AN08",
+      "case": "the-last-drop",
+      "url": "https://diploma.mome.hu/2024/ma/works_web/tokes_anna_livia_0_20240611-120713.jpg",
+      "kind": "official_still_image",
+      "read": "1024x576 pixels via local download and view_image after web click Internal Error",
+      "result": "viewed_after_initial_fetch_failure",
+      "word_limit": 200,
+      "direct_quote_words": 0,
+      "limits": "Cannot infer falling, exclusion, scene order, or sound from still.",
+      "budget_scope": "Short source facts are concentrated in case opening; remaining argument is project analysis. No direct quotation. Cross-page repetitions must be read cumulatively, not as fresh allowances.",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "P01",
+      "url": "https://auartsgrad.ca/profile/25_smitchell/",
+      "read_scope": "2026-11-11 web全文读取；采用开头身份与Wonder段及五幅图注；其他作品段读取但未用于案例。exec直取正文403，未绕过。",
+      "supports": [
+        "AUArts2025毕业档案Fibre身份",
+        "Wonder1尺寸与材料",
+        "同件湿布稀释丙烯、揉拢、日晒迁移的作者陈述",
+        "过程照与局部的同件标题对应"
+      ],
+      "limits": [
+        "作者证言非独立工艺验证",
+        "无同件初稿、失败、重画记录",
+        "终态全图未取得"
+      ],
+      "images": [
+        {
+          "url": "https://s3.us-east-2.amazonaws.com/assets.auartsgrad.ca/app/uploads/2025/05/21001341/IMG_9634.jpeg",
+          "status": "下载8127970bytes，原图查看输出被截后另作900px查看，实际看图成功",
+          "role": "Wonder1过程照；揉拢红紫黄布面"
+        },
+        {
+          "url": "https://s3.us-east-2.amazonaws.com/assets.auartsgrad.ca/app/uploads/2025/05/20233123/IMG_0222.jpeg",
+          "status": "下载5435238bytes，实际看图成功",
+          "role": "Wonder1局部；不能逐点配准"
+        }
+      ],
+      "word_limit": 200,
+      "direct_quote_words": 0,
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "P02",
+      "url": "https://s3.us-east-2.amazonaws.com/assets.auartsgrad.ca/app/uploads/2025/05/21001341/IMG_9634-24x32.jpeg",
+      "read_scope": "web点击仅ImageDisplayed；本地下载实际查看仅24x32像素，不计有效细节证据。依据此公开衍生文件名去掉尺寸后缀取得同目录原尺寸图。",
+      "supports": [],
+      "limits": [
+        "仅缩图；不得声称由缩图观察工艺"
+      ],
+      "images": [],
+      "word_limit": 200,
+      "direct_quote_words": 0,
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "P03",
+      "url": "https://s3.us-east-2.amazonaws.com/assets.auartsgrad.ca/app/uploads/2025/05/20233123/IMG_0222-18x32.jpeg",
+      "read_scope": "web点击仅ImageDisplayed；本地下载实际查看仅18x32像素。随后获取同目录无尺寸后缀原图。",
+      "supports": [],
+      "limits": [
+        "不计有效细节证据"
+      ],
+      "images": [],
+      "word_limit": 200,
+      "direct_quote_words": 0,
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "P04",
+      "url": "https://auartsgrad.ca/wp-content/uploads/2025/05/IMG_0706-32x24.jpeg",
+      "read_scope": "web点击图片占位；exec下载403失败。",
+      "supports": [],
+      "limits": [
+        "终态全图未实际观看",
+        "未重试绕过403"
+      ],
+      "images": [],
+      "word_limit": 200,
+      "direct_quote_words": 0,
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "P05",
+      "url": "https://susanmarymitchell.art/",
+      "read_scope": "官方档案外链，web open工具不可访问；无正文采用。",
+      "supports": [],
+      "limits": [
+        "未读"
+      ],
+      "images": [],
+      "word_limit": 200,
+      "direct_quote_words": 0,
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "P06",
+      "url": "https://en.snu.ac.kr/snunow/snu_media/news?bbsidx=152139&md=v",
+      "read_scope": "web全文读取317行，采用2024毕业身份与Yaejee Suh段L233—254；其余人物不采用。",
+      "supports": [
+        "SNU东方绘画系2024本科毕业身份",
+        "Entry系列材料及作者眼睛/明暗起点",
+        "纸上石墨与排序的报道解释",
+        "2025报道与2024展览年份区分"
+      ],
+      "limits": [
+        "未见奖项",
+        "无草稿与同件工序状态链",
+        "银灰痕迹角色为报道解释，非材料检测"
+      ],
+      "images": [
+        {
+          "url": "https://en.snu.ac.kr/webdata/boardimages/ennews/img_20250121_006.jpg",
+          "status": "下载218228bytes并view_image成功",
+          "role": "Entry_Light与Entry_Dark合照"
+        },
+        {
+          "url": "https://en.snu.ac.kr/webdata/boardimages/ennews/img_20250121_007.jpg",
+          "status": "下载223127bytes并view_image成功",
+          "role": "作者与展场全景"
+        }
+      ],
+      "word_limit": 200,
+      "direct_quote_words": 0,
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "P07",
+      "url": "https://sites.rmit.edu.au/artschoolgraduates/2025/art/bafa/jenny-kim/",
+      "read_scope": "web open两次502、exec502；搜索返回正文含Egg and Shells与其他作品图注。",
+      "supports": [
+        "候选RMIT2025印刷毕业身份",
+        "Egg and Shells铜版及在制图图注"
+      ],
+      "limits": [
+        "没有读取图像",
+        "多张其他题名作品不能拼成同件过程链",
+        "不列完成案例"
+      ],
+      "images": [],
+      "word_limit": 200,
+      "direct_quote_words": 0,
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "P08",
+      "url": "https://www.2025.graduateshow.eca.ed.ac.uk/portfolio/andrea-brough",
+      "read_scope": "web读取正文及图注；作为过程候选，未看图。",
+      "supports": [
+        "ECA2025身份",
+        "系列使用照片数字拼贴再绘画",
+        "早期素描与植物主题研究"
+      ],
+      "limits": [
+        "早期不同题名作品不是Pine同件早期状态",
+        "未列完成案例"
+      ],
+      "images": [],
+      "word_limit": 200,
+      "direct_quote_words": 0,
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "P09",
+      "url": "https://www.2025.graduateshow.eca.ed.ac.uk/portfolio/kate-barham",
+      "read_scope": "web读取正文及图注，未看图。",
+      "supports": [
+        "ECA2025身份",
+        "照片参考与化妆品混油彩方法"
+      ],
+      "limits": [
+        "一般实践陈述，缺同件改稿记录",
+        "未列完成案例"
+      ],
+      "images": [],
+      "word_limit": 200,
+      "direct_quote_words": 0,
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "P10",
+      "url": "https://web.saic.edu/gradshow2026/artists/rohini-bhadarge/?dept=ptdw-dept",
+      "read_scope": "web全文读取，未看图。",
+      "supports": [
+        "2026 Post Baccalaureate年度展身份",
+        "2025绘画题名与材料"
+      ],
+      "limits": [
+        "不改称MFA毕业",
+        "三原色方法为整体实践，不强套单件",
+        "未列完成案例"
+      ],
+      "images": [],
+      "word_limit": 200,
+      "direct_quote_words": 0,
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "P11",
+      "url": "https://sites.rmit.edu.au/artschoolgraduates/2025/art/bafa/lily-mcfeeters/",
+      "read_scope": "web全文读取作者陈述及图注，未看图。",
+      "supports": [
+        "2025毕业身份",
+        "Living With A Different Mind的文字重叠移位方法"
+      ],
+      "limits": [
+        "无试印取舍记录",
+        "未列完成案例"
+      ],
+      "images": [],
+      "word_limit": 200,
+      "direct_quote_words": 0,
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "P12",
+      "url": "https://sites.rmit.edu.au/artschoolgraduates/2025/art/bafa/tina-burge/",
+      "read_scope": "web502，只有初始搜索摘要，未采用。",
+      "supports": [],
+      "limits": [
+        "正文未读"
+      ],
+      "images": [],
+      "word_limit": 200,
+      "direct_quote_words": 0,
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "E01",
+      "url": "https://www.2025.graduateshow.eca.ed.ac.uk/programme/painting-ba-hons",
+      "kind": "official directory",
+      "read_scope": "HTML portfolio links and captions",
+      "supports": "2025 painting graduate portfolios",
+      "limits": "directory is not process evidence",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "E02",
+      "url": "https://www.2025.graduateshow.eca.ed.ac.uk/portfolio/isabel-webb",
+      "kind": "official graduate portfolio with artist statement",
+      "read_scope": "artist statement, graduate works, captions; actual pixels of Niagara process, final and detail images",
+      "supports": "Niagara 2025 degree-show inclusion; 88 x 59.3 cm woven inkjet prints on satin paper with coloured card; same title links process and final",
+      "limits": "no draft comparison, choice rationale or continuous process; process photo orientation differs from final, not proof of intentional rotation during making",
+      "images": [
+        "https://www.2025.graduateshow.eca.ed.ac.uk/sites/default/files/styles/header_image/public/2025-05/freecompress-DSC_1434-2.jpg?itok=Cy2rZvtO",
+        "https://www.2025.graduateshow.eca.ed.ac.uk/sites/default/files/styles/carousel_image/public/2025-05/freecompress-IMG_1478.png?itok=Pz5-yrQl",
+        "https://www.2025.graduateshow.eca.ed.ac.uk/sites/default/files/styles/carousel_image/public/2025-05/freecompress-c01e4fc3-1348-4d4a-ab56-fc71c8e2def9.jpg?itok=QWgi6M7M"
+      ],
+      "observations": "Process image shows hands holding loose narrow strips above interlaced lower area; final shows framed mesh, grey image fragments and sparse coloured lines; detail shows over-under paper crossings. Photos can be orientated for comparison but this does not demonstrate a compositional revision. Three actual local image files viewed.",
+      "adoption": "candidate only; no completed case",
+      "derived_text_budget": "under 100 English-equivalent words across public summaries",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "E03",
+      "url": "https://www.2025.graduateshow.eca.ed.ac.uk/portfolio/rosie-hodgson-smith",
+      "kind": "official graduate portfolio",
+      "read_scope": "HTML statement and work metadata",
+      "supports": "Hardware//Software graduate identity and macro-photo/print transformation",
+      "limits": "no actual pixels reviewed, no same-work state correspondence; not selected",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "E04",
+      "url": "https://www.2025.graduateshow.eca.ed.ac.uk/portfolio/brynn-byers",
+      "kind": "official graduate portfolio",
+      "read_scope": "page title retrieval only",
+      "supports": "candidate page exists",
+      "limits": "body not examined; no claim adopted",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "U01",
+      "url": "https://www.ecole-mopa.fr/en/article/making-of-du-film-de-fin-detudes-arles-creative",
+      "read_scope": "Body read, not adopted; another same-school 2025 project not added for volume.",
+      "limits": "Not a completed case; no facts adopted into new cases",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "U02",
+      "url": "https://www.babter.hu/en/primazine",
+      "read_scope": "Search result only; interview not watched or heard, no substantive claims adopted.",
+      "limits": "Not a completed case; no facts adopted into new cases",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "U03",
+      "url": "https://ceeanimation.eu/wp-content/uploads/2021/04/CEE-Forum_Catalogue_2021.pdf",
+      "read_scope": "Search result only; PDF not opened, not used to date CEE proposal.",
+      "limits": "Not a completed case; no facts adopted into new cases",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "U04",
+      "url": "https://www.paruluniversity.ac.in/blog/room-no-416-stop-motion-film-parul-institute-of-design/",
+      "read_scope": "Search snippet indicated first year, not graduate identity; not adopted.",
+      "limits": "Not a completed case; no facts adopted into new cases",
+      "checked_date": "2026-11-11"
+    }
+  ]
+}

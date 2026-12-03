@@ -1,0 +1,155 @@
+{
+  "date": "2026-10-17",
+  "files": [
+    {
+      "path": "brand-design/deconstruct.md",
+      "snapshot": "brand-design/deconstruct.md.txt",
+      "sha256": "1a71cf35c53e0a3b931cadfaca5789f6afbe33a6fb11d98884b7567a7ff06dc0"
+    },
+    {
+      "path": "brand-design/evidence-practice.md",
+      "snapshot": "brand-design/evidence-practice.md.txt",
+      "sha256": "3c0af1bb6949dd6d0d63fc4991a6dcafda44a58176f2c7ab0b819467985b408c"
+    },
+    {
+      "path": "brand-design/index.md",
+      "snapshot": "brand-design/index.md.txt",
+      "sha256": "138f30cc5537391c812abfdc367e6e956b46b5bab90d6f93e5126648ab474608"
+    },
+    {
+      "path": "brand-design/learning-path.md",
+      "snapshot": "brand-design/learning-path.md.txt",
+      "sha256": "645de867e402de2cb96a973d6b963118d13dc868167bfce3488b4b983ba49355"
+    },
+    {
+      "path": "brand-design/principles.md",
+      "snapshot": "brand-design/principles.md.txt",
+      "sha256": "dda14212c239b9bc304f5c8880aac43d9a4f2b6dfee4dec921f0bbb14953a85d"
+    },
+    {
+      "path": "brand-design/process-and-methods.md",
+      "snapshot": "brand-design/process-and-methods.md.txt",
+      "sha256": "4cd422099938f4fe785b376bfd170bcc9adf70a8eab686d373440c4912c8465e"
+    },
+    {
+      "path": "brand-design/recompose.md",
+      "snapshot": "brand-design/recompose.md.txt",
+      "sha256": "d7a2f1e2d7d8138f651c9cbccad67ab53c46053d21a4554e7d6983bff42da434"
+    },
+    {
+      "path": "brand-design/substitute.md",
+      "snapshot": "brand-design/substitute.md.txt",
+      "sha256": "559cd6b3b0355529856f5a7a7aba14ac05e9771e9e70f7d78d95e5a67f5367fb"
+    },
+    {
+      "path": "brand-design/tone.md",
+      "snapshot": "brand-design/tone.md.txt",
+      "sha256": "63a6b55f5d35ca822199819a51dc5528c5cf9c580fcbbf3e48425a99a5224adf"
+    },
+    {
+      "path": "brand-design/toolkit.md",
+      "snapshot": "brand-design/toolkit.md.txt",
+      "sha256": "e430dc76d03393cd21b6743fe23ed4735f9693fb65560f3a7d735f9fba575ea9"
+    },
+    {
+      "path": "brand-design/validate.md",
+      "snapshot": "brand-design/validate.md.txt",
+      "sha256": "e10128afd6725b946cbd1ebe76a785cacbccb6db3050629c839cb031e09815ca"
+    },
+    {
+      "path": "brand-design/walkthrough.md",
+      "snapshot": "brand-design/walkthrough.md.txt",
+      "sha256": "534e5e236c32f790cd9117faba3ad14b13f51bb40981a39aabbf20229a835b77"
+    },
+    {
+      "path": "brand-design/capabilities/candidate-generation.md",
+      "snapshot": "brand-design/capabilities/candidate-generation.md.txt",
+      "sha256": "4e4aad05e4bb0ee41ae1b25371e473f6cdbe7ec75a6009c17b6b0bc9e3fae3dd"
+    },
+    {
+      "path": "brand-design/capabilities/critique-revision.md",
+      "snapshot": "brand-design/capabilities/critique-revision.md.txt",
+      "sha256": "bb1130d13f66d905f552381fc6cba31aa2a2e6871a37c1c5d10d37abd55cf79f"
+    },
+    {
+      "path": "brand-design/capabilities/diagnosis.md",
+      "snapshot": "brand-design/capabilities/diagnosis.md.txt",
+      "sha256": "4cf8e87952444917c0632b42756ede23109f71c03fd2b59c40ca5b147841773f"
+    },
+    {
+      "path": "brand-design/capabilities/index.md",
+      "snapshot": "brand-design/capabilities/index.md.txt",
+      "sha256": "6a219945ed24baae1446431ff44fa5416c473f0039c6e06f5351ff87f77bd677"
+    },
+    {
+      "path": "brand-design/capabilities/perceptual-translation.md",
+      "snapshot": "brand-design/capabilities/perceptual-translation.md.txt",
+      "sha256": "58204a0943e62102e7769b9a2b99dd66d163ddacf92a8163f25f609cabf2ccbc"
+    },
+    {
+      "path": "brand-design/capabilities/production-calibration.md",
+      "snapshot": "brand-design/capabilities/production-calibration.md.txt",
+      "sha256": "59c8b7f23c1195e25ae5c42c4fd6677d0a8a838f4bcfbbd3bcbb2abad3223522"
+    },
+    {
+      "path": "brand-design/capabilities/recognition-learning.md",
+      "snapshot": "brand-design/capabilities/recognition-learning.md.txt",
+      "sha256": "b069229fd64c317f0aba64b6fcb85b686850f96aa596048e9c3bb05ed9bad7a4"
+    },
+    {
+      "path": "brand-design/capabilities/relational-modeling.md",
+      "snapshot": "brand-design/capabilities/relational-modeling.md.txt",
+      "sha256": "d4b809a90442e5276cc866c652d2ebef4158f3fbd2ac2229e8cbfc61a6ddb223"
+    },
+    {
+      "path": "brand-design/capabilities/situated-interpretation.md",
+      "snapshot": "brand-design/capabilities/situated-interpretation.md.txt",
+      "sha256": "b22d5462ca520dcb8bcc2accdc6de142522b8c39ecfd829b7ee052a8e5009277"
+    },
+    {
+      "path": "brand-design/capabilities/system-rules.md",
+      "snapshot": "brand-design/capabilities/system-rules.md.txt",
+      "sha256": "9c6e9c4c88c0f95369d2ad50f18b0381e8351f97dde87a39aafe7b9ec0cab3c7"
+    },
+    {
+      "path": "brand-design/capabilities/task-framing.md",
+      "snapshot": "brand-design/capabilities/task-framing.md.txt",
+      "sha256": "3587fff118e177f544e6d3f19bf69bc0c83015f55c78567116184a5e9ca9d25e"
+    },
+    {
+      "path": ".vitepress/brand-learning.json",
+      "snapshot": ".vitepress/brand-learning.json.txt",
+      "sha256": "f8fb5a55b3777f7f718ad57ecc7d401ea5a96af339adb3b2d6baeed2917cbbf3"
+    },
+    {
+      "path": ".vitepress/theme/BrandPath.vue",
+      "snapshot": ".vitepress/theme/BrandPath.vue.txt",
+      "sha256": "6e630fbae5e263209dc30ffcc4213a34f7f49da6c54377d9d36b0cf03fab4fef"
+    },
+    {
+      "path": ".vitepress/theme/BrandDecisionGuide.vue",
+      "snapshot": ".vitepress/theme/BrandDecisionGuide.vue.txt",
+      "sha256": "ce3f916eea92a30250c27c9a9856159f5c61545c30344fefe1a6203b51dcb4bf"
+    },
+    {
+      "path": ".vitepress/theme/index.ts",
+      "snapshot": ".vitepress/theme/index.ts.txt",
+      "sha256": "a11df6e70d740dd6e98a518925033a419d3c028ec9af6451b0cfedd04db71120"
+    },
+    {
+      "path": ".vitepress/sidebars/arts-and-brand.mts",
+      "snapshot": ".vitepress/sidebars/arts-and-brand.mts.txt",
+      "sha256": "b9cdb64648507a4811162234a9e63e006f171619a2e64199855f87b4bd48a032"
+    },
+    {
+      "path": "index.md",
+      "snapshot": "index.md.txt",
+      "sha256": "3699abdffc56d22cc3f797af4ff712fcfc14a82e84e20e39def96e362dba8fbf"
+    },
+    {
+      "path": "aesthetics/brand-capabilities/production-handoff.md",
+      "snapshot": "aesthetics/brand-capabilities/production-handoff.md.txt",
+      "sha256": "90731abbf5d1420f7e7cb0e8bbd6b57a8c1b706f2a28a3a8ec75bcdd385f49d4"
+    }
+  ]
+}

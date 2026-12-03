@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 540" role="img" aria-labelledby="title desc">
+  <title id="title">固定中心色，比较不同环境</title>
+  <desc id="desc">四个中心方块的填色均为十六进制969696。背景分别为深灰、浅灰、蓝色和橙色，供比较外观。</desc>
+  <rect width="900" height="540" rx="18" fill="#f3f2ee"/>
+  <g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" fill="#252525">
+    <text x="36" y="45" font-size="25" font-weight="700">中心色相同，周围条件不同</text>
+    <text x="36" y="76" font-size="16">先记录外观，再核对：四个中心方块均为 #969696，尺寸相同。</text>
+    <rect x="36" y="100" width="395" height="150" rx="4" fill="#303030"/>
+    <rect x="469" y="100" width="395" height="150" rx="4" fill="#dedede"/>
+    <rect x="187" y="130" width="90" height="90" fill="#969696"/>
+    <rect x="620" y="130" width="90" height="90" fill="#969696"/>
+    <text x="36" y="279" font-size="19">A　深背景</text>
+    <text x="469" y="279" font-size="19">B　浅背景</text>
+    <rect x="36" y="305" width="395" height="150" rx="4" fill="#4461a8"/>
+    <rect x="469" y="305" width="395" height="150" rx="4" fill="#b87e4a"/>
+    <rect x="187" y="335" width="90" height="90" fill="#969696"/>
+    <rect x="620" y="335" width="90" height="90" fill="#969696"/>
+    <text x="36" y="485" font-size="19">C　蓝色背景</text>
+    <text x="469" y="485" font-size="19">D　橙色背景</text>
+    <text x="36" y="518" font-size="15">本项目教学示意；下排背景的多个属性共同变化，尚未隔离单一机制。</text>
+  </g>
+</svg>

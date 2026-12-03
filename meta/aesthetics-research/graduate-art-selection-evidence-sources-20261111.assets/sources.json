@@ -1,0 +1,347 @@
+{
+  "batch": 23,
+  "historical_research_date": "2026-11-11",
+  "reconstructed_at": "2026-11-12",
+  "recovery_mode": "content_reconstruction_from_history_summary",
+  "source_visits_during_recovery": 0,
+  "binary_images_recovered": 0,
+  "schema_note": "30个URL与历史范围由摘要重建；并非原JSON逐字段复原。",
+  "sources": [
+    {
+      "id": "B01",
+      "url": "https://bryonymatthewartist.com/exhibitions/toi-whakatipu-mid-year-graduate-showcase-2025/",
+      "kind": "text",
+      "historical_record_date": "2026-11-11",
+      "recovery_mode": "content_reconstruction_from_history_summary",
+      "read_or_viewed_during_recovery": false,
+      "historical_scope": "作者毕业展说明、#4材料尺寸、选择与安排陈述；D3",
+      "limits": "不等于独立过程验证"
+    },
+    {
+      "id": "B02",
+      "url": "https://www.unitec.ac.nz/event/toi-whakatipu-mid-year-graduate-showcase-2025/",
+      "kind": "text",
+      "historical_record_date": "2026-11-11",
+      "recovery_mode": "content_reconstruction_from_history_summary",
+      "read_or_viewed_during_recovery": false,
+      "historical_scope": "官方2025年6月19日至7月17日毕业展示身份",
+      "limits": "展期不等于授予日"
+    },
+    {
+      "id": "B03",
+      "url": "https://bryonymatthewartist.com/exhibitions/eden-arts-art-schools-award-2025/",
+      "kind": "text",
+      "historical_record_date": "2026-11-11",
+      "recovery_mode": "content_reconstruction_from_history_summary",
+      "read_or_viewed_during_recovery": false,
+      "historical_scope": "后续untitled iteration #5 - Sept 2025说明",
+      "limits": "不能补写#4细节与获奖"
+    },
+    {
+      "id": "B04",
+      "url": "https://www.edenarts.art/events/art-schools-award",
+      "kind": "text",
+      "historical_record_date": "2026-11-11",
+      "recovery_mode": "content_reconstruction_from_history_summary",
+      "read_or_viewed_during_recovery": false,
+      "historical_scope": "后续#5获Joint Winner",
+      "limits": "不得回填#4毕业版"
+    },
+    {
+      "id": "B05",
+      "url": "https://bryonymatthewartist.com/wp-content/uploads/2025/06/41260772-16E3-4A34-BBCB-C3EDEDDC4B67.jpg",
+      "kind": "image",
+      "historical_record_date": "2026-11-11",
+      "recovery_mode": "content_reconstruction_from_history_summary",
+      "read_or_viewed_during_recovery": false,
+      "historical_scope": "毕业展示海报",
+      "limits": "海报不是独立作品或完整安装图",
+      "historical_dimensions_px": [
+        1138,
+        1422
+      ],
+      "binary_recovered": false
+    },
+    {
+      "id": "B06",
+      "url": "https://bryonymatthewartist.com/wp-content/uploads/2025/10/Screenshot-2025-10-06-at-9.11.30-AM.jpg",
+      "kind": "image",
+      "historical_record_date": "2026-11-11",
+      "recovery_mode": "content_reconstruction_from_history_summary",
+      "read_or_viewed_during_recovery": false,
+      "historical_scope": "#4标签与相邻角落安排拼图",
+      "limits": "仅相应画面支撑核心视觉判断",
+      "historical_dimensions_px": [
+        1560,
+        432
+      ],
+      "binary_recovered": false
+    },
+    {
+      "id": "B07",
+      "url": "https://bryonymatthewartist.com/wp-content/uploads/2025/10/Screenshot-2025-10-06-at-9.15.46-AM.jpeg",
+      "kind": "image",
+      "historical_record_date": "2026-11-11",
+      "recovery_mode": "content_reconstruction_from_history_summary",
+      "read_or_viewed_during_recovery": false,
+      "historical_scope": "多位艺术家／观众拼图",
+      "limits": "不可将全部画面归于Bryony Matthew",
+      "historical_dimensions_px": [
+        1351,
+        291
+      ],
+      "binary_recovered": false
+    },
+    {
+      "id": "B08",
+      "url": "https://bryonymatthewartist.com/wp-content/uploads/2025/10/Screenshot-2025-10-06-at-10.10.33-AM.jpg",
+      "kind": "image",
+      "historical_record_date": "2026-11-11",
+      "recovery_mode": "content_reconstruction_from_history_summary",
+      "read_or_viewed_during_recovery": false,
+      "historical_scope": "后续#5展示／海报拼图",
+      "limits": "不是#4，不能形成同件控制对照",
+      "historical_dimensions_px": [
+        1612,
+        590
+      ],
+      "binary_recovered": false
+    },
+    {
+      "id": "K01",
+      "url": "https://www.kyoto-art.ac.jp/t/graduationworks/detail/20874/",
+      "kind": "text",
+      "historical_record_date": "2026-11-11",
+      "recovery_mode": "content_reconstruction_from_history_summary",
+      "read_or_viewed_during_recovery": false,
+      "historical_scope": "itoca作品身份、D3过程、16幅宽25长85但无单位",
+      "limits": "学年度不等于公历毕业年份；目录收录不是获奖证据"
+    },
+    {
+      "id": "K02",
+      "url": "https://www.kyoto-art.ac.jp/t/graduationworks/course/9/page:2/fiscal_year:2025/",
+      "kind": "text",
+      "historical_record_date": "2026-11-11",
+      "recovery_mode": "content_reconstruction_from_history_summary",
+      "read_or_viewed_during_recovery": false,
+      "historical_scope": "2025学年度染织课程目录第2页",
+      "limits": "学年度不等于公历毕业年份；目录收录不是获奖证据"
+    },
+    {
+      "id": "K03",
+      "url": "https://www.kyoto-art.ac.jp/t/graduationworks/course/9/page:1/fiscal_year:2025/",
+      "kind": "text",
+      "historical_record_date": "2026-11-11",
+      "recovery_mode": "content_reconstruction_from_history_summary",
+      "read_or_viewed_during_recovery": false,
+      "historical_scope": "同课程目录第1页",
+      "limits": "学年度不等于公历毕业年份；目录收录不是获奖证据"
+    },
+    {
+      "id": "K04",
+      "url": "https://www.kyoto-art.ac.jp/t/graduationworks/",
+      "kind": "text",
+      "historical_record_date": "2026-11-11",
+      "recovery_mode": "content_reconstruction_from_history_summary",
+      "read_or_viewed_during_recovery": false,
+      "historical_scope": "毕业作品目录入口",
+      "limits": "学年度不等于公历毕业年份；目录收录不是获奖证据"
+    },
+    {
+      "id": "K05",
+      "url": "https://www.kyoto-art.ac.jp/_files/GwWork/20874/img_main/31965023%E9%A0%88%E6%B0%B8%E5%A5%88%E7%A9%82%E5%AD%90.jpg",
+      "kind": "image",
+      "historical_record_date": "2026-11-11",
+      "recovery_mode": "content_reconstruction_from_history_summary",
+      "read_or_viewed_during_recovery": false,
+      "historical_scope": "主图，两排各8幅",
+      "limits": "图像不证明完整失败与重织过程；上下排未确认同件前后；图板细节不是独立作品",
+      "binary_recovered": false
+    },
+    {
+      "id": "K06",
+      "url": "https://www.kyoto-art.ac.jp/_files/GwWork/20874/img_1/web%E7%94%A8_%E3%83%9A%E3%83%BC%E3%82%B8_1.jpg",
+      "kind": "image",
+      "historical_record_date": "2026-11-11",
+      "recovery_mode": "content_reconstruction_from_history_summary",
+      "read_or_viewed_during_recovery": false,
+      "historical_scope": "12材料配对细节图板之一",
+      "limits": "图像不证明完整失败与重织过程；上下排未确认同件前后；图板细节不是独立作品",
+      "binary_recovered": false
+    },
+    {
+      "id": "K07",
+      "url": "https://www.kyoto-art.ac.jp/_files/GwWork/20874/img_2/web%E7%94%A8_%E3%83%9A%E3%83%BC%E3%82%B8_2.jpg",
+      "kind": "image",
+      "historical_record_date": "2026-11-11",
+      "recovery_mode": "content_reconstruction_from_history_summary",
+      "read_or_viewed_during_recovery": false,
+      "historical_scope": "12材料配对细节图板之二",
+      "limits": "图像不证明完整失败与重织过程；上下排未确认同件前后；图板细节不是独立作品",
+      "binary_recovered": false
+    },
+    {
+      "id": "K08",
+      "url": "https://www.kyoto-art.ac.jp/_files/GwWork/20874/img_3/%E7%B4%A0%E6%9D%90%E4%B8%80%E5%BC%8F.jpg",
+      "kind": "image",
+      "historical_record_date": "2026-11-11",
+      "recovery_mode": "content_reconstruction_from_history_summary",
+      "read_or_viewed_during_recovery": false,
+      "historical_scope": "材料集合",
+      "limits": "图像不证明完整失败与重织过程；上下排未确认同件前后；图板细节不是独立作品",
+      "binary_recovered": false
+    },
+    {
+      "id": "K09",
+      "url": "https://www.kyoto-art.ac.jp/_files/GwWork/20874/img_4/%E7%B9%94%E8%89%B2%E8%A6%8B%E6%9C%AC.jpg",
+      "kind": "image",
+      "historical_record_date": "2026-11-11",
+      "recovery_mode": "content_reconstruction_from_history_summary",
+      "read_or_viewed_during_recovery": false,
+      "historical_scope": "织机上的试织",
+      "limits": "图像不证明完整失败与重织过程；上下排未确认同件前后；图板细节不是独立作品",
+      "binary_recovered": false
+    },
+    {
+      "id": "K10",
+      "url": "https://www.kyoto-art.ac.jp/_files/GwWork/20874/img_5/some.jpg",
+      "kind": "image",
+      "historical_record_date": "2026-11-11",
+      "recovery_mode": "content_reconstruction_from_history_summary",
+      "read_or_viewed_during_recovery": false,
+      "historical_scope": "染浴",
+      "limits": "图像不证明完整失败与重织过程；上下排未确认同件前后；图板细节不是独立作品",
+      "binary_recovered": false
+    },
+    {
+      "id": "K11",
+      "url": "https://www.kyoto-art.ac.jp/_files/GwWork/20874/img_6/%E9%9D%92%E3%80%80%E5%85%A8%E4%BD%93.jpg",
+      "kind": "image",
+      "historical_record_date": "2026-11-11",
+      "recovery_mode": "content_reconstruction_from_history_summary",
+      "read_or_viewed_during_recovery": false,
+      "historical_scope": "染后材料",
+      "limits": "图像不证明完整失败与重织过程；上下排未确认同件前后；图板细节不是独立作品",
+      "binary_recovered": false
+    },
+    {
+      "id": "K12",
+      "url": "https://www.kyoto-art.ac.jp/_files/GwWork/20874/img_7/20260131_115509.jpg",
+      "kind": "image",
+      "historical_record_date": "2026-11-11",
+      "recovery_mode": "content_reconstruction_from_history_summary",
+      "read_or_viewed_during_recovery": false,
+      "historical_scope": "另一整体",
+      "limits": "图像不证明完整失败与重织过程；上下排未确认同件前后；图板细节不是独立作品",
+      "binary_recovered": false
+    },
+    {
+      "id": "K13",
+      "url": "https://www.kyoto-art.ac.jp/_files/GwWork/20874/img_8/%E3%82%AA%E3%83%BC%E3%82%AC%E3%83%B3%E3%82%B8%E3%83%BC.jpg",
+      "kind": "image",
+      "historical_record_date": "2026-11-11",
+      "recovery_mode": "content_reconstruction_from_history_summary",
+      "read_or_viewed_during_recovery": false,
+      "historical_scope": "欧根纱／羊毛细节",
+      "limits": "图像不证明完整失败与重织过程；上下排未确认同件前后；图板细节不是独立作品",
+      "binary_recovered": false
+    },
+    {
+      "id": "L01",
+      "url": "https://transmedia-art.xafa.edu.cn/info/1211/3471.htm",
+      "kind": "text",
+      "historical_record_date": "2026-11-11",
+      "recovery_mode": "content_reconstruction_from_history_summary",
+      "read_or_viewed_during_recovery": false,
+      "historical_scope": "费凡《客厅标本》，2024跨媒体艺术系研究生毕业展；原述及相邻摘要；五图来源页",
+      "limits": "论文摘要不等于该作独立受众证据；未核获奖"
+    },
+    {
+      "id": "L02",
+      "url": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/pws1pdhqU5ffw59PWtZPKFYaqRkM9EGGXJ9lD21nDQjqCSzlicwL8rVJY1rnRPrMUAKD46jl3DaJW2hcUkXLsbw/640?wx_fmt=jpeg&from=appmsg",
+      "kind": "image",
+      "historical_record_date": "2026-11-11",
+      "recovery_mode": "content_reconstruction_from_history_summary",
+      "read_or_viewed_during_recovery": false,
+      "historical_scope": "斜向整体",
+      "limits": "未读全纸面文字；未核支架材质、家庭／地砖／原空间映射、触摸许可和受众效果",
+      "binary_recovered": false
+    },
+    {
+      "id": "L03",
+      "url": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/pws1pdhqU5ffw59PWtZPKFYaqRkM9EGGBVHFkf34rYhBA3gNibicxDvXjG7DlAqJD4jAWDjxYs6YPxXjRt9qVeibQ/640?wx_fmt=jpeg&from=appmsg",
+      "kind": "image",
+      "historical_record_date": "2026-11-11",
+      "recovery_mode": "content_reconstruction_from_history_summary",
+      "read_or_viewed_during_recovery": false,
+      "historical_scope": "地面纵向视图",
+      "limits": "未读全纸面文字；未核支架材质、家庭／地砖／原空间映射、触摸许可和受众效果",
+      "binary_recovered": false
+    },
+    {
+      "id": "L04",
+      "url": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/pws1pdhqU5ffw59PWtZPKFYaqRkM9EGGAONoPbAWe6Jh6mAtYDXmTf01OerakwvUmI840zRtnDicepuRmXEcRww/640?wx_fmt=jpeg&from=appmsg",
+      "kind": "image",
+      "historical_record_date": "2026-11-11",
+      "recovery_mode": "content_reconstruction_from_history_summary",
+      "read_or_viewed_during_recovery": false,
+      "historical_scope": "透明长桌上多列纸张",
+      "limits": "未读全纸面文字；未核支架材质、家庭／地砖／原空间映射、触摸许可和受众效果",
+      "binary_recovered": false
+    },
+    {
+      "id": "L05",
+      "url": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/pws1pdhqU5ffw59PWtZPKFYaqRkM9EGGgCoseIUlg9TLFibJl4aM4RibVyzZMLZmgQrE8Q1btwia1iarlSLjuKkswQ/640?wx_fmt=jpeg&from=appmsg",
+      "kind": "image",
+      "historical_record_date": "2026-11-11",
+      "recovery_mode": "content_reconstruction_from_history_summary",
+      "read_or_viewed_during_recovery": false,
+      "historical_scope": "墙侧独立倾斜图文支架；一帧数到12，不是总数或家庭数",
+      "limits": "未读全纸面文字；未核支架材质、家庭／地砖／原空间映射、触摸许可和受众效果",
+      "binary_recovered": false
+    },
+    {
+      "id": "L06",
+      "url": "https://mmbiz.qpic.cn/sz_mmbiz_jpg/pws1pdhqU5ffw59PWtZPKFYaqRkM9EGGxefUYpBboBwwhYj34hpzPZk2EnoRjHbhDSZuWn1A8Ps57mG8coiafFg/640?wx_fmt=jpeg&from=appmsg",
+      "kind": "image",
+      "historical_record_date": "2026-11-11",
+      "recovery_mode": "content_reconstruction_from_history_summary",
+      "read_or_viewed_during_recovery": false,
+      "historical_scope": "正面整体",
+      "limits": "未读全纸面文字；未核支架材质、家庭／地砖／原空间映射、触摸许可和受众效果",
+      "binary_recovered": false
+    },
+    {
+      "id": "U01",
+      "url": "https://konstfack2026.se/en/master-en/ma-cg/alice-zerini-le-reste/",
+      "kind": "followup",
+      "historical_record_date": "2026-11-11",
+      "recovery_mode": "content_reconstruction_from_history_summary",
+      "read_or_viewed_during_recovery": false,
+      "historical_scope": "Scent Ghosts官方页历史重读，无新增可升级证据",
+      "limits": "不纳入本批新案例或新机制"
+    },
+    {
+      "id": "U02",
+      "url": "https://alicezerinilereste.com/L-odeur-des-fantomes",
+      "kind": "followup",
+      "historical_record_date": "2026-11-11",
+      "recovery_mode": "content_reconstruction_from_history_summary",
+      "read_or_viewed_during_recovery": false,
+      "historical_scope": "作者页历史请求429，未重试",
+      "limits": "失败请求不是已读内容",
+      "historical_access": "failed_429"
+    },
+    {
+      "id": "U03",
+      "url": "https://www.tuxingstudio.com/blogs/exhibition%EF%BD%9Csoil-space/%E9%87%8E%E7%87%92%E7%A9%B4%E5%B1%85%E6%B0%91-%E9%99%B3%E7%91%8B%E8%BB%92%E5%80%8B%E5%B1%95-%EF%BD%9Cwild-fired-chen-wei-hsuan-solo-exhibition",
+      "kind": "followup",
+      "historical_record_date": "2026-11-11",
+      "recovery_mode": "content_reconstruction_from_history_summary",
+      "read_or_viewed_during_recovery": false,
+      "historical_scope": "陈瑋轩画廊搜索索引线索支持2024毕业说法；未作官方毕业原证",
+      "limits": "2025新展不倒填毕业版；旧日期2003.12.29—2024.2.18矛盾未解",
+      "historical_access": "search_index_only"
+    }
+  ]
+}

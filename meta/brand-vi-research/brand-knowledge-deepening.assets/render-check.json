@@ -1,0 +1,220 @@
+{
+  "date": "2026-10-16",
+  "status": "passed",
+  "scope": "rendered document headings, images, viewport bounds and browser errors; no new audience results",
+  "samples": [
+    {
+      "path": "/aesthetics/brand-capabilities/",
+      "width": 1440,
+      "scroll": 1440,
+      "images": [],
+      "badText": []
+    },
+    {
+      "path": "/aesthetics/brand-capabilities/research-strategy",
+      "width": 1440,
+      "scroll": 1440,
+      "images": [],
+      "badText": []
+    },
+    {
+      "path": "/aesthetics/brand-capabilities/strategy-to-concept",
+      "width": 1440,
+      "scroll": 1440,
+      "images": [
+        {
+          "src": "/aesthetics/brand-capabilities/concept-selection.assets/progressive-invitation.svg",
+          "loaded": true
+        }
+      ],
+      "badText": []
+    },
+    {
+      "path": "/aesthetics/brand-capabilities/logo-wordmark-craft",
+      "width": 1440,
+      "scroll": 1440,
+      "images": [
+        {
+          "src": "/aesthetics/brand-design-foundations.assets/optical-spacing.svg",
+          "loaded": true
+        }
+      ],
+      "badText": []
+    },
+    {
+      "path": "/aesthetics/brand-capabilities/evaluation-selection",
+      "width": 1440,
+      "scroll": 1440,
+      "images": [],
+      "badText": []
+    },
+    {
+      "path": "/aesthetics/brand-capabilities/production-handoff",
+      "width": 1440,
+      "scroll": 1440,
+      "images": [],
+      "badText": []
+    },
+    {
+      "path": "/aesthetics/brand-form-critique",
+      "width": 1440,
+      "scroll": 1440,
+      "images": [
+        {
+          "src": "/aesthetics/brand-design-foundations.assets/composition-critique.svg",
+          "loaded": true
+        },
+        {
+          "src": "/meta/brand-vi-research/world-map-brand-round1.assets/hero-c.png",
+          "loaded": true
+        }
+      ],
+      "badText": []
+    },
+    {
+      "path": "/aesthetics/brand-architecture",
+      "width": 1440,
+      "scroll": 1440,
+      "images": [
+        {
+          "src": "/aesthetics/brand-design-foundations.assets/brand-relationships.svg",
+          "loaded": true
+        }
+      ],
+      "badText": []
+    },
+    {
+      "path": "/aesthetics/brand-verbal-identity",
+      "width": 1440,
+      "scroll": 1440,
+      "images": [],
+      "badText": []
+    },
+    {
+      "path": "/aesthetics/brand-experience-maintenance",
+      "width": 1440,
+      "scroll": 1440,
+      "images": [],
+      "badText": []
+    },
+    {
+      "path": "/meta/brand-vi-research/brand-knowledge-deepening",
+      "width": 1440,
+      "scroll": 1440,
+      "images": [
+        {
+          "src": "/aesthetics/brand-design-foundations.assets/composition-critique.svg",
+          "loaded": true
+        }
+      ],
+      "badText": []
+    },
+    {
+      "path": "/aesthetics/brand-capabilities/",
+      "width": 390,
+      "scroll": 390,
+      "images": [],
+      "badText": []
+    },
+    {
+      "path": "/aesthetics/brand-capabilities/research-strategy",
+      "width": 390,
+      "scroll": 390,
+      "images": [],
+      "badText": []
+    },
+    {
+      "path": "/aesthetics/brand-capabilities/strategy-to-concept",
+      "width": 390,
+      "scroll": 390,
+      "images": [
+        {
+          "src": "/aesthetics/brand-capabilities/concept-selection.assets/progressive-invitation.svg",
+          "loaded": true
+        }
+      ],
+      "badText": []
+    },
+    {
+      "path": "/aesthetics/brand-capabilities/logo-wordmark-craft",
+      "width": 390,
+      "scroll": 390,
+      "images": [
+        {
+          "src": "/aesthetics/brand-design-foundations.assets/optical-spacing.svg",
+          "loaded": true
+        }
+      ],
+      "badText": []
+    },
+    {
+      "path": "/aesthetics/brand-capabilities/evaluation-selection",
+      "width": 390,
+      "scroll": 390,
+      "images": [],
+      "badText": []
+    },
+    {
+      "path": "/aesthetics/brand-capabilities/production-handoff",
+      "width": 390,
+      "scroll": 390,
+      "images": [],
+      "badText": []
+    },
+    {
+      "path": "/aesthetics/brand-form-critique",
+      "width": 390,
+      "scroll": 390,
+      "images": [
+        {
+          "src": "/aesthetics/brand-design-foundations.assets/composition-critique.svg",
+          "loaded": true
+        },
+        {
+          "src": "/meta/brand-vi-research/world-map-brand-round1.assets/hero-c.png",
+          "loaded": true
+        }
+      ],
+      "badText": []
+    },
+    {
+      "path": "/aesthetics/brand-architecture",
+      "width": 390,
+      "scroll": 390,
+      "images": [
+        {
+          "src": "/aesthetics/brand-design-foundations.assets/brand-relationships.svg",
+          "loaded": true
+        }
+      ],
+      "badText": []
+    },
+    {
+      "path": "/aesthetics/brand-verbal-identity",
+      "width": 390,
+      "scroll": 390,
+      "images": [],
+      "badText": []
+    },
+    {
+      "path": "/aesthetics/brand-experience-maintenance",
+      "width": 390,
+      "scroll": 390,
+      "images": [],
+      "badText": []
+    },
+    {
+      "path": "/meta/brand-vi-research/brand-knowledge-deepening",
+      "width": 390,
+      "scroll": 390,
+      "images": [
+        {
+          "src": "/aesthetics/brand-design-foundations.assets/composition-critique.svg",
+          "loaded": true
+        }
+      ],
+      "badText": []
+    }
+  ],
+  "page_errors": []
+}

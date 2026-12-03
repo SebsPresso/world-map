@@ -1,0 +1,245 @@
+{
+  "date": "2026-10-16",
+  "checks": [
+    {
+      "path": "aesthetics/",
+      "width": 1440,
+      "title": "美学 ​",
+      "overflow": false,
+      "headings": 4,
+      "brokenImages": [],
+      "authoringNoise": [],
+      "errors": []
+    },
+    {
+      "path": "aesthetics/",
+      "width": 390,
+      "title": "美学 ​",
+      "overflow": false,
+      "headings": 4,
+      "brokenImages": [],
+      "authoringNoise": [],
+      "errors": []
+    },
+    {
+      "path": "aesthetics/00-structures/content-map",
+      "width": 1440,
+      "title": "美学内容地图 ​",
+      "overflow": false,
+      "headings": 10,
+      "brokenImages": [],
+      "authoringNoise": [],
+      "errors": []
+    },
+    {
+      "path": "aesthetics/00-structures/content-map",
+      "width": 390,
+      "title": "美学内容地图 ​",
+      "overflow": false,
+      "headings": 10,
+      "brokenImages": [],
+      "authoringNoise": [],
+      "errors": []
+    },
+    {
+      "path": "aesthetics/00-structures/form-relations",
+      "width": 1440,
+      "title": "A2 形式与关系 ​",
+      "overflow": false,
+      "headings": 7,
+      "brokenImages": [],
+      "authoringNoise": [],
+      "errors": []
+    },
+    {
+      "path": "aesthetics/00-structures/form-relations",
+      "width": 390,
+      "title": "A2 形式与关系 ​",
+      "overflow": false,
+      "headings": 7,
+      "brokenImages": [],
+      "authoringNoise": [],
+      "errors": []
+    },
+    {
+      "path": "aesthetics/00-structures/conception-creation",
+      "width": 1440,
+      "title": "A5 构想与创作 ​",
+      "overflow": false,
+      "headings": 10,
+      "brokenImages": [],
+      "authoringNoise": [],
+      "errors": []
+    },
+    {
+      "path": "aesthetics/00-structures/conception-creation",
+      "width": 390,
+      "title": "A5 构想与创作 ​",
+      "overflow": false,
+      "headings": 10,
+      "brokenImages": [],
+      "authoringNoise": [],
+      "errors": []
+    },
+    {
+      "path": "aesthetics/00-structures/critique-development",
+      "width": 1440,
+      "title": "A6 批评与发展 ​",
+      "overflow": false,
+      "headings": 13,
+      "brokenImages": [],
+      "authoringNoise": [],
+      "errors": []
+    },
+    {
+      "path": "aesthetics/00-structures/critique-development",
+      "width": 390,
+      "title": "A6 批评与发展 ​",
+      "overflow": false,
+      "headings": 13,
+      "brokenImages": [],
+      "authoringNoise": [],
+      "errors": []
+    },
+    {
+      "path": "aesthetics/02-methods/",
+      "width": 1440,
+      "title": "美学方法与调用地图 ​",
+      "overflow": false,
+      "headings": 4,
+      "brokenImages": [],
+      "authoringNoise": [],
+      "errors": []
+    },
+    {
+      "path": "aesthetics/02-methods/",
+      "width": 390,
+      "title": "美学方法与调用地图 ​",
+      "overflow": false,
+      "headings": 4,
+      "brokenImages": [],
+      "authoringNoise": [],
+      "errors": []
+    },
+    {
+      "path": "aesthetics/material-vi-derivation",
+      "width": 1440,
+      "title": "从材料特征到品牌 VI 的推导与迭代 ​",
+      "overflow": false,
+      "headings": 7,
+      "brokenImages": [],
+      "authoringNoise": [],
+      "errors": []
+    },
+    {
+      "path": "aesthetics/material-vi-derivation",
+      "width": 390,
+      "title": "从材料特征到品牌 VI 的推导与迭代 ​",
+      "overflow": false,
+      "headings": 7,
+      "brokenImages": [],
+      "authoringNoise": [],
+      "errors": []
+    },
+    {
+      "path": "aesthetics/brand-capabilities/end-to-end-validation",
+      "width": 1440,
+      "title": "完整品牌项目的贯通验证 ​",
+      "overflow": false,
+      "headings": 8,
+      "brokenImages": [],
+      "authoringNoise": [],
+      "errors": []
+    },
+    {
+      "path": "aesthetics/brand-capabilities/end-to-end-validation",
+      "width": 390,
+      "title": "完整品牌项目的贯通验证 ​",
+      "overflow": false,
+      "headings": 8,
+      "brokenImages": [],
+      "authoringNoise": [],
+      "errors": []
+    },
+    {
+      "path": "aesthetics/03-applications/brand-vi",
+      "width": 1440,
+      "title": "品牌VI设计工作台 ​",
+      "overflow": false,
+      "headings": 5,
+      "brokenImages": [],
+      "authoringNoise": [],
+      "errors": []
+    },
+    {
+      "path": "aesthetics/03-applications/brand-vi",
+      "width": 390,
+      "title": "品牌VI设计工作台 ​",
+      "overflow": false,
+      "headings": 5,
+      "brokenImages": [],
+      "authoringNoise": [],
+      "errors": []
+    },
+    {
+      "path": "aesthetics/form-meaning",
+      "width": 1440,
+      "title": "形式与意味 ​",
+      "overflow": false,
+      "headings": 8,
+      "brokenImages": [],
+      "authoringNoise": [],
+      "errors": []
+    },
+    {
+      "path": "aesthetics/form-meaning",
+      "width": 390,
+      "title": "形式与意味 ​",
+      "overflow": false,
+      "headings": 8,
+      "brokenImages": [],
+      "authoringNoise": [],
+      "errors": []
+    },
+    {
+      "path": "aesthetics/brand-vi-operation-library",
+      "width": 1440,
+      "title": "品牌 VI 策略与操作卡 ​",
+      "overflow": false,
+      "headings": 8,
+      "brokenImages": [],
+      "authoringNoise": [],
+      "errors": []
+    },
+    {
+      "path": "aesthetics/brand-vi-operation-library",
+      "width": 390,
+      "title": "品牌 VI 策略与操作卡 ​",
+      "overflow": false,
+      "headings": 8,
+      "brokenImages": [],
+      "authoringNoise": [],
+      "errors": []
+    },
+    {
+      "path": "aesthetics/brand-vi-handoff",
+      "width": 1440,
+      "title": "从读到的结论到自己写的规定 ​",
+      "overflow": false,
+      "headings": 4,
+      "brokenImages": [],
+      "authoringNoise": [],
+      "errors": []
+    },
+    {
+      "path": "aesthetics/brand-vi-handoff",
+      "width": 390,
+      "title": "从读到的结论到自己写的规定 ​",
+      "overflow": false,
+      "headings": 4,
+      "brokenImages": [],
+      "authoringNoise": [],
+      "errors": []
+    }
+  ]
+}

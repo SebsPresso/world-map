@@ -1,0 +1,630 @@
+{
+  "schema_version": 1,
+  "date": "2026-10-11",
+  "round": 8,
+  "completion_status": "stage_results_library_in_progress",
+  "method": "Preserves explicit agent/root actual visual scope declarations. Preparation, source extraction, and validation are not visual reading. Contact-sheet and enlarged scopes remain distinct. Publication of these records does not prove full-document reading or independent outcomes.",
+  "reports": [
+    "meta/brand-vi-research/round8-sensorial-breadth.md"
+  ],
+  "local_sources": [
+    {
+      "role": "main_sample",
+      "source_id": "fe87cdf19404ae5b",
+      "name": "【手册VI 738】美的集团电商VIS系统修订版（定稿）",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 738】美的集团电商VIS系统修订版（定稿）.pdf",
+      "total_pages": 53,
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          23,
+          25,
+          29,
+          30,
+          33
+        ],
+        "individually_opened_pages": [
+          25,
+          33
+        ]
+      },
+      "inspection_method": "Original PDF text was extracted page by page with .tmp/commercial-art-scan/pdf_scan.py for document screening. Five selected physical pages were rendered from the original PDF at a 1400-pixel long edge into a contact sheet, and two selected physical pages were separately rendered at the same size. The contact sheet and both full-page PNGs were opened and visually inspected with view_image. Extraction identified candidate pages; it was not treated as visual review.",
+      "findings": [
+        "p.25店招图将品牌标、店名、促销角标、产品图、导航和尺寸标注结合；p.33详情页框架排列促销/品牌、核心卖点、参数、其他功能、产品场景、文化和售后，清楚区分图像与文字任务。",
+        "店铺页面用可变产品与固定识别区并列，给不同子店提供可调整空间。"
+      ],
+      "source_identity": {
+        "file_title": "未命名 -1",
+        "metadata_creation_date": "2014-02-14",
+        "metadata_modified_date": "2014-02-14",
+        "metadata_author": "Administrator",
+        "creator": "CorelDRAW X6",
+        "document_type": "电商视觉规范/页面结构规范",
+        "identity_note": "文件名自称修订版（定稿）；物理页25展示店招尺寸和固定/可变区，物理页33展示详情页结构模板。"
+      },
+      "content_screening": {
+        "method": "Full-document page-text extraction for all physical pages, followed by targeted review of selected pages and comparison of title, edition/date, author metadata, page headings and document purpose.",
+        "summary": "共53页全文字提取；重点筛查店铺规范、店招、橱窗banner、主图和详情页结构。页面内容显示这是电商视觉的操作规范，而非消费者品牌册或实际门店记录。"
+      },
+      "open_questions": [
+        "规范的生效日期、当前淘宝/电商平台规则兼容性以及各模板在实际页面中的执行情况未核验。"
+      ],
+      "report": "meta/brand-vi-research/round8-sensorial-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "role": "main_sample",
+      "source_id": "d94742947e5155fa",
+      "name": "【手册VI 1078】盒马鲜生品牌手册（pdf 29p）",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1078】盒马鲜生品牌手册（pdf 29p）.pdf",
+      "total_pages": 29,
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          12,
+          15,
+          18,
+          22,
+          26
+        ],
+        "individually_opened_pages": [
+          15,
+          22
+        ]
+      },
+      "inspection_method": "Original PDF text was extracted page by page with .tmp/commercial-art-scan/pdf_scan.py for document screening. Five selected physical pages were rendered from the original PDF at a 1400-pixel long edge into a contact sheet, and two selected physical pages were separately rendered at the same size. The contact sheet and both full-page PNGs were opened and visually inspected with view_image. Extraction identified candidate pages; it was not treated as visual review.",
+      "findings": [
+        "p.15在亮青蓝底前将乳品、茶饮、米面、熟食与日用品合组成盒马牌产品群；深蓝信息栏与产品群形成强烈的冷暖/明度分区。",
+        "p.22以一日时间轴配图组织早餐、午餐、下午茶、下班买菜和夜间加餐，产品/服务被放入具体消费时间。",
+        "联系表p.18为花店陈列，p.26为手机内容营销页面。"
+      ],
+      "source_identity": {
+        "file_title": "20220721_盒马鲜生手册",
+        "metadata_creation_date": "2022-07-21",
+        "metadata_modified_date": "2024-08-23",
+        "metadata_author": "未列",
+        "creator": "Adobe Illustrator 26.3 (Macintosh)",
+        "document_type": "品牌介绍与零售叙述",
+        "identity_note": "自有品牌、花园门店、居民消费场景和内容营销被放在同一本品牌手册内；未见单独施工规范。"
+      },
+      "content_screening": {
+        "method": "Full-document page-text extraction for all physical pages, followed by targeted review of selected pages and comparison of title, edition/date, author metadata, page headings and document purpose.",
+        "summary": "共29页全文字提取；筛查盒马自有品牌、鲜花零售、全天居民消费场景和内容营销。影像页把产品品牌、零售卖场与家庭生活作为连续叙述。"
+      },
+      "open_questions": [
+        "元数据标题日期与最后修改日期不同；最终发布/审批状态、作者、上述门店和商品组合是否仍为当前版本均未核验。"
+      ],
+      "report": "meta/brand-vi-research/round8-sensorial-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "role": "main_sample",
+      "source_id": "7a5a4a7d8be38271",
+      "name": "【手册VI 566】wow colour新版品牌手册",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 566】wow colour新版品牌手册.pdf",
+      "total_pages": 51,
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          13,
+          14,
+          15,
+          27,
+          48
+        ],
+        "individually_opened_pages": [
+          14,
+          15
+        ]
+      },
+      "inspection_method": "Original PDF text was extracted page by page with .tmp/commercial-art-scan/pdf_scan.py for document screening. Five selected physical pages were rendered from the original PDF at a 1400-pixel long edge into a contact sheet, and two selected physical pages were separately rendered at the same size. The contact sheet and both full-page PNGs were opened and visually inspected with view_image. Extraction identified candidate pages; it was not treated as visual review.",
+      "findings": [
+        "p.14大型彩妆人像、促销牌、产品排面和柜台共同构成横向陈列面；p.15用顾客在镜前试妆的照片交代观看与操作尺度。",
+        "p.13概念门店渲染和p.48门店发展时间线补足方案与历史层次。"
+      ],
+      "source_identity": {
+        "file_title": "wow colour新版品牌手册_0415-印刷版_预览",
+        "metadata_creation_date": "2022-04-15",
+        "metadata_modified_date": "2022-08-19",
+        "metadata_author": "未列",
+        "creator": "Adobe Illustrator 25.0 (Windows)",
+        "document_type": "品牌手册、零售空间与购物体验图像案例",
+        "identity_note": "包含门店视觉渲染、陈列和顾客购物照片，并有品牌发展时间线。"
+      },
+      "content_screening": {
+        "method": "Full-document page-text extraction for all physical pages, followed by targeted review of selected pages and comparison of title, edition/date, author metadata, page headings and document purpose.",
+        "summary": "共51页全文字提取；筛查视觉/陈列、购物体验、入驻品牌与发展历史。p.13为门店空间效果图，p.14–15转为陈列与顾客实拍，图像类型并置。"
+      },
+      "open_questions": [
+        "p.13的效果图与不同城市实店图之间的店装版本、面积变体和执行日期未说明。"
+      ],
+      "report": "meta/brand-vi-research/round8-sensorial-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "role": "main_sample",
+      "source_id": "122196a9c50518dd",
+      "name": "【手册VI 1025】品牌手册丨MARSMART火星宠物超市品牌介绍",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1025】品牌手册丨MARSMART火星宠物超市品牌介绍.pdf",
+      "total_pages": 19,
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          5,
+          6,
+          9,
+          14,
+          18
+        ],
+        "individually_opened_pages": [
+          6,
+          14
+        ]
+      },
+      "inspection_method": "Original PDF text was extracted page by page with .tmp/commercial-art-scan/pdf_scan.py for document screening. Five selected physical pages were rendered from the original PDF at a 1400-pixel long edge into a contact sheet, and two selected physical pages were separately rendered at the same size. The contact sheet and both full-page PNGs were opened and visually inspected with view_image. Extraction identified candidate pages; it was not treated as visual review.",
+      "findings": [
+        "p.6以大型圆形中心陈列、周边购物车、橙色货架通道和高处环形灯组构成沉浸式超市空间图；画框做成浏览器卡片样式。",
+        "p.14记录上海商场快闪店及日期（2023-04-29至07-23），橙色门头、宠物形象和卡片式拼图强化可传播性。"
+      ],
+      "source_identity": {
+        "file_title": "MARSMART-0504",
+        "metadata_creation_date": "2023-05-05",
+        "metadata_modified_date": "2023-05-05",
+        "metadata_author": "未列",
+        "creator": "Adobe Illustrator 25.0 (Macintosh)",
+        "document_type": "品牌介绍、沉浸式零售概念与发展计划",
+        "identity_note": "门店构想与未来发展规划和有日期的上海快闪案例同册呈现；门店图有概念渲染与实景案例两种身份。"
+      },
+      "content_screening": {
+        "method": "Full-document page-text extraction for all physical pages, followed by targeted review of selected pages and comparison of title, edition/date, author metadata, page headings and document purpose.",
+        "summary": "共19页全文字提取；重点筛查拟人IP、宠物超市空间、智慧门店、快闪和门店发展地图。地图包含2023–2025计划，属于文件中的发展规划表述。"
+      },
+      "open_questions": [
+        "p.6渲染空间是否按图施工，p.14快闪后的门店状态，以及未来店数规划是否实现未核验。"
+      ],
+      "report": "meta/brand-vi-research/round8-sensorial-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "role": "main_sample",
+      "source_id": "d115a88c7150aa33",
+      "name": "【手册VI 1005】佰兹果品牌手册内容提报",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1005】佰兹果品牌手册内容提报【水果生鲜】【品牌手册】【品牌定位】 8161 3.pdf",
+      "total_pages": 32,
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          3,
+          6,
+          20,
+          23,
+          24
+        ],
+        "individually_opened_pages": [
+          20,
+          24
+        ]
+      },
+      "inspection_method": "Original PDF text was extracted page by page with .tmp/commercial-art-scan/pdf_scan.py for document screening. Five selected physical pages were rendered from the original PDF at a 1400-pixel long edge into a contact sheet, and two selected physical pages were separately rendered at the same size. The contact sheet and both full-page PNGs were opened and visually inspected with view_image. Extraction identified candidate pages; it was not treated as visual review.",
+      "findings": [
+        "p.20以车厘子礼赠需求解释小规格包装的零售策略；p.24并置分选线中工作人员与装入透明托盒的红色水果包装。",
+        "p.24写有小规格气调包装及23天锁鲜主张，红色品牌贴标与透明盒内果物同时可见。"
+      ],
+      "source_identity": {
+        "file_title": "元数据题名为空",
+        "metadata_creation_date": "2021-08-03",
+        "metadata_modified_date": "2022-03-08",
+        "metadata_author": "空白",
+        "creator": "PScript5.dll Version 5.2.2",
+        "document_type": "内容提报/品牌提案",
+        "identity_note": "多个页面标有需要补充资料/数据，文件身份是品牌内容提报，不是最终包装规范。"
+      },
+      "content_screening": {
+        "method": "Full-document page-text extraction for all physical pages, followed by targeted review of selected pages and comparison of title, edition/date, author metadata, page headings and document purpose.",
+        "summary": "共32页全文字提取；筛查鲜果购买场景、礼赠定位、产地/分拣、气调包装和需补数据的页面。页面把个人食用、家人分享、探亲礼赠与鲜果包装区分开。"
+      },
+      "open_questions": [
+        "文稿多处仍要求补资料/数据；23天保鲜主张没有随页给出检测或流通条件，包装最终设计/量产状态未核验。"
+      ],
+      "report": "meta/brand-vi-research/round8-sensorial-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "role": "main_sample",
+      "source_id": "bcdd212c2ca2176f",
+      "name": "【手册VI 1233】好望水品牌手册",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1233】好望水品牌手册.pdf",
+      "total_pages": 31,
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          7,
+          8,
+          10,
+          15,
+          17
+        ],
+        "individually_opened_pages": [
+          8,
+          15
+        ]
+      },
+      "inspection_method": "Original PDF text was extracted page by page with .tmp/commercial-art-scan/pdf_scan.py for document screening. Five selected physical pages were rendered from the original PDF at a 1400-pixel long edge into a contact sheet, and two selected physical pages were separately rendered at the same size. The contact sheet and both full-page PNGs were opened and visually inspected with view_image. Extraction identified candidate pages; it was not treated as visual review.",
+      "findings": [
+        "p.8将橙/桃口味瓶与果实气泡近照相叠；手写中文瓶名、环状果物图和淡墨山形把SKU差异放进共同构图。",
+        "p.15红色招牌从旧门洞上方显出，入口暗部与室内陈列形成视觉纵深，文字交代活动场地与时间。"
+      ],
+      "source_identity": {
+        "file_title": "240628_好望水品牌手册（竖版）",
+        "metadata_creation_date": "2024-06-28",
+        "metadata_modified_date": "2024-06-28",
+        "metadata_author": "未列",
+        "creator": "Adobe Illustrator 27.6 (Windows)",
+        "document_type": "品牌手册、植物饮料产品页与活动案例",
+        "identity_note": "产品包装系列、生活方式图像及快闪/艺术活动案例并列。"
+      },
+      "content_screening": {
+        "method": "Full-document page-text extraction for all physical pages, followed by targeted review of selected pages and comparison of title, edition/date, author metadata, page headings and document purpose.",
+        "summary": "共31页全文字提取；筛查饮品系列、成分/果汁含量文字、品牌活动和城市生活方式。p.15标注2022年南海大地艺术节快闪店。"
+      },
+      "open_questions": [
+        "产品配方和果汁含量自述未独立核实；活动照片及地点记录来自手册，未查第三方项目档案。"
+      ],
+      "report": "meta/brand-vi-research/round8-sensorial-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "role": "main_sample",
+      "source_id": "d6838370c7daac6a",
+      "name": "【手册VI 1239】蔡澜点心品牌手册",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1239】蔡澜点心品牌手册.pdf",
+      "total_pages": 42,
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          16,
+          17,
+          19,
+          33,
+          37
+        ],
+        "individually_opened_pages": [
+          16,
+          37
+        ]
+      },
+      "inspection_method": "Original PDF text was extracted page by page with .tmp/commercial-art-scan/pdf_scan.py for document screening. Five selected physical pages were rendered from the original PDF at a 1400-pixel long edge into a contact sheet, and two selected physical pages were separately rendered at the same size. The contact sheet and both full-page PNGs were opened and visually inspected with view_image. Extraction identified candidate pages; it was not treated as visual review.",
+      "findings": [
+        "p.16近摄厨师手部装饰点心，以产品研发负责人介绍配合人物工作照，手艺与商品关联。",
+        "p.37把春季点心、花束、门店/活动视觉和用户社交帖文并排，礼物、用餐与打卡成为同一传播链。"
+      ],
+      "source_identity": {
+        "file_title": "2024年0708蔡澜点心品牌手册",
+        "metadata_creation_date": "2024-07-08",
+        "metadata_modified_date": "2024-07-08",
+        "metadata_author": "未列",
+        "creator": "Adobe Illustrator 28.0 (Macintosh)",
+        "document_type": "品牌手册与营销案例汇编",
+        "identity_note": "有研发负责人/研发合作、食材精选、招牌产品与具体营销案例页；含文件内自报曝光量。"
+      },
+      "content_screening": {
+        "method": "Full-document page-text extraction for all physical pages, followed by targeted review of selected pages and comparison of title, edition/date, author metadata, page headings and document purpose.",
+        "summary": "共42页全文字提取；筛查研发合作、食材、招牌点心、营销案例和活动时间。p.37标明2024年3月春季“打包春天”计划并呈现社交平台图像。"
+      },
+      "open_questions": [
+        "页面自报活动曝光量1.87亿+，口径和转化未核实；活动照记录的是具体案例而非长期门店陈列标准。"
+      ],
+      "report": "meta/brand-vi-research/round8-sensorial-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "role": "main_sample",
+      "source_id": "13cac252ca65a0bc",
+      "name": "【手册VI 1110】B&C法式轻奢烘焙品牌手册",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1110】B&C法式轻奢烘培品牌手册.pdf",
+      "total_pages": 75,
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          4,
+          19,
+          21,
+          30,
+          34
+        ],
+        "individually_opened_pages": [
+          19,
+          30
+        ]
+      },
+      "inspection_method": "Original PDF text was extracted page by page with .tmp/commercial-art-scan/pdf_scan.py for document screening. Five selected physical pages were rendered from the original PDF at a 1400-pixel long edge into a contact sheet, and two selected physical pages were separately rendered at the same size. The contact sheet and both full-page PNGs were opened and visually inspected with view_image. Extraction identified candidate pages; it was not treated as visual review.",
+      "findings": [
+        "p.19用饮品杯、杯套、雪顶甜点与野兽派联名商品图呈现可携出门的合作包装；黑色文字栏与灰纹理产品背景强化联名对象。",
+        "p.30将五感方向列为松弛感、原生感、存在感、社交感、氛围感，并以核心感知/贴近消费者做品牌主张。"
+      ],
+      "source_identity": {
+        "file_title": "品牌介绍",
+        "metadata_creation_date": "2024-01-24",
+        "metadata_modified_date": "2024-01-24",
+        "metadata_author": "未列",
+        "creator": "Adobe Illustrator 26.2 (Macintosh)",
+        "document_type": "品牌/集团介绍与合作案例汇编",
+        "identity_note": "同册涉及多个烘焙餐饮概念、合作商品、门店场景和五感主张。"
+      },
+      "content_screening": {
+        "method": "Full-document page-text extraction for all physical pages, followed by targeted review of selected pages and comparison of title, edition/date, author metadata, page headings and document purpose.",
+        "summary": "共75页全文字提取；自定义字体导致部分文本抽取乱码，因此对页名/版式重点依靠视觉核看。筛查品牌概念、联名、场景力量与五感页面。"
+      },
+      "open_questions": [
+        "作者和审批状态未列；五感词尚未定义为可执行的摄影、包装、店内陈列或感官测试准则。"
+      ],
+      "report": "meta/brand-vi-research/round8-sensorial-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "role": "main_sample",
+      "source_id": "7e25c656bd4ad2a5",
+      "name": "【手册VI 1032】品牌手册丨新锐床垫品牌栖作品牌手册",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1032】品牌手册丨新锐床垫品牌栖作品牌手册.pdf",
+      "total_pages": 30,
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          4,
+          5,
+          6,
+          13,
+          18
+        ],
+        "individually_opened_pages": [
+          5,
+          13
+        ]
+      },
+      "inspection_method": "Original PDF text was extracted page by page with .tmp/commercial-art-scan/pdf_scan.py for document screening. Five selected physical pages were rendered from the original PDF at a 1400-pixel long edge into a contact sheet, and two selected physical pages were separately rendered at the same size. The contact sheet and both full-page PNGs were opened and visually inspected with view_image. Extraction identified candidate pages; it was not treated as visual review.",
+      "findings": [
+        "p.5爆炸图把床垫罩层、弹性层和填充层分开，旁边将可拆卸关系连到用料/价格透明；抽象主张变成逐层可读的结构。",
+        "p.13拉链布标、弹簧、手捏泡棉三种局部照片对应材料供应与结构说明。"
+      ],
+      "source_identity": {
+        "file_title": "品牌手册2023 - 4",
+        "metadata_creation_date": "2023-04-21",
+        "metadata_modified_date": "2023-04-24",
+        "metadata_author": "未列",
+        "creator": "Adobe Illustrator 24.0 (Windows)",
+        "document_type": "耐用品品牌手册与产品解释页",
+        "identity_note": "围绕可拆卸床垫、材料/工艺与睡眠场景的品牌说明，不是材料测试或完整产品规格报告。"
+      },
+      "content_screening": {
+        "method": "Full-document page-text extraction for all physical pages, followed by targeted review of selected pages and comparison of title, edition/date, author metadata, page headings and document purpose.",
+        "summary": "共30页全文字提取；筛查可拆卸产品、可变体验、可持续主张、材料工艺和门店展览。"
+      },
+      "open_questions": [
+        "材料安全、寿命、舒适度和拆解服务承诺需要规格/检测/服务记录；图片展示结构但不构成性能验证。"
+      ],
+      "report": "meta/brand-vi-research/round8-sensorial-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "role": "main_sample",
+      "source_id": "5dee616f2c5eaaa7",
+      "name": "【必看081】暴龙眼镜品牌手册",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【必看081】暴龙眼镜品牌手册.pdf",
+      "total_pages": 34,
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          16,
+          18,
+          23,
+          28,
+          31
+        ],
+        "individually_opened_pages": [
+          18,
+          31
+        ]
+      },
+      "inspection_method": "Original PDF text was extracted page by page with .tmp/commercial-art-scan/pdf_scan.py for document screening. Five selected physical pages were rendered from the original PDF at a 1400-pixel long edge into a contact sheet, and two selected physical pages were separately rendered at the same size. The contact sheet and both full-page PNGs were opened and visually inspected with view_image. Extraction identified candidate pages; it was not treated as visual review.",
+      "findings": [
+        "p.18两种门店效果图共享弧形亮白门楣、纵向细纹、浅色陈列柜和光滑地面，给出远看识别与进店后浏览的同一方案。",
+        "p.31以彩色镜架全貌配黑底局部特写，分别读出镜片颜色、镜框轮廓、镜腿和组合标识。"
+      ],
+      "source_identity": {
+        "file_title": "元数据题名为空",
+        "metadata_creation_date": "2021-01-26",
+        "metadata_modified_date": "2024-10-23",
+        "metadata_author": "未列",
+        "creator": "Adobe InDesign 15.0 (Macintosh)",
+        "document_type": "品牌手册、零售形象页与产品介绍",
+        "identity_note": "p.16/18门店形象含空间渲染，p.23经销门店以照片/地址形式出现，p.31是产品工艺说明。"
+      },
+      "content_screening": {
+        "method": "Full-document page-text extraction for all physical pages, followed by targeted review of selected pages and comparison of title, edition/date, author metadata, page headings and document purpose.",
+        "summary": "共34页全文字提取；筛查门店形象、店面分布、品牌活动和眼镜产品工艺。"
+      },
+      "open_questions": [
+        "渲染方案与p.23列出的实店照片是否对应同一店装版次/日期未注明；配件实际材料、耐久数据未在视觉页上核实。"
+      ],
+      "report": "meta/brand-vi-research/round8-sensorial-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "role": "main_sample",
+      "source_id": "676c342e66029415",
+      "name": "【手册VI 709】Storymix美妆品牌手册",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 709】Storymix美妆品牌手册【美妆个护】【品牌定位】【品牌手册】.pdf",
+      "total_pages": 29,
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          6,
+          22,
+          24,
+          25,
+          28
+        ],
+        "individually_opened_pages": [
+          6,
+          25
+        ]
+      },
+      "inspection_method": "Original PDF text was extracted page by page with .tmp/commercial-art-scan/pdf_scan.py for document screening. Five selected physical pages were rendered from the original PDF at a 1400-pixel long edge into a contact sheet, and two selected physical pages were separately rendered at the same size. The contact sheet and both full-page PNGs were opened and visually inspected with view_image. Extraction identified candidate pages; it was not treated as visual review.",
+      "findings": [
+        "p.6黑白人物背影配身体上的花朵与浴室主张文字，留出大片暖灰色作为私密护理的图像氛围。",
+        "p.25三种不同色瓶置于阶梯台座，以对应色块、简单线描图标和短说明区分产品系列。"
+      ],
+      "source_identity": {
+        "file_title": "storymix品牌PPT(最终)20211019",
+        "metadata_creation_date": "2021-10-19",
+        "metadata_modified_date": "2022-12-13",
+        "metadata_author": "未列",
+        "creator": "Adobe Illustrator 24.0 (Windows)",
+        "document_type": "身体护理品牌主张与产品介绍/系列页",
+        "identity_note": "浴室、身体护理和香氛生活方式作为品牌主题；产品页面有成组泵瓶与短文案。"
+      },
+      "content_screening": {
+        "method": "Full-document page-text extraction for all physical pages, followed by targeted review of selected pages and comparison of title, edition/date, author metadata, page headings and document purpose.",
+        "summary": "共29页全文字提取；筛查品牌主张、身体护理产品和使用场景。主要系列产品页集中在物理页22–28。"
+      },
+      "open_questions": [
+        "“最终”来自元数据题名而非可见审批标记；香气/护理功效文字为品牌自述，实际配方与货架阅读效果未核实。"
+      ],
+      "report": "meta/brand-vi-research/round8-sensorial-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "role": "main_sample",
+      "source_id": "5776306169d4ccd7",
+      "name": "【手册VI 469】POP MART（泡泡玛特）潮流玩具品牌介绍",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 469】POP MART（泡泡玛特）潮流玩具品牌介绍【潮玩盲盒】【IP营销】【线下活动】.pdf",
+      "total_pages": 65,
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          25,
+          40,
+          44,
+          47,
+          51
+        ],
+        "individually_opened_pages": [
+          40,
+          44
+        ]
+      },
+      "inspection_method": "Original PDF text was extracted page by page with .tmp/commercial-art-scan/pdf_scan.py for document screening. Five selected physical pages were rendered from the original PDF at a 1400-pixel long edge into a contact sheet, and two selected physical pages were separately rendered at the same size. The contact sheet and both full-page PNGs were opened and visually inspected with view_image. Extraction identified candidate pages; it was not treated as visual review.",
+      "findings": [
+        "p.40将望京门店说明为零售、展品、文化三种空间组合，整页黑网格上排多个商品柜、角色与内部空间照片。",
+        "p.44以MOLLY主题为主，红/黄空间、角色雕塑、打卡墙、陈列柜和顾客照片构成参观路径的拼图。"
+      ],
+      "source_identity": {
+        "file_title": "PowerPoint 演示文稿",
+        "metadata_creation_date": "2021-02-24",
+        "metadata_modified_date": "2021-11-17",
+        "metadata_author": "Microsoft Office 用户（泛化字段）",
+        "creator": "Microsoft PowerPoint 2016",
+        "document_type": "公司/零售介绍与城市门店案例展示",
+        "identity_note": "逐店以城市/商场命名的页组并置零售、角色展陈和可拍照场景；不是标准施工图册。"
+      },
+      "content_screening": {
+        "method": "Full-document page-text extraction for all physical pages, followed by targeted review of selected pages and comparison of title, edition/date, author metadata, page headings and document purpose.",
+        "summary": "共65页全文字提取；筛查线下销售网络与门店页组。p.40北京望京、p.44上海万象城、p.47武汉、p.51福州等位置按城市展开。"
+      },
+      "open_questions": [
+        "案例拍摄时间、各店当前状态和不同城市店装授权/执行差异未核验；作者字段不是具名作者。"
+      ],
+      "report": "meta/brand-vi-research/round8-sensorial-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "role": "supplementary_same_brand_comparison",
+      "source_id": "8e2cdb2133bc39bd",
+      "name": "【手册VI 300】BABYCARE母婴用品品牌手册",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 300】BABYCARE母婴用品品牌手册.pdf",
+      "total_pages": 26,
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          8,
+          13,
+          16,
+          20,
+          23
+        ],
+        "individually_opened_pages": [
+          8,
+          23
+        ]
+      },
+      "inspection_method": "Original PDF text was extracted page by page for screening; physical pages 8, 13, 16, 20, 23 were rendered into a contact sheet and opened with view_image; physical pages 8 and 23 were separately rendered from the PDF and opened with view_image. For the related PPTX, full-slide PNGs for slides 6 and 12 were opened with view_image from the parent round-6 cache. An interim montage reconstructed from extracted PPTX media was only a material-location aid, not complete slide rendering.",
+      "findings": [
+        "PDF p.8 presents cotton tissue, sippy cups and a divided feeding bowl on a pale background with product-power rankings and claimed cumulative sales.",
+        "PDF p.13 includes designer profiles with design sketches; p.16 has channel/store photos; p.20 records a 2020 Shanghai CBME exhibition; p.23 records a 2020 Global Harbor popup.",
+        "The related PPTX complete slide-6 render shows a white-background multi-category grid, including a cup category also present in PDF p.8. The complete slide-12 render shows a Shanghai store collage with blue ceiling fixture, shelves and display islands. PDF p.16 and PPTX slide 12 overlap in retail-channel/store subject matter; no claim is made that they reproduce the same photographs.",
+        "The PDF extends the brand scope with designer sketching, the CBME fair and a dated mall popup; it is a complementary same-brand file rather than a distinct main brand sample."
+      ],
+      "source_identity": {
+        "file_title": "元数据标题为空",
+        "metadata_creation_date": "2020-11-02",
+        "metadata_modified_date": "2022-11-23",
+        "metadata_author": "未列",
+        "creator": "Keynote 讲演",
+        "document_type": "BABYCARE品牌/产品力、渠道与活动介绍",
+        "identity_note": "PDF中出现产品销量宣称、设计团队、渠道门店与活动案例，不是产品检验资料。"
+      },
+      "content_screening": {
+        "method": "Full-document text extraction for all 26 PDF pages; related PPTX text was screened across all 18 slides. Only source pages listed under visually_checked_pages are claimed as PDF visual review.",
+        "summary": "PDF p.8 product-power layout; p.13 designer profiles/sketches; p.16 national channel network; p.20 CBME 2020; p.23 Global Harbor popup. Related PPTX text screening identified product power at slide 6, retail slides 10–13 (complete-slide renders viewed only for 6 and 12), and marketing/event subjects on slides 15–17; those other slides were not full-page visually inspected in this comparison."
+      },
+      "open_questions": [
+        "PDF p.8 sales/rank claims are source claims, not independently verified.",
+        "Actual dates/versions of store photos and whether retail plans persisted are unverified.",
+        "PPTX slide 11 has no available full-slide render and was not visually inspected as a complete page; its image layout is not described here."
+      ],
+      "comparison_deck": {
+        "name": "【手册VI 1010】BABYCARE母婴品牌手册.pptx",
+        "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1010】BABYCARE母婴品牌手册.pptx",
+        "total_slides": 18,
+        "full_text_screened_slides": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "complete_slide_renders_viewed": [
+          {
+            "physical_slide": 6,
+            "absolute_path": "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round6\\presentations\\1010\\slide-006.png",
+            "visual_method": "Complete rendered slide PNG opened through view_image."
+          },
+          {
+            "physical_slide": 12,
+            "absolute_path": "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round6\\presentations\\1010\\slide-012.png",
+            "visual_method": "Complete rendered slide PNG opened through view_image."
+          }
+        ],
+        "slide_11_status": "No complete slide-11 render was available; a temporary montage of extracted embedded media is not evidence of its complete slide layout.",
+        "visual_scope_note": "Only slides 6 and 12 are reported as complete-slide visual review. Full text screening located product/store/event subject matter elsewhere but does not establish their complete visual layouts."
+      },
+      "report": "meta/brand-vi-research/round8-sensorial-breadth.md",
+      "round_role": "new_source_sample"
+    }
+  ],
+  "web_sources": [],
+  "topic_evidence": {
+    "sensorial": {
+      "round": 8,
+      "scope": "Breadth review of 12 main consumer-product/packaging/lifestyle/retail files plus one supplementary same-brand BABYCARE PDF comparison file.",
+      "selection_method": "Main PDFs were chosen from coverage.json records with review_status=awaiting_content_and_visual_review and exact_duplicate_canonical_path equal to absolute_path. Scout index and per-source records were used only for structure preparation; extracted/scout text did not count as visual review. BABYCARE PDF was initially reviewed as a candidate, then replaced by Hema in the main 12 after comparing overlapping same-brand scope with the separate round-6 PPTX; the PDF is retained here as supplementary evidence.",
+      "method_summary": "For each of the 12 main PDFs, pdf_scan.py extracted page text across all physical pages; five selected pages were rendered from the original PDF into one contact sheet and two pages were separately rendered at 1400px long edge. Every contact sheet and both separate page PNGs were visually opened with view_image. The same visual scope was recorded for the supplementary 26-page BABYCARE PDF. No web search or remote sources were used. Rendered source pages remain only in .tmp."
+    }
+  },
+  "totals": {
+    "local_source_files": 13,
+    "new_source_files": 13,
+    "recovered_and_rechecked_files": 0,
+    "unique_cited_web_urls": 0
+  }
+}

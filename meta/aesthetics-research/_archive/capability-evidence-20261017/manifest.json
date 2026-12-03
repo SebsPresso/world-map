@@ -1,0 +1,57 @@
+[
+  {
+    "path": "brand-design/capabilities/index.md",
+    "snapshot": "brand-design/capabilities/index.md.txt",
+    "sha256_raw": "4680803cf0f1ffab8a225777a683f4dd8c659234ec1acd5ad3983903af2fde95"
+  },
+  {
+    "path": "brand-design/capabilities/diagnosis.md",
+    "snapshot": "brand-design/capabilities/diagnosis.md.txt",
+    "sha256_raw": "02874d149e7f67b814b28cfae634883a6e2dbf23054542a759bef7b7017d6e95"
+  },
+  {
+    "path": "brand-design/capabilities/system-rules.md",
+    "snapshot": "brand-design/capabilities/system-rules.md.txt",
+    "sha256_raw": "5e0488ef254bda959fdc7f277650589c8df5d292b47c91bf4eb30cb1a35f5e39"
+  },
+  {
+    "path": "brand-design/capabilities/candidate-generation.md",
+    "snapshot": "brand-design/capabilities/candidate-generation.md.txt",
+    "sha256_raw": "5e7432181622e3c3fe01a0ee7e2e0901e8f819f3ed2d7e5ad8381d211e2923ba"
+  },
+  {
+    "path": "brand-design/capabilities/perceptual-translation.md",
+    "snapshot": "brand-design/capabilities/perceptual-translation.md.txt",
+    "sha256_raw": "5fbcf098bc6273316858574561e36235e00d613f663a850981210964669ada1a"
+  },
+  {
+    "path": "brand-design/validate.md",
+    "snapshot": "brand-design/validate.md.txt",
+    "sha256_raw": "425fabf7ce2a4041ae12787e0f510bd3df4b7e1e395a132b7630e6d9bad279ce"
+  },
+  {
+    "path": "brand-design/walkthrough.md",
+    "snapshot": "brand-design/walkthrough.md.txt",
+    "sha256_raw": "6024b1de6db0e3976c914fdcac123a26d5159e6c0594ef33c3f6789f9c9ab597"
+  },
+  {
+    "path": "brand-design/toolkit.md",
+    "snapshot": "brand-design/toolkit.md.txt",
+    "sha256_raw": "cff017fd73e0c2d054142d8cb5fbf7495a3b108624d38e4a774f90e0bcbbebb1"
+  },
+  {
+    "path": "aesthetics/brand-form-critique.md",
+    "snapshot": "aesthetics/brand-form-critique.md.txt",
+    "sha256_raw": "914639cf805295d62229f8bcde4cd6ec86e8c3a80a6b966826335191294beae7"
+  },
+  {
+    "path": "aesthetics/brand-capabilities/production-handoff.md",
+    "snapshot": "aesthetics/brand-capabilities/production-handoff.md.txt",
+    "sha256_raw": "0c4fba2555322f7888d3b05e5ba526f08ba2fb271b2472e7277fdb7bf4f46eca"
+  },
+  {
+    "path": "aesthetics/brand-capabilities/evaluation-selection.md",
+    "snapshot": "aesthetics/brand-capabilities/evaluation-selection.md.txt",
+    "sha256_raw": "524fb7987766de7a1fb2a9a69b3babcc1228806a014f7d09b3d9e9993535e8fe"
+  }
+]

@@ -1,0 +1,266 @@
+{
+  "date": "2026-10-15",
+  "task": "World Map公共知识品牌第一轮研究到视觉选优及知识回写",
+  "before": [
+    {
+      "path": "aesthetics/brand-capabilities/index.md",
+      "snapshot": "meta/brand-vi-research/world-map-brand-round1.assets/before/aesthetics/brand-capabilities/index.md.txt",
+      "sha256": "10671efb54881672ee7cee197d7891bb251b31e540864f6c032f13d9764a749b"
+    },
+    {
+      "path": "aesthetics/brand-capabilities/research-strategy.md",
+      "snapshot": "meta/brand-vi-research/world-map-brand-round1.assets/before/aesthetics/brand-capabilities/research-strategy.md.txt",
+      "sha256": "71c0653810655dd64303b78962923428a6e86d146ad1b44376cfb21756e824ab"
+    },
+    {
+      "path": "aesthetics/brand-capabilities/strategy-to-concept.md",
+      "snapshot": "meta/brand-vi-research/world-map-brand-round1.assets/before/aesthetics/brand-capabilities/strategy-to-concept.md.txt",
+      "sha256": "0557bbcefc7df31aafff2434fa0217c84c36c0c3e914fc726ec0bae0d7260011"
+    },
+    {
+      "path": "aesthetics/brand-capabilities/logo-wordmark-craft.md",
+      "snapshot": "meta/brand-vi-research/world-map-brand-round1.assets/before/aesthetics/brand-capabilities/logo-wordmark-craft.md.txt",
+      "sha256": "84d7a4584bb5e91c8963c382fa5d6772c7c176538b2e5ac11529ae6d5c0a945a"
+    },
+    {
+      "path": "aesthetics/brand-capabilities/system-transfer.md",
+      "snapshot": "meta/brand-vi-research/world-map-brand-round1.assets/before/aesthetics/brand-capabilities/system-transfer.md.txt",
+      "sha256": "e473f9313560898ce10dbd4f92fe28d6ee4c5e4bb51d391923502074a03899cb"
+    },
+    {
+      "path": "aesthetics/brand-capabilities/evaluation-selection.md",
+      "snapshot": "meta/brand-vi-research/world-map-brand-round1.assets/before/aesthetics/brand-capabilities/evaluation-selection.md.txt",
+      "sha256": "17f67313891efe44d9033cb3b5c2eb137cb941bdf9ad9e57e8b1ea56b6fde05b"
+    },
+    {
+      "path": "aesthetics/brand-capabilities/production-handoff.md",
+      "snapshot": "meta/brand-vi-research/world-map-brand-round1.assets/before/aesthetics/brand-capabilities/production-handoff.md.txt",
+      "sha256": "1102667616d6f64285e3e57d5ef93d50c87abcade8db9f8dc3caa80b0f57403e"
+    },
+    {
+      "path": "aesthetics/brand-capabilities/agent-execution.md",
+      "snapshot": "meta/brand-vi-research/world-map-brand-round1.assets/before/aesthetics/brand-capabilities/agent-execution.md.txt",
+      "sha256": "830910149207aa4f298439f31d08667348b0ae5d355d60b63f7afc3895ff08cf"
+    },
+    {
+      "path": "aesthetics/brand-capabilities/end-to-end-validation.md",
+      "snapshot": "meta/brand-vi-research/world-map-brand-round1.assets/before/aesthetics/brand-capabilities/end-to-end-validation.md.txt",
+      "sha256": "443a1476db1eef1e3f4e8ff51074d0521496338a68187e60dbb50bbdc99fa22d"
+    },
+    {
+      "path": "aesthetics/brand-capabilities/concept-selection.assets/method-calls.json",
+      "snapshot": "meta/brand-vi-research/world-map-brand-round1.assets/before/aesthetics/brand-capabilities/concept-selection.assets/method-calls.json.txt",
+      "sha256": "4121f8e44e65e8b13fca58a040a8bd949bb07f61a49a2964f57dfa9f5df1d299"
+    },
+    {
+      "path": "aesthetics/00-structures/context-interpretation.md",
+      "snapshot": "meta/brand-vi-research/world-map-brand-round1.assets/before/aesthetics/00-structures/context-interpretation.md.txt",
+      "sha256": "4c68db82ced649c981d813883005fa9b275b52efebd73d05e70b19776939f66e"
+    },
+    {
+      "path": "aesthetics/00-structures/conception-creation.md",
+      "snapshot": "meta/brand-vi-research/world-map-brand-round1.assets/before/aesthetics/00-structures/conception-creation.md.txt",
+      "sha256": "bdc634c54bd2eb3f67cb4cd3a35f67d1df8b8847c81fcd1d11cd2925b7c50b43"
+    },
+    {
+      "path": "aesthetics/00-structures/critique-development.md",
+      "snapshot": "meta/brand-vi-research/world-map-brand-round1.assets/before/aesthetics/00-structures/critique-development.md.txt",
+      "sha256": "2a9aba3b766a79f7f6250b03e838c67a4b0ff96d71cc07d869ee62189cbb5e77"
+    },
+    {
+      "path": "aesthetics/02-methods/translation-generation.md",
+      "snapshot": "meta/brand-vi-research/world-map-brand-round1.assets/before/aesthetics/02-methods/translation-generation.md.txt",
+      "sha256": "6c11a07e522b96ac0122b9a0c4ee0d18b309a5f99bb8af4d99b9790e47e10c06"
+    },
+    {
+      "path": "aesthetics/02-methods/critique-transfer.md",
+      "snapshot": "meta/brand-vi-research/world-map-brand-round1.assets/before/aesthetics/02-methods/critique-transfer.md.txt",
+      "sha256": "24c58fa984b3f4cbff3dc652feb97d8aef6782cc269f4650b1f54d5cb09d0deb"
+    },
+    {
+      "path": "aesthetics/brand-vi-operation-library.md",
+      "snapshot": "meta/brand-vi-research/world-map-brand-round1.assets/before/aesthetics/brand-vi-operation-library.md.txt",
+      "sha256": "5d5bacf8406f6b87b6049f553ac603e78b88f064c839a0bb78cf6a7a050de455"
+    },
+    {
+      "path": "aesthetics/brand-vi-framework.md",
+      "snapshot": "meta/brand-vi-research/world-map-brand-round1.assets/before/aesthetics/brand-vi-framework.md.txt",
+      "sha256": "c679c0deb910eb0c3f35318940c0337d89829776cd26b6ea3dacba8f50d5cea6"
+    },
+    {
+      "path": "aesthetics/brand-vi-exploration-process.md",
+      "snapshot": "meta/brand-vi-research/world-map-brand-round1.assets/before/aesthetics/brand-vi-exploration-process.md.txt",
+      "sha256": "7ffdf44837c06bf69e53ae53c9d19ce2beac0f92b0b0d14c65362b08b461c474"
+    },
+    {
+      "path": "aesthetics/03-applications/brand-vi.md",
+      "snapshot": "meta/brand-vi-research/world-map-brand-round1.assets/before/aesthetics/03-applications/brand-vi.md.txt",
+      "sha256": "ba2681d5723ac2fe8ff6a0ee5b8c507c19987b645dec8167f6481dbec2282395"
+    },
+    {
+      "path": "meta/brand-vi-research/index.md",
+      "snapshot": "meta/brand-vi-research/world-map-brand-round1.assets/before/meta/brand-vi-research/index.md.txt",
+      "sha256": "a0191a1930d85694ee472b74d5a3d16c9f2568bd5889b57350bc01539fda6f94"
+    },
+    {
+      "path": "meta/evolution-log/index.md",
+      "snapshot": "meta/brand-vi-research/world-map-brand-round1.assets/before/meta/evolution-log/index.md.txt",
+      "sha256": "a4f90a5020cf307f4d4874a51897faa697282bb083c12d56e9a902eb7f84207b"
+    },
+    {
+      "path": "meta/aesthetics-research/open-questions.md",
+      "snapshot": "meta/brand-vi-research/world-map-brand-round1.assets/before/meta/aesthetics-research/open-questions.md.txt",
+      "sha256": "d0db36f38e7f388e4018f3fd54e10b56950359d82e349eba56f807d97cab8506"
+    },
+    {
+      "path": "meta/aesthetics-research/catalog.assets/documents.json",
+      "snapshot": "meta/brand-vi-research/world-map-brand-round1.assets/before/meta/aesthetics-research/catalog.assets/documents.json.txt",
+      "sha256": "308f1529d5cc30db6f109485c906676e67dfabe8409a00b1a6f9a1e15aa5b07c"
+    },
+    {
+      "path": "meta/aesthetics-research/content-register.md",
+      "snapshot": "meta/brand-vi-research/world-map-brand-round1.assets/before/meta/aesthetics-research/content-register.md.txt",
+      "sha256": "82099202b353cb7f023a4eef87c0ec9f048df24755b9a00ff81ce9bb94ab6f0c"
+    },
+    {
+      "path": ".vitepress/config.mts",
+      "snapshot": "meta/brand-vi-research/world-map-brand-round1.assets/before/.vitepress/config.mts.txt",
+      "sha256": "1ef945cfc01244581d7172c4db13f600a7090bd9c4981dcff083f33ad05f2569"
+    }
+  ],
+  "knowledge_changes": [
+    {
+      "path": "aesthetics/brand-capabilities/research-strategy.md",
+      "entry": "## agent怎样形成一份可继续的简报",
+      "case": "/meta/brand-vi-research/world-map-brand-round1"
+    },
+    {
+      "path": "aesthetics/brand-capabilities/strategy-to-concept.md",
+      "entry": "## agent可调用的四个概念方法",
+      "case": "/meta/brand-vi-research/world-map-brand-round1"
+    },
+    {
+      "path": "aesthetics/brand-capabilities/evaluation-selection.md",
+      "entry": "## agent可调用的四个比较方法",
+      "case": "/meta/brand-vi-research/world-map-brand-round1"
+    },
+    {
+      "path": "aesthetics/brand-capabilities/logo-wordmark-craft.md",
+      "entry": "## 精修怎样接到选优与交付",
+      "case": "/meta/brand-vi-research/world-map-brand-round1"
+    },
+    {
+      "path": "aesthetics/brand-capabilities/system-transfer.md",
+      "entry": "## 用例怎样改变迁移判断",
+      "case": "/meta/brand-vi-research/world-map-brand-round1"
+    },
+    {
+      "path": "aesthetics/brand-capabilities/production-handoff.md",
+      "entry": "## 例外与接手怎样组织",
+      "case": "/meta/brand-vi-research/world-map-brand-round1"
+    },
+    {
+      "path": "aesthetics/brand-capabilities/agent-execution.md",
+      "entry": "## 仍待补充",
+      "case": "/meta/brand-vi-research/world-map-brand-round1"
+    },
+    {
+      "path": "aesthetics/brand-capabilities/end-to-end-validation.md",
+      "entry": "## 当前进展与下一次实践",
+      "case": "/meta/brand-vi-research/world-map-brand-round1"
+    },
+    {
+      "path": "aesthetics/00-structures/context-interpretation.md",
+      "entry": "## 与相邻节点交接",
+      "case": "/meta/brand-vi-research/world-map-brand-round1"
+    },
+    {
+      "path": "aesthetics/00-structures/conception-creation.md",
+      "entry": "## 起步练习",
+      "case": "/meta/brand-vi-research/world-map-brand-round1"
+    },
+    {
+      "path": "aesthetics/00-structures/critique-development.md",
+      "entry": "## 起步练习",
+      "case": "/meta/brand-vi-research/world-map-brand-round1"
+    },
+    {
+      "path": "aesthetics/02-methods/translation-generation.md",
+      "entry": "## 与制作和批评交接",
+      "case": "/meta/brand-vi-research/world-map-brand-round1"
+    },
+    {
+      "path": "aesthetics/02-methods/critique-transfer.md",
+      "entry": "## M14 迁移时重查条件",
+      "case": "/meta/brand-vi-research/world-map-brand-round1"
+    },
+    {
+      "path": "aesthetics/brand-vi-operation-library.md",
+      "entry": "### E4 沿使用动作扩展物件 图像与信息",
+      "case": "/meta/brand-vi-research/world-map-brand-round1"
+    },
+    {
+      "path": "aesthetics/brand-vi-framework.md",
+      "entry": "## 如何判断答卷交齐",
+      "case": "/meta/brand-vi-research/world-map-brand-round1"
+    },
+    {
+      "path": "aesthetics/brand-vi-exploration-process.md",
+      "entry": "## 每轮复盘保存什么",
+      "case": "/meta/brand-vi-research/world-map-brand-round1"
+    },
+    {
+      "path": "aesthetics/03-applications/brand-vi.md",
+      "entry": "## 调用已有实践",
+      "case": "/meta/brand-vi-research/world-map-brand-round1"
+    },
+    {
+      "path": "aesthetics/brand-capabilities/index.md",
+      "entry": "## 怎样接续补充",
+      "case": "/meta/brand-vi-research/world-map-brand-round1"
+    },
+    {
+      "path": "meta/brand-vi-research/index.md",
+      "entry": "## 研究产物",
+      "case": "/meta/brand-vi-research/world-map-brand-round1"
+    },
+    {
+      "path": "meta/aesthetics-research/open-questions.md",
+      "entry": "## ",
+      "case": "/meta/brand-vi-research/world-map-brand-round1"
+    },
+    {
+      "path": "meta/evolution-log/index.md",
+      "entry": "### 2026-10-15 — 将新增VI案例接入八项能力与认知依赖",
+      "case": "/meta/brand-vi-research/world-map-brand-round1"
+    }
+  ],
+  "scope": "单agent研究、制作与作者比较；浏览器实现检查；无新受众或新agent观察",
+  "changed_existing_files": [
+    "aesthetics/brand-capabilities/index.md",
+    "aesthetics/brand-capabilities/research-strategy.md",
+    "aesthetics/brand-capabilities/strategy-to-concept.md",
+    "aesthetics/brand-capabilities/logo-wordmark-craft.md",
+    "aesthetics/brand-capabilities/system-transfer.md",
+    "aesthetics/brand-capabilities/evaluation-selection.md",
+    "aesthetics/brand-capabilities/production-handoff.md",
+    "aesthetics/brand-capabilities/agent-execution.md",
+    "aesthetics/brand-capabilities/end-to-end-validation.md",
+    "aesthetics/brand-capabilities/concept-selection.assets/method-calls.json",
+    "aesthetics/00-structures/context-interpretation.md",
+    "aesthetics/00-structures/conception-creation.md",
+    "aesthetics/00-structures/critique-development.md",
+    "aesthetics/02-methods/translation-generation.md",
+    "aesthetics/02-methods/critique-transfer.md",
+    "aesthetics/brand-vi-operation-library.md",
+    "aesthetics/brand-vi-framework.md",
+    "aesthetics/brand-vi-exploration-process.md",
+    "aesthetics/03-applications/brand-vi.md",
+    "meta/brand-vi-research/index.md",
+    "meta/evolution-log/index.md",
+    "meta/aesthetics-research/open-questions.md",
+    "meta/aesthetics-research/catalog.assets/documents.json",
+    "meta/aesthetics-research/content-register.md",
+    ".vitepress/config.mts"
+  ]
+}

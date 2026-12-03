@@ -1,0 +1,176 @@
+{
+  "checked_on": "2026-11-10",
+  "verification": "公开网页文字与来源自述核对；没有原作现场、视频完整观看、软件运行、源代码审计或商业效果研究",
+  "sources": [
+    {
+      "id": "AT01",
+      "title": "Interaction of Color",
+      "url": "https://www.albersfoundation.org/alberses/teaching/interaction-of-color",
+      "kind": "基金会教学叙述",
+      "read_scope": "正文关于语境、隔离练习、课程及1963年出版的段落；未读完整原著或图版。",
+      "supports": "颜色外观依具体语境，课程通过渐进比较研究相互作用。",
+      "limits": "不推出普遍情绪、文化含义或品牌效果；不复制文本、图版或教学视频。",
+      "cards": ["K01"]
+    },
+    {
+      "id": "AT02",
+      "title": "One Color Becomes Two",
+      "url": "https://www.albersfoundation.org/learning/workshops/one-color-becomes-two",
+      "kind": "基金会教学页面",
+      "read_scope": "标题与说明文字；未观看嵌入视频。",
+      "supports": "该教学页以一种颜色呈现两种外观为问题。",
+      "limits": "不声称已复核视频步骤、实际演示或本项目感知效果。",
+      "cards": ["K01"]
+    },
+    {
+      "id": "AT03",
+      "title": "Hannah Höch: Watched",
+      "url": "https://www.moma.org/collection/works/38825",
+      "kind": "馆藏条目与展签解释",
+      "read_scope": "作品身份、1925年、媒介和About the work文字；未作原作图像细读。",
+      "supports": "剪贴印刷纸媒介；馆方联系手工艺经验与复制图像的切割重组。",
+      "limits": "性别和社会解释注明为馆方叙述，不把它推广为全部拼贴的意义。",
+      "cards": ["K02"]
+    },
+    {
+      "id": "AT04",
+      "title": "Out of Character: Decoding Chinese Calligraphy",
+      "url": "https://www.metmuseum.org/exhibitions/listings/2014/out-of-character",
+      "kind": "展览机构说明",
+      "read_scope": "徐冰The Character of Characters段，重点Square Word Calligraphy与Book from the Sky的区分；未观看动画。",
+      "supports": "英文方块字书法标年1994；英语以近似毛笔汉字的形式书写，与天书的不可读关系不同。",
+      "limits": "不推定所有语言背景读者的反应，不将不同作品混为伪汉字。",
+      "cards": ["K03"]
+    },
+    {
+      "id": "AT05",
+      "title": "Sol LeWitt's Concepts and Structures",
+      "url": "https://www.nga.gov/educational-resources/new-angles-art/sol-lewitts-concepts-and-structures",
+      "kind": "机构教学说明",
+      "read_scope": "Background、作品与指令说明、解释差异段；未复制教学活动或原作指令。",
+      "supports": "计划交由他人实现，指令具有具体与开放部分，执行者解释带来差异。",
+      "limits": "不是已取得原作重演许可，也不是所有指令艺术的统一法则。",
+      "cards": ["K04"]
+    },
+    {
+      "id": "AT06",
+      "title": "Vera Molnár: Speak to the Eye",
+      "url": "https://www.centrepompidou.fr/en/program/calendar/event/PA7jRZ5",
+      "kind": "回顾展机构说明",
+      "read_scope": "关于imaginary machine、形态家族、迭代与1970年代引入无序的正文；未读日记或程序。",
+      "supports": "计算机之前已有算法式探索，规则与一定程度的无序成为作品问题。",
+      "limits": "不指定未取得的随机算法、百分比或具体作品执行步骤，不采用首创排名作结论。",
+      "cards": ["K05"]
+    },
+    {
+      "id": "AT07",
+      "title": "Software Structures: artist introduction",
+      "url": "https://artport.whitney.org/v2/commissions/software-structures/",
+      "kind": "艺术家项目原文摘要",
+      "read_scope": "Casey Reas署名2004年6月3日的项目说明及协作署名；未运行旧Java／Flash作品。",
+      "supports": "以LeWitt为触发，文字描述元素动态关系，再形成不同软件实现。",
+      "limits": "未读取或审计全部源代码，不提供旧插件安装建议，不把项目改写当原作算法。",
+      "cards": ["K06"]
+    },
+    {
+      "id": "AT08",
+      "title": "Casey Reas: Software Structures",
+      "url": "https://whitney.org/exhibitions/software-structures",
+      "kind": "委托机构项目与版本说明",
+      "read_scope": "2004／2016介绍、文本结构与实现、浏览器恢复段；未运行页面作品。",
+      "supports": "软件、解释与过程的关系，以及2016年恢复时的技术环境变化。",
+      "limits": "页面存在不同历史版本入口；不声称本轮验证当前全部版本可运行。",
+      "cards": ["K06"]
+    },
+    {
+      "id": "AT09",
+      "title": "Xu Bing: Background Story",
+      "url": "https://museum.cornell.edu/exhibition/xu-bing-background-story-2/",
+      "kind": "收藏与展出机构说明",
+      "read_scope": "Background Story系列、杨埙原画、材料、观看生成过程及环境解释段；未现场观看。",
+      "supports": "半透明表面上的光影与异质材料构成图像，作品允许查看生成过程。",
+      "limits": "中国仿传统与环境解释按来源范围采用；不推出整个项目或品牌的环境绩效。",
+      "cards": ["K07"]
+    },
+    {
+      "id": "AT10",
+      "title": "Projects 90: Song Dong",
+      "url": "https://www.moma.org/interactives/exhibitions/projects_archive/projects90/",
+      "kind": "展览机构档案",
+      "read_scope": "正文关于赵湘源物品、房屋木构、家庭历史与母子合作；作品图注2005；未实看装置。",
+      "supports": "物件、整理布置、家庭记忆与特定历史处境的关系。",
+      "limits": "不代表全部中国家庭；不以私人哀伤或匮乏经验作为品牌装饰素材。",
+      "cards": ["K08"]
+    },
+    {
+      "id": "AT11",
+      "title": "Hans Haacke: Condensation Cube",
+      "url": "https://www.moca.org/artworks/condensation-cube",
+      "kind": "馆藏条目与机构解释",
+      "read_scope": "1963—1965馆藏标年、透明亚克力／蒸馏水和温度光照相关过程段；未做物理测量。",
+      "supports": "环境变化与凝结、水滴运动有关，作品被置于系统与过程实践中。",
+      "limits": "不把开放系统解释成容器物理敞开，不证明每个观众引起可见变化，不自动称控制反馈或生命系统。",
+      "cards": ["K09"]
+    },
+    {
+      "id": "AT12",
+      "title": "TV Buddha",
+      "url": "https://njpart.ggcf.kr/collections/205",
+      "kind": "专门机构馆藏条目",
+      "read_scope": "条目正文、1974(2002)日期、佛像／CRT／CCTV媒介和观众入画说明。",
+      "supports": "指定版本的闭路实时再现与观看位置关系。",
+      "limits": "不混同其他版本；不默认包含延迟、递归、存储或数字算法；未观看原作运行。",
+      "cards": ["K10"]
+    },
+    {
+      "id": "AT13",
+      "title": "Pulse Room",
+      "url": "https://www.lozano-hemmer.com/pulse_room.php",
+      "kind": "艺术家工作室项目说明",
+      "read_scope": "开头运作说明、2006年、版本媒介与电影／音乐等来源语境；未读安装手册或运行软件。",
+      "supports": "脉搏映射灯光、松开后的队列推进、最近参与者记录；存在不同灯泡数量版本。",
+      "limits": "本项目的撤回、重复事件和清空规则是新增教学设计，不声称原作具有；展示退场不证明实际数据删除。",
+      "cards": ["K11"]
+    },
+    {
+      "id": "AT14",
+      "title": "RMB City: A Second Life City Planning 04",
+      "url": "https://kadist.org/work/rmb-city-a-second-life-city-planning-04/",
+      "kind": "馆藏作品与项目说明",
+      "read_scope": "2007年印刷作品身份，以及2007—2011虚拟城市、2009—2011开放活动的文字；未进入平台。",
+      "supports": "规划印刷作品与较长时段虚拟城市项目有联系，但不是同一媒介。",
+      "limits": "机构对社会意义的解释不当受众验证；不以馆藏图像代替在线情境。",
+      "cards": ["K12"]
+    },
+    {
+      "id": "AT15",
+      "title": "Unboxing Cao Fei's RMB City",
+      "url": "https://www.mplus.org.hk/en/magazine/unbox-m-rmb-city/",
+      "kind": "策展与数字媒介保存者访谈",
+      "read_scope": "2021年网页介绍及英文视频转录；未观看视频或运行离线版本。",
+      "supports": "在线角色与活动、2011年项目结束后的离线版本，以及未来操作系统模拟的保存问题。",
+      "limits": "访谈的2008与其他页规划期不同，按阶段区分；离线版本不等于原在线社会关系完整延续。",
+      "cards": ["K12"]
+    },
+    {
+      "id": "AT16",
+      "title": "Matters in Media Art",
+      "url": "https://www.moma.org/research/conservation/matters-in-media-art",
+      "kind": "机构保存项目介绍",
+      "read_scope": "时间性媒介作品的安装状态、合作照料和技术条件说明；未执行详细流程。",
+      "supports": "媒介作品维护涉及关系、安装条件及多角色合作。",
+      "limits": "旧项目介绍不作当下全部行业标准的断言；不是品牌项目统一验收或保存规范。",
+      "cards": ["K06", "K07", "K08", "K09", "K12"]
+    },
+    {
+      "id": "AT17",
+      "title": "Understanding SC 2.2.2: Pause, Stop, Hide",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/pause-stop-hide",
+      "kind": "W3C解释性技术文档",
+      "read_scope": "准则文字、自动运动／更新条件及闪烁需另查准则的说明；未开展合规测试。",
+      "supports": "自动运动、更新与闪烁需分别处理；暂停控制不能自动解决闪烁风险。",
+      "limits": "解释性页面，不替代完整适用规范；网页准则不构成物理装置安全认证。",
+      "cards": ["K06", "K11", "K12"]
+    }
+  ]
+}

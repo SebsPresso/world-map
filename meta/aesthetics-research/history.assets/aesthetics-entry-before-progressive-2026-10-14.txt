@@ -1,0 +1,125 @@
+---
+title: 美学
+type: overview
+layer: aesthetics
+group: aesthetics
+status: mature
+last_updated: 2026-10-14
+related:
+  - /aesthetics/00-structures/
+  - /aesthetics/00-structures/learning-path
+  - /aesthetics/00-structures/content-map
+  - /aesthetics/01-learning/relations-to-expression
+  - /worldview/
+  - /thought/
+  - /engineering/
+---
+
+# 美学
+
+从具体观看与制作出发，连接经验、形式、媒介、语境、构想与批评，让知识逐渐成为自己的判断和表达能力。
+
+## 先沿一条线读懂，再按问题取用
+
+![同一组元素在不同配置中形成不同角色](./color-relations-perception.assets/area-and-role.svg)
+
+*本项目教学示意。颜色保持，面积和排列改变。先看差别，不急着背分类。*
+
+**同一组元素，为什么能形成不同的关系？** 从[A2的看图比较](/aesthetics/00-structures/form-relations#先看一组元素如何产生不同关系)开始，再看[字体案例](/aesthetics/brand-vi-typography-system)如何把重量、密度和空间变成角色、参数和分支。随后用[一份自己的样稿](/aesthetics/01-learning/rules-to-practice)换入新内容，让遇到的困难长出下一条规则。
+
+这条路径接通基础关系、设计选择与实际使用。已经有作品时，可以从失败或反馈进入下面的地图，按需要回到基础。
+
+## 认知地图
+
+[认知骨架](/aesthetics/00-structures/)规定六类问题及其交接。已有专题、方法和实践分别进入这些问题，随着新作品、阅读和反馈修订。
+
+| 当前问题 | 节点 | 已接入的储备 |
+|---|---|---|
+| 感到好看或有距离，还说不清原因 | [A1 经验与问题](/aesthetics/00-structures/experience-question) | 观看条件、对象范围、跨尺度与持续观察 |
+| 想解释层次、强调、节奏与空间 | [A2 形式与关系](/aesthetics/00-structures/form-relations) | 明暗、色彩、边缘、面积、密度的联合分析 |
+| 想知道怎样生成、怎样在实际条件下成立 | [A3 媒介与生成](/aesthetics/00-structures/medium-generation) | 作用、过程、痕迹、受光与输出比较 |
+| 想理解意义、背景与判断依据 | [A4 语境与解释](/aesthetics/00-structures/context-interpretation) | 作品身份、材料与文化解释、来源校准 |
+| 有意图，却不知道怎样做成作品 | [A5 构想与创作](/aesthetics/00-structures/conception-creation) | 关系转译、竞争候选、职责配套与联合试作 |
+| 有作品与反馈，需要决定下一步 | [A6 批评与发展](/aesthetics/00-structures/critique-development) | 判断分层、基准保留、整体与局部比较 |
+
+节点按问题灵活进入。艺术课题与VI应用分别确定目标和评价；语境可以先提出问题，生成意外也可以反过来发展构想。
+
+## 开始学习与使用
+
+新VI研究已进入[规则、参照与交接工作台](/aesthetics/03-applications/vi-rules-handoff)。从主方案、输出配方、接手方式到修改接口，使用[规则读解与试作单元](/aesthetics/01-learning/rules-to-practice)逐步练习；来源报告、分类修正与待验证项见[回流记录](/meta/aesthetics-research/vi-intake)。
+
+[从观察与关系走向表达语言](/aesthetics/01-learning/relations-to-expression)把现有观展照片、明暗、色彩和肌理连成一个学习单元，再用纸材料和Hero的真实推导与修订作对照。
+
+[渐进学习路径](/aesthetics/00-structures/learning-path)安排四段选择责任：基础训练中观察和比较关系；语言转化中生成不同候选；课题研究中引入语境、内容与实际条件；独立整合中自己确定问题、媒介、呈现与下一研究。
+
+每轮留下问题、猜想、操作、产物、比较结果和下一决定。已有项目可以按当前困难进入节点，再补相应基础。
+
+## 当代艺术与美育的阅读线
+
+从[经验的时间与行动](/aesthetics/aesthetic-experience)，进入[材料、过程与意味](/aesthetics/form-meaning)，再看[空间中的整体相遇](/aesthetics/realm-conception)。MoMA与艺术家案例提供具体问题，教育研究帮助组织观察、制作与讨论。
+
+沿[学习分支](/aesthetics/01-learning/relations-to-expression#当代艺术分支-从静态关系走向行动)做一组自己的样本，再从[艺术工作台](/aesthetics/03-applications/art-practice#四件可以取用的课题武器)选下一动作。每轮增加一项自己承担的决定，实际所得继续回写方法。
+
+## 基础与解释专题
+
+| 专题 | 主要训练 | 阅读后可以进入什么 |
+|---|---|---|
+| [明度与明暗结构](/aesthetics/value-tonal-structure) | 块面、间隔、边缘、图底与空间 | 关系小稿及表达候选 |
+| [色彩关系](/aesthetics/color-relations-perception) | 邻接、面积、彩度与观看条件 | 颜色职责及联合配置 |
+| [肌理与物质感知](/aesthetics/texture-material-perception) | 材料、作用、时间、尺度、光与分布 | 过程样本及媒介选择 |
+| [商业艺术广域赏析](/aesthetics/commercial-art-development) | 形式、物件、材料、文化与数字行为的比较 | 跨对象研究与迁移候选 |
+| [审美经验](/aesthetics/aesthetic-experience) | 条件、注意、感受与问题形成 | 从观察进入比较和解释 |
+| [形式与意味](/aesthetics/form-meaning) | 形式、过程和语境共同参与意味 | 从关系进入选择与取舍 |
+| [境界与意境](/aesthetics/realm-conception) | 整体经验、媒介与意味 | 从局部操作进入作品和呈现 |
+
+## 品牌VI的专项路径
+
+| 设计任务 | 使用内容 | 本轮应得到什么 |
+|---|---|---|
+| 明确范围与交付 | [VI工作骨架](/aesthetics/brand-vi-framework) | 简报、依赖、关键应用与交接缺口 |
+| 从依据形成方向 | [品牌调性](/aesthetics/brand-tone-strategy)、[品牌感知方向](/aesthetics/brand-sensory-direction) | 关系姿态、体验意图、生成与形式候选 |
+| 形成资产与配套 | [资产推导](/aesthetics/brand-vi-asset-derivation) | 标志、字体、色彩、图形与图像的职责及联合样稿 |
+| 字体怎样成为可扩展系统 | [字体推导路线](/aesthetics/brand-vi-typography-system) | 角色、混排、参数、呼应、替代和内容检验 |
+| 进入不同内容与场景 | [组合与变化规则](/aesthetics/brand-vi-composition-rules) | 稳定项、条件分支、内容及输出变体 |
+| 根据反馈继续探索 | [探索与迭代流程](/aesthetics/brand-vi-exploration-process) | 问题所在层次、下一样稿与保留关系 |
+| 从材料进入表达 | [材料VI推导](/aesthetics/material-vi-derivation) | 特征、操作、资产分工与跨应用比较 |
+
+这些文章保持研究范围和证据状态。VI专项调用通用能力，具体品牌依据、资产及使用条件在项目中重新选择。
+
+## 方法与武器库的调用
+
+[方法调用地图](/aesthetics/02-methods/)将共同方法整理为十五个接口，按观察比较、转译生成、批评迁移使用。已有VI武器库继续负责品牌任务中的具体策略、资产操作和处境。
+
+| 需要解决什么 | 使用入口 |
+|---|---|
+| 找切入点与整体方向 | [切入点与设计方法](/aesthetics/brand-vi-design-reasoning) |
+| 生成解释、动作与候选 | [思考策略与启发式路由](/aesthetics/brand-vi-thinking-routes) |
+| 做出第一组比较产物 | [策略与操作卡](/aesthetics/brand-vi-operation-library) |
+| 查具体困难的处理与代价 | [处境条目](/meta/brand-vi-research/situation-entries) |
+| 回查已有判断与例外 | [阶段性认知](/aesthetics/brand-vi-working-conclusions)、[结论依据表](/meta/brand-vi-research/conclusion-evidence) |
+| 带着问题读并校准来源 | [VI品读方法](/aesthetics/brand-vi-appreciating-method) |
+
+## 实践与研究档案
+
+[艺术工作台](/aesthetics/03-applications/art-practice)、[VI工作台](/aesthetics/03-applications/brand-vi)和[数字表面工作台](/aesthetics/03-applications/digital-surface)连接任务、方法、产物与回返；[自主课题](/aesthetics/01-learning/independent-project)接上四段学习责任与过程档案。
+
+[VI研究总览](/meta/brand-vi-research/)保存各轮调查、原资料范围与修订。按问题使用已提炼的内容，需要查证时再回到对应报告、版本和页面。
+
+[材料工作室第一轮](/meta/brand-vi-research/practice-round1)、[第二轮](/meta/brand-vi-research/practice-round2)和[纸的图形语言](/meta/brand-vi-research/paper-graphic-language)连接语言转化、资产与触点；[颗粒研究](/meta/brand-vi-research/grain-perception-study)、[WorldMap入口探索](/meta/brand-vi-research/world-map-vi-entry-study)、[系统试作](/meta/brand-vi-research/world-map-vi-system-study)、[入口引导](/meta/brand-vi-research/world-map-entry-guidance-study)与[比例适配](/meta/brand-vi-research/world-map-hero-proportion-study)保存反馈诊断与实际修订。
+
+后续调查按[全库品读计划](/meta/brand-vi-research/appreciation-plan)与[覆盖记录](/meta/brand-vi-research/library-coverage)维护。[归位前的入口快照](/meta/evolution-log/aesthetics-entry-before-growth-2026-10-14)保留此前按研究进展组织的完整叙事和链接。
+
+## 当前覆盖与下一缺口
+
+六节点已接入现有知识、操作与案例，整体方向比较与局部关系比较分别说明。明暗、色彩与肌理可以直接进入学习单元；语境和构想已有局部案例储备。
+
+原占位专题、方法调用、应用工作台与研究位置已完成整理。[完整文档目录](/meta/aesthetics-research/content-register)覆盖文章、报告、复核、实践、历史及维护；[问题与证据台账](/meta/aesthetics-research/open-questions)维护源典、学习效果、迁移、实物、来源与统计范围等未决项。
+
+新所得先判断改变哪项问题或决定，再进入专题、方法、案例或台账。新证据可以支持、限制或撤回原判断；需要新增认知问题时审查骨架。教学与源典阅读范围见[依据页](/meta/aesthetics-research/teaching-foundations)。
+
+## 相关链接
+
+- [美学认知骨架](/aesthetics/00-structures/)——节点、交接与生长规则
+- [渐进学习路径](/aesthetics/00-structures/learning-path)——能力责任与课题单元
+- [从观察到表达](/aesthetics/01-learning/relations-to-expression)——已有内容的贯通使用
+- [基石 · 世界观](/worldview/)、[思想](/thought/)、[工程](/engineering/)——跨模块思考工具与应用

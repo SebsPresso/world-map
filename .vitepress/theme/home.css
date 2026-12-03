@@ -1,0 +1,9 @@
+.world-map-home .VPHomeFeatures {
+  margin-top: 48px;
+}
+
+@media (max-width: 720px) {
+  .world-map-home .VPHomeFeatures {
+    margin-top: 28px;
+  }
+}

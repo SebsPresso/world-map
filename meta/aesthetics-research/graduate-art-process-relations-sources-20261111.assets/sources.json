@@ -1,0 +1,239 @@
+{
+  "scope": "第六批新增五篇、四所新院校；20条去重来源/图像/失败/排除记录，与独立作品数分开",
+  "sources": [
+    {
+      "url": "https://sites.rmit.edu.au/artschoolgraduates/2022/art/bafa/sarah-karnis/",
+      "title": "Sarah Karnis – RMIT School of Art Graduates",
+      "read_scope": "官方正文奖项段、Setting a Place作者陈述、九幅过程/工作室图片的图注；另实际检视下列两幅",
+      "supports": [
+        "2022美术本科版画工作室毕业项目",
+        "作者获Firestation Print Studio Graduate Print Access Prize",
+        "家庭劳动与版画操作的作者陈述",
+        "凹版、丝网、缝线与ghost-print测试的图注"
+      ],
+      "limits": [
+        "奖项属于作者/毕业生，不认定每件纸本获奖",
+        "未核尺寸、版数、工序顺序及完整展场",
+        "旧站图片href返回404，但HTML的img src已迁移到artschoolgraduates/files路径",
+        "网页照片是原作复制图，非直接检视原印"
+      ],
+      "id": "P01",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "url": "https://www.londonmet.ac.uk/news/articles/fine-art-graduate-wins-2022-david-skingle-award/",
+      "title": "Fine Art graduate wins 2022 David Skingle Award",
+      "read_scope": "2022-08-25官方全文授奖说明、作者引语、评委评论、夏展图片图注；实际检视唯一现场照片",
+      "supports": [
+        "Marco Carofalo为Fine Art BA毕业生",
+        "2022 David Skingle Prize明确授予CMYK-T790-V850-CNC工作室发展项目",
+        "作者说明对齐和移动大卷纸、模拟机械噪声和拖曳",
+        "配图为学院夏展"
+      ],
+      "limits": [
+        "单幅照片不代表完整展览",
+        "没有设备具体参数及可复现工序链",
+        "不由题名猜设备型号的映射",
+        "网页图像不是原印实物",
+        "校内奖项，不是国际评奖"
+      ],
+      "id": "P02",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "url": "https://sites.rmit.edu.au/artschoolgraduates/files/2022/09/Sarah-Karnis_2022_Setting-a-Place2.jpg",
+      "title": "实际检视网页图像",
+      "read_scope": "凹版/丝网/缝线组合的局部照片，浅圆面、深纹理、边缘针脚；不是整件全景",
+      "supports": "仅支持已见图像内关系",
+      "limits": "未检视原印或实物，不按文件数累计为作品",
+      "id": "P03",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "url": "https://sites.rmit.edu.au/artschoolgraduates/files/2022/09/Sarah-Karnis_2022_experimenting-with-ghostprinting.jpg",
+      "title": "实际检视网页图像",
+      "read_scope": "ghost-print测试局部，浅灰纹理及偏右圆形留白；不是工序动作录像",
+      "supports": "仅支持已见图像内关系",
+      "limits": "未检视原印或实物，不按文件数累计为作品",
+      "id": "P04",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "url": "https://www.londonmet.ac.uk/media/london-metropolitan-university/london-met-photos/professional-service-departments-photos/engagement/pr-and-communications/news-images/2022/august/marco.jpg",
+      "title": "实际检视网页图像",
+      "read_scope": "一张夏展现场图，作者站立与纸张装置；不覆盖全场",
+      "supports": "仅支持已见图像内关系",
+      "limits": "未检视原印或实物，不按文件数累计为作品",
+      "id": "P05",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "url": "https://sites.rmit.edu.au/artschoolgraduates/2022/art/bafa/kerrin-samuel/",
+      "title": "Kerrin Samuel – RMIT School of Art Graduates",
+      "read_scope": "Full author profile and image captions, lines 83–115; process focus 97–102",
+      "supports": [
+        "2022 graduate category",
+        "artist award",
+        "author intent",
+        "plan for five firings stated in process captions",
+        "bisque firing stage"
+      ],
+      "limits": [
+        "No final exhibition sensory experience",
+        "Five completed firings not verified",
+        "Artist-hosted profile is not independent evaluation",
+        "Original image URLs failed; same filenames downloaded from current school path"
+      ],
+      "id": "P06",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "url": "https://sites.rmit.edu.au/artschoolgraduates/files/2022/09/63611A63-0A29-40B5-B9DE-979796A551B5.jpeg",
+      "title": "Kerrin Samuel：实际检视网页图像",
+      "read_scope": "实际图像检视，范围详见对应案例",
+      "supports": "部分形体、布局及阶段状态",
+      "limits": "未核终态、全场、声音、气味或观众效果",
+      "id": "P07",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "url": "https://sites.rmit.edu.au/artschoolgraduates/files/2022/09/C1A17682-D9BD-4C08-876B-0AB5FE18AC91.jpeg",
+      "title": "Kerrin Samuel：实际检视网页图像",
+      "read_scope": "实际图像检视，范围详见对应案例",
+      "supports": "部分形体、布局及阶段状态",
+      "limits": "未核终态、全场、声音、气味或观众效果",
+      "id": "P08",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "url": "https://gsamediacentre.co.uk/news-release-emma-defty-awarded-2022/",
+      "title": "News Release: Emma Defty awarded 2022 Newbery Medal",
+      "read_scope": "Announcement relevant body lines 25–63 and award list",
+      "supports": [
+        "2022 graduation",
+        "award recipient and scope",
+        "project title and official recognition"
+      ],
+      "limits": [
+        "Award applies to graduate overall",
+        "Institutional praise is not outcome measurement"
+      ],
+      "id": "P09",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "url": "https://2022.gsashowcase.net/2022/03/26/emma-defty/",
+      "title": "Emma Defty – Graduate Showcase 2022",
+      "read_scope": "Author introduction, entire Borrowed Time section lines 103–156, all corresponding image captions; other projects read to disambiguate",
+      "supports": [
+        "author intention",
+        "three artifact descriptions",
+        "reuse strategy",
+        "process documentation link"
+      ],
+      "limits": [
+        "1.26x and dial ratios require reconciliation",
+        "Process booklet inaccessible",
+        "No video or actual operation tested",
+        "No environmental or behavior outcome evidence"
+      ],
+      "id": "P10",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "url": "https://issuu.com/edefty/docs/fe-01-ppj-emma_defty-2022",
+      "title": "Process Documentation (linked by author)",
+      "read_scope": "Not read; web open returned non-retryable access error",
+      "supports": [
+        "Only existence of author-provided link"
+      ],
+      "limits": [
+        "Do not cite contents or claim process-log reading"
+      ],
+      "id": "P11",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "url": "https://gsa-multisite.s3.eu-west-2.amazonaws.com/wp-content/uploads/sites/17/2022/05/13045312/Artefact-2.1.jpg",
+      "title": "Emma Defty：实际检视网页图像",
+      "read_scope": "实际图像检视，范围详见对应案例",
+      "supports": "部分形体、布局及阶段状态",
+      "limits": "未核终态、全场、声音、气味或观众效果",
+      "id": "P12",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "url": "https://www.artun.ee/en/calendar/reblow-toolset-piiritus-infinite-site-specific-glassblowing-demonstration/",
+      "title": "EKA Reblow Toolset毕业项目",
+      "read_scope": "官方正文、作者身份及2025-05-16场地日期",
+      "supports": "Craft Studies MA与TASE毕业项目；再吹制及移动工作室的项目说明",
+      "limits": "展前公告，不代替现场记录",
+      "id": "P13",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "url": "https://www.artun.ee/et/kalender/taidestuudiumi-loputoode-maraton/",
+      "title": "EKA毕业答辩日程",
+      "read_scope": "Rait Lõhmus条目与公开答辩说明",
+      "supports": "5月16日项目展示与答辩、同作题名",
+      "limits": "日程不证明全部预定活动实际完成",
+      "id": "P14",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "url": "https://www.artun.ee/en/winners-of-the-young-artist-young-designer-and-young-applied-artist-awards-announced-at-the-tase-25-grad-show-opening/",
+      "title": "EKA2025毕业奖公布",
+      "read_scope": "Rait Lõhmus硕士Young Applied Artist Award段落",
+      "supports": "作者奖层级，不扩写成各单件奖",
+      "limits": "评委评论非独立技术或效果验证",
+      "id": "P15",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "url": "https://www.artun.ee/app/uploads/2025/04/DEKA_Digital_Version_InteractivePDF.pdf",
+      "title": "DEKA作者方法文章：Reblow’ meetod ehk teine klaasipuhumine",
+      "read_scope": "下载校方PDF，物理第17页跨页（印刷32起）文本定点抽读；实际渲染检视五幅配图",
+      "supports": "署名作者回顾、预制器形与工具/操作关系、方法阶段五图",
+      "limits": "4月1日文件元数据，仅方法阶段；产品组图为Rait Lõhmus和Mari Uibo共同创立的Kollektiir，不是5月毕业展清单；未读其余文章或全论文",
+      "sha256": "aefd46a86a12b95217367e50d22d21703f3ccc5607b22867788419a4983a33b1",
+      "id": "P16",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "url": "https://www.artun.ee/et/akadeemia/kestlik-eka/saastvat-arengut-toetavad-loputood/",
+      "title": "EKA可持续议题毕业论文索引",
+      "read_scope": "2025 Rait Lõhmus条目与论文目标链接",
+      "supports": "同题年度与论文入口存在",
+      "limits": "收录不等于环境绩效已测定",
+      "id": "P17",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "url": "https://eka.access.preservica.com/uncategorized/SO_6d87b18c-a390-4c12-ae5a-63313387c178/",
+      "title": "Reblow Toolset论文库入口",
+      "read_scope": "403 Forbidden，未读",
+      "supports": "无正文证据",
+      "limits": "停止该路径，不能声称论文或完整过程已读",
+      "id": "P18",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "url": "https://tase.artun.ee/2025/en",
+      "title": "TASE2025年度入口尝试",
+      "read_scope": "网页工具不可访问，未读",
+      "supports": "无正文证据",
+      "limits": "不用于作品数量或视觉判断",
+      "id": "P19",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "url": "https://sites.rmit.edu.au/artschoolgraduates/2022/art/bafa/jake-christian-brown/",
+      "title": "未采用候选：Jake Christian Brown Paper Detective",
+      "read_scope": "官方毕业页元数据及作品图注",
+      "supports": "候选取舍记录",
+      "limits": "过程丰富但2022毕业页展示作品图注为2021；Super Zine #0 alt与caption年份冲突，不冒充2022毕业新作。仅保留候选排除记录。",
+      "id": "P20",
+      "checked_date": "2026-11-11"
+    }
+  ]
+}

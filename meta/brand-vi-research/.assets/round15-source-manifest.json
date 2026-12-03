@@ -1,0 +1,640 @@
+{
+  "schema_version": 1,
+  "date": "2026-10-11",
+  "round": 15,
+  "completion_status": "stage_results_library_in_progress",
+  "method": "Preserves explicit agent/root actual visual scope declarations. Preparation, source extraction, and validation are not visual reading. Contact-sheet and enlarged scopes remain distinct. Publication of these records does not prove full-document reading or independent outcomes.",
+  "reports": [
+    "meta/brand-vi-research/round15-information-breadth.md"
+  ],
+  "local_sources": [
+    {
+      "catalog_id": "VI643",
+      "title": "Tokyo 2020 Guide（东京2020指南）",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 643】东京 大会 指南手册TOKYO.pdf",
+      "total_pages": 19,
+      "sha256": "cbea8f68adf0aa424c7efb0ed20a75d25a0d5145dd333ef79f96c81f68e5047f",
+      "coverage_status_before_review": "awaiting_content_and_visual_review",
+      "visual_checks_before_review": 0,
+      "contact_sheet_pages": [
+        2,
+        6,
+        7,
+        8,
+        12,
+        14,
+        16
+      ],
+      "full_page_zoom_pages": [
+        6,
+        7,
+        12
+      ],
+      "visually_checked_pages": [
+        2,
+        6,
+        7,
+        8,
+        12,
+        14,
+        16
+      ],
+      "contact_sheet_path": "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round15\\information\\4422c7ddd0e0212d\\contact-sheet.jpg",
+      "full_page_zoom_files": [
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round15\\information\\4422c7ddd0e0212d\\zoom-page-006.png",
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round15\\information\\4422c7ddd0e0212d\\zoom-page-007.png",
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round15\\information\\4422c7ddd0e0212d\\zoom-page-012.png"
+      ],
+      "inspection_method": "对全文做文字提取与目录/相关页筛查；联系表（1400px页缩图）通过view_image实际打开；下列zoom页另以Poppler -scale-to 2200渲染并通过view_image实际打开。visually_checked_pages为联系表可辨页面与原页放大页的并集，contact_sheet_pages和full_page_zoom_pages分别区分浏览尺度。",
+      "findings": "物理PDF页6以奥运/残奥双表、运动项目列与日期列构成横向日历矩阵，格内圆圈/奖牌标记重复编码类别；页7主图以编号圆点定位东京湾与遗产区场馆，角落附日本及东京区域定位小图、比例尺、方位和机场图标，页下才接第1号场馆说明；页12的健康信息通过“主要措施”分组、沿路程布置多个图标说明与风险纠正叉号形成步骤感。地图与比赛表仍是并列的阅读工具，图页不证明现场寻路成效。",
+      "source_identity": "本地PDF标题与PDF文本层标识为TOKYO 2020 Guide，正文第12页出现公益财团法人东京奥运会与残奥会组织委员会署名；第2页标明信息截止2021-07-22。封面文字抽取有编码损坏。",
+      "content_screening": "不是单一VI手册；纳入用于比较赛程矩阵、地域地图、地点档案与行为提示如何互相接续。赛程是截至特定日的指南，不是实时导航。",
+      "report": "meta/brand-vi-research/round15-information-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "catalog_id": "VI290",
+      "title": "British Airways Brand Guidelines v1（2007）",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 290】British-Airways-Brand-guidelines.pdf",
+      "total_pages": 147,
+      "sha256": "b5c0a215461976ce3a6f10a1f20f5d7aa57e6fee2e4819cb4cc6bfadf00006d7",
+      "coverage_status_before_review": "awaiting_content_and_visual_review",
+      "visual_checks_before_review": 0,
+      "contact_sheet_pages": [
+        2,
+        9,
+        10,
+        61,
+        66,
+        81,
+        85
+      ],
+      "full_page_zoom_pages": [
+        66,
+        85
+      ],
+      "visually_checked_pages": [
+        2,
+        9,
+        10,
+        61,
+        66,
+        81,
+        85
+      ],
+      "contact_sheet_path": "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round15\\information\\5aa0d8187e5504d5\\contact-sheet.jpg",
+      "full_page_zoom_files": [
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round15\\information\\5aa0d8187e5504d5\\zoom-page-066.png",
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round15\\information\\5aa0d8187e5504d5\\zoom-page-085.png"
+      ],
+      "inspection_method": "对全文做文字提取与目录/相关页筛查；联系表（1400px页缩图）通过view_image实际打开；下列zoom页另以Poppler -scale-to 2200渲染并通过view_image实际打开。visually_checked_pages为联系表可辨页面与原页放大页的并集，contact_sheet_pages和full_page_zoom_pages分别区分浏览尺度。",
+      "findings": "物理PDF页66把“Please check-in here”放大成唯一信息标题，旁文允许产品服务消息按旅程礼仪出现在BA品牌前缀之前或之后；页85则把机上页面分为左侧单栏说明、右侧多种图像背景中的短语/正文组合，示范留白、左对齐与品牌标记随构图移动。文字层称页81的in-journey仅用于乘客进入BA自有环境后，故这一套更像旅程中的语气和签名逻辑，不能扩写成航站楼全路网。",
+      "source_identity": "本地PDF封面明示The BA Way / Brand Guidelines / Version 1, September 2007；本轮页面为旧版，未校验当前BA制度。",
+      "content_screening": "全书为广义品牌指南，不能当作机场寻路规范；重点保留p66 check-in示意和p85机上内容布局，观察品牌前缀、信息标题、长文规则如何适配客户旅程。",
+      "report": "meta/brand-vi-research/round15-information-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "catalog_id": "VI456",
+      "title": "I Love New York Brand Guidelines, Including Part 2 for TPAs（2008）",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 456】brand_guidelines_tpa_nov.pdf",
+      "total_pages": 50,
+      "sha256": "128f7cd99d58219480e28ea69b068bd94edc29684d53c7e465e768490603e646",
+      "coverage_status_before_review": "awaiting_content_and_visual_review",
+      "visual_checks_before_review": 0,
+      "contact_sheet_pages": [
+        5,
+        7,
+        28,
+        41,
+        43,
+        44,
+        48,
+        49
+      ],
+      "full_page_zoom_pages": [
+        43,
+        44,
+        48
+      ],
+      "visually_checked_pages": [
+        5,
+        7,
+        28,
+        41,
+        43,
+        44,
+        48,
+        49
+      ],
+      "contact_sheet_path": "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round15\\information\\a65e346a64eb7b0c\\contact-sheet.jpg",
+      "full_page_zoom_files": [
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round15\\information\\a65e346a64eb7b0c\\zoom-page-043.png",
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round15\\information\\a65e346a64eb7b0c\\zoom-page-044.png",
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round15\\information\\a65e346a64eb7b0c\\zoom-page-048.png"
+      ],
+      "inspection_method": "对全文做文字提取与目录/相关页筛查；联系表（1400px页缩图）通过view_image实际打开；下列zoom页另以Poppler -scale-to 2200渲染并通过view_image实际打开。visually_checked_pages为联系表可辨页面与原页放大页的并集，contact_sheet_pages和full_page_zoom_pages分别区分浏览尺度。",
+      "findings": "物理PDF页43将地方县名/标志紧挨I LOVE NEW YORK标志置于旅行指南封面上方，配样例封面和不可插入第三图形的版位规则；页44把活动日历、地区旅游规划目录、主题册、住宿/露营/餐饮指南等列成传播品类别；页48只要求展会、销售会议或信息中心标识带logo及URL lock-up。信息入口由封面层级和出版物分类构成，页内没有方向箭头、路网图或连续寻路路径。",
+      "source_identity": "封面标Brand Guidelines, Including Part 2 for TPAs，November 2008；PDF未提供清晰作者元数据，本轮依据封面和正文自称的I LOVE NEW YORK/TPA指南识别，不独立认证发布机构。",
+      "content_screening": "采用其县/地区旅游手册封面、tourism collateral类别与 displays/signage说明；该手册并非路网地图或现场导视系统，因此保留作信息入口/品牌体系边界案例。",
+      "report": "meta/brand-vi-research/round15-information-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "catalog_id": "VI468",
+      "title": "Österreichische Post / Austrian Post CD Manual（Das Erscheinungsbild der Post）",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 468】Post-AT-CD-Manual.pdf",
+      "total_pages": 29,
+      "sha256": "07f6e898ee3866cc688ecc8d3612637889b6a10b2c2c4965f379e1fa9c8c7a2d",
+      "coverage_status_before_review": "awaiting_content_and_visual_review",
+      "visual_checks_before_review": 0,
+      "contact_sheet_pages": [
+        2,
+        4,
+        11,
+        12,
+        14,
+        17,
+        19,
+        23,
+        27,
+        28
+      ],
+      "full_page_zoom_pages": [
+        4,
+        19,
+        28
+      ],
+      "visually_checked_pages": [
+        2,
+        4,
+        11,
+        12,
+        14,
+        17,
+        19,
+        23,
+        27,
+        28
+      ],
+      "contact_sheet_path": "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round15\\information\\525f3876f137872b\\contact-sheet.jpg",
+      "full_page_zoom_files": [
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round15\\information\\525f3876f137872b\\zoom-page-004.png",
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round15\\information\\525f3876f137872b\\zoom-page-019.png",
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round15\\information\\525f3876f137872b\\zoom-page-028.png"
+      ],
+      "inspection_method": "对全文做文字提取与目录/相关页筛查；联系表（1400px页缩图）通过view_image实际打开；下列zoom页另以Poppler -scale-to 2200渲染并通过view_image实际打开。visually_checked_pages为联系表可辨页面与原页放大页的并集，contact_sheet_pages和full_page_zoom_pages分别区分浏览尺度。",
+      "findings": "物理PDF页4在同一黄底上并列标准、Mini、Ultra Mini邮号角，注释把加粗笔画/放大字腔与低分辨率、小屏和印刷低于5mm高的使用环境挂钩，缩到更小的图标才用Ultra Mini；页19使用网格同时对照德文Österreichische Post AG与英文Austrian Post，保留横向分隔线和不同字名换行宽度；页28把品牌色与网页交互active/hover浅深色分栏。它示范微型识别及语言变体，不等于可读性测试或公共寄件点寻路。",
+      "source_identity": "本地PDF为德语Post CI基础手册，标题页显示“Das Erscheinungsbild der Post. Die Gestaltungsgrundlagen.”；取样页内未显示可确认的作者与版本日期。",
+      "content_screening": "核心保留p4邮号角小图适配和p19双语锁定组合，p28呈现屏幕active/hover状态色；手册以标志、版式、色彩为主，未显示用户路径/业务窗口导向。",
+      "report": "meta/brand-vi-research/round15-information-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "catalog_id": "VI385",
+      "title": "ESA Corporate Visual Identity Manual",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 385】ESA_CVI_Manual.pdf",
+      "total_pages": 173,
+      "sha256": "c55752a5b4e151e35e602635a01faabb60d83fc0d723d86dd8d3abd81b7a6506",
+      "coverage_status_before_review": "awaiting_content_and_visual_review",
+      "visual_checks_before_review": 0,
+      "contact_sheet_pages": [
+        3,
+        7,
+        45,
+        48,
+        71,
+        72,
+        73,
+        76,
+        135,
+        136,
+        138,
+        143,
+        168
+      ],
+      "full_page_zoom_pages": [
+        72,
+        76,
+        136,
+        168
+      ],
+      "visually_checked_pages": [
+        3,
+        7,
+        45,
+        48,
+        71,
+        72,
+        73,
+        76,
+        135,
+        136,
+        138,
+        143,
+        168
+      ],
+      "contact_sheet_path": "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round15\\information\\2b4aebe71e3c253b\\contact-sheet.jpg",
+      "full_page_zoom_files": [
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round15\\information\\2b4aebe71e3c253b\\zoom-page-072.png",
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round15\\information\\2b4aebe71e3c253b\\zoom-page-076.png",
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round15\\information\\2b4aebe71e3c253b\\zoom-page-136.png",
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round15\\information\\2b4aebe71e3c253b\\zoom-page-168.png"
+      ],
+      "inspection_method": "对全文做文字提取与目录/相关页筛查；联系表（1400px页缩图）通过view_image实际打开；下列zoom页另以Poppler -scale-to 2200渲染并通过view_image实际打开。visually_checked_pages为联系表可辨页面与原页放大页的并集，contact_sheet_pages和full_page_zoom_pages分别区分浏览尺度。",
+      "findings": "物理PDF页72将技术设备照片加圆点、引线和标题文字，说明连线代表图片与说明的关联，旁文建议标签叠在技术图上时用中性颜色；页76以浅灰国界、细线、彩色定位点和机构缩写显示欧洲机构地点；页136将网站横向导航、左/右侧栏、新闻列、页脚编号为模块并配尺寸表；页168把ESTEC/ESRIN/ESAC三个入口totem并置在人形比例与欧洲地图轮廓之上。四页分别示范图中标注、区域位置、网页信息架构和物理入口，但页72的Lorem Ipsum占位文字并非已验证解说。",
+      "source_identity": "PDF文本层称Corporate Identity Manual、European Space Agency，p3说明手册目标；本地旧手册的精确发布日期/版本未在本轮核实。ESA官方现行Brand Centre现有不同的Brand Guidelines入口，不能据此把本地旧版视作当前规范。",
+      "content_screening": "优先取地图、hotspot信息图、网页首页框架和场所入口图。手册中的门户是2009年历史示例、信息图有Lorem Ipsum占位标签，均不作为当前网站或内容成功证据。",
+      "report": "meta/brand-vi-research/round15-information-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "catalog_id": "VI442",
+      "title": "NL Health Services Visual Identity Guidelines v2.0（2023-06-07）",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 442】NLHS-Visual-Identity-Guidelines_June_7-V2.0.pdf",
+      "total_pages": 20,
+      "sha256": "4aa5306d45c9fe7b7af338d9f49f126091b8cdad9e83b6db37f428186aeca1b3",
+      "coverage_status_before_review": "awaiting_content_and_visual_review",
+      "visual_checks_before_review": 0,
+      "contact_sheet_pages": [
+        2,
+        6,
+        9,
+        13,
+        14,
+        16,
+        17,
+        18
+      ],
+      "full_page_zoom_pages": [
+        13,
+        16,
+        17
+      ],
+      "visually_checked_pages": [
+        2,
+        6,
+        9,
+        13,
+        14,
+        16,
+        17,
+        18
+      ],
+      "contact_sheet_path": "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round15\\information\\6fde86ad6d821ec0\\contact-sheet.jpg",
+      "full_page_zoom_files": [
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round15\\information\\6fde86ad6d821ec0\\zoom-page-013.png",
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round15\\information\\6fde86ad6d821ec0\\zoom-page-016.png",
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round15\\information\\6fde86ad6d821ec0\\zoom-page-017.png"
+      ],
+      "inspection_method": "对全文做文字提取与目录/相关页筛查；联系表（1400px页缩图）通过view_image实际打开；下列zoom页另以Poppler -scale-to 2200渲染并通过view_image实际打开。visually_checked_pages为联系表可辨页面与原页放大页的并集，contact_sheet_pages和full_page_zoom_pages分别区分浏览尺度。",
+      "findings": "物理PDF页13说明bridgeline以附加名称把总机构连接到地点、部门或业务单元，并限定文本位置在logo旁或下、最多三行；p16用带勾/叉/警示的Aa配对矩阵分出普通字可用、仅大字可用与不可用；p17再把四种logo组合展示于蓝、深灰、红、黄背景。页上的WCAG/对比值是指南表达的可访问性判断，不是本轮对比度重算或患者阅读研究；同册未展医院地图或诊疗路线。",
+      "source_identity": "可见页脚标Visual Identity Guidelines / June 7, 2023 / V2.0；官方2025年5月新版与数字Design System已上线，故本地PDF作为历史版本。",
+      "content_screening": "虽然文件名为Health Services，但该本地v2.0主要是视觉身份指南而非医院/诊所导视；保留桥接命名和对比样板，需明确2025现行指南已更新。",
+      "report": "meta/brand-vi-research/round15-information-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "catalog_id": "VI325",
+      "title": "BenQ Corporate Identity and Visual Identity Guidelines（June 2011）",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 325】BenQ_明基CIVI_ 识别系统.pdf",
+      "total_pages": 139,
+      "sha256": "fae778de87073075c75bd7c22a244803592e22967a364ccaf864a74b89dc421c",
+      "coverage_status_before_review": "awaiting_content_and_visual_review",
+      "visual_checks_before_review": 0,
+      "contact_sheet_pages": [
+        2,
+        3,
+        18,
+        57,
+        99,
+        100,
+        102,
+        104,
+        105,
+        106
+      ],
+      "full_page_zoom_pages": [
+        100,
+        104,
+        105
+      ],
+      "visually_checked_pages": [
+        2,
+        3,
+        18,
+        57,
+        99,
+        100,
+        102,
+        104,
+        105,
+        106
+      ],
+      "contact_sheet_path": "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round15\\information\\c4bf3b2bf09cb852\\contact-sheet.jpg",
+      "full_page_zoom_files": [
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round15\\information\\c4bf3b2bf09cb852\\zoom-page-100.png",
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round15\\information\\c4bf3b2bf09cb852\\zoom-page-104.png",
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round15\\information\\c4bf3b2bf09cb852\\zoom-page-105.png"
+      ],
+      "inspection_method": "对全文做文字提取与目录/相关页筛查；联系表（1400px页缩图）通过view_image实际打开；下列zoom页另以Poppler -scale-to 2200渲染并通过view_image实际打开。visually_checked_pages为联系表可辨页面与原页放大页的并集，contact_sheet_pages和full_page_zoom_pages分别区分浏览尺度。 BenQ渲染存在多个缺失字体替换警告（Symbol、Arial Narrow、Gill Sans MT等）；仅据页面结构与文字层记录，字体细节存在渲染限制。",
+      "findings": "物理PDF页100为中文门厅标，紫/银/白三种背景方案并列，旁列发丝纹不锈钢、阳极铝或贴膜铝的材料建议；页104标明入口附近外部信息牌用来向访客说明公司信息，版面列表逐行列BenQ总部、亚太、基金会等实体；页105在入口照片、正面/侧面尺寸与两个外观提案之间对照迎宾立牌。PDF渲染日志提示Symbol、Arial Narrow、Gill Sans MT等缺少显示字体，替换字形可能影响细节排版；据此不评价字体原貌或真实可读性。",
+      "source_identity": "封面称Corporate Identity and Visual Identity Guidelines / June 2011；本地文件名带BenQ，页100标BenQ Corporate Signage。",
+      "content_screening": "取样C04 corporate signage页，涉及门厅双语牌、访客部门列表、欢迎立牌。缺乏园区连续导向图，所以把它界定为到达/身份与访客信息牌，而非全套寻路方案。",
+      "report": "meta/brand-vi-research/round15-information-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "catalog_id": "VI426",
+      "title": "Matter Brand Guidelines v1.5",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 426】Matter-v15b-Public-Use.pdf",
+      "total_pages": 46,
+      "sha256": "a1f62f4acb021e2dd64c9c78319e262c6abf4ea4f2cc0704aa76e780790277d1",
+      "coverage_status_before_review": "awaiting_content_and_visual_review",
+      "visual_checks_before_review": 0,
+      "contact_sheet_pages": [
+        5,
+        19,
+        31,
+        33,
+        34,
+        35,
+        38,
+        39
+      ],
+      "full_page_zoom_pages": [
+        34,
+        35,
+        39
+      ],
+      "visually_checked_pages": [
+        5,
+        19,
+        31,
+        33,
+        34,
+        35,
+        38,
+        39
+      ],
+      "contact_sheet_path": "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round15\\information\\9ad003bb900d6c58\\contact-sheet.jpg",
+      "full_page_zoom_files": [
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round15\\information\\9ad003bb900d6c58\\zoom-page-034.png",
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round15\\information\\9ad003bb900d6c58\\zoom-page-035.png",
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round15\\information\\9ad003bb900d6c58\\zoom-page-039.png"
+      ],
+      "inspection_method": "对全文做文字提取与目录/相关页筛查；联系表（1400px页缩图）通过view_image实际打开；下列zoom页另以Poppler -scale-to 2200渲染并通过view_image实际打开。visually_checked_pages为联系表可辨页面与原页放大页的并集，contact_sheet_pages和full_page_zoom_pages分别区分浏览尺度。",
+      "findings": "物理PDF页34把Primary Setup Code拆为Matter标志、QR、数字码、尺寸组合，并按二维码横/竖与是否含边框排列多款产品标签；页脚醒目标注二维码和数字码仅为示意，应以Matter规范生成/格式化。p35的Secondary Setup Code允许不同载体版式，但将物理产品、单调数字等限制与规格建议放在左栏，右侧展示手环、贴纸与极宽横条变体。p39把消费者面对面的POS用语连到“设备协同”的说明和语气注释。它是认证之后设备配网的内容桥，不是通用公共导向；示例码不能当真码。",
+      "source_identity": "本地封面为Matter Brand Guidelines，Version 1.5；官方CSA公开PDF链接同为v15b文件名，搜索索引确认文件版本。官网大体积PDF打开失败，未核对官方在线渲染图像。",
+      "content_screening": "CSA官方检索结果找到同版v1.5公开PDF；但在线打开因PDF体量约53MB失败，线上图像未检查，图页细节以本地PDF实际放大页为证。",
+      "report": "meta/brand-vi-research/round15-information-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "catalog_id": "VI1158",
+      "title": "GX阜民里招商手册 demo",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1158】阜民里招商手册demo.pdf",
+      "total_pages": 36,
+      "sha256": "1bff2178dde363642fffc4c9066cf669ace78942dbcbf7b91b48346b7f1656b0",
+      "coverage_status_before_review": "awaiting_content_and_visual_review",
+      "visual_checks_before_review": 0,
+      "contact_sheet_pages": [
+        4,
+        14,
+        15,
+        16,
+        17,
+        22,
+        26,
+        34
+      ],
+      "full_page_zoom_pages": [
+        15,
+        26
+      ],
+      "visually_checked_pages": [
+        4,
+        14,
+        15,
+        16,
+        17,
+        22,
+        26,
+        34
+      ],
+      "contact_sheet_path": "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round15\\information\\0adfcc7c16ea9c15\\contact-sheet.jpg",
+      "full_page_zoom_files": [
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round15\\information\\0adfcc7c16ea9c15\\zoom-page-015.png",
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round15\\information\\0adfcc7c16ea9c15\\zoom-page-026.png"
+      ],
+      "inspection_method": "对全文做文字提取与目录/相关页筛查；联系表（1400px页缩图）通过view_image实际打开；下列zoom页另以Poppler -scale-to 2200渲染并通过view_image实际打开。visually_checked_pages为联系表可辨页面与原页放大页的并集，contact_sheet_pages和full_page_zoom_pages分别区分浏览尺度。",
+      "findings": "物理PDF页15以‘我在这里成长/I GREW UP HERE’为大标题，左栏并列六街区、区域定位、文旅概念短句，中英成对但英文紧随中文项目概念，右侧占据大幅夜景照片；p26用航拍式鸟瞰渲染强调街巷肌理、铁路站与城南路关系，底部覆盖长中英项目介绍。它把空间总览当作招商故事与场景证据，阅读重心在开发愿景而非单店寻址或路口决策。",
+      "source_identity": "第1页标题‘GX阜民里招商手册demo’；元数据Creator为WPS演示，创建时间2023-06-08；元数据没有作者名，未验证项目已建成范围。",
+      "content_screening": "文本层明确demo/招商，p26为三维总图渲染，故归为提案/销售叙事，不作为已建街区公共地图或多语导视证明。",
+      "report": "meta/brand-vi-research/round15-information-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "catalog_id": "VI1261",
+      "title": "凤凰吉象：如何打造凤凰吉象的儿童超级IP（案例文章）",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1261】凤凰吉象.pdf",
+      "total_pages": 32,
+      "sha256": "0cefb59c41959b5935c8c20bec60b24126a1c4e21aa89518c81069612e2e1cfd",
+      "coverage_status_before_review": "awaiting_content_and_visual_review",
+      "visual_checks_before_review": 0,
+      "contact_sheet_pages": [
+        1,
+        4,
+        5,
+        6,
+        7,
+        9,
+        12,
+        20,
+        32
+      ],
+      "full_page_zoom_pages": [
+        6,
+        9,
+        12,
+        32
+      ],
+      "visually_checked_pages": [
+        1,
+        4,
+        5,
+        6,
+        7,
+        9,
+        12,
+        20,
+        32
+      ],
+      "contact_sheet_path": "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round15\\information\\badb65e064bb9507\\contact-sheet.jpg",
+      "full_page_zoom_files": [
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round15\\information\\badb65e064bb9507\\zoom-page-006.png",
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round15\\information\\badb65e064bb9507\\zoom-page-009.png",
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round15\\information\\badb65e064bb9507\\zoom-page-012.png",
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round15\\information\\badb65e064bb9507\\zoom-page-032.png"
+      ],
+      "inspection_method": "对全文做文字提取与目录/相关页筛查；联系表（1400px页缩图）通过view_image实际打开；下列zoom页另以Poppler -scale-to 2200渲染并通过view_image实际打开。visually_checked_pages为联系表可辨页面与原页放大页的并集，contact_sheet_pages和full_page_zoom_pages分别区分浏览尺度。",
+      "findings": "物理PDF页6用实物展柜中仿古象形文物照片引出‘太平有象’命名，图与多段文化寓意说明上下相接；p9用七巧板/益智图拼形字样并写明空间感、识别力等创作意图，文字则是作者评价而非研究结果；p12把品牌中文字、主吉祥物和小鸟副角色构成一张品牌形象图；p32两幅渲染展室示意IP延伸入空间。它可作文化解释与角色系统如何承担解释媒介的案例，不证明孩子实际阅读或寻路。",
+      "source_identity": "物理PDF页1署凤凰吉象及品牌设计、空间设计和文章署名，作者/编辑分别为陈星、铭璟；本地PDF是一篇案例文章而非机构指南。",
+      "content_screening": "不是公共标牌规范。作者自述3–8岁目标、识别、兴趣和记忆等是设计意图；p32为博物馆室内效果图，不是已建展陈或儿童测试。",
+      "report": "meta/brand-vi-research/round15-information-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "catalog_id": "VI714",
+      "title": "Volvo Experience and Identity Guideline – Dealer Edition（January 2022）",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 714】volvo沃尔沃-experience-dealer-edition.pdf",
+      "total_pages": 98,
+      "sha256": "1e76375e91fb174fd984e451a70738d730f4136b44d8d98a8f994d6de1bc15ce",
+      "coverage_status_before_review": "awaiting_content_and_visual_review",
+      "visual_checks_before_review": 0,
+      "contact_sheet_pages": [
+        5,
+        77,
+        78,
+        79,
+        80,
+        81,
+        86,
+        88,
+        89,
+        90,
+        91
+      ],
+      "full_page_zoom_pages": [
+        77,
+        79,
+        88,
+        89
+      ],
+      "visually_checked_pages": [
+        5,
+        77,
+        78,
+        79,
+        80,
+        81,
+        86,
+        88,
+        89,
+        90,
+        91
+      ],
+      "contact_sheet_path": "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round15\\information\\39dc713a9c215a23\\contact-sheet.jpg",
+      "full_page_zoom_files": [
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round15\\information\\39dc713a9c215a23\\zoom-page-077.png",
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round15\\information\\39dc713a9c215a23\\zoom-page-079.png",
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round15\\information\\39dc713a9c215a23\\zoom-page-088.png",
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round15\\information\\39dc713a9c215a23\\zoom-page-089.png"
+      ],
+      "inspection_method": "对全文做文字提取与目录/相关页筛查；联系表（1400px页缩图）通过view_image实际打开；下列zoom页另以Poppler -scale-to 2200渲染并通过view_image实际打开。visually_checked_pages为联系表可辨页面与原页放大页的并集，contact_sheet_pages和full_page_zoom_pages分别区分浏览尺度。",
+      "findings": "物理PDF页77把迎宾从转离主路开始，文本描述lane/sign帮助停车再步行至接待；页79从近/中/远视距串出入口pylon、墙字和远距双面牌，并叠加10至1000米位置图及2至16米高度刻度，页面标题明确为标牌放置指南；页88的小经销商图用蓝圆编号连接入口主牌、墙标、接待点前门牌，页89增加可高处远见的牌和车道方向牌。它把路口—停车—入口—接待的路径连续化，尤其适合多业务体品牌层级；数字属于建议图示而非读者测量，手册明言不是所有标牌都被包含，另有Volvo Signage Program。",
+      "source_identity": "本地封面与页脚标Volvo Experience and Identity Guideline – Dealer Edition / January 2022；属于经销商版。",
+      "content_screening": "选p77服务路径叙述、p79可视范围示意、p88/89不同规模场地图。p79标的是placement guide、p88/89是示例情境，并且p86/78指向独立Signage Program，不将其误写为整套已安装规格。",
+      "report": "meta/brand-vi-research/round15-information-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "catalog_id": "VI416",
+      "title": "HKUST Brand Guidelines（January 2022）",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 416】HKUST香港科技大学.pdf",
+      "total_pages": 144,
+      "sha256": "2c63300c4829d677815deb25612abbf4645ec5f22bd97c280fb7328d22369ba6",
+      "coverage_status_before_review": "awaiting_content_and_visual_review",
+      "visual_checks_before_review": 0,
+      "contact_sheet_pages": [
+        3,
+        30,
+        31,
+        42,
+        91,
+        120,
+        125,
+        132,
+        133,
+        137,
+        139
+      ],
+      "full_page_zoom_pages": [
+        120,
+        133,
+        139
+      ],
+      "visually_checked_pages": [
+        3,
+        30,
+        31,
+        42,
+        91,
+        120,
+        125,
+        132,
+        133,
+        137,
+        139
+      ],
+      "contact_sheet_path": "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round15\\information\\f7f3627250664b5b\\contact-sheet.jpg",
+      "full_page_zoom_files": [
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round15\\information\\f7f3627250664b5b\\zoom-page-120.png",
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round15\\information\\f7f3627250664b5b\\zoom-page-133.png",
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round15\\information\\f7f3627250664b5b\\zoom-page-139.png"
+      ],
+      "inspection_method": "对全文做文字提取与目录/相关页筛查；联系表（1400px页缩图）通过view_image实际打开；下列zoom页另以Poppler -scale-to 2200渲染并通过view_image实际打开。visually_checked_pages为联系表可辨页面与原页放大页的并集，contact_sheet_pages和full_page_zoom_pages分别区分浏览尺度。",
+      "findings": "物理PDF页120规定校徽固定在版面左侧、信息放在右，彩条留白覆盖logo高度，形成稳定信息骨架；页133将网站检查点分成Quality、Consistency、Functionality三栏，规定正文最小16px、二级字13–14px并要求上线前UAT；页139再列app navigation、简化、放大控制与文字、搜索、无障碍和UAT等十项建议。前三页把双语命名规则接入网站与app管理，但版面只记录院校指南的交付要求；实际UAT结果未随PDF提供。",
+      "source_identity": "本地封面为HKUST Brand Guidelines, Jan 2022；PDF元数据显示作者The Hong Kong University of Science and Technology。HKUST官方品牌资产部现有August 2024品牌指南，故2022只作版本史。",
+      "content_screening": "选用大学印刷模板、网站checkpoint与app考量页。文件中的尺寸、最小字号、导航和UAT都是指南规定或建议，不作为实际网站/应用可用性证明；官方品牌站已有2024版。",
+      "report": "meta/brand-vi-research/round15-information-breadth.md",
+      "round_role": "new_source_sample"
+    }
+  ],
+  "web_sources": [
+    {
+      "url": "https://brand.esa.int/assets/brand-guidelines/",
+      "source_role": "ESA现行官方Brand Guidelines入口，用来标明本地旧Corporate Identity Manual与现行规则的时间边界。",
+      "images_checked": [],
+      "access_limits": "读取官方页面文字与资源入口；未打开网页内资产图，不以此证明本地旧手册的部署状态。官方资产页面提示部分内容需注册。"
+    },
+    {
+      "url": "https://nlhealthservices.ca/news-centre/our-logo/",
+      "source_role": "NL Health Services现行官方logo说明页，说明May 2025新版标识指南与design system入口。",
+      "images_checked": [],
+      "access_limits": "读取网页文字；未将页面插图作为实际视觉证据。与本地2023 V2.0不是同版。"
+    },
+    {
+      "url": "https://nlhealthservices.ca/wp-content/uploads/2025/05/NLHS-Visual-Identity-Guidelines_May-02-2025.pdf",
+      "source_role": "NL Health Services官方2025 visual identity guidelines，核对时间线与文件更新状态。",
+      "images_checked": [],
+      "access_limits": "在线PDF文本成功打开（28页），未通过截图工具取得/检查页图；不用于比较新旧版具体视觉差异。"
+    },
+    {
+      "url": "https://brand.hkust.edu.hk/sites/default/files/bm_folder/HKUST_Brand_guideline.pdf",
+      "source_role": "HKUST官方托管August 2024 brand guidelines，用来确认本地January 2022 PDF为较旧版本。",
+      "images_checked": [],
+      "access_limits": "检索索引读到封面日期；本轮open请求获取失败，未看在线PDF图像或全本条文。"
+    },
+    {
+      "url": "https://csa-iot.org/wp-content/uploads/2022/11/Matter_Guideline_v15b_26102022_Public-Use.pdf",
+      "source_role": "CSA官方Matter Brand Guidelines v1.5公开文件；检索索引与本地同版，支持Matter来源识别。",
+      "images_checked": [],
+      "access_limits": "在线PDF约53MB，open因内容体量返回400；未查看官网图像，p34–35仅引用本地PDF放大页。"
+    }
+  ],
+  "topic_evidence": {
+    "information": {
+      "schema_version": 1,
+      "round": "round15-information-breadth",
+      "date": "2026-10-11",
+      "review_scope": "十二份按coverage预先筛选为awaiting_content_and_visual_review且visual_checks=0的PDF；每份抽取全本文字并筛目录/相关正文页，实际打开联系表并单独打开至少两页2200px全页放大PNG。contact_sheet_pages反映看过的联系表缩图，full_page_zoom_pages反映独立高分辨率页图，visually_checked_pages为二者并集。以上是结构化抽样，不代表全本视觉逐页审读。"
+    }
+  },
+  "totals": {
+    "local_source_files": 12,
+    "new_source_files": 12,
+    "recovered_and_rechecked_files": 0,
+    "unique_cited_web_urls": 5
+  }
+}

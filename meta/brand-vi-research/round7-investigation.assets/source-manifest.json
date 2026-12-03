@@ -1,0 +1,345 @@
+{
+  "schema_version": 1,
+  "date": "2026-10-11",
+  "round": 7,
+  "completion_status": "stage_results_library_in_progress",
+  "method": "Preserves explicit agent/root actual visual scope declarations. Preparation, source extraction, and validation are not visual reading. Contact-sheet and enlarged scopes remain distinct. Publication of these records does not prove full-document reading or independent outcomes.",
+  "reports": [
+    "meta/brand-vi-research/round7-sensorial-breadth.md"
+  ],
+  "local_sources": [
+    {
+      "source_id_from_path": "55dc691a93a34157",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【必看190】摩托罗拉Motorola-品牌VI手册.pdf",
+      "total_pages": 288,
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          71,
+          73,
+          74,
+          180,
+          252
+        ],
+        "individually_opened_pages": [
+          73,
+          180
+        ],
+        "rendered_files": [
+          ".tmp/commercial-art-round7/sensorial/motorola/page-071.png",
+          ".tmp/commercial-art-round7/sensorial/motorola/page-073.png",
+          ".tmp/commercial-art-round7/sensorial/motorola/page-074.png",
+          ".tmp/commercial-art-round7/sensorial/motorola/page-180.png",
+          ".tmp/commercial-art-round7/sensorial/motorola/page-252.png"
+        ],
+        "contact_sheet": ".tmp/commercial-art-round7/sensorial/motorola/contact-sheet.jpg",
+        "render_max_edge_px": 1400
+      },
+      "inspection_method": "pdf_scan.py + Poppler；在.contact-sheet.jpg上实际查看所列物理页的缩略拼版，并单独打开individually_opened_pages所列PNG；单页PNG由原PDF按scale-to 1400渲染。只观察页面呈现，未检查实物、现场、实际投放或市场采用情况。",
+      "findings": [
+        "物理页73是一张被红色斜叉覆盖的“WATCHOUTS”页：左为正午日照下的两人，中央为夜间街灯、招牌与骑车者，右为树和大块灰混凝土广场；旁边文字将它们标作避免情形，提示画面筛选同时管时间、环境光与色偏。物理页71的联系表是暗底摄影指导页，样图把街灯、霓虹等环境光保留在夜景中。",
+        "物理页180把“Single Take One Holder”单独放在中灰底上，透明前仓、深蓝背板和手机画面组成一个立体陈列件；右侧列出102×195×102 mm尺寸与双面使用说明。它是带尺寸/用途的陈列方案示图，不是门店实拍，也不能证明已安装。物理页252则转到社媒集合贴文的界面线框，文件把线上浏览和实体陈列分成不同章节。"
+      ],
+      "source_identity": "封面标注 Version 2.0 / July 2021；末页称 Motorola Company ©2021-06，并写明仅限 Motorola 团队和认证合作方查阅。PDF元数据为 InDesign 16.1、2021-07 创建，未见个人作者或设计机构署名；身份依据是文件内部版本和版权行，未另行核对当前官方版本。",
+      "content_screening": {
+        "method": "pdf_scan.py/pypdf逐页提取文字；288页中288页提取到文字，约172060字符；每页文字保存上限6500字符。抽看封面、目录和相关章节页文本以筛章节，不把抽取文字当作图像布局证据。",
+        "summary": "288页指南由品牌概念与VI进入媒介传播、摄影、零售、服务中心、CRM和社交内容。p.69–74为摄影/人物指导，p.144以后组织购物旅程、店面和柜台陈列，p.180给具体陈列件尺寸，p.252讨论社媒集合内容。",
+        "limitations": "页码均为PDF物理页码（个别双页展开同时有书内页码）；文本提取完整性和版面识别有限，视觉结论仅限联系表页与单页放大页。品牌对效果、材料、技术、消费者等陈述均为来源自述；未验证实物触感、气味、味道、产品性能、投放状态、销售或购买结果。"
+      },
+      "report": "meta/brand-vi-research/round7-sensorial-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "source_id_from_path": "4f0fd57ec705722e",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【必看095】飞利浦Philips品牌指导手册.pdf",
+      "total_pages": 174,
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          65,
+          66,
+          88,
+          89,
+          152
+        ],
+        "individually_opened_pages": [
+          65,
+          66
+        ],
+        "rendered_files": [
+          ".tmp/commercial-art-round7/sensorial/philips/page-065.png",
+          ".tmp/commercial-art-round7/sensorial/philips/page-066.png",
+          ".tmp/commercial-art-round7/sensorial/philips/page-088.png",
+          ".tmp/commercial-art-round7/sensorial/philips/page-089.png",
+          ".tmp/commercial-art-round7/sensorial/philips/page-152.png"
+        ],
+        "contact_sheet": ".tmp/commercial-art-round7/sensorial/philips/contact-sheet.jpg",
+        "render_max_edge_px": 1400
+      },
+      "inspection_method": "pdf_scan.py + Poppler；在.contact-sheet.jpg上实际查看所列物理页的缩略拼版，并单独打开individually_opened_pages所列PNG；单页PNG由原PDF按scale-to 1400渲染。只观察页面呈现，未检查实物、现场、实际投放或市场采用情况。",
+      "findings": [
+        "物理页65用七张小图排出“体验—互动—场景中的产品主角—效果—独立产品—细节—肖像”的摄影层级；其中独立腕表落在白底，产品细节则以黑灰机械纹理填满画幅。物理页66将大幅儿童照片放在版面右侧：人物在盆边低头操作，前景数只浅蓝透明眼镜被压虚，左边留给“experience”标题和文字，环境光偏自然白。这个版式让场景照与产品特写、单品照承担不同阅读任务。",
+        "物理页88、89联系表进一步把医疗照护和夜间节庆图像拼成多层照片故事；p.152展示书册装订、套盒等出版材料。指南的摄影层级和材料章节是文本规定；接触表能说明其示例怎样编排，不能证明其他市场或产品实际采用。"
+      ],
+      "source_identity": "封面标注 Philips brand guidelines / April 2015；PDF元数据为 InDesign CS6、2015-04 创建，2022-12 经 PDF Security Shell 修改。p.89标注该摄影故事的图片署名 Dario Mitidieri；未见整册个人编写者、审批签章或当前使用说明。",
+      "content_screening": {
+        "method": "pdf_scan.py/pypdf逐页提取文字；174页中173页提取到文字，约249252字符；每页文字保存上限6500字符。抽看封面、目录和相关章节页文本以筛章节，不把抽取文字当作图像布局证据。",
+        "summary": "174页全球品牌指南，目录依次含品牌、标志、颜色、摄影、版式、图形和出版材料。摄影章节约从p.63展开七级图像体系与医疗/照明故事；p.152进入装订、封套、盒套等材料/工艺。文本自述与图片例证需分开看。",
+        "limitations": "页码均为PDF物理页码（个别双页展开同时有书内页码）；文本提取完整性和版面识别有限，视觉结论仅限联系表页与单页放大页。品牌对效果、材料、技术、消费者等陈述均为来源自述；未验证实物触感、气味、味道、产品性能、投放状态、销售或购买结果。"
+      },
+      "report": "meta/brand-vi-research/round7-sensorial-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "source_id_from_path": "4f333c9b8314f8c8",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【必看030】理想汽车8周年品牌书 .pdf",
+      "total_pages": 146,
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          61,
+          74,
+          92,
+          115,
+          127
+        ],
+        "individually_opened_pages": [
+          74,
+          92
+        ],
+        "rendered_files": [
+          ".tmp/commercial-art-round7/sensorial/ideal-auto/page-061.png",
+          ".tmp/commercial-art-round7/sensorial/ideal-auto/page-074.png",
+          ".tmp/commercial-art-round7/sensorial/ideal-auto/page-092.png",
+          ".tmp/commercial-art-round7/sensorial/ideal-auto/page-115.png",
+          ".tmp/commercial-art-round7/sensorial/ideal-auto/page-127.png"
+        ],
+        "contact_sheet": ".tmp/commercial-art-round7/sensorial/ideal-auto/contact-sheet.jpg",
+        "render_max_edge_px": 1400
+      },
+      "inspection_method": "pdf_scan.py + Poppler；在.contact-sheet.jpg上实际查看所列物理页的缩略拼版，并单独打开individually_opened_pages所列PNG；单页PNG由原PDF按scale-to 1400渲染。只观察页面呈现，未检查实物、现场、实际投放或市场采用情况。",
+      "findings": [
+        "物理页74上半部为贯穿式车厢照片：右侧坐着穿浅黄上衣的乘客，左侧有屏幕、车门和音响区域，车顶玻璃把山景带入背景；画面占据页上部约三分之一，下方以青绿色标题、负责人引语和大段技术叙述补全。光线让浅色座椅、窗外轮廓和人物成为同一空间层级，车在此被画成可停留的内部环境。",
+        "物理页92的俯视深色车图外加蓝/橙弧线和透视光束，是示意性信息图形，不是激光雷达实测照片；它与下方说明段落共同承载功能叙述。p.115的金属动力部件被置于浅灰背景并用橙色线束强调，p.127则以暗绿照明呈现生产设备和电路板，产品、零件与制造场景的摄影任务明显不同。以上数据和性能文字仍是公司自述。"
+      ],
+      "source_identity": "文件名与p.2目录称《理想汽车8周年品牌书》；p.1仅有页码，检查页未见个人作者、设计公司或版次。PDF元数据显示 InDesign 18.3 于2023-06创建，2024-08由 iLovePDF 保存。按品牌/技术叙述书记录，不认证其发行渠道、性能陈述或当前产品状态。",
+      "content_screening": {
+        "method": "pdf_scan.py/pypdf逐页提取文字；146页中146页提取到文字，约69186字符；每页文字保存上限6500字符。抽看封面、目录和相关章节页文本以筛章节，不把抽取文字当作图像布局证据。",
+        "summary": "146页周年品牌书从致辞、销量和品牌文化转到车型矩阵、电能/智能/制造/零售战略与公司历史。内容以连续专题文章配头图和长段引语推进，不是摄影标准手册；适合观察汽车内外空间、硬件特写和技术示意如何各自配文。",
+        "limitations": "页码均为PDF物理页码（个别双页展开同时有书内页码）；文本提取完整性和版面识别有限，视觉结论仅限联系表页与单页放大页。品牌对效果、材料、技术、消费者等陈述均为来源自述；未验证实物触感、气味、味道、产品性能、投放状态、销售或购买结果。"
+      },
+      "report": "meta/brand-vi-research/round7-sensorial-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "source_id_from_path": "cdbe73b17b1b9aef",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【必看140】pidan品牌手册规范旧版.pdf",
+      "total_pages": 63,
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          9,
+          24,
+          32,
+          48,
+          55
+        ],
+        "individually_opened_pages": [
+          9,
+          55
+        ],
+        "rendered_files": [
+          ".tmp/commercial-art-round7/sensorial/pidan/page-009.png",
+          ".tmp/commercial-art-round7/sensorial/pidan/page-024.png",
+          ".tmp/commercial-art-round7/sensorial/pidan/page-032.png",
+          ".tmp/commercial-art-round7/sensorial/pidan/page-048.png",
+          ".tmp/commercial-art-round7/sensorial/pidan/page-055.png"
+        ],
+        "contact_sheet": ".tmp/commercial-art-round7/sensorial/pidan/contact-sheet.jpg",
+        "render_max_edge_px": 1400
+      },
+      "inspection_method": "pdf_scan.py + Poppler；在.contact-sheet.jpg上实际查看所列物理页的缩略拼版，并单独打开individually_opened_pages所列PNG；单页PNG由原PDF按scale-to 1400渲染。只观察页面呈现，未检查实物、现场、实际投放或市场采用情况。",
+      "findings": [
+        "物理页9（印刷跨页16–17）左侧用大比例透视图呈现浅灰猫砂垫，右页将整垫、边缘与密集凸点拆成多个近景；卷起的垫子显示卷曲形态，最下方再给凸点阵列的浅景深图。色底是柔和米白，投影很轻，规格栏与产品图并列。观察到的是图像对硅胶凸点/弯曲的表现，而非实际软硬、摩擦或清洁效果。",
+        "物理页55（印刷跨页108–109）把浅灰斜口碗置于左页白底，右页以狗进食、碗的侧视、内壁俯视和分体细节说明形态；不锈钢内胆的高光与低饱和米黄背景形成对照。p.24饮水机、p.32喂药器、p.48瓦楞纸抓板的联系表显示同一产品手册会切换白底渲染、部件拆解、动物场景与材料纹理。材质标签、尺寸和重量只是手册文字标注。"
+      ],
+      "source_identity": "首页为多语种 Products Manual / 产品手册并列“Live with pet better”；未见版本号、日期或设计者。PDF元数据为 InDesign CC 13.0、2018-08创建。文件名称“旧版”，但这个状态来自文件收录标题，未得到品牌方确认。",
+      "content_screening": {
+        "method": "pdf_scan.py/pypdf逐页提取文字；63页中63页提取到文字，约32697字符；每页文字保存上限6500字符。抽看封面、目录和相关章节页文本以筛章节，不把抽取文字当作图像布局证据。",
+        "summary": "63页产品目录按宠物使用类别组织猫砂垫、饮水器、护理、玩具、抓板和食具等；单品跨页常同时含主视图、局部细节、功能文字、尺寸/材质/重量。抽取文字全页覆盖，产品图为主要结构信息，不能由目录形容词推实际体验。",
+        "limitations": "页码均为PDF物理页码（个别双页展开同时有书内页码）；文本提取完整性和版面识别有限，视觉结论仅限联系表页与单页放大页。品牌对效果、材料、技术、消费者等陈述均为来源自述；未验证实物触感、气味、味道、产品性能、投放状态、销售或购买结果。"
+      },
+      "report": "meta/brand-vi-research/round7-sensorial-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "source_id_from_path": "0607fa23ccf01127",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【必看013】lululemon品牌手册.pdf",
+      "total_pages": 219,
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          105,
+          110,
+          117,
+          137,
+          140
+        ],
+        "individually_opened_pages": [
+          105,
+          110
+        ],
+        "rendered_files": [
+          ".tmp/commercial-art-round7/sensorial/lululemon/page-105.png",
+          ".tmp/commercial-art-round7/sensorial/lululemon/page-110.png",
+          ".tmp/commercial-art-round7/sensorial/lululemon/page-117.png",
+          ".tmp/commercial-art-round7/sensorial/lululemon/page-137.png",
+          ".tmp/commercial-art-round7/sensorial/lululemon/page-140.png"
+        ],
+        "contact_sheet": ".tmp/commercial-art-round7/sensorial/lululemon/contact-sheet.jpg",
+        "render_max_edge_px": 1400
+      },
+      "inspection_method": "pdf_scan.py + Poppler；在.contact-sheet.jpg上实际查看所列物理页的缩略拼版，并单独打开individually_opened_pages所列PNG；单页PNG由原PDF按scale-to 1400渲染。只观察页面呈现，未检查实物、现场、实际投放或市场采用情况。",
+      "findings": [
+        "物理页105大图把运动者的脸、手臂和躯干裁得很近，前景脚部虚化，窗侧自然光和绿植将运动放进居家/训练语境；页下方小图条将 dynamic perspective、engaged foreground、close proximity、movement 与 location/activity 分别列出。",
+        "物理页110改为两位女性处于街边强暖光中，后方有商铺/城市暗部，人物笑容、抬手动作和衣物层次处于高光区；同页再以小图条组合 close proximity、movement 与 urban location。它把穿着和动作/地点绑在一张画面里，而不是展示面料纹理。p.137–140另起“Science of Feel”视觉章节，但核看的p.137为黑底章节扉页、p.140为字标规则；不能将这一章节名称扩写成已核实的触觉规范。"
+      ],
+      "source_identity": "p.1标注 lululemon Brand Identity Guidelines，August 31, 2020，Document Version 1.0；PDF元数据同日以 InDesign 15.1 创建，未见作者署名。版本信息是文档内标记，不代表当前仍使用此版本。",
+      "content_screening": {
+        "method": "pdf_scan.py/pypdf逐页提取文字；219页中219页提取到文字，约192968字符；每页文字保存上限6500字符。抽看封面、目录和相关章节页文本以筛章节，不把抽取文字当作图像布局证据。",
+        "summary": "219页指南从标志、颜色、字体、摄影/视频到图形、布局、Science of Feel和文字风格分章。p.105、110的照片示例把镜头距离、动作、前景和地点列成摄影组合；这是指南中的样例结构，不是实际 campaign 投放或销售效果证明。",
+        "limitations": "页码均为PDF物理页码（个别双页展开同时有书内页码）；文本提取完整性和版面识别有限，视觉结论仅限联系表页与单页放大页。品牌对效果、材料、技术、消费者等陈述均为来源自述；未验证实物触感、气味、味道、产品性能、投放状态、销售或购买结果。"
+      },
+      "report": "meta/brand-vi-research/round7-sensorial-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "source_id_from_path": "3ab1666b93d36308",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【必看042】麦当劳_McDonalds-全球推广手册.pdf",
+      "total_pages": 10,
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          7,
+          8,
+          9,
+          10
+        ],
+        "individually_opened_pages": [
+          7,
+          10
+        ],
+        "rendered_files": [
+          ".tmp/commercial-art-round7/sensorial/mcdonalds/page-007.png",
+          ".tmp/commercial-art-round7/sensorial/mcdonalds/page-008.png",
+          ".tmp/commercial-art-round7/sensorial/mcdonalds/page-009.png",
+          ".tmp/commercial-art-round7/sensorial/mcdonalds/page-010.png"
+        ],
+        "contact_sheet": ".tmp/commercial-art-round7/sensorial/mcdonalds/contact-sheet.jpg",
+        "render_max_edge_px": 1400
+      },
+      "inspection_method": "pdf_scan.py + Poppler；在.contact-sheet.jpg上实际查看所列物理页的缩略拼版，并单独打开individually_opened_pages所列PNG；单页PNG由原PDF按scale-to 1400渲染。只观察页面呈现，未检查实物、现场、实际投放或市场采用情况。",
+      "findings": [
+        "物理页7在左侧放一张放大的汉堡照片，产品落在纸质包装上，酱料边缘、面包表面和前景反光可见；右侧/下方再拼汉堡、薯条、饮料与包装，局部背景虚化、主物清楚。页面文字明确把实用餐厅物料、包装和背景列为拍摄道具指导，反例栏区分不合适的木板/瓷器等。实际页上可见的是图像例子和规则文字，并非后厨或摆拍现场记录。",
+        "物理页10将空间分成门面、餐区、服务台和细部照片，旁侧把tile、concrete、wood、metal、natural、kraft/pulp等列为视觉材料类型；黄色拱形可大到覆盖通道，也可缩进木饰面、金属网或店面照片中。p.8生活摄影联系表与p.7食物摄影形成对照：前者以人物与场景为主，后者以单品、道具和表面为主。"
+      ],
+      "source_identity": "p.1标注 Feel-Good Design Cheatsheets，September 2019，ver.1.2、©2019 McDonald’s；p.2称该设计系统取代Golden Arches Code此前一部分指导，同时声明政策标准另行更新。PDF首页指向 design.mcdonalds.com；元数据为 InDesign 14.0、2019-09创建。无个人作者署名。",
+      "content_screening": {
+        "method": "pdf_scan.py/pypdf逐页提取文字；10页中10页提取到文字，约18895字符；每页文字保存上限6500字符。抽看封面、目录和相关章节页文本以筛章节，不把抽取文字当作图像布局证据。",
+        "summary": "10页速查稿按品牌、拱门、颜色、字体、食物摄影、生活摄影、图案插画和餐厅设计分成单页cheatsheet。短格式允许同一份稿把照片用光、食物道具与空间材料并排比对；自述规范与现实门店执行不可混同。",
+        "limitations": "页码均为PDF物理页码（个别双页展开同时有书内页码）；文本提取完整性和版面识别有限，视觉结论仅限联系表页与单页放大页。品牌对效果、材料、技术、消费者等陈述均为来源自述；未验证实物触感、气味、味道、产品性能、投放状态、销售或购买结果。"
+      },
+      "report": "meta/brand-vi-research/round7-sensorial-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "source_id_from_path": "dc164788eeae5733",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【必看094】芝华士威士忌CHIVAS REGAL 18 品牌VI手册.pdf",
+      "total_pages": 16,
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          5,
+          8,
+          10,
+          13,
+          14
+        ],
+        "individually_opened_pages": [
+          10,
+          13
+        ],
+        "rendered_files": [
+          ".tmp/commercial-art-round7/sensorial/chivas/page-005.png",
+          ".tmp/commercial-art-round7/sensorial/chivas/page-008.png",
+          ".tmp/commercial-art-round7/sensorial/chivas/page-010.png",
+          ".tmp/commercial-art-round7/sensorial/chivas/page-013.png",
+          ".tmp/commercial-art-round7/sensorial/chivas/page-014.png"
+        ],
+        "contact_sheet": ".tmp/commercial-art-round7/sensorial/chivas/contact-sheet.jpg",
+        "render_max_edge_px": 1400
+      },
+      "inspection_method": "pdf_scan.py + Poppler；在.contact-sheet.jpg上实际查看所列物理页的缩略拼版，并单独打开individually_opened_pages所列PNG；单页PNG由原PDF按scale-to 1400渲染。只观察页面呈现，未检查实物、现场、实际投放或市场采用情况。",
+      "findings": [
+        "物理页10（正文页9）以黑棕横幅、带酒瓶的“18”作主图，CHIVAS字母内部填入棕色木纹/纹理图，瓶身琥珀色液体和玻璃高光在暗底中显出轮廓；下方竖幅重复同一设备。画面用暗场、局部高光和大尺寸数字组织酒瓶与品牌名的先后层级。",
+        "物理页13（正文页12）把带纹理的字母与金色18分别放在黑、奶油色和象牙色底上，文字说明可考虑不同光泽清漆；p.14展示描边版本在深蓝、深棕与浅色底上的示意。规范提到烫金、压凸/凹、蚀刻和刺绣等非印刷工艺，但PDF截图只展示平面模拟稿，不能作为已制成实物表面或真实反光的证据。"
+      ],
+      "source_identity": "p.2页眉写Updated April 2005；PDF元数据标题Chivas18_brand_manual，InDesign CS 3.0.1于2005-04创建、2012-03修改。文件文字建议去ScotchNet核对 edition date 和最新 artwork；未见个人作者/设计机构名。仅记录所存历史版指南。",
+      "content_screening": {
+        "method": "pdf_scan.py/pypdf逐页提取文字；16页中16页提取到文字，约19408字符；每页文字保存上限6500字符。抽看封面、目录和相关章节页文本以筛章节，不把抽取文字当作图像布局证据。",
+        "summary": "16页指南集中在标志色、brand flag、重复图案、字型、品牌图像和编号18的应用，按彩印与非印刷制作方式区别方案。内容对纸张、背景色、烫金/清漆、压印、蚀刻与刺绣作规则说明，是材料/工艺表达的短案例。",
+        "limitations": "页码均为PDF物理页码（个别双页展开同时有书内页码）；文本提取完整性和版面识别有限，视觉结论仅限联系表页与单页放大页。品牌对效果、材料、技术、消费者等陈述均为来源自述；未验证实物触感、气味、味道、产品性能、投放状态、销售或购买结果。"
+      },
+      "report": "meta/brand-vi-research/round7-sensorial-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "source_id_from_path": "ce719c54060f79f7",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【必看213】施华洛世奇Swarovski 品牌手册 Swarovski.pdf",
+      "total_pages": 129,
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          17,
+          49,
+          65,
+          97,
+          113
+        ],
+        "individually_opened_pages": [
+          17,
+          113
+        ],
+        "rendered_files": [
+          ".tmp/commercial-art-round7/sensorial/swarovski/page-017.png",
+          ".tmp/commercial-art-round7/sensorial/swarovski/page-049.png",
+          ".tmp/commercial-art-round7/sensorial/swarovski/page-065.png",
+          ".tmp/commercial-art-round7/sensorial/swarovski/page-097.png",
+          ".tmp/commercial-art-round7/sensorial/swarovski/page-113.png"
+        ],
+        "contact_sheet": ".tmp/commercial-art-round7/sensorial/swarovski/contact-sheet.jpg",
+        "render_max_edge_px": 1400
+      },
+      "inspection_method": "pdf_scan.py + Poppler；在.contact-sheet.jpg上实际查看所列物理页的缩略拼版，并单独打开individually_opened_pages所列PNG；单页PNG由原PDF按scale-to 1400渲染。只观察页面呈现，未检查实物、现场、实际投放或市场采用情况。",
+      "findings": [
+        "物理页17的“Couture and Accessories”样图把一块织物样布平铺在白色页面上，灰黑纹理、褐色条块、琥珀色晶体和亮橙色线绳以重复带状构成；右侧竖向样布有整齐渐变排布的大晶体，下部串线清楚可见。页面用大图展示整体秩序，用小图拉近饰面结构。",
+        "物理页113让右侧几乎整页的方形纹样图与左侧编号清单/Materials标签并置，图中小珠、较大琥珀晶石和网格底纹以规则重复组织，编号标出若干材料位置。p.49、97联系表将网格样片和尺寸/供货信息分开呈现。p.129自带“实际产品的颜色和效果可能与图片有差异”的说明，正好提示渲染图只可用于分析色块、密度、反光点和图文层级，不等于真实色彩或触感。"
+      ],
+      "source_identity": "封面标题为 Innovations and Inspirations / Fall Winter 2022/23；末页写Valid from September 2021、©2021 D. Swarovski Distribution GmbH，并提示内容可能变更及图片色彩/效果偏差。未见个人作者署名；按带有效期说明的品牌产品目录/趋势手册记录。",
+      "content_screening": {
+        "method": "pdf_scan.py/pypdf逐页提取文字；129页中129页提取到文字，约103959字符；每页文字保存上限6500字符。抽看封面、目录和相关章节页文本以筛章节，不把抽取文字当作图像布局证据。",
+        "summary": "129页季节创新目录先讲新品范围，再按琥珀色、晶格、可移除箔片、平底晶石等系列展示应用、材料组合、款号、尺寸与起订信息。页面图既有服饰/织物场景，也有近乎技术图表的产品样本页；不同章节有不同的展示尺度。",
+        "limitations": "页码均为PDF物理页码（个别双页展开同时有书内页码）；文本提取完整性和版面识别有限，视觉结论仅限联系表页与单页放大页。品牌对效果、材料、技术、消费者等陈述均为来源自述；未验证实物触感、气味、味道、产品性能、投放状态、销售或购买结果。"
+      },
+      "report": "meta/brand-vi-research/round7-sensorial-breadth.md",
+      "round_role": "new_source_sample"
+    }
+  ],
+  "web_sources": [],
+  "topic_evidence": {
+    "sensorial": {
+      "schema_version": 1,
+      "round": "round7-sensorial-breadth",
+      "date": "2026-10-11",
+      "method": "在全库coverage与scout文字抽样中筛选未登记视觉检查的候选，按类别互异性选8份PDF。每份全文逐页提取文字并筛查结构；实际查看3–5物理页联系表，再分别单独查看2页最大边长1400px渲染图。报告区分品牌指南/产品手册中的规范自述、建议图和实际可见画面，不推断执行或消费效果。"
+    }
+  },
+  "totals": {
+    "local_source_files": 8,
+    "new_source_files": 8,
+    "recovered_and_rechecked_files": 0,
+    "unique_cited_web_urls": 0
+  }
+}

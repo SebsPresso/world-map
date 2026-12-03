@@ -1,0 +1,92 @@
+---
+title: 品牌VI设计工作台
+type: overview
+layer: aesthetics
+group: aesthetics-applications
+status: mature
+confidence: ★★★☆☆
+source: 既有VI骨架 路由 操作与实践记录
+last_updated: 2026-10-16
+related:
+  - /aesthetics/00-structures/
+  - /aesthetics/brand-vi-framework
+  - /aesthetics/02-methods/
+---
+
+# 品牌VI设计工作台
+
+带一项品牌任务或一份试作进入，先找会改变下一步的未知，再调用方向、资产、组合与交接方法。
+
+## 从一张图选择下一项任务
+
+![材料工作室的信息页：材料图形与不同文字角色共同工作](../../meta/brand-vi-research/paper-graphic-language.assets/info-736-light.png)
+
+*本项目试作之一。用户已对整组纸感、统一和审美表示认可，具体理解、品牌归属与使用效果仍需分别判断。*
+
+这张图可以引出几条不同的工作。已有反馈允许保留表达基准；下一步由当前任务与未知选择。
+
+| 此刻最重要的未知 | 先做什么比较 | 所得怎样进入下一层 |
+|---|---|---|
+| 陌生读者会把它理解成什么 | 在目标尺寸呈现原稿，先记录自由描述，再问线索 | 对象联想不足则去[材料转译](/aesthetics/material-vi-derivation)补候选；业务不清则回简报与内容 |
+| 材料印象怎样属于这个工作室 | 在明确接触背景下，与相关品牌及自己的不同候选对读 | 判断共同归属与区分依据，带到[调性](/aesthetics/brand-tone-strategy)和[资产分工](/aesthetics/brand-vi-asset-derivation) |
+| 长说明、另一语言或小尺寸还能否工作 | 换一项真实输入，保留原稿比较 | 在[字体](/aesthetics/brand-vi-typography-system)与[组合](/aesthetics/brand-vi-composition-rules)调整关系，再提炼适用条件 |
+| 别人能否继续做下一份 | 给可用资料和未展示的真实输入，观察选择与制作 | 定位理解、取得、实现或规则缺口，回写[交接工作台](/aesthetics/03-applications/vi-rules-handoff) |
+
+先选当前最关键的一项。比如要研究材料理解，就暂时不要同时删文字、换颜色、改版式；若确实需要整组改方向，记录整体比较，原因再由后续局部样稿辨明。上表是待执行的检查建议，不能当成此作品已有结果。
+
+## 先把关键知识读扎实
+
+已有品牌任务，可以沿[知识与能力地图](/aesthetics/brand-capabilities/)逐步展开：资料为什么影响定位，定位怎样打开概念，标识与整组作品如何精修，最后怎样由语言、关系和体验共同承担承诺。
+
+| 想理解哪段推导 | 具体读什么 | 带回作品的认识 |
+|---|---|---|
+| 事实怎样成为重点 | [研究与定位](/aesthetics/brand-capabilities/research-strategy#从研究问题走到有取舍的定位) | 主要任务、替代、能力和取舍 |
+| 重点怎样成为形式 | [概念转换](/aesthetics/brand-capabilities/strategy-to-concept#从定位到作品-中间经过哪几次转换) | 多条关系与各自生成机制 |
+| 好看怎样讨论和改进 | [形式品评](/aesthetics/brand-form-critique)、[精修](/aesthetics/brand-capabilities/logo-wordmark-craft) | 整体与局部的具体所得和代价 |
+| 视觉怎样进入整体品牌 | [品牌关系](/aesthetics/brand-architecture)、[语言](/aesthetics/brand-verbal-identity)、[体验](/aesthetics/brand-experience-maintenance) | 谁承诺什么、怎样说、怎样发生 |
+
+读一段具体推导，再对照自己的题目或已有World Map稿。当前先把知识、例子和判断依据接通，执行与迁移的专门问题保留在后续。
+
+## 从当前困难进入
+
+| 当前工作 | 带来什么 | 调用哪里 | 带走什么 |
+|---|---|---|---|
+| 定义任务 | 品牌依据、受众、场景和未知 | [VI1范围](/aesthetics/brand-vi-framework)、[A1](/aesthetics/00-structures/experience-question)、[A4](/aesthetics/00-structures/context-interpretation) | 当前要改变的理解、关系或行动，及项目边界 |
+| 形成方向 | 真实关系或材料、文化、名字等入口 | [调性](/aesthetics/brand-tone-strategy)、[感知方向](/aesthetics/brand-sensory-direction) | 有依据的竞争方向及取舍，允许试作提出新问题 |
+| 生成资产 | 选定关系、实际文字和图像 | [资产推导](/aesthetics/brand-vi-asset-derivation)、[操作卡](/aesthetics/brand-vi-operation-library) | 分工与联合稿，继续查共同构造、互补或联动 |
+| 形成规则 | 一项真实变化及调整前后稿 | [组合与变化](/aesthetics/brand-vi-composition-rules)、[M10](/aesthetics/02-methods/translation-generation#m10-从实际条件反推实现) | 要延续的关系、触发条件和可执行调整 |
+| 应用与交接 | 关键触点、制作条件和实际资源 | [VI5与VI6](/aesthetics/brand-vi-framework)、[规则工作台](/aesthetics/03-applications/vi-rules-handoff) | 分项校样、可用文件、接手记录与未检责任 |
+| 反馈与更新 | 原稿、条件、原话和实际失效 | [批评方法](/aesthetics/02-methods/critique-transfer)、[工作判断](/aesthetics/brand-vi-working-conclusions) | 哪项决定改变、影响哪些下游、下一稿查什么 |
+
+这些是入口及依赖。已有资产可以先进入联合稿，生产困难也可以反向要求改资产或方向；实际先后由项目条件决定。
+
+## 让一份产物推动下一份
+
+方向页留下的关系句，应能改变资产职责；联合稿留下的分工，应能帮助判断变化后谁让位；规则里的条件，应能在新输入中实际触发；接手中的困难，应能返回一个具体决定。若后一篇仍得从头猜前一篇的意思，先补这段依赖。
+
+一个可试的分支是：当前希望“让材料研究过程容易进入”，先比较成果解释与过程参与两条方向；选定后，用同一份实验内容比较图形与文字的分工。实际出现长说明，再进入[四轮单元](/aesthetics/01-learning/rules-to-practice)提炼规则。这个例子是推演；自己的执行与改动由[过程档案](/aesthetics/01-learning/independent-project)记录。
+
+## 哪套工具回答哪种问题
+
+六类认知问题解释正在研究什么，VI六模块检查范围与交付。[启发式路由](/aesthetics/brand-vi-thinking-routes)帮助提出替代，操作卡负责制作，[处境库](/meta/brand-vi-research/situation-entries)提供具体困难的处理候选，[结论依据](/meta/brand-vi-research/conclusion-evidence)校准借用范围。需要安排几轮和何时返回，使用[探索流程](/aesthetics/brand-vi-exploration-process)。
+
+## 跑一次完整品牌推导
+
+[World Map公共知识品牌第一轮](/meta/brand-vi-research/world-map-brand-round1)提供真实资料到简报、三概念到五触点、具体检查到阶段选优的完整范例，并交付原稿、修订、方法记录与数字资产。它展示同一项目怎样实际返回研究、机制、标识和输出；读者效果与新agent接续保留待检。
+
+## 调用已有实践
+
+[纸材料](/aesthetics/material-vi-derivation)保存特征、操作、职责与反馈的修订；[两轮材料工作室](/meta/brand-vi-research/practice-round1)及[资产配套](/meta/brand-vi-research/practice-round2)保留组合比较；[WorldMap](/meta/brand-vi-research/world-map-vi-entry-study)保存方向、表面和入口探索。
+
+借用时说明这次继承哪项关系、改变哪项条件。题材、形式和评价目标重新选择，作品认可、品牌辨认、实体与接手结果分别取得。
+
+[品牌能力调用地图](/aesthetics/brand-capabilities/)把研究、概念、核心标识、迁移、评价、生产、agent执行与贯通验证接到当前产物。案例为各项方法的输入、判断和回返提供具体依据，[采纳记录](/meta/brand-vi-research/capability-integration)说明使用范围。需要接续时，带来源、所用字段、实际产物及未决，而不只传递一页说明。
+
+已有候选需要收敛时，带实际稿件进入[概念与选优方法](/aesthetics/brand-capabilities/evaluation-selection)：先确定比较对象和关键未知，所得返回命题、机制或实现；[agent调用接口](/aesthetics/brand-capabilities/agent-execution#从概念方法接到选择记录)保存所需交接。
+
+## 相关链接
+
+- [方法调用地图](/aesthetics/02-methods/)
+- [VI工作骨架](/aesthetics/brand-vi-framework)
+- [艺术实践工作台](/aesthetics/03-applications/art-practice)
+- [问题与证据台账](/meta/aesthetics-research/open-questions)

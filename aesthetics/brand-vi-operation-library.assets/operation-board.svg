@@ -1,0 +1,217 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="1260" viewBox="0 0 1240 1260">
+<rect x="0" y="0" width="1240" height="1260" fill="#f4f1ea" stroke="none" stroke-width="1"/>
+<text x="34" y="22" dominant-baseline="text-before-edge" font-size="34" font-family="Arial Unicode MS, sans-serif" fill="#213739">VI 操作示意板</text>
+<text x="34" y="69" dominant-baseline="text-before-edge" font-size="20" font-family="Arial Unicode MS, sans-serif" fill="#667775">原创假设构造：比较动作与分工；案例依据和使用条件见操作卡</text>
+<rect x="34" y="112" width="586" height="354" fill="#ffffff" stroke="#d8ded8" stroke-width="1"/>
+<text x="54" y="128" dominant-baseline="text-before-edge" font-size="17" font-family="Arial Unicode MS, sans-serif" fill="#38766b">A1</text>
+<text x="106" y="124" dominant-baseline="text-before-edge" font-size="25" font-family="Arial Unicode MS, sans-serif" fill="#213739">一个源形，三种职责</text>
+<line x1="54" y1="164" x2="600" y2="164" stroke="#d8ded8" stroke-width="1"/>
+<text x="54" y="429" dominant-baseline="text-before-edge" font-size="17" font-family="Arial Unicode MS, sans-serif" fill="#667775">签名单独保留；构件的裁切、组合许可另写。</text>
+<rect x="60" y="217" width="24" height="72" fill="#38766b" stroke="none" stroke-width="1"/>
+<rect x="60" y="265" width="72" height="24" fill="#38766b" stroke="none" stroke-width="1"/>
+<text x="60" y="310" dominant-baseline="text-before-edge" font-size="18" font-family="Arial Unicode MS, sans-serif" fill="#213739">源形</text>
+<text x="150" y="247" dominant-baseline="text-before-edge" font-size="28" font-family="Arial Unicode MS, sans-serif" fill="#667775">→</text>
+<rect x="202" y="198" width="110" height="146" fill="#f4f1ea" stroke="none" stroke-width="1"/>
+<rect x="207" y="206" width="29" height="87" fill="#38766b" stroke="none" stroke-width="1"/>
+<rect x="207" y="264" width="87" height="29" fill="#38766b" stroke="none" stroke-width="1"/>
+<rect x="243" y="214" width="57" height="68" fill="#c4d5cf" stroke="none" stroke-width="1"/>
+<text x="228" y="359" dominant-baseline="text-before-edge" font-size="18" font-family="Arial Unicode MS, sans-serif" fill="#213739">容器</text>
+<rect x="331" y="198" width="110" height="146" fill="#f4f1ea" stroke="none" stroke-width="1"/>
+<rect x="341" y="213" width="7" height="21" fill="#38766b" stroke="none" stroke-width="1"/>
+<rect x="341" y="227" width="21" height="7" fill="#38766b" stroke="none" stroke-width="1"/>
+<rect x="341" y="251" width="7" height="21" fill="#38766b" stroke="none" stroke-width="1"/>
+<rect x="341" y="265" width="21" height="7" fill="#38766b" stroke="none" stroke-width="1"/>
+<rect x="341" y="289" width="7" height="21" fill="#38766b" stroke="none" stroke-width="1"/>
+<rect x="341" y="303" width="21" height="7" fill="#38766b" stroke="none" stroke-width="1"/>
+<rect x="372" y="213" width="7" height="21" fill="#38766b" stroke="none" stroke-width="1"/>
+<rect x="372" y="227" width="21" height="7" fill="#38766b" stroke="none" stroke-width="1"/>
+<rect x="372" y="251" width="7" height="21" fill="#38766b" stroke="none" stroke-width="1"/>
+<rect x="372" y="265" width="21" height="7" fill="#38766b" stroke="none" stroke-width="1"/>
+<rect x="372" y="289" width="7" height="21" fill="#38766b" stroke="none" stroke-width="1"/>
+<rect x="372" y="303" width="21" height="7" fill="#38766b" stroke="none" stroke-width="1"/>
+<rect x="403" y="213" width="7" height="21" fill="#38766b" stroke="none" stroke-width="1"/>
+<rect x="403" y="227" width="21" height="7" fill="#38766b" stroke="none" stroke-width="1"/>
+<rect x="403" y="251" width="7" height="21" fill="#38766b" stroke="none" stroke-width="1"/>
+<rect x="403" y="265" width="21" height="7" fill="#38766b" stroke="none" stroke-width="1"/>
+<rect x="403" y="289" width="7" height="21" fill="#38766b" stroke="none" stroke-width="1"/>
+<rect x="403" y="303" width="21" height="7" fill="#38766b" stroke="none" stroke-width="1"/>
+<text x="357" y="359" dominant-baseline="text-before-edge" font-size="18" font-family="Arial Unicode MS, sans-serif" fill="#213739">重复</text>
+<rect x="460" y="198" width="110" height="146" fill="#f4f1ea" stroke="none" stroke-width="1"/>
+<rect x="468" y="210" width="25" height="75" fill="#38766b" stroke="none" stroke-width="1"/>
+<rect x="468" y="260" width="75" height="25" fill="#38766b" stroke="none" stroke-width="1"/>
+<line x1="504" y1="218" x2="559" y2="218" stroke="#667775" stroke-width="2"/>
+<line x1="504" y1="230" x2="559" y2="230" stroke="#667775" stroke-width="2"/>
+<line x1="504" y1="242" x2="559" y2="242" stroke="#667775" stroke-width="2"/>
+<line x1="504" y1="254" x2="541" y2="254" stroke="#667775" stroke-width="2"/>
+<line x1="474" y1="313" x2="546" y2="313" stroke="#667775" stroke-width="2"/>
+<line x1="474" y1="325" x2="528" y2="325" stroke="#667775" stroke-width="2"/>
+<text x="486" y="359" dominant-baseline="text-before-edge" font-size="18" font-family="Arial Unicode MS, sans-serif" fill="#213739">分区</text>
+<rect x="644" y="112" width="586" height="354" fill="#ffffff" stroke="#d8ded8" stroke-width="1"/>
+<text x="664" y="128" dominant-baseline="text-before-edge" font-size="17" font-family="Arial Unicode MS, sans-serif" fill="#38766b">A2</text>
+<text x="716" y="124" dominant-baseline="text-before-edge" font-size="25" font-family="Arial Unicode MS, sans-serif" fill="#213739">共同网格，成员变化</text>
+<line x1="664" y1="164" x2="1210" y2="164" stroke="#d8ded8" stroke-width="1"/>
+<text x="664" y="429" dominant-baseline="text-before-edge" font-size="17" font-family="Arial Unicode MS, sans-serif" fill="#667775">固定单位与规则；成员名称采用独立排字。</text>
+<rect x="669" y="211" width="29" height="29" fill="#38766b" stroke="none" stroke-width="1"/>
+<rect x="669" y="243" width="29" height="29" fill="#38766b" stroke="none" stroke-width="1"/>
+<rect x="669" y="275" width="29" height="29" fill="#38766b" stroke="none" stroke-width="1"/>
+<rect x="669" y="307" width="29" height="29" fill="#38766b" stroke="none" stroke-width="1"/>
+<rect x="701" y="211" width="29" height="29" fill="#f4f1ea" stroke="none" stroke-width="1"/>
+<rect x="701" y="243" width="29" height="29" fill="#f4f1ea" stroke="none" stroke-width="1"/>
+<rect x="701" y="275" width="29" height="29" fill="#f4f1ea" stroke="none" stroke-width="1"/>
+<rect x="701" y="307" width="29" height="29" fill="#38766b" stroke="none" stroke-width="1"/>
+<rect x="733" y="211" width="29" height="29" fill="#f4f1ea" stroke="none" stroke-width="1"/>
+<rect x="733" y="243" width="29" height="29" fill="#f4f1ea" stroke="none" stroke-width="1"/>
+<rect x="733" y="275" width="29" height="29" fill="#f4f1ea" stroke="none" stroke-width="1"/>
+<rect x="733" y="307" width="29" height="29" fill="#38766b" stroke="none" stroke-width="1"/>
+<rect x="765" y="211" width="29" height="29" fill="#f4f1ea" stroke="none" stroke-width="1"/>
+<rect x="765" y="243" width="29" height="29" fill="#f4f1ea" stroke="none" stroke-width="1"/>
+<rect x="765" y="275" width="29" height="29" fill="#f4f1ea" stroke="none" stroke-width="1"/>
+<rect x="765" y="307" width="29" height="29" fill="#f4f1ea" stroke="none" stroke-width="1"/>
+<text x="669" y="358" dominant-baseline="text-before-edge" font-size="18" font-family="Arial Unicode MS, sans-serif" fill="#213739">成员 01</text>
+<rect x="850" y="211" width="29" height="29" fill="#38766b" stroke="none" stroke-width="1"/>
+<rect x="850" y="243" width="29" height="29" fill="#f4f1ea" stroke="none" stroke-width="1"/>
+<rect x="850" y="275" width="29" height="29" fill="#f4f1ea" stroke="none" stroke-width="1"/>
+<rect x="850" y="307" width="29" height="29" fill="#f4f1ea" stroke="none" stroke-width="1"/>
+<rect x="882" y="211" width="29" height="29" fill="#38766b" stroke="none" stroke-width="1"/>
+<rect x="882" y="243" width="29" height="29" fill="#f4f1ea" stroke="none" stroke-width="1"/>
+<rect x="882" y="275" width="29" height="29" fill="#f4f1ea" stroke="none" stroke-width="1"/>
+<rect x="882" y="307" width="29" height="29" fill="#f4f1ea" stroke="none" stroke-width="1"/>
+<rect x="914" y="211" width="29" height="29" fill="#38766b" stroke="none" stroke-width="1"/>
+<rect x="914" y="243" width="29" height="29" fill="#f4f1ea" stroke="none" stroke-width="1"/>
+<rect x="914" y="275" width="29" height="29" fill="#f4f1ea" stroke="none" stroke-width="1"/>
+<rect x="914" y="307" width="29" height="29" fill="#f4f1ea" stroke="none" stroke-width="1"/>
+<rect x="946" y="211" width="29" height="29" fill="#38766b" stroke="none" stroke-width="1"/>
+<rect x="946" y="243" width="29" height="29" fill="#38766b" stroke="none" stroke-width="1"/>
+<rect x="946" y="275" width="29" height="29" fill="#38766b" stroke="none" stroke-width="1"/>
+<rect x="946" y="307" width="29" height="29" fill="#f4f1ea" stroke="none" stroke-width="1"/>
+<text x="850" y="358" dominant-baseline="text-before-edge" font-size="18" font-family="Arial Unicode MS, sans-serif" fill="#213739">成员 02</text>
+<rect x="1031" y="211" width="29" height="29" fill="#38766b" stroke="none" stroke-width="1"/>
+<rect x="1031" y="243" width="29" height="29" fill="#f4f1ea" stroke="none" stroke-width="1"/>
+<rect x="1031" y="275" width="29" height="29" fill="#f4f1ea" stroke="none" stroke-width="1"/>
+<rect x="1031" y="307" width="29" height="29" fill="#f4f1ea" stroke="none" stroke-width="1"/>
+<rect x="1063" y="211" width="29" height="29" fill="#38766b" stroke="none" stroke-width="1"/>
+<rect x="1063" y="243" width="29" height="29" fill="#38766b" stroke="none" stroke-width="1"/>
+<rect x="1063" y="275" width="29" height="29" fill="#f4f1ea" stroke="none" stroke-width="1"/>
+<rect x="1063" y="307" width="29" height="29" fill="#f4f1ea" stroke="none" stroke-width="1"/>
+<rect x="1095" y="211" width="29" height="29" fill="#f4f1ea" stroke="none" stroke-width="1"/>
+<rect x="1095" y="243" width="29" height="29" fill="#38766b" stroke="none" stroke-width="1"/>
+<rect x="1095" y="275" width="29" height="29" fill="#38766b" stroke="none" stroke-width="1"/>
+<rect x="1095" y="307" width="29" height="29" fill="#f4f1ea" stroke="none" stroke-width="1"/>
+<rect x="1127" y="211" width="29" height="29" fill="#f4f1ea" stroke="none" stroke-width="1"/>
+<rect x="1127" y="243" width="29" height="29" fill="#f4f1ea" stroke="none" stroke-width="1"/>
+<rect x="1127" y="275" width="29" height="29" fill="#38766b" stroke="none" stroke-width="1"/>
+<rect x="1127" y="307" width="29" height="29" fill="#f4f1ea" stroke="none" stroke-width="1"/>
+<text x="1031" y="358" dominant-baseline="text-before-edge" font-size="18" font-family="Arial Unicode MS, sans-serif" fill="#213739">成员 03</text>
+<rect x="34" y="488" width="586" height="354" fill="#ffffff" stroke="#d8ded8" stroke-width="1"/>
+<text x="54" y="504" dominant-baseline="text-before-edge" font-size="17" font-family="Arial Unicode MS, sans-serif" fill="#38766b">A5</text>
+<text x="106" y="500" dominant-baseline="text-before-edge" font-size="25" font-family="Arial Unicode MS, sans-serif" fill="#213739">同一内容，按文字角色配置</text>
+<line x1="54" y1="540" x2="600" y2="540" stroke="#d8ded8" stroke-width="1"/>
+<text x="54" y="805" dominant-baseline="text-before-edge" font-size="17" font-family="Arial Unicode MS, sans-serif" fill="#667775">这里示意层级；实际字族在原尺寸样张中比较。</text>
+<rect x="58" y="567" width="258" height="210" fill="#f4f1ea" stroke="none" stroke-width="1"/>
+<text x="74" y="582" dominant-baseline="text-before-edge" font-size="28" font-family="Arial Unicode MS, sans-serif" fill="#213739">共享观察</text>
+<text x="74" y="633" dominant-baseline="text-before-edge" font-size="18" font-family="Arial Unicode MS, sans-serif" fill="#213739">标题 / 说明 / 参数</text>
+<line x1="74" y1="671" x2="293" y2="671" stroke="#667775" stroke-width="2"/>
+<line x1="74" y1="683" x2="293" y2="683" stroke="#667775" stroke-width="2"/>
+<line x1="74" y1="695" x2="275" y2="695" stroke="#667775" stroke-width="2"/>
+<text x="74" y="727" dominant-baseline="text-before-edge" font-size="17" font-family="Arial Unicode MS, sans-serif" fill="#38766b">02 / 18 mm / 24 h</text>
+<rect x="334" y="567" width="258" height="210" fill="#f4f1ea" stroke="none" stroke-width="1"/>
+<text x="350" y="582" dominant-baseline="text-before-edge" font-size="36" font-family="Arial Unicode MS, sans-serif" fill="#213739">共享观察</text>
+<text x="350" y="633" dominant-baseline="text-before-edge" font-size="18" font-family="Arial Unicode MS, sans-serif" fill="#213739">标题 / 说明 / 参数</text>
+<line x1="350" y1="671" x2="569" y2="671" stroke="#667775" stroke-width="2"/>
+<line x1="350" y1="683" x2="569" y2="683" stroke="#667775" stroke-width="2"/>
+<line x1="350" y1="695" x2="551" y2="695" stroke="#667775" stroke-width="2"/>
+<text x="350" y="727" dominant-baseline="text-before-edge" font-size="20" font-family="Arial Unicode MS, sans-serif" fill="#38766b">02 / 18 mm / 24 h</text>
+<rect x="644" y="488" width="586" height="354" fill="#ffffff" stroke="#d8ded8" stroke-width="1"/>
+<text x="664" y="504" dominant-baseline="text-before-edge" font-size="17" font-family="Arial Unicode MS, sans-serif" fill="#38766b">A6</text>
+<text x="716" y="500" dominant-baseline="text-before-edge" font-size="25" font-family="Arial Unicode MS, sans-serif" fill="#213739">同一色板，改变面积与角色</text>
+<line x1="664" y1="540" x2="1210" y2="540" stroke="#d8ded8" stroke-width="1"/>
+<text x="664" y="805" dominant-baseline="text-before-edge" font-size="17" font-family="Arial Unicode MS, sans-serif" fill="#667775">大色场、浅底与深底分别配置文字和签名。</text>
+<rect x="668" y="575" width="165" height="197" fill="#38766b" stroke="none" stroke-width="1"/>
+<text x="681" y="591" dominant-baseline="text-before-edge" font-size="23" font-family="Arial Unicode MS, sans-serif" fill="#ffffff">共享观察</text>
+<line x1="681" y1="651" x2="818" y2="651" stroke="#ffffff" stroke-width="2"/>
+<line x1="681" y1="663" x2="818" y2="663" stroke="#ffffff" stroke-width="2"/>
+<line x1="681" y1="675" x2="818" y2="675" stroke="#ffffff" stroke-width="2"/>
+<line x1="681" y1="687" x2="818" y2="687" stroke="#ffffff" stroke-width="2"/>
+<line x1="681" y1="699" x2="800" y2="699" stroke="#ffffff" stroke-width="2"/>
+<rect x="681" y="733" width="38" height="10" fill="#d58a43" stroke="none" stroke-width="1"/>
+<text x="748" y="727" dominant-baseline="text-before-edge" font-size="13" font-family="Arial Unicode MS, sans-serif" fill="#ffffff">INDEX</text>
+<rect x="849" y="575" width="165" height="197" fill="#f4f1ea" stroke="none" stroke-width="1"/>
+<text x="862" y="591" dominant-baseline="text-before-edge" font-size="23" font-family="Arial Unicode MS, sans-serif" fill="#213739">共享观察</text>
+<line x1="862" y1="651" x2="999" y2="651" stroke="#213739" stroke-width="2"/>
+<line x1="862" y1="663" x2="999" y2="663" stroke="#213739" stroke-width="2"/>
+<line x1="862" y1="675" x2="999" y2="675" stroke="#213739" stroke-width="2"/>
+<line x1="862" y1="687" x2="999" y2="687" stroke="#213739" stroke-width="2"/>
+<line x1="862" y1="699" x2="981" y2="699" stroke="#213739" stroke-width="2"/>
+<rect x="862" y="733" width="38" height="10" fill="#d58a43" stroke="none" stroke-width="1"/>
+<text x="929" y="727" dominant-baseline="text-before-edge" font-size="13" font-family="Arial Unicode MS, sans-serif" fill="#213739">INDEX</text>
+<rect x="1030" y="575" width="165" height="197" fill="#213739" stroke="none" stroke-width="1"/>
+<text x="1043" y="591" dominant-baseline="text-before-edge" font-size="23" font-family="Arial Unicode MS, sans-serif" fill="#f4f1ea">共享观察</text>
+<line x1="1043" y1="651" x2="1180" y2="651" stroke="#f4f1ea" stroke-width="2"/>
+<line x1="1043" y1="663" x2="1180" y2="663" stroke="#f4f1ea" stroke-width="2"/>
+<line x1="1043" y1="675" x2="1180" y2="675" stroke="#f4f1ea" stroke-width="2"/>
+<line x1="1043" y1="687" x2="1180" y2="687" stroke="#f4f1ea" stroke-width="2"/>
+<line x1="1043" y1="699" x2="1162" y2="699" stroke="#f4f1ea" stroke-width="2"/>
+<rect x="1043" y="733" width="38" height="10" fill="#d58a43" stroke="none" stroke-width="1"/>
+<text x="1110" y="727" dominant-baseline="text-before-edge" font-size="13" font-family="Arial Unicode MS, sans-serif" fill="#f4f1ea">INDEX</text>
+<rect x="34" y="864" width="586" height="354" fill="#ffffff" stroke="#d8ded8" stroke-width="1"/>
+<text x="54" y="880" dominant-baseline="text-before-edge" font-size="17" font-family="Arial Unicode MS, sans-serif" fill="#38766b">E1</text>
+<text x="106" y="876" dominant-baseline="text-before-edge" font-size="25" font-family="Arial Unicode MS, sans-serif" fill="#213739">同一资产，三类应用</text>
+<line x1="54" y1="916" x2="600" y2="916" stroke="#d8ded8" stroke-width="1"/>
+<text x="54" y="1181" dominant-baseline="text-before-edge" font-size="17" font-family="Arial Unicode MS, sans-serif" fill="#667775">保留签名和阅读关系；按任务调整图形分量。</text>
+<rect x="58" y="946" width="165" height="194" fill="#f4f1ea" stroke="none" stroke-width="1"/>
+<text x="70" y="955" dominant-baseline="text-before-edge" font-size="23" font-family="Arial Unicode MS, sans-serif" fill="#213739">共享观察</text>
+<rect x="80" y="998" width="33" height="99" fill="#38766b" stroke="none" stroke-width="1"/>
+<rect x="80" y="1064" width="99" height="33" fill="#38766b" stroke="none" stroke-width="1"/>
+<rect x="188" y="1114" width="5" height="15" fill="#38766b" stroke="none" stroke-width="1"/>
+<rect x="188" y="1124" width="15" height="5" fill="#38766b" stroke="none" stroke-width="1"/>
+<text x="94" y="1154" dominant-baseline="text-before-edge" font-size="17" font-family="Arial Unicode MS, sans-serif" fill="#213739">主题传播</text>
+<rect x="239" y="946" width="165" height="194" fill="#f4f1ea" stroke="none" stroke-width="1"/>
+<text x="251" y="955" dominant-baseline="text-before-edge" font-size="23" font-family="Arial Unicode MS, sans-serif" fill="#213739">共享观察</text>
+<rect x="251" y="999" width="12" height="36" fill="#38766b" stroke="none" stroke-width="1"/>
+<rect x="251" y="1023" width="36" height="12" fill="#38766b" stroke="none" stroke-width="1"/>
+<line x1="251" y1="1051" x2="389" y2="1051" stroke="#667775" stroke-width="2"/>
+<line x1="251" y1="1063" x2="389" y2="1063" stroke="#667775" stroke-width="2"/>
+<line x1="251" y1="1075" x2="389" y2="1075" stroke="#667775" stroke-width="2"/>
+<line x1="251" y1="1087" x2="389" y2="1087" stroke="#667775" stroke-width="2"/>
+<line x1="251" y1="1099" x2="371" y2="1099" stroke="#667775" stroke-width="2"/>
+<rect x="369" y="1114" width="5" height="15" fill="#38766b" stroke="none" stroke-width="1"/>
+<rect x="369" y="1124" width="15" height="5" fill="#38766b" stroke="none" stroke-width="1"/>
+<text x="275" y="1154" dominant-baseline="text-before-edge" font-size="17" font-family="Arial Unicode MS, sans-serif" fill="#213739">内容说明</text>
+<rect x="420" y="946" width="165" height="194" fill="#f4f1ea" stroke="none" stroke-width="1"/>
+<text x="432" y="955" dominant-baseline="text-before-edge" font-size="23" font-family="Arial Unicode MS, sans-serif" fill="#213739">共享观察</text>
+<text x="432" y="1001" dominant-baseline="text-before-edge" font-size="15" font-family="Arial Unicode MS, sans-serif" fill="#213739">编号</text>
+<line x1="477" y1="1023" x2="571" y2="1023" stroke="#aebcb7" stroke-width="1"/>
+<text x="432" y="1033" dominant-baseline="text-before-edge" font-size="15" font-family="Arial Unicode MS, sans-serif" fill="#213739">条件</text>
+<line x1="477" y1="1055" x2="571" y2="1055" stroke="#aebcb7" stroke-width="1"/>
+<text x="432" y="1065" dominant-baseline="text-before-edge" font-size="15" font-family="Arial Unicode MS, sans-serif" fill="#213739">观察</text>
+<line x1="477" y1="1087" x2="571" y2="1087" stroke="#aebcb7" stroke-width="1"/>
+<rect x="550" y="1114" width="5" height="15" fill="#38766b" stroke="none" stroke-width="1"/>
+<rect x="550" y="1124" width="15" height="5" fill="#38766b" stroke="none" stroke-width="1"/>
+<text x="456" y="1154" dominant-baseline="text-before-edge" font-size="17" font-family="Arial Unicode MS, sans-serif" fill="#213739">记录字段</text>
+<rect x="644" y="864" width="586" height="354" fill="#ffffff" stroke="#d8ded8" stroke-width="1"/>
+<text x="664" y="880" dominant-baseline="text-before-edge" font-size="17" font-family="Arial Unicode MS, sans-serif" fill="#38766b">E2</text>
+<text x="716" y="876" dominant-baseline="text-before-edge" font-size="25" font-family="Arial Unicode MS, sans-serif" fill="#213739">内容变化，联动文字与版式</text>
+<line x1="664" y1="916" x2="1210" y2="916" stroke="#d8ded8" stroke-width="1"/>
+<text x="664" y="1181" dominant-baseline="text-before-edge" font-size="17" font-family="Arial Unicode MS, sans-serif" fill="#667775">照片、人称、内容区域一起判断；同内容做分支。</text>
+<rect x="668" y="944" width="258" height="213" fill="#f4f1ea" stroke="none" stroke-width="1"/>
+<rect x="682" y="960" width="94" height="117" fill="#c4d5cf" stroke="none" stroke-width="1"/>
+<ellipse cx="728.5" cy="994.5" rx="18.5" ry="18.5" fill="#38766b"/>
+<ellipse cx="729.0" cy="1043.5" rx="34.0" ry="26.5" fill="#38766b"/>
+<text x="791" y="965" dominant-baseline="text-before-edge" font-size="26" font-family="Arial Unicode MS, sans-serif" fill="#213739">我的</text>
+<text x="791" y="1003" dominant-baseline="text-before-edge" font-size="26" font-family="Arial Unicode MS, sans-serif" fill="#213739">下一步</text>
+<line x1="791" y1="1051" x2="904" y2="1051" stroke="#667775" stroke-width="2"/>
+<line x1="791" y1="1063" x2="904" y2="1063" stroke="#667775" stroke-width="2"/>
+<line x1="791" y1="1075" x2="886" y2="1075" stroke="#667775" stroke-width="2"/>
+<rect x="885" y="1123" width="6" height="18" fill="#38766b" stroke="none" stroke-width="1"/>
+<rect x="885" y="1135" width="18" height="6" fill="#38766b" stroke="none" stroke-width="1"/>
+<rect x="944" y="944" width="258" height="213" fill="#f4f1ea" stroke="none" stroke-width="1"/>
+<text x="960" y="965" dominant-baseline="text-before-edge" font-size="30" font-family="Arial Unicode MS, sans-serif" fill="#213739">你的下一步</text>
+<line x1="960" y1="1025" x2="1179" y2="1025" stroke="#667775" stroke-width="2"/>
+<line x1="960" y1="1037" x2="1179" y2="1037" stroke="#667775" stroke-width="2"/>
+<line x1="960" y1="1049" x2="1179" y2="1049" stroke="#667775" stroke-width="2"/>
+<line x1="960" y1="1061" x2="1179" y2="1061" stroke="#667775" stroke-width="2"/>
+<line x1="960" y1="1073" x2="1161" y2="1073" stroke="#667775" stroke-width="2"/>
+<rect x="1161" y="1123" width="6" height="18" fill="#38766b" stroke="none" stroke-width="1"/>
+<rect x="1161" y="1135" width="18" height="6" fill="#38766b" stroke="none" stroke-width="1"/>
+<text x="34" y="1231" dominant-baseline="text-before-edge" font-size="17" font-family="Arial Unicode MS, sans-serif" fill="#667775">这些图示用于说明操作，不是已采用的品牌方案，也不代表效果验证。</text>
+</svg>

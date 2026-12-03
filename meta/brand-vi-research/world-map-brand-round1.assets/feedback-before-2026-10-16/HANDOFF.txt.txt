@@ -1,0 +1,9 @@
+World Map 公共知识品牌 v0.1
+
+范围：本轮研究、三套五触点视觉、阶段选优与数字交付。B为作者阶段优先，受众比较未执行。
+
+先读 brief.json，再读 decision.json；studio.htm 为完整可编辑比较稿。mark / wordmark SVG为路径标记和活字排印草案，字体未打包或转曲。tokens.json保存颜色及字体角色。A使用项目既有灰度Hero；B、C为本轮原创矢量构造。
+
+在项目根目录运行 npm run docs:dev 后，打开 /meta/brand-vi-research/world-map-brand-round1.assets/studio.htm。单独离线打开可看样稿，站内链接需要在项目站点服务下使用。build-study.py可在原项目中重建源稿；生成后若手工编辑资产，应保留新版本再运行。
+
+16/24/32/48px为观察样张，不是已发布的最小尺寸规范。图形组合、字体及颜色尚待真实受众、其他机器与目标输出验证。handoff.json保存下一任务与未决，尚无新agent使用确认。

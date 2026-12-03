@@ -1,0 +1,814 @@
+{
+  "years": [
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "rows": [
+    {
+      "institution": "中央美术学院",
+      "year": 2022,
+      "source_ids": [
+        "CAFA22AW",
+        "CAFA22EX"
+      ],
+      "status": "sources_found_not_exhaustive",
+      "works_fully_enumerated": false,
+      "missing": "逐作枚举、身份/奖项匹配、过程材料核读与去重未完成"
+    },
+    {
+      "institution": "中央美术学院",
+      "year": 2023,
+      "source_ids": [
+        "CAFA23AW",
+        "CAFA23FE"
+      ],
+      "status": "sources_found_not_exhaustive",
+      "works_fully_enumerated": false,
+      "missing": "逐作枚举、身份/奖项匹配、过程材料核读与去重未完成"
+    },
+    {
+      "institution": "中央美术学院",
+      "year": 2024,
+      "source_ids": [
+        "CAFA24COL"
+      ],
+      "status": "sources_found_not_exhaustive",
+      "works_fully_enumerated": false,
+      "missing": "逐作枚举、身份/奖项匹配、过程材料核读与去重未完成"
+    },
+    {
+      "institution": "中央美术学院",
+      "year": 2025,
+      "source_ids": [
+        "CAFA25AW",
+        "CAFA25COL",
+        "CAFA25CN"
+      ],
+      "status": "sources_found_not_exhaustive",
+      "works_fully_enumerated": false,
+      "missing": "逐作枚举、身份/奖项匹配、过程材料核读与去重未完成"
+    },
+    {
+      "institution": "中央美术学院",
+      "year": 2026,
+      "source_ids": [
+        "CAFA26AW",
+        "CAFA26IN"
+      ],
+      "status": "sources_found_not_exhaustive",
+      "works_fully_enumerated": false,
+      "missing": "逐作枚举、身份/奖项匹配、过程材料核读与去重未完成"
+    },
+    {
+      "institution": "中国美术学院",
+      "year": 2022,
+      "source_ids": [
+        "CAA22AW"
+      ],
+      "status": "sources_found_not_exhaustive",
+      "works_fully_enumerated": false,
+      "missing": "逐作枚举、身份/奖项匹配、过程材料核读与去重未完成"
+    },
+    {
+      "institution": "中国美术学院",
+      "year": 2023,
+      "source_ids": [
+        "CAA23BK",
+        "CAA23INAW"
+      ],
+      "status": "sources_found_not_exhaustive",
+      "works_fully_enumerated": false,
+      "missing": "逐作枚举、身份/奖项匹配、过程材料核读与去重未完成"
+    },
+    {
+      "institution": "中国美术学院",
+      "year": 2024,
+      "source_ids": [
+        "CAA24BK",
+        "CAA24FI"
+      ],
+      "status": "sources_found_not_exhaustive",
+      "works_fully_enumerated": false,
+      "missing": "逐作枚举、身份/奖项匹配、过程材料核读与去重未完成"
+    },
+    {
+      "institution": "中国美术学院",
+      "year": 2025,
+      "source_ids": [
+        "CAA25IN",
+        "CAA25AW"
+      ],
+      "status": "sources_found_not_exhaustive",
+      "works_fully_enumerated": false,
+      "missing": "逐作枚举、身份/奖项匹配、过程材料核读与去重未完成"
+    },
+    {
+      "institution": "中国美术学院",
+      "year": 2026,
+      "source_ids": [
+        "CAA26AG",
+        "CAA26AR"
+      ],
+      "status": "sources_found_not_exhaustive",
+      "works_fully_enumerated": false,
+      "missing": "逐作枚举、身份/奖项匹配、过程材料核读与去重未完成"
+    },
+    {
+      "institution": "广州美术学院",
+      "year": 2022,
+      "source_ids": [
+        "GAFAALL",
+        "GAFA22AW",
+        "GAFA22BA",
+        "GAFA22FULL"
+      ],
+      "status": "sources_found_not_exhaustive",
+      "works_fully_enumerated": false,
+      "missing": "逐作枚举、身份/奖项匹配、过程材料核读与去重未完成"
+    },
+    {
+      "institution": "广州美术学院",
+      "year": 2023,
+      "source_ids": [
+        "GAFAALL",
+        "GAFA23AW",
+        "GAFA23SCULPTAW"
+      ],
+      "status": "sources_found_not_exhaustive",
+      "works_fully_enumerated": false,
+      "missing": "逐作枚举、身份/奖项匹配、过程材料核读与去重未完成"
+    },
+    {
+      "institution": "广州美术学院",
+      "year": 2024,
+      "source_ids": [
+        "GAFAALL",
+        "GAFA24AW",
+        "GAFA24FULL"
+      ],
+      "status": "sources_found_not_exhaustive",
+      "works_fully_enumerated": false,
+      "missing": "逐作枚举、身份/奖项匹配、过程材料核读与去重未完成"
+    },
+    {
+      "institution": "广州美术学院",
+      "year": 2025,
+      "source_ids": [
+        "GAFAALL",
+        "GAFA25VC",
+        "GAFA25SC",
+        "GAFA25GRADAW"
+      ],
+      "status": "sources_found_not_exhaustive",
+      "works_fully_enumerated": false,
+      "missing": "逐作枚举、身份/奖项匹配、过程材料核读与去重未完成"
+    },
+    {
+      "institution": "广州美术学院",
+      "year": 2026,
+      "source_ids": [
+        "GAFAALL",
+        "GAFA26TX"
+      ],
+      "status": "sources_found_not_exhaustive",
+      "works_fully_enumerated": false,
+      "missing": "逐作枚举、身份/奖项匹配、过程材料核读与去重未完成"
+    },
+    {
+      "institution": "西安美术学院",
+      "year": 2022,
+      "source_ids": [
+        "XAFA22EX"
+      ],
+      "status": "sources_found_not_exhaustive",
+      "works_fully_enumerated": false,
+      "missing": "逐作枚举、身份/奖项匹配、过程材料核读与去重未完成"
+    },
+    {
+      "institution": "西安美术学院",
+      "year": 2023,
+      "source_ids": [
+        "XAFA23EX"
+      ],
+      "status": "sources_found_not_exhaustive",
+      "works_fully_enumerated": false,
+      "missing": "逐作枚举、身份/奖项匹配、过程材料核读与去重未完成"
+    },
+    {
+      "institution": "西安美术学院",
+      "year": 2024,
+      "source_ids": [
+        "XAFA24AW",
+        "XAFA24CAT"
+      ],
+      "status": "sources_found_not_exhaustive",
+      "works_fully_enumerated": false,
+      "missing": "逐作枚举、身份/奖项匹配、过程材料核读与去重未完成"
+    },
+    {
+      "institution": "西安美术学院",
+      "year": 2025,
+      "source_ids": [
+        "XAFA25AW",
+        "XAFA25CR"
+      ],
+      "status": "sources_found_not_exhaustive",
+      "works_fully_enumerated": false,
+      "missing": "逐作枚举、身份/奖项匹配、过程材料核读与去重未完成"
+    },
+    {
+      "institution": "西安美术学院",
+      "year": 2026,
+      "source_ids": [
+        "XAFA26AW"
+      ],
+      "status": "sources_found_not_exhaustive",
+      "works_fully_enumerated": false,
+      "missing": "逐作枚举、身份/奖项匹配、过程材料核读与去重未完成"
+    },
+    {
+      "institution": "四川美术学院",
+      "year": 2022,
+      "source_ids": [],
+      "status": "not_yet_located",
+      "works_fully_enumerated": false,
+      "missing": "未找到入口不代表没有展览或作品"
+    },
+    {
+      "institution": "四川美术学院",
+      "year": 2023,
+      "source_ids": [],
+      "status": "not_yet_located",
+      "works_fully_enumerated": false,
+      "missing": "未找到入口不代表没有展览或作品"
+    },
+    {
+      "institution": "四川美术学院",
+      "year": 2024,
+      "source_ids": [],
+      "status": "not_yet_located",
+      "works_fully_enumerated": false,
+      "missing": "未找到入口不代表没有展览或作品"
+    },
+    {
+      "institution": "四川美术学院",
+      "year": 2025,
+      "source_ids": [],
+      "status": "not_yet_located",
+      "works_fully_enumerated": false,
+      "missing": "未找到入口不代表没有展览或作品"
+    },
+    {
+      "institution": "四川美术学院",
+      "year": 2026,
+      "source_ids": [
+        "SCFA26EX"
+      ],
+      "status": "sources_found_not_exhaustive",
+      "works_fully_enumerated": false,
+      "missing": "逐作枚举、身份/奖项匹配、过程材料核读与去重未完成"
+    },
+    {
+      "institution": "湖北美术学院",
+      "year": 2022,
+      "source_ids": [],
+      "status": "not_yet_located",
+      "works_fully_enumerated": false,
+      "missing": "未找到入口不代表没有展览或作品"
+    },
+    {
+      "institution": "湖北美术学院",
+      "year": 2023,
+      "source_ids": [],
+      "status": "not_yet_located",
+      "works_fully_enumerated": false,
+      "missing": "未找到入口不代表没有展览或作品"
+    },
+    {
+      "institution": "湖北美术学院",
+      "year": 2024,
+      "source_ids": [],
+      "status": "not_yet_located",
+      "works_fully_enumerated": false,
+      "missing": "未找到入口不代表没有展览或作品"
+    },
+    {
+      "institution": "湖北美术学院",
+      "year": 2025,
+      "source_ids": [],
+      "status": "not_yet_located",
+      "works_fully_enumerated": false,
+      "missing": "未找到入口不代表没有展览或作品"
+    },
+    {
+      "institution": "湖北美术学院",
+      "year": 2026,
+      "source_ids": [
+        "HIFA26REC",
+        "HIFA26ED"
+      ],
+      "status": "sources_found_not_exhaustive",
+      "works_fully_enumerated": false,
+      "missing": "逐作枚举、身份/奖项匹配、过程材料核读与去重未完成"
+    },
+    {
+      "institution": "鲁迅美术学院",
+      "year": 2022,
+      "source_ids": [],
+      "status": "not_yet_located",
+      "works_fully_enumerated": false,
+      "missing": "未找到入口不代表没有展览或作品"
+    },
+    {
+      "institution": "鲁迅美术学院",
+      "year": 2023,
+      "source_ids": [],
+      "status": "not_yet_located",
+      "works_fully_enumerated": false,
+      "missing": "未找到入口不代表没有展览或作品"
+    },
+    {
+      "institution": "鲁迅美术学院",
+      "year": 2024,
+      "source_ids": [
+        "LAFA24EX"
+      ],
+      "status": "sources_found_not_exhaustive",
+      "works_fully_enumerated": false,
+      "missing": "逐作枚举、身份/奖项匹配、过程材料核读与去重未完成"
+    },
+    {
+      "institution": "鲁迅美术学院",
+      "year": 2025,
+      "source_ids": [
+        "LAFA25AW"
+      ],
+      "status": "sources_found_not_exhaustive",
+      "works_fully_enumerated": false,
+      "missing": "逐作枚举、身份/奖项匹配、过程材料核读与去重未完成"
+    },
+    {
+      "institution": "鲁迅美术学院",
+      "year": 2026,
+      "source_ids": [],
+      "status": "not_yet_located",
+      "works_fully_enumerated": false,
+      "missing": "未找到入口不代表没有展览或作品"
+    },
+    {
+      "institution": "天津美术学院",
+      "year": 2022,
+      "source_ids": [],
+      "status": "not_yet_located",
+      "works_fully_enumerated": false,
+      "missing": "未找到入口不代表没有展览或作品"
+    },
+    {
+      "institution": "天津美术学院",
+      "year": 2023,
+      "source_ids": [],
+      "status": "not_yet_located",
+      "works_fully_enumerated": false,
+      "missing": "未找到入口不代表没有展览或作品"
+    },
+    {
+      "institution": "天津美术学院",
+      "year": 2024,
+      "source_ids": [
+        "TAFA24EX"
+      ],
+      "status": "sources_found_not_exhaustive",
+      "works_fully_enumerated": false,
+      "missing": "逐作枚举、身份/奖项匹配、过程材料核读与去重未完成"
+    },
+    {
+      "institution": "天津美术学院",
+      "year": 2025,
+      "source_ids": [],
+      "status": "not_yet_located",
+      "works_fully_enumerated": false,
+      "missing": "未找到入口不代表没有展览或作品"
+    },
+    {
+      "institution": "天津美术学院",
+      "year": 2026,
+      "source_ids": [],
+      "status": "not_yet_located",
+      "works_fully_enumerated": false,
+      "missing": "未找到入口不代表没有展览或作品"
+    },
+    {
+      "institution": "Royal College of Art",
+      "year": 2022,
+      "source_ids": [
+        "RCA22"
+      ],
+      "status": "sources_found_not_exhaustive",
+      "works_fully_enumerated": false,
+      "missing": "逐作枚举、身份/奖项匹配、过程材料核读与去重未完成"
+    },
+    {
+      "institution": "Royal College of Art",
+      "year": 2023,
+      "source_ids": [
+        "RCA23"
+      ],
+      "status": "sources_found_not_exhaustive",
+      "works_fully_enumerated": false,
+      "missing": "逐作枚举、身份/奖项匹配、过程材料核读与去重未完成"
+    },
+    {
+      "institution": "Royal College of Art",
+      "year": 2024,
+      "source_ids": [
+        "RCA24"
+      ],
+      "status": "sources_found_not_exhaustive",
+      "works_fully_enumerated": false,
+      "missing": "逐作枚举、身份/奖项匹配、过程材料核读与去重未完成"
+    },
+    {
+      "institution": "Royal College of Art",
+      "year": 2025,
+      "source_ids": [
+        "RCA25"
+      ],
+      "status": "sources_found_not_exhaustive",
+      "works_fully_enumerated": false,
+      "missing": "逐作枚举、身份/奖项匹配、过程材料核读与去重未完成"
+    },
+    {
+      "institution": "Royal College of Art",
+      "year": 2026,
+      "source_ids": [],
+      "status": "not_yet_located",
+      "works_fully_enumerated": false,
+      "missing": "未找到入口不代表没有展览或作品"
+    },
+    {
+      "institution": "Rhode Island School of Design",
+      "year": 2022,
+      "source_ids": [
+        "RISDALL"
+      ],
+      "status": "sources_found_not_exhaustive",
+      "works_fully_enumerated": false,
+      "missing": "逐作枚举、身份/奖项匹配、过程材料核读与去重未完成"
+    },
+    {
+      "institution": "Rhode Island School of Design",
+      "year": 2023,
+      "source_ids": [
+        "RISDALL"
+      ],
+      "status": "sources_found_not_exhaustive",
+      "works_fully_enumerated": false,
+      "missing": "逐作枚举、身份/奖项匹配、过程材料核读与去重未完成"
+    },
+    {
+      "institution": "Rhode Island School of Design",
+      "year": 2024,
+      "source_ids": [
+        "RISDALL",
+        "RISD24"
+      ],
+      "status": "sources_found_not_exhaustive",
+      "works_fully_enumerated": false,
+      "missing": "逐作枚举、身份/奖项匹配、过程材料核读与去重未完成"
+    },
+    {
+      "institution": "Rhode Island School of Design",
+      "year": 2025,
+      "source_ids": [
+        "RISDALL",
+        "RISD25"
+      ],
+      "status": "sources_found_not_exhaustive",
+      "works_fully_enumerated": false,
+      "missing": "逐作枚举、身份/奖项匹配、过程材料核读与去重未完成"
+    },
+    {
+      "institution": "Rhode Island School of Design",
+      "year": 2026,
+      "source_ids": [
+        "RISDALL"
+      ],
+      "status": "sources_found_not_exhaustive",
+      "works_fully_enumerated": false,
+      "missing": "逐作枚举、身份/奖项匹配、过程材料核读与去重未完成"
+    },
+    {
+      "institution": "Royal Academy of Art The Hague",
+      "year": 2022,
+      "source_ids": [
+        "KABKALL"
+      ],
+      "status": "sources_found_not_exhaustive",
+      "works_fully_enumerated": false,
+      "missing": "逐作枚举、身份/奖项匹配、过程材料核读与去重未完成"
+    },
+    {
+      "institution": "Royal Academy of Art The Hague",
+      "year": 2023,
+      "source_ids": [
+        "KABKALL"
+      ],
+      "status": "sources_found_not_exhaustive",
+      "works_fully_enumerated": false,
+      "missing": "逐作枚举、身份/奖项匹配、过程材料核读与去重未完成"
+    },
+    {
+      "institution": "Royal Academy of Art The Hague",
+      "year": 2024,
+      "source_ids": [
+        "KABKALL",
+        "KABK24AW"
+      ],
+      "status": "sources_found_not_exhaustive",
+      "works_fully_enumerated": false,
+      "missing": "逐作枚举、身份/奖项匹配、过程材料核读与去重未完成"
+    },
+    {
+      "institution": "Royal Academy of Art The Hague",
+      "year": 2025,
+      "source_ids": [
+        "KABKALL"
+      ],
+      "status": "sources_found_not_exhaustive",
+      "works_fully_enumerated": false,
+      "missing": "逐作枚举、身份/奖项匹配、过程材料核读与去重未完成"
+    },
+    {
+      "institution": "Royal Academy of Art The Hague",
+      "year": 2026,
+      "source_ids": [
+        "KABKALL"
+      ],
+      "status": "sources_found_not_exhaustive",
+      "works_fully_enumerated": false,
+      "missing": "逐作枚举、身份/奖项匹配、过程材料核读与去重未完成"
+    },
+    {
+      "institution": "Goldsmiths University of London",
+      "year": 2022,
+      "source_ids": [],
+      "status": "not_yet_located",
+      "works_fully_enumerated": false,
+      "missing": "未找到入口不代表没有展览或作品"
+    },
+    {
+      "institution": "Goldsmiths University of London",
+      "year": 2023,
+      "source_ids": [],
+      "status": "not_yet_located",
+      "works_fully_enumerated": false,
+      "missing": "未找到入口不代表没有展览或作品"
+    },
+    {
+      "institution": "Goldsmiths University of London",
+      "year": 2024,
+      "source_ids": [],
+      "status": "not_yet_located",
+      "works_fully_enumerated": false,
+      "missing": "未找到入口不代表没有展览或作品"
+    },
+    {
+      "institution": "Goldsmiths University of London",
+      "year": 2025,
+      "source_ids": [
+        "GOLD2526"
+      ],
+      "status": "sources_found_not_exhaustive",
+      "works_fully_enumerated": false,
+      "missing": "逐作枚举、身份/奖项匹配、过程材料核读与去重未完成"
+    },
+    {
+      "institution": "Goldsmiths University of London",
+      "year": 2026,
+      "source_ids": [
+        "GOLD2526"
+      ],
+      "status": "sources_found_not_exhaustive",
+      "works_fully_enumerated": false,
+      "missing": "逐作枚举、身份/奖项匹配、过程材料核读与去重未完成"
+    },
+    {
+      "institution": "University of the Arts London",
+      "year": 2022,
+      "source_ids": [
+        "UALALL"
+      ],
+      "status": "sources_found_not_exhaustive",
+      "works_fully_enumerated": false,
+      "missing": "逐作枚举、身份/奖项匹配、过程材料核读与去重未完成"
+    },
+    {
+      "institution": "University of the Arts London",
+      "year": 2023,
+      "source_ids": [],
+      "status": "not_yet_located",
+      "works_fully_enumerated": false,
+      "missing": "未找到入口不代表没有展览或作品"
+    },
+    {
+      "institution": "University of the Arts London",
+      "year": 2024,
+      "source_ids": [],
+      "status": "not_yet_located",
+      "works_fully_enumerated": false,
+      "missing": "未找到入口不代表没有展览或作品"
+    },
+    {
+      "institution": "University of the Arts London",
+      "year": 2025,
+      "source_ids": [],
+      "status": "not_yet_located",
+      "works_fully_enumerated": false,
+      "missing": "未找到入口不代表没有展览或作品"
+    },
+    {
+      "institution": "University of the Arts London",
+      "year": 2026,
+      "source_ids": [
+        "UALALL"
+      ],
+      "status": "sources_found_not_exhaustive",
+      "works_fully_enumerated": false,
+      "missing": "逐作枚举、身份/奖项匹配、过程材料核读与去重未完成"
+    },
+    {
+      "institution": "School of the Art Institute of Chicago",
+      "year": 2022,
+      "source_ids": [],
+      "status": "not_yet_located",
+      "works_fully_enumerated": false,
+      "missing": "未找到入口不代表没有展览或作品"
+    },
+    {
+      "institution": "School of the Art Institute of Chicago",
+      "year": 2023,
+      "source_ids": [],
+      "status": "not_yet_located",
+      "works_fully_enumerated": false,
+      "missing": "未找到入口不代表没有展览或作品"
+    },
+    {
+      "institution": "School of the Art Institute of Chicago",
+      "year": 2024,
+      "source_ids": [],
+      "status": "not_yet_located",
+      "works_fully_enumerated": false,
+      "missing": "未找到入口不代表没有展览或作品"
+    },
+    {
+      "institution": "School of the Art Institute of Chicago",
+      "year": 2025,
+      "source_ids": [],
+      "status": "not_yet_located",
+      "works_fully_enumerated": false,
+      "missing": "未找到入口不代表没有展览或作品"
+    },
+    {
+      "institution": "School of the Art Institute of Chicago",
+      "year": 2026,
+      "source_ids": [
+        "SAIC26"
+      ],
+      "status": "sources_found_not_exhaustive",
+      "works_fully_enumerated": false,
+      "missing": "逐作枚举、身份/奖项匹配、过程材料核读与去重未完成"
+    },
+    {
+      "institution": "Glasgow School of Art",
+      "year": 2022,
+      "source_ids": [],
+      "status": "not_yet_located",
+      "works_fully_enumerated": false,
+      "missing": "未找到入口不代表没有展览或作品"
+    },
+    {
+      "institution": "Glasgow School of Art",
+      "year": 2023,
+      "source_ids": [],
+      "status": "not_yet_located",
+      "works_fully_enumerated": false,
+      "missing": "未找到入口不代表没有展览或作品"
+    },
+    {
+      "institution": "Glasgow School of Art",
+      "year": 2024,
+      "source_ids": [],
+      "status": "not_yet_located",
+      "works_fully_enumerated": false,
+      "missing": "未找到入口不代表没有展览或作品"
+    },
+    {
+      "institution": "Glasgow School of Art",
+      "year": 2025,
+      "source_ids": [],
+      "status": "not_yet_located",
+      "works_fully_enumerated": false,
+      "missing": "未找到入口不代表没有展览或作品"
+    },
+    {
+      "institution": "Glasgow School of Art",
+      "year": 2026,
+      "source_ids": [
+        "GSA26"
+      ],
+      "status": "sources_found_not_exhaustive",
+      "works_fully_enumerated": false,
+      "missing": "逐作枚举、身份/奖项匹配、过程材料核读与去重未完成"
+    },
+    {
+      "institution": "Tokyo University of the Arts",
+      "year": 2022,
+      "source_ids": [],
+      "status": "not_yet_located",
+      "works_fully_enumerated": false,
+      "missing": "未找到入口不代表没有展览或作品"
+    },
+    {
+      "institution": "Tokyo University of the Arts",
+      "year": 2023,
+      "source_ids": [],
+      "status": "not_yet_located",
+      "works_fully_enumerated": false,
+      "missing": "未找到入口不代表没有展览或作品"
+    },
+    {
+      "institution": "Tokyo University of the Arts",
+      "year": 2024,
+      "source_ids": [],
+      "status": "not_yet_located",
+      "works_fully_enumerated": false,
+      "missing": "未找到入口不代表没有展览或作品"
+    },
+    {
+      "institution": "Tokyo University of the Arts",
+      "year": 2025,
+      "source_ids": [],
+      "status": "not_yet_located",
+      "works_fully_enumerated": false,
+      "missing": "未找到入口不代表没有展览或作品"
+    },
+    {
+      "institution": "Tokyo University of the Arts",
+      "year": 2026,
+      "source_ids": [
+        "GEIDAI26"
+      ],
+      "status": "sources_found_not_exhaustive",
+      "works_fully_enumerated": false,
+      "missing": "逐作枚举、身份/奖项匹配、过程材料核读与去重未完成"
+    },
+    {
+      "institution": "清华大学美术学院",
+      "year": 2022,
+      "source_ids": [
+        "THU22EX"
+      ],
+      "status": "sources_found_not_exhaustive",
+      "works_fully_enumerated": false,
+      "missing": "逐作枚举、身份/奖项匹配、过程材料核读与去重未完成"
+    },
+    {
+      "institution": "清华大学美术学院",
+      "year": 2023,
+      "source_ids": [
+        "THU23EX"
+      ],
+      "status": "sources_found_not_exhaustive",
+      "works_fully_enumerated": false,
+      "missing": "逐作枚举、身份/奖项匹配、过程材料核读与去重未完成"
+    },
+    {
+      "institution": "清华大学美术学院",
+      "year": 2024,
+      "source_ids": [],
+      "status": "not_yet_located",
+      "works_fully_enumerated": false,
+      "missing": "未找到入口不代表没有展览或作品"
+    },
+    {
+      "institution": "清华大学美术学院",
+      "year": 2025,
+      "source_ids": [],
+      "status": "not_yet_located",
+      "works_fully_enumerated": false,
+      "missing": "未找到入口不代表没有展览或作品"
+    },
+    {
+      "institution": "清华大学美术学院",
+      "year": 2026,
+      "source_ids": [],
+      "status": "not_yet_located",
+      "works_fully_enumerated": false,
+      "missing": "未找到入口不代表没有展览或作品"
+    }
+  ],
+  "scope": "入口检索覆盖，全部学校年份仍未完成逐作枚举；不是深读覆盖"
+}

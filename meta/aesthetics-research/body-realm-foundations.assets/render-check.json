@@ -1,0 +1,166 @@
+{
+  "date": "2026-10-16",
+  "runtime": "Bundled Node Playwright; Python Playwright unavailable",
+  "checks": [
+    {
+      "path": "aesthetics/perception-body-mediation",
+      "width": 1440,
+      "title": "感知与身体 中介怎样组织经验 ​",
+      "overflow": false,
+      "headings": 7,
+      "brokenImages": [],
+      "authoringNoise": [],
+      "errors": []
+    },
+    {
+      "path": "aesthetics/perception-body-mediation",
+      "width": 390,
+      "title": "感知与身体 中介怎样组织经验 ​",
+      "overflow": false,
+      "headings": 7,
+      "brokenImages": [],
+      "authoringNoise": [],
+      "errors": []
+    },
+    {
+      "path": "aesthetics/aesthetic-experience",
+      "width": 1440,
+      "title": "审美经验 ​",
+      "overflow": false,
+      "headings": 8,
+      "brokenImages": [],
+      "authoringNoise": [],
+      "errors": []
+    },
+    {
+      "path": "aesthetics/aesthetic-experience",
+      "width": 390,
+      "title": "审美经验 ​",
+      "overflow": false,
+      "headings": 8,
+      "brokenImages": [],
+      "authoringNoise": [],
+      "errors": []
+    },
+    {
+      "path": "aesthetics/realm-conception",
+      "width": 1440,
+      "title": "境界与意境 ​",
+      "overflow": false,
+      "headings": 8,
+      "brokenImages": [],
+      "authoringNoise": [],
+      "errors": []
+    },
+    {
+      "path": "aesthetics/realm-conception",
+      "width": 390,
+      "title": "境界与意境 ​",
+      "overflow": false,
+      "headings": 8,
+      "brokenImages": [],
+      "authoringNoise": [],
+      "errors": []
+    },
+    {
+      "path": "aesthetics/brand-vi-operation-library",
+      "width": 1440,
+      "title": "品牌 VI 策略与操作卡 ​",
+      "overflow": false,
+      "headings": 8,
+      "brokenImages": [],
+      "authoringNoise": [],
+      "errors": []
+    },
+    {
+      "path": "aesthetics/brand-vi-operation-library",
+      "width": 390,
+      "title": "品牌 VI 策略与操作卡 ​",
+      "overflow": false,
+      "headings": 8,
+      "brokenImages": [],
+      "authoringNoise": [],
+      "errors": []
+    },
+    {
+      "path": "aesthetics/00-structures/content-map",
+      "width": 1440,
+      "title": "美学内容地图 ​",
+      "overflow": false,
+      "headings": 10,
+      "brokenImages": [],
+      "authoringNoise": [],
+      "errors": []
+    },
+    {
+      "path": "aesthetics/00-structures/content-map",
+      "width": 390,
+      "title": "美学内容地图 ​",
+      "overflow": false,
+      "headings": 10,
+      "brokenImages": [],
+      "authoringNoise": [],
+      "errors": []
+    },
+    {
+      "path": "aesthetics/03-applications/digital-surface",
+      "width": 1440,
+      "title": "数字表面与Hero工作台 ​",
+      "overflow": false,
+      "headings": 7,
+      "brokenImages": [],
+      "authoringNoise": [],
+      "errors": []
+    },
+    {
+      "path": "aesthetics/03-applications/digital-surface",
+      "width": 390,
+      "title": "数字表面与Hero工作台 ​",
+      "overflow": false,
+      "headings": 7,
+      "brokenImages": [],
+      "authoringNoise": [],
+      "errors": []
+    },
+    {
+      "path": "aesthetics/02-methods/translation-generation",
+      "width": 1440,
+      "title": "转译与生成方法 ​",
+      "overflow": false,
+      "headings": 7,
+      "brokenImages": [],
+      "authoringNoise": [],
+      "errors": []
+    },
+    {
+      "path": "aesthetics/02-methods/translation-generation",
+      "width": 390,
+      "title": "转译与生成方法 ​",
+      "overflow": false,
+      "headings": 7,
+      "brokenImages": [],
+      "authoringNoise": [],
+      "errors": []
+    },
+    {
+      "path": "meta/aesthetics-research/body-realm-foundations",
+      "width": 1440,
+      "title": "身体经验与意境 原文作品与方法的整合依据 ​",
+      "overflow": false,
+      "headings": 6,
+      "brokenImages": [],
+      "authoringNoise": [],
+      "errors": []
+    },
+    {
+      "path": "meta/aesthetics-research/body-realm-foundations",
+      "width": 390,
+      "title": "身体经验与意境 原文作品与方法的整合依据 ​",
+      "overflow": false,
+      "headings": 6,
+      "brokenImages": [],
+      "authoringNoise": [],
+      "errors": []
+    }
+  ]
+}

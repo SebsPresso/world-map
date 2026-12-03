@@ -1,0 +1,54 @@
+# SEALED PREDICTIONS — COLOR DIMENSION
+Written BEFORE opening any PDF. Time: 2026-10-14 14:30 CST.
+
+## Q1 颜色单位实际会出现几种 (how many distinct color-unit systems actually appear)
+PREDICTION: 5-7 distinct kinds. Specifically expect:
+  1. 印刷色名 (plain color NAME, no numbers) — e.g. 广汽丰田「标准红色」
+  2. Pantone 编号 (PMS 数字+字母, various editions: 3425 C, 179-15 C, Black C, White)
+  3. CMYK 四色数值
+  4. RGB 数值
+  5. HEX / HTML 十六进制
+  6. 工艺色描述 (烫金/银粉银漆/激凸) — a "unit" that is a process, not a number
+  7. 屏幕取色 ("取自屏幕" / from screen / pick from screen)
+Mixed use WITHIN one document: I predict 星巴克 WPS is the ONLY doc that mixes 3+ (Pantone+CMYK+RGB+HTML).
+Most other docs (广汽丰田, 凯迪拉克, VOLVO) will show 1 kind only.
+Surprise prediction: 「屏幕色 / RGB」 will appear in at least one automotive or hospitality doc
+because those decks get made on screen — NOT only 星巴克.
+
+## Q2 混用是不是常态
+PREDICTION: 混用 is NOT the norm. Majority of docs give exactly ONE unit kind.
+The two-end spectrum in the brief is real but I predict it is a 2-3 doc phenomenon, not a general law.
+"为了下游" vs "为了跨媒介": I predict Pantone+CMYK co-occurrence is 跨媒介 (print vendor needs CMYK
+proposal, Pantone is the contractual reference) NOT "为了下游核" — because CMYK renderings of Pantone
+are NOT reproducible, so a downstream checker cannot verify CMYK against Pantone.
+只给一种的那些 = 选择 not 能力不足 (most are pro firms, they know Pantone exists).
+Do NOT fall back on "约束硬度是模块属性" — rejected explanation.
+
+## Q3 颜色与工艺绑定
+PREDICTION: binding is common in print-heavy sectors (亚朵, 广汽丰田, 凯迪拉克).
+"同一种颜色在不同工艺上能否复现" — I predict NO document addresses this explicitly.
+It will be at most an implicit concession (e.g. 「无法满足则不使用该标识」 is a refusal-to-compromise
+clause, NOT a reproducibility statement). Expect ZERO documents that say "this color cannot be
+reproduced in process X".
+
+## Q4 金属色与四色印刷断层
+PREDICTION: NO manual admits PANTONE 179-15 C cannot be 4C printed. Expect ZERO explicit
+acknowledgement across all files. 亚朵 will just print the metallic Pantone as if it's normal.
+This is the strongest "假装" candidate in the whole corpus.
+
+## Q5 最小尺寸/最小面积 for color
+PREDICTION: automotive (广汽丰田) gives 最小尺寸 for the LOGO lockup (25/18mm) — I predict color
+blocks have NO minimum size rule anywhere. Search terms in English: "minimum size", "minimum area",
+"clear space", "colour area", "solid area", "minimum colour block". In Chinese: 「最小尺寸」
+「最小面积」「色块」「不可侵犯区域」. Expect 零命中 for color-specific minimum size.
+Note: 广汽丰田's 25/18mm is about logo reproduction fidelity, not color area.
+
+## Q6 给名字不给数 = 成本转嫁?
+PREDICTION: 「标准红色」 has NO Pantone anywhere near it. Downstream gets NOTHING checkable —
+the name is not a spec, it's a pointer to a proprietary standard only 广汽丰田 owns.
+YES this is 成本转嫁 (cost externalization): the document saves itself a definition by pushing
+"find THE red" onto the executor/vendor, who then guesses or returns a 近似色 that passes
+nobody's check. STRONG prediction: this is the sharpest single finding of the study.
+Counter-consideration: 「标准红」 may be a NAMED corporate color with internal governance
+(印刷厂 has 广汽's actual color card in house) — i.e. it works via relationship, not via document.
+I predict the document contains NO fallback for "if you can't match 标准红".

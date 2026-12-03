@@ -1,0 +1,52 @@
+---
+title: 数字表面与Hero工作台
+type: overview
+layer: aesthetics
+group: aesthetics-applications
+status: mature
+confidence: ★★★☆☆
+source: WorldMap灰度 颗粒 入口 比例与页面实践记录
+last_updated: 2026-10-14
+related:
+  - /aesthetics/03-applications/brand-vi
+  - /aesthetics/00-structures/medium-generation
+  - /aesthetics/02-methods/critique-transfer
+---
+
+# 数字表面与Hero工作台
+
+让背景、肌理与空间承担品牌和页面任务，在真实内容与显示条件中检验视觉引导和质感。
+
+## 先确定表面的职责
+
+主视觉可以建立第一印象，底纹可以组织层次，主题图像可以承载内容，微细节可以支持近看。明确本次职责，再决定表面强度、文字空间与变化范围。
+
+## 按失效进入已有研究
+
+| 当前问题 | 优先检查 | 方法与依据 | 第一份比较 |
+|---|---|---|---|
+| 只有形态，材料或意图含混 | 联合信号与竞争理解 | [M09](/aesthetics/02-methods/translation-generation#m09-分配职责与联合信号)、[纸的转译](/aesthetics/material-vi-derivation) | 充分稿与主要误读候选 |
+| 颗粒存在，但不容易感知 | 尺度、团簇、对比与整体组织 | [M04](/aesthetics/02-methods/observation-comparison#m04-比较尺度与时间)、[颗粒研究](/meta/brand-vi-research/grain-perception-study) | 最终尺寸下的表面对照 |
+| 加颜色后丢失认可观感 | 颜色贡献、明暗与受光是否共同改变 | [色彩](/aesthetics/color-relations-perception)、[M02](/aesthetics/02-methods/observation-comparison#m02-选择比较尺度) | 保留基准的配色或整组配置 |
+| 有深度，却没有可进入关系 | 边界、跨越、后续及实际内容 | [入口引导](/meta/brand-vi-research/world-map-entry-guidance-study)、[M07](/aesthetics/02-methods/translation-generation#m07-将概念改写为动作与状态) | 不同空间关系的候选 |
+| 图像成立，但页面阅读受干扰 | 文字、主体、行动与留白的职责 | [比例研究](/meta/brand-vi-research/world-map-hero-proportion-study)、[M09](/aesthetics/02-methods/translation-generation#m09-分配职责与联合信号) | 同内容的联合布局 |
+| 拉伸或裁切破坏主体关系 | 最终容器与语义位置 | [M10](/aesthetics/02-methods/translation-generation#m10-从实际条件反推实现)、[页面适配](/meta/brand-vi-research/world-map-hero-proportion-study) | 宽窄与长短内容条件 |
+
+## 一轮推进的产物
+
+保存当前任务、方向依据、表面与空间关系、可观看样稿、联合文字与行动、显示条件、反馈及下一决定。方向比较先记录共同变化，局部检验保留基准和主要变量。
+
+灰度、颜色、颗粒或建筑关系都是候选。选用与强度随本次意图、内容和条件决定，认可作品继续作为基准。
+
+## 从Hero扩展到品牌语言
+
+检查主题页、章节、正文与其他触点可以保留的关系，以及按任务降低强度或换实现的方式。主视觉的丰富表达与正文的安静组织可以通过职责配套形成共同归属。
+
+背景图与可编辑字体、签名、版式和内容分别管理，交接时说明资产、版本、裁切和变化条件。[VI工作台](./brand-vi)检查专项答卷；[批评方法](/aesthetics/02-methods/critique-transfer)区分图像认可、语义理解、页面阅读和数字检查。
+
+## 相关链接
+
+- [VI设计工作台](./brand-vi)
+- [肌理与物质感知](/aesthetics/texture-material-perception)
+- [WorldMap系统试作](/meta/brand-vi-research/world-map-vi-system-study)
+- [比例与适配记录](/meta/brand-vi-research/world-map-hero-proportion-study)

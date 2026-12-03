@@ -1,0 +1,264 @@
+<div id="world-map-vi-systems">
+  <div class="viz-carousel" aria-label="World Map 的两组品牌 VI 试作" data-previous-label="上一组" data-next-label="下一组">
+    <section data-variant="边界与开口" aria-label="边界与开口的品牌配套">
+      <div class="wm-stage wm-aperture" aria-label="边界与开口样稿"></div>
+    </section>
+    <section data-variant="对象与光影" aria-label="对象与光影的品牌配套" hidden>
+      <div class="wm-stage wm-shadow" aria-label="对象与光影样稿"></div>
+    </section>
+  </div>
+</div>
+<style>
+#world-map-vi-systems { width:100%; }
+#world-map-vi-systems .wm-stage {
+  --wm-paper:light-dark(#f3f0e8,#242936);
+  --wm-ink:light-dark(#252932,#eeece5);
+  --wm-muted:light-dark(#666961,#b2b8c4);
+  --wm-line:light-dark(#d1d2c8,#454b58);
+  --wm-field:light-dark(#e8e8df,#303646);
+  --wm-blue:light-dark(#293ccf,#aebafd);
+  --wm-lime:light-dark(#d1df91,#c8d894);
+  --wm-shadow-one:light-dark(#6578b5,#a0b4ed);
+  --wm-shadow-two:light-dark(#c87b70,#e8aea0);
+  --wm-shadow-three:light-dark(#d7af58,#d7c085);
+  min-height:1160px;color:var(--wm-ink);font-family:"PingFang SC","Microsoft YaHei",Arial,sans-serif;
+}
+#world-map-vi-systems .wm-shadow {
+  --wm-paper:light-dark(#f1ede5,#272734);
+  --wm-field:light-dark(#e8e2d9,#30313e);
+  --wm-blue:light-dark(#5e6dae,#b9c4f1);
+}
+#world-map-vi-systems .wm-stage * { box-sizing:border-box; }
+#world-map-vi-systems .wm-surface { background:var(--wm-paper);color:var(--wm-ink); }
+#world-map-vi-systems .wm-label { font-size:12px;line-height:1.5;letter-spacing:.04em;display:block;color:var(--wm-muted);padding:10px 0 7px; }
+#world-map-vi-systems .wm-brand { font-family:Arial,sans-serif;font-size:17px;font-weight:500;letter-spacing:-.055em;white-space:nowrap; }
+#world-map-vi-systems .wm-meta { font-family:Menlo,Consolas,monospace;font-size:11px;line-height:1.5;letter-spacing:.02em; }
+#world-map-vi-systems .wm-hero { padding:24px 28px 0;position:relative;overflow:hidden; }
+#world-map-vi-systems .wm-top { display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:30px;padding-bottom:19px;border-bottom:1px solid var(--wm-line); }
+#world-map-vi-systems .wm-top .wm-meta { padding-right:68px;color:var(--wm-muted); }
+#world-map-vi-systems .wm-main { display:grid;grid-template-columns:1fr 1fr;min-height:326px;position:relative; }
+#world-map-vi-systems .wm-copy { position:relative;z-index:1;padding:39px 0 26px; }
+#world-map-vi-systems .wm-eyebrow { margin:0 0 22px;color:var(--wm-muted); }
+#world-map-vi-systems .wm-title { font-size:clamp(36px,5.5vw,49px);line-height:1.16;font-weight:500;letter-spacing:-.065em;margin:0 0 21px; }
+#world-map-vi-systems .wm-title span { display:block; }
+#world-map-vi-systems .wm-body { font-size:13px;line-height:1.8;margin:0;max-width:28em;color:var(--wm-muted); }
+#world-map-vi-systems .wm-art { position:relative;min-width:0;overflow:hidden; }
+#world-map-vi-systems canvas { display:block;width:100%;height:100%; }
+#world-map-vi-systems .wm-main .wm-art { min-height:326px;margin:12px -17px 0 0; }
+#world-map-vi-systems .wm-art-caption { position:absolute;right:14px;bottom:17px;color:var(--wm-muted);font-family:Menlo,Consolas,monospace;font-size:11px; }
+#world-map-vi-systems .wm-start { display:inline-block;margin-top:23px;color:var(--wm-ink);font-size:13px;border-bottom:1px solid currentColor;padding-bottom:4px;text-decoration:none; }
+#world-map-vi-systems .wm-start:after { content:' ↗';margin-left:14px; }
+#world-map-vi-systems .wm-routes { display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--wm-line); }
+#world-map-vi-systems .wm-route { display:flex;align-items:center;gap:10px;min-width:0;padding:14px 9px 16px;color:var(--wm-ink);text-decoration:none;font-size:13px; }
+#world-map-vi-systems .wm-route:first-child { padding-left:0; }
+#world-map-vi-systems .wm-route + .wm-route { border-left:1px solid var(--wm-line); }
+#world-map-vi-systems .wm-route small { color:var(--wm-muted);font-size:11px; }
+#world-map-vi-systems .wm-shadow .wm-main { grid-template-columns:1.03fr 1fr; }
+#world-map-vi-systems .wm-shadow .wm-main > .wm-art { grid-column:1;grid-row:1;margin:12px 0 0 -12px; }
+#world-map-vi-systems .wm-shadow .wm-title { font-family:"Songti SC","Noto Serif CJK SC",serif;font-weight:400;letter-spacing:-.025em; }
+#world-map-vi-systems .wm-shadow .wm-copy { padding:37px 0 26px 18px;grid-column:2;grid-row:1; }
+#world-map-vi-systems .wm-shadow .wm-art { isolation:isolate; }
+#world-map-vi-systems .wm-covers { display:grid;grid-template-columns:1fr 1fr;gap:12px; }
+#world-map-vi-systems .wm-cover { padding:20px 22px;position:relative;min-height:270px;overflow:hidden; }
+#world-map-vi-systems .wm-cover .wm-brand { font-size:14px; }
+#world-map-vi-systems .wm-cover-head { display:flex;justify-content:space-between;gap:12px;align-items:center; }
+#world-map-vi-systems .wm-cover .wm-art { height:118px;margin:8px 0 7px; }
+#world-map-vi-systems .wm-cover-title { font-size:23px;font-weight:500;line-height:1.35;letter-spacing:-.035em;margin:0 0 6px; }
+#world-map-vi-systems .wm-cover small { font-size:11px;color:var(--wm-muted); }
+#world-map-vi-systems .wm-shadow .wm-cover-title { font-family:"Songti SC",serif;font-weight:400; }
+#world-map-vi-systems .wm-shadow .wm-cover { display:flex;flex-direction:column; }
+#world-map-vi-systems .wm-shadow .wm-cover-head { order:0;margin-bottom:19px; }
+#world-map-vi-systems .wm-shadow .wm-cover-title { order:1; }
+#world-map-vi-systems .wm-shadow .wm-cover small { order:2; }
+#world-map-vi-systems .wm-shadow .wm-cover .wm-art { order:3;margin:10px 0 0; }
+#world-map-vi-systems .wm-reading { padding:23px 28px;display:grid;grid-template-columns:84px 1fr;gap:22px;min-height:237px; }
+#world-map-vi-systems .wm-reading-rail { display:flex;flex-direction:column;gap:18px;border-right:1px solid var(--wm-line);padding-right:15px; }
+#world-map-vi-systems .wm-reading-rail .wm-brand { font-size:12px;white-space:normal; }
+#world-map-vi-systems .wm-reading-rail .wm-art { height:53px;flex:none; }
+#world-map-vi-systems .wm-aperture .wm-reading-rail { border-right:0;position:relative; }
+#world-map-vi-systems .wm-aperture .wm-reading-rail:after { content:'';position:absolute;right:0;top:0;bottom:0;width:2px;background:linear-gradient(var(--wm-blue) 0 34%,transparent 34% 53%,var(--wm-blue) 53% 100%); }
+#world-map-vi-systems .wm-aperture .wm-reading-rail .wm-art { display:none; }
+#world-map-vi-systems .wm-reading h2 { font-size:24px;line-height:1.4;font-weight:500;letter-spacing:-.03em;margin:9px 0 12px;color:var(--wm-ink); }
+#world-map-vi-systems .wm-reading p { font-size:13px;line-height:1.85;margin:0 0 13px;color:var(--wm-ink); }
+#world-map-vi-systems .wm-reading strong { font-weight:500; }
+#world-map-vi-systems .wm-reading-foot { border-top:1px solid var(--wm-line);padding-top:10px;display:flex;gap:14px;flex-wrap:wrap;color:var(--wm-muted);font-size:11px; }
+#world-map-vi-systems .wm-swatch-strip { display:flex;gap:0;min-height:54px;background:var(--wm-paper);padding:14px 20px;align-items:center;justify-content:space-between; }
+#world-map-vi-systems .wm-swatches { display:flex;gap:5px; }
+#world-map-vi-systems .wm-swatch { width:28px;height:17px; }
+#world-map-vi-systems .wm-swatch-strip .wm-meta { color:var(--wm-muted); }
+#world-map-vi-systems .wm-assets { padding:28px;background:var(--wm-paper);min-height:1010px; }
+#world-map-vi-systems .wm-asset-section { padding:28px 0;border-bottom:1px solid var(--wm-line); }
+#world-map-vi-systems .wm-asset-section:first-child { padding-top:0; }
+#world-map-vi-systems .wm-asset-name { display:block;font-size:12px;color:var(--wm-muted);margin:0 0 20px; }
+#world-map-vi-systems .wm-signature { display:flex;gap:28px;align-items:baseline;flex-wrap:wrap; }
+#world-map-vi-systems .wm-signature .wm-brand { font-size:50px; }
+#world-map-vi-systems .wm-signature .wm-brand.wm-small { font-size:17px; }
+#world-map-vi-systems .wm-type-title { font-size:36px;line-height:1.35;font-weight:500;letter-spacing:-.04em;margin:0 0 14px; }
+#world-map-vi-systems .wm-shadow .wm-type-title { font-family:"Songti SC",serif;font-weight:400; }
+#world-map-vi-systems .wm-type-body { font-size:15px;line-height:1.8;margin:0 0 14px; }
+#world-map-vi-systems .wm-palette { display:grid;grid-template-columns:repeat(4,1fr);gap:10px; }
+#world-map-vi-systems .wm-color-sample { height:66px;margin-bottom:10px; }
+#world-map-vi-systems .wm-palette span { font-size:12px; }
+#world-map-vi-systems .wm-family { display:grid;grid-template-columns:repeat(3,1fr);gap:10px; }
+#world-map-vi-systems .wm-family .wm-art { height:170px;background:var(--wm-field); }
+#world-map-vi-systems .wm-state-label { font-size:11px;text-align:center;color:var(--wm-muted);display:block;margin-top:10px; }
+#world-map-vi-systems .wm-is-hero .wm-hero { margin-top:14px; }
+#world-map-vi-systems .wm-is-hero .wm-main { min-height:520px; }
+#world-map-vi-systems .wm-is-hero .wm-main .wm-art { min-height:520px; }
+#world-map-vi-systems .wm-is-hero .wm-copy { align-self:center; }
+#world-map-vi-systems .wm-is-hero .wm-title { font-size:clamp(38px,6vw,55px); }
+#world-map-vi-systems .wm-stage.wm-is-long .wm-title { font-size:clamp(26px,4vw,34px); }
+#world-map-vi-systems .wm-stage.wm-is-hero,#world-map-vi-systems .wm-stage.wm-is-assets { min-height:0; }
+@media(max-width:540px) {
+  #world-map-vi-systems .wm-stage { min-height:1690px; }
+  #world-map-vi-systems .wm-hero { padding:19px 20px 0; }
+  #world-map-vi-systems .wm-top { gap:10px;padding-bottom:14px; }
+  #world-map-vi-systems .wm-top .wm-meta { font-size:11px;padding-right:55px; }
+  #world-map-vi-systems .wm-main,#world-map-vi-systems .wm-shadow .wm-main { display:flex;flex-direction:column;min-height:0; }
+  #world-map-vi-systems .wm-copy,#world-map-vi-systems .wm-shadow .wm-copy { padding:28px 0 2px; }
+  #world-map-vi-systems .wm-shadow .wm-main > .wm-art { margin:0; }
+  #world-map-vi-systems .wm-eyebrow { margin-bottom:16px; }
+  #world-map-vi-systems .wm-title { font-size:38px;max-width:100%;margin-bottom:17px; }
+  #world-map-vi-systems .wm-main .wm-art,#world-map-vi-systems .wm-is-hero .wm-main .wm-art { height:245px;min-height:245px;margin:0; }
+  #world-map-vi-systems .wm-art-caption { right:0;bottom:8px; }
+  #world-map-vi-systems .wm-routes { gap:0; }
+  #world-map-vi-systems .wm-route { font-size:12px;padding:12px 6px;gap:4px;flex-direction:column;align-items:flex-start;flex-wrap:nowrap; }
+  #world-map-vi-systems .wm-stage.wm-is-long .wm-title { font-size:clamp(26px,8.25vw,30px); }
+  #world-map-vi-systems .wm-covers { grid-template-columns:1fr; }
+  #world-map-vi-systems .wm-cover { min-height:260px; }
+  #world-map-vi-systems .wm-cover .wm-art { height:135px; }
+  #world-map-vi-systems .wm-reading { padding:22px 20px;grid-template-columns:1fr;gap:17px; }
+  #world-map-vi-systems .wm-reading-rail { flex-direction:row;border:0;align-items:center;padding:0;gap:15px; }
+  #world-map-vi-systems .wm-reading-rail .wm-art { width:55px;height:40px; }
+  #world-map-vi-systems .wm-aperture .wm-reading-rail:after { left:0;right:0;top:auto;bottom:-7px;width:auto;height:2px;background:linear-gradient(90deg,var(--wm-blue) 0 34%,transparent 34% 53%,var(--wm-blue) 53% 100%); }
+  #world-map-vi-systems .wm-reading h2 { font-size:23px; }
+  #world-map-vi-systems .wm-swatch-strip { flex-wrap:wrap;gap:10px; }
+  #world-map-vi-systems .wm-assets { padding:24px 20px;min-height:1540px; }
+  #world-map-vi-systems .wm-signature .wm-brand { font-size:40px; }
+  #world-map-vi-systems .wm-palette { grid-template-columns:1fr 1fr;gap:18px 12px; }
+  #world-map-vi-systems .wm-family { grid-template-columns:1fr; }
+  #world-map-vi-systems .wm-family .wm-art { height:185px; }
+  #world-map-vi-systems .wm-type-title { font-size:28px; }
+}
+</style>
+<script>
+(() => {
+  const root = document.getElementById('world-map-vi-systems');
+  const state = { scene:'系统总览', long:false };
+  const routes = [...root.querySelectorAll('.wm-stage')];
+  const paths = ['/aesthetics/','/thought/','/engineering/'];
+  const wordmark = '<span class="wm-brand">World Map</span>';
+  const artwork = (kind, pose, name) => `<div class="wm-art"><canvas data-kind="${kind}" data-pose="${pose}" role="img" aria-label="${name}">${name}</canvas></div>`;
+  let observer;
+  function colors(el) {
+    const style = getComputedStyle(el.closest('.wm-stage'));
+    const ink = style.color;
+    const nums = ink.match(/[\d.]+/g) || [];
+    const dark = Number(nums[0]) > 150;
+    return dark ? {
+      dark:true,paper:'#242936',ink:'#eeece5',blue:'#aebafd',lime:'#c8d894',field:'#303646',shadows:['#a0b4ed','#e8aea0','#d7c085']
+    } : {
+      dark:false,paper:'#f3f0e8',ink:'#252932',blue:'#293ccf',lime:'#d1df91',field:'#e8e8df',shadows:['#6578b5','#c87b70','#d7af58']
+    };
+  }
+  function aperture(ctx, pose, p) {
+    ctx.save();
+    if(pose===1) ctx.rotate(-.35);
+    if(pose===2) ctx.rotate(.12);
+    const depth=[.38,1,-.72][pose];
+    ctx.translate(-9,-2);
+    ctx.fillStyle=p.blue;
+    ctx.beginPath();
+    ctx.moveTo(-151,-172);ctx.lineTo(67,-172);ctx.lineTo(67,-118);
+    ctx.bezierCurveTo(67,-53,-86*depth,-57,-86*depth,26);
+    ctx.bezierCurveTo(-86*depth,101,13,91,13,155);
+    ctx.lineTo(13,173);ctx.lineTo(-151,173);ctx.closePath();ctx.fill();
+    ctx.fillStyle=p.lime;
+    ctx.beginPath();ctx.moveTo(99,-155);ctx.lineTo(157,-155);ctx.lineTo(157,172);ctx.lineTo(57,172);
+    ctx.bezierCurveTo(57,104,-86*depth+45,111,-86*depth+45,30);ctx.bezierCurveTo(-86*depth+45,-24,99,-32,99,-112);ctx.closePath();ctx.fill();
+    ctx.fillStyle=p.blue;
+    ctx.beginPath();ctx.moveTo(125,-169);ctx.lineTo(176,-169);ctx.lineTo(176,179);ctx.lineTo(83,179);
+    ctx.bezierCurveTo(83,108,-86*depth+67,120,-86*depth+67,33);ctx.bezierCurveTo(-86*depth+67,-13,125,-21,125,-104);ctx.closePath();ctx.fill();
+    ctx.restore();
+  }
+  function bodyPath(ctx) {
+    ctx.beginPath();
+    ctx.moveTo(-71,-158);ctx.bezierCurveTo(52,-221,150,-143,141,-20);
+    ctx.bezierCurveTo(132,103,45,183,-69,151);ctx.bezierCurveTo(-175,119,-171,-79,-71,-158);ctx.closePath();
+    ctx.moveTo(-22,-76);ctx.bezierCurveTo(-73,-59,-93,42,-36,71);
+    ctx.bezierCurveTo(21,104,69,46,57,-16);ctx.bezierCurveTo(49,-63,19,-92,-22,-76);ctx.closePath();
+  }
+  function shadow(ctx, pose, p) {
+    const spread=[.72,1.1,1.5][pose] || 1;
+    ctx.save();ctx.translate(-24,-9);ctx.rotate(-.17);
+    const offsets=[[-26,-16],[15,7],[52,35]];
+    ctx.globalCompositeOperation=p.dark?'screen':'multiply';
+    for(let i=2;i>=0;i--) {
+      ctx.save();ctx.translate(offsets[i][0]*spread,offsets[i][1]*spread);
+      ctx.fillStyle=p.shadows[i];ctx.globalAlpha=.8;
+      bodyPath(ctx);ctx.fill('evenodd');ctx.restore();
+    }
+    ctx.globalCompositeOperation='source-over';ctx.globalAlpha=.38;
+    ctx.strokeStyle=p.ink;ctx.lineWidth=1.3;bodyPath(ctx);ctx.stroke();
+    ctx.restore();
+  }
+  function draw(c) {
+    const box=c.getBoundingClientRect();if(box.width<1 || box.height<1) return;
+    const dpr=Math.min(devicePixelRatio||1,2);c.width=Math.round(box.width*dpr);c.height=Math.round(box.height*dpr);
+    const ctx=c.getContext('2d');if(!ctx)return;
+    ctx.scale(dpr,dpr);ctx.clearRect(0,0,box.width,box.height);
+    const p=colors(c);const kind=c.dataset.kind;const pose=Number(c.dataset.pose);
+    const scale=Math.min(box.width/400,box.height/430)*.92;
+    ctx.translate(box.width/2,box.height/2);ctx.scale(scale,scale);
+    if(kind==='aperture')aperture(ctx,pose,p);else shadow(ctx,pose,p);
+  }
+  function hero(kind) {
+    const title=state.long?'<span>在不同的视角中，</span><span>建立自己的理解。</span>':'<span>建立自己的</span><span>理解。</span>';
+    return `<article class="wm-hero wm-surface" aria-label="${kind==='aperture'?'开口':'光影'}方向的首页主视觉">
+      <header class="wm-top">${wordmark}<span class="wm-meta">A PERSONAL WORLD</span></header>
+      <div class="wm-main"><div class="wm-copy"><p class="wm-eyebrow wm-meta">感知 / 追问 / 实践</p>
+      <h1 class="wm-title">${title}</h1><p class="wm-body">以世界观为基石，沿美学、思想与工程，<br>把知识逐渐组织成自己的体系。</p>
+      <a class="wm-start" href="/worldview/" data-local-link>从基石开始</a></div>
+      ${artwork(kind,1,kind==='aperture'?'两块蓝色场域之间的曲线开口，浅绿色内侧显露':'同一环状对象的三道偏移投影，以重叠和颜色显露关系')}
+      </div><nav class="wm-routes" aria-label="三个阅读入口">${['美学','思想','工程'].map((x,i)=>`<a class="wm-route" href="${paths[i]}" data-local-link>${x}<small>${['感知与判断','追问与论证','实践与演化'][i]}</small></a>`).join('')}</nav>
+    </article>`;
+  }
+  function covers(kind) {
+    return `<div class="wm-covers">${['肌理与物质感知','色彩关系与知觉'].map((x,i)=>`<article class="wm-cover wm-surface" aria-label="${x}的章节封面"><div class="wm-cover-head">${wordmark}<span class="wm-meta">AESTHETICS / ${i===0?'01':'03'}</span></div>${artwork(kind,i,i===0?'同一生成关系的第一种章节状态':'同一生成关系的另一种章节状态')}<h2 class="wm-cover-title">${x}</h2><small>${i===0?'材料、作用与观看尺度':'邻接、面积与画面组织'}</small></article>`).join('')}</div>`;
+  }
+  function reading(kind) {
+    return `<article class="wm-reading wm-surface" aria-label="肌理与物质感知的正文开篇"><aside class="wm-reading-rail">${wordmark}${artwork(kind,0,'缩小后的局部图形，作为章节识别候选')}<span class="wm-meta">01 / 美学</span></aside><div><span class="wm-meta">观看 → 分析 → 创作</span><h2>肌理与物质感知</h2><p><strong>材料与作用共同决定肌理的生成关系。</strong><br>先写出材料如何响应切割、受热、拉伸、折叠或算法操作，再研究光与观看尺度怎样呈现这些痕迹。</p><div class="wm-reading-foot"><span>概念</span><span>形式与感知</span><span>World Map</span></div></div></article>`;
+  }
+  function swatches(kind) {
+    const c=kind==='aperture'?['var(--wm-ink)','var(--wm-blue)','var(--wm-lime)','var(--wm-paper)']:['var(--wm-shadow-one)','var(--wm-shadow-two)','var(--wm-shadow-three)','var(--wm-ink)'];
+    return `<div class="wm-swatch-strip"><div class="wm-swatches" aria-label="本组颜色候选">${c.map(x=>`<span class="wm-swatch" style="background:${x}"></span>`).join('')}</div><span class="wm-meta">${kind==='aperture'?'边界 / 开口 / 内侧':'对象 / 投影 / 交叠'}</span></div>`;
+  }
+  function assets(kind) {
+    const roles=kind==='aperture'?['文字与签名','主体场域','内侧提示','内容底']:['投影一','投影二','投影三','文字与签名'];
+    const palette=kind==='aperture'?['var(--wm-ink)','var(--wm-blue)','var(--wm-lime)','var(--wm-paper)']:['var(--wm-shadow-one)','var(--wm-shadow-two)','var(--wm-shadow-three)','var(--wm-ink)'];
+    return `<div class="wm-assets"><section class="wm-asset-section"><span class="wm-asset-name">名称签名候选</span><div class="wm-signature">${wordmark}<span class="wm-brand wm-small">World Map</span></div></section>
+    <section class="wm-asset-section"><span class="wm-asset-name">标题 / 正文 / 索引</span><p class="wm-type-title">建立自己的理解。</p><p class="wm-type-body">以世界观为基石，沿美学、思想与工程，把知识逐渐组织成自己的体系。</p><span class="wm-meta">AESTHETICS / 01 · 观看 → 分析 → 创作</span></section>
+    <section class="wm-asset-section"><span class="wm-asset-name">颜色角色候选</span><div class="wm-palette">${palette.map((x,i)=>`<div><div class="wm-color-sample" style="background:${x}"></div><span>${roles[i]}</span></div>`).join('')}</div></section>
+    <section class="wm-asset-section"><span class="wm-asset-name">同一生成关系的三个状态</span><div class="wm-family">${[0,1,2].map(i=>`<div>${artwork(kind,i,`${kind==='aperture'?'开口':'投影'}图形状态${i+1}`)}<span class="wm-state-label">${kind==='aperture'?['收窄','展开','反向'][i]:['收拢','偏移','展开'][i]}</span></div>`).join('')}</div></section></div>`;
+  }
+  function render() {
+    if(observer)observer.disconnect();
+    routes.forEach((stage,i)=>{
+      const kind=i===0?'aperture':'shadow';stage.classList.toggle('wm-is-hero',state.scene==='主视觉');stage.classList.toggle('wm-is-assets',state.scene==='识别资产');stage.classList.toggle('wm-is-long',state.long);
+      stage.innerHTML=state.scene==='识别资产'?assets(kind):state.scene==='主视觉'?hero(kind):`<span class="wm-label">主视觉候选</span>${hero(kind)}<span class="wm-label">相同内容的两张章节封面</span>${covers(kind)}<span class="wm-label">正文开篇</span>${reading(kind)}<span class="wm-label">颜色与图形关系</span>${swatches(kind)}`;
+    });
+    root.querySelectorAll('[data-local-link]').forEach(a=>a.addEventListener('click',e=>e.preventDefault()));
+    observer=new ResizeObserver(entries=>entries.forEach(entry=>draw(entry.target)));
+    root.querySelectorAll('canvas').forEach(c=>{observer.observe(c);draw(c);});
+  }
+  render();
+  if(globalThis.Tweak) {
+    const tweak=new Tweak({container:root,onChange:render});
+    tweak.addSelect(state,'scene',{label:'观看配套',options:['系统总览','识别资产','主视觉']});
+    tweak.addToggle(state,'long',{label:'长标题'});
+  }
+  const appearance=matchMedia('(prefers-color-scheme: dark)');
+  appearance.addEventListener('change',()=>root.querySelectorAll('canvas').forEach(draw));
+  new MutationObserver(()=>root.querySelectorAll('canvas').forEach(draw)).observe(document.documentElement,{attributes:true,attributeFilter:['class','style','data-theme']});
+})();
+</script>

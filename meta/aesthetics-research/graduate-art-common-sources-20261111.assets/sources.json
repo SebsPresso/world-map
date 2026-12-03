@@ -1,0 +1,125 @@
+{
+  "scope": "2022—2026；第三批六例，累计十三例；未完成全量调查",
+  "sources": [
+    {
+      "id": "C01",
+      "title": "国美2024纤维艺术硕士展",
+      "url": "https://fiberartnow.caa.edu.cn/info/1003/1004.htm",
+      "read_scope": "直接正文；孙成岩及《顶楼》独立条目，同系列仅核身份",
+      "support_and_limits": "支持2024、材料尺寸、金奖标记和校方刊载释意；未逐图、未核变化速度或维护",
+      "initial_access": "direct_text",
+      "recheck": "not_a_separate_availability_claim",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "C02",
+      "title": "广美《完整的一生》档案",
+      "url": "https://sspa.gzarts.edu.cn/info/1781/7851.htm",
+      "read_scope": "直接正文；栏目、上传日、单作说明",
+      "support_and_limits": "2023毕业与2024上传分开；说明不是已取得的独立第一人称访谈",
+      "initial_access": "direct_text",
+      "recheck": "not_a_separate_availability_claim",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "C03",
+      "title": "广美2023雕塑获奖公告",
+      "url": "https://sspa.gzarts.edu.cn/info/1012/1921.htm",
+      "read_scope": "直接正文；本作奖项与毕业届别",
+      "support_and_limits": "支持本作金奖（范伟民设计奖）；未核机芯与速度",
+      "initial_access": "direct_text",
+      "recheck": "not_a_separate_availability_claim",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "C04",
+      "title": "广美2024全国美展入选公告",
+      "url": "https://sspa.gzarts.edu.cn/info/1012/11741.htm",
+      "read_scope": "直接正文；学生作品名单与另列进京作品",
+      "support_and_limits": "支持同名作者作品入选；不证明同一实物、不转移进京资格",
+      "initial_access": "direct_text",
+      "recheck": "not_a_separate_availability_claim",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "C05",
+      "title": "UCL2024奖项公告",
+      "url": "https://www.ucl.ac.uk/engage/news/2024/nov/announcing-2024-ucl-east-provost-art-prize-winners",
+      "read_scope": "直接正文；遴选口径、Roman段及作者发言",
+      "support_and_limits": "作者奖、2024毕业关联、片名及有限作者陈述；不称最佳影片奖",
+      "initial_access": "direct_text",
+      "recheck": "not_a_separate_availability_claim",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "C06",
+      "title": "UCL2025作品展页",
+      "url": "https://www.ucl.ac.uk/engage/events/2025/jun/performance-site-installation",
+      "read_scope": "直接正文；展期、媒介与项目说明",
+      "support_and_limits": "支持后续展出及摄影机参与的机构阐释；未看影片，未核两展版一致",
+      "initial_access": "direct_text",
+      "recheck": "not_a_separate_availability_claim",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "C07",
+      "title": "ECA2024 Hanna毕业档案",
+      "url": "https://www.2024.graduateshow.eca.ed.ac.uk/portfolio/hanna-lehtinen",
+      "read_scope": "直接正文与图像文字说明；作者总体陈述、本作图注",
+      "support_and_limits": "支持原作身份、材料及尺寸；总体陈述不能自动全归本件，图注不等于亲见图像",
+      "initial_access": "direct_text",
+      "recheck": "not_a_separate_availability_claim",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "C08",
+      "title": "RSA Hanna简介",
+      "url": "https://www.royalscottishacademy.org/artists/2330-hanna-lehtinen/overview/",
+      "read_scope": "初次直接正文；独立复核重定向至院士总目录",
+      "support_and_limits": "保留原读取范围但当前个人正文无法回查；正文主要依赖ECA，不作额外佐证",
+      "initial_access": "direct_text",
+      "recheck": "redirected_to_academicians_directory",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "C09",
+      "title": "RSA2025奖项公告",
+      "url": "https://www.royalscottishacademy.org/news/45/",
+      "read_scope": "直接正文；作者奖项及配图题名",
+      "support_and_limits": "两个版画支持奖授予作者；配图不证明2024单作获奖",
+      "initial_access": "direct_text",
+      "recheck": "not_a_separate_availability_claim",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "C10",
+      "title": "RSA2025作品展索引",
+      "url": "https://www.royalscottishacademy.org/viewing-room/53-rsa-new-contemporaries-2025/",
+      "read_scope": "官方搜索索引；整页直接读取超时",
+      "support_and_limits": "第4件的2025年份、木材及尺寸与2024记录不同；仅提示版本差别，不称完整现行目录",
+      "initial_access": "indexed_only",
+      "recheck": "not_a_separate_availability_claim",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "C11",
+      "title": "国美2026旧厂新学方案",
+      "url": "https://en.caa.edu.cn/info/5241/14269.htm",
+      "read_scope": "直接正文；项目、导师评语、毕业身份及奖项",
+      "support_and_limits": "方案关系和金奖可核；落地与效能未核，导师评语不等于独立使用评价",
+      "initial_access": "direct_text",
+      "recheck": "not_a_separate_availability_claim",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "C12",
+      "title": "鲁美2025《昆仑》获奖",
+      "url": "https://www.lumei.edu.cn/gymssjxy/info/1002/2061.htm",
+      "read_scope": "直接正文；奖项、单作阐释及报道署名",
+      "support_and_limits": "归为机构阐释而非作者原述；未核工序、高清图及具体技术创新",
+      "initial_access": "direct_text",
+      "recheck": "not_a_separate_availability_claim",
+      "checked_date": "2026-11-11"
+    }
+  ]
+}

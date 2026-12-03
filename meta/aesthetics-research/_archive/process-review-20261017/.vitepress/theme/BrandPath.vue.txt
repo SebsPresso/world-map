@@ -1,0 +1,37 @@
+<script setup lang="ts">
+import { computed } from 'vue'
+import { withBase } from 'vitepress'
+import curriculum from '../brand-learning.json'
+
+const props = defineProps<{ current?: string }>()
+const position = computed(() => curriculum.steps.findIndex(step => step.id === props.current))
+const previous = computed(() => position.value > 0 ? curriculum.steps[position.value - 1] : null)
+const next = computed(() => curriculum.steps[position.value + 1])
+</script>
+
+<template>
+  <nav v-if="current" class="brand-step-links" aria-label="构思步骤导航">
+    <a v-if="previous" :href="withBase(`/brand-design/${previous.id}`)">← {{ previous.title }}</a>
+    <a v-else :href="withBase('/brand-design/learning-path')">← 准备任务</a>
+    <a v-if="next" :href="withBase(`/brand-design/${next.id}`)">下一步 {{ next.title }} →</a>
+    <a v-else :href="withBase(curriculum.validation.link)">{{ curriculum.validation.title }} →</a>
+  </nav>
+  <ol v-else class="brand-path" aria-label="品牌构思四步">
+    <li v-for="(step, index) in curriculum.steps" :key="step.id">
+      <a :href="withBase(`/brand-design/${step.id}`)"><span class="brand-path-number">{{ index + 1 }}</span><strong>{{ step.title }}</strong></a>
+      <p>{{ step.summary }}</p>
+      <p class="brand-path-output">带走：{{ step.output }}</p>
+    </li>
+  </ol>
+</template>
+
+<style scoped>
+.brand-path { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.brand-path li { margin: 0; padding: 20px; border: 1px solid var(--vp-c-divider); border-radius: 6px; }
+.brand-path a { display: flex; align-items: center; gap: 12px; font-size: 20px; text-decoration: none; }
+.brand-path-number { color: var(--vp-c-text-2); font-size: 14px; }
+.brand-path p { font-size: 14px; line-height: 1.8; }
+.brand-path-output { color: var(--vp-c-text-2); margin-bottom: 0; }
+.brand-step-links { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 16px; padding: 20px 0; border-top: 1px solid var(--vp-c-divider); margin-top: 28px; }
+@media (max-width: 640px) { .brand-path { grid-template-columns: 1fr; } }
+</style>

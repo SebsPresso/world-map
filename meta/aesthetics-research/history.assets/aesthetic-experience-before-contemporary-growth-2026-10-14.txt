@@ -1,0 +1,79 @@
+---
+title: 审美经验
+type: concept
+layer: aesthetics
+group: aesthetics
+status: mature
+confidence: ★★★☆☆
+source: 既有观看记录 明暗色彩肌理分析与阿尔伯斯教学原文
+last_updated: 2026-10-14
+related:
+  - /aesthetics/00-structures/experience-question
+  - /aesthetics/02-methods/observation-comparison
+  - /aesthetics/form-meaning
+  - /meta/aesthetics-research/open-questions
+---
+
+# 审美经验
+
+把一次观看、接触或制作中的感受整理成具体经验，使它能够进入比较、解释与创作，而又保留尚未说清的部分。
+
+> 骨架定位：本篇支持[认知节点](/aesthetics/00-structures/experience-question)，通过[方法调用地图](/aesthetics/02-methods/)进入比较、表达与批评。
+
+> 置信度：★★★☆☆（综合推断）。本篇以已有艺术分析与实践形成工作入口；不同经验理论的源典对读按阅读范围继续发展。
+
+## 从一次经验开始
+
+这里用“审美经验”研究我们怎样与作品的形式、材料、时间和意味发生联系。先保存实际发生的经验，再讨论判断：在哪里观看，注意停在何处，哪些细节后来才出现，感受怎样变化。
+
+阿尔伯斯1934教学原文强调由自己的经验认识形式问题，并将共同任务、相互批评与材料实验联系起来。我们据此安排“观察—尝试—比较—解释”的学习循环。[教学原文](https://www.albersfoundation.org/alberses/teaching/josef-albers/concerning-art-instruction)
+
+## 一份经验记录的五个部分
+
+| 部分 | 具体记录 | 下一步用途 |
+|---|---|---|
+| 条件 | 原作或复制图、距离、尺寸、光、时长及身体位置 | 判断哪些比较可以成立 |
+| 注意 | 第一眼与复看分别注意到什么 | 发现显现、合并或消失的关系 |
+| 感受 | 展开、紧张、亲近、迟疑等实际所得 | 提出需要解释的现象 |
+| 依据与解释 | 哪些边缘、区域、材料或语境支持感受 | 形成竞争解释 |
+| 变化 | 条件或作品改变后，所得是否变化 | 修订解释或产生新问题 |
+
+条件、感受与解释可以相互影响。记录帮助我们看见这种变化，意义也可能在制作或讨论中继续形成。
+
+## 用已有作品分辨经验
+
+| 已有材料 | 需要分辨什么 | 支持的范围 |
+|---|---|---|
+| 青绿平原与红土地照片 | 大区、条带、邻接与个人展开感 | 可见配置与屏幕上的观看；身份及材料未知保留 |
+| 莱因哈特的黑色绘画 | 第一眼与持续观看发现的差别 | 观看时间参与结构辨认，见原机构资料 |
+| 肌理照片与材料练习 | 远中近的组织、反光及材料联想 | 外观与联想；工艺和物理行为另查 |
+| 纸项目与Hero反馈 | 审美认可、对象联想与表达理解的差别 | 当次项目条件及观看反馈 |
+
+完整图像与事实分别见[明暗](/aesthetics/value-tonal-structure)、[色彩](/aesthetics/color-relations-perception)、[肌理](/aesthetics/texture-material-perception)与[贯通单元](/aesthetics/01-learning/relations-to-expression)。
+
+## 怎样从感受提出问题
+
+先将评价改写为经验描述：“很高级”可以继续问哪里安静、哪里被强调、距离与材质怎样呈现。再提出两种解释，确定各自指向哪项比较。
+
+例如“整体展开，但局部让我停住”，可以先猜测横向连续与局部边缘共同作用，再比较区域宽度或边缘。若新资料改变了题目，问题也随之重写。
+
+自己与其他观看者出现分歧时，记录对象、条件和各自依据，决定复看、查资料或做样本。不同解释可以并存。
+
+## 起步练习与交接
+
+选择一件作品，正常观看与靠近分别记录；写三个细节、一个感受和两个解释。选最重要的未知做一项比较，留下实际所得与下一决定。
+
+关系问题进入[A2](/aesthetics/00-structures/form-relations)，表面与呈现进入[A3](/aesthetics/00-structures/medium-generation)，身份与意义进入[A4](/aesthetics/00-structures/context-interpretation)。详细动作见[观察与比较方法](/aesthetics/02-methods/observation-comparison)。
+
+## 方法边界与继续研究
+
+复制图不能覆盖全部现场经验，屏幕上的观察不直接代表物理触感。第一眼的清楚可用于部分传播任务；持续、含混、不适或延迟理解则按作品问题评价。
+
+经验的整体性、身体知觉及不同理论的分歧进入[问题台账](/meta/aesthetics-research/open-questions)。原占位稿中的跨模块假设保存在[历史快照](/meta/aesthetics-research/history/aesthetic-experience-stub-2026-10-14)，继续按各领域依据对读。
+
+## 相关链接
+
+- [经验与问题](/aesthetics/00-structures/experience-question)
+- [形式与意味](/aesthetics/form-meaning)
+- [境界与意境](/aesthetics/realm-conception)
+- [从观察到表达](/aesthetics/01-learning/relations-to-expression)

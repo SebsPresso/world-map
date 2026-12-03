@@ -1,0 +1,74 @@
+---
+title: 按四步调用设计武器库
+type: overview
+layer: brand-design
+group: brand-tools
+status: draft
+confidence: ★★★☆☆
+last_updated: 2026-10-17
+related:
+  - /brand-design/learning-path
+  - /aesthetics/brand-vi-operation-library
+  - /aesthetics/brand-vi-thinking-routes
+---
+
+# 按四步调用设计武器库
+
+先定位当前步骤，再取一项能产生下一份答卷的工具；每次操作都保留输入、动作、产物和判断。
+
+## 定调工具
+
+推不出操作理由时，先进入[任务取舍](/brand-design/capabilities/task-framing)与[形式假设](/brand-design/capabilities/perceptual-translation)，再带着产物调用本节工具。
+
+**工具一 关系改写。**输入任务句。把“专业、亲近”等概括改写为品牌怎样对人采取行动，再为同一个词写出两种关系路线。产出两张方向卡，按受众、场景和承诺选择。若两张卡仍会选出完全相同的表达，补充关系和边界。
+
+**工具二 主次配对。**输入一组有张力的性格。指定主性格负责什么，补充性格出现在哪里，以及遇到功能信息时谁先退让。产出一张角色分配表。若每项资产都需要同时承载所有性格，重新确定主次。
+
+完成后进入[解构](/brand-design/deconstruct)。更深入的实现见[原操作卡S1与S2](/aesthetics/brand-vi-operation-library)；文化选题S3用于需要持续生产内容的任务。
+
+## 解构工具
+
+推不出操作理由时，先进入[关系建模与迁移](/brand-design/capabilities/relational-modeling)，再带着产物调用本节工具。
+
+**工具三 元素与关系拆分。**输入一个参照和方向卡。分别列出元素、它们之间的关系、各关系支持的任务，再选一处做变化。产出一张关系清单与一张比较稿。若只能列出颜色或对象，继续解释面积、间隔、角色与媒介条件。
+
+**工具四 反事实检查。**输入你认为必须保留的关系。分别试着移除、反转或改变强度，观察方向和任务在哪里失去支撑。产出“保留项、可换项、条件”三列记录。结果不支持原解释时，修正清单。
+
+完成后进入[替换](/brand-design/substitute)。跨媒介分析可补[启发式H1、H3与H7](/aesthetics/brand-vi-thinking-routes)以及[明暗、色彩和肌理基础](/aesthetics/foundations)。
+
+## 替换工具
+
+推不出操作理由时，先进入[候选生成与形式精修](/brand-design/capabilities/candidate-generation)，再带着产物调用本节工具。
+
+**工具五 同关系换素材。**输入关系清单。分别从自己的文字、产品、材料和行为中找可接入的素材，选择两种实现并放入真实内容。产出两套小稿。若两稿仅换了颜色，继续改变素材来源或构造方式。
+
+**工具六 分角色配资产。**输入方向卡与实际内容。分别为归属、性格、阅读、内容选择字体、颜色、图形与图像；写清每项的主任务。产出候选资产与职责表。若一项过强影响其他任务，换实现或调整它的职责。
+
+完成后进入[重组](/brand-design/recompose)。按素材选择[原操作卡A1至A6](/aesthetics/brand-vi-operation-library)：已有识别扩展、结构母图、对象特征转译、摄影、字体及色彩角色。需要具体字体条件时，读[字体系统专题](/aesthetics/brand-vi-typography-system)。
+
+## 重组工具
+
+推不出操作理由时，先进入[约束求解与系统规则](/brand-design/capabilities/system-rules)，再带着产物调用本节工具。
+
+**工具七 角色与强度配置。**输入候选资产和完整文案。先排读者的理解次序，再调整面积、重量、间隔和位置；为另一种沟通任务做第二配置。产出两份联合稿和配置差异。若每份都同样强烈，重新分配前景和辅助角色。
+
+**工具八 困难内容换入。**输入一份成立的联合稿。换长标题、多语言、小幅面、复杂背景或另一组织身份，每次选一个与项目有关的条件。产出触发条件、联动规则及例外。若规则无法容纳新内容，回到重组；若素材本身失效，回到替换。
+
+完成后进入[验证](/brand-design/validate)。[原操作卡E1至E5](/aesthetics/brand-vi-operation-library)分别展开表达模式、内容分支、可见区域、使用动作与场地介入。
+
+## 原有工具如何归位
+
+| 储备 | 当前职责 | 默认调用位置 |
+|---|---|---|
+| 十三项方法候选 | 提供可迁移机制及适用条件 | [专项方法库](/aesthetics/brand-vi-design-reasoning) |
+| 十四张原操作卡 | 提供策略、资产和扩展的详细做法 | 四步中遇到相应素材时 |
+| 八条启发式 | 帮助产生和比较思路 | 四步中缺少候选或取舍理由时 |
+| VI六模块 | 检查范围与交付 | 联合样稿和交付时 |
+
+本页八项工具是教学调用方式，分别组合已有操作；原有研究计数按各自口径保留。
+
+## 相关链接
+
+- [四步决策路径](/brand-design/learning-path)
+- [一步一步看完整演练](/brand-design/walkthrough)
+- [查看原策略与操作卡](/aesthetics/brand-vi-operation-library)

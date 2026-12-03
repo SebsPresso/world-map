@@ -1,0 +1,20 @@
+{
+  "scope": "Local macOS actual platform fonts in index heading; not every device",
+  "original": [
+    {
+      "familyName": "Songti SC",
+      "postScriptName": "STSongti-SC-Regular",
+      "isCustomFont": false,
+      "glyphCount": 5
+    }
+  ],
+  "fallback": [
+    {
+      "familyName": "PingFang SC",
+      "postScriptName": "PingFangSC-Medium",
+      "isCustomFont": false,
+      "glyphCount": 14
+    }
+  ],
+  "passed": true
+}

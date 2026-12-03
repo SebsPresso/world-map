@@ -1,0 +1,8264 @@
+{
+  "states": 288,
+  "passed": true,
+  "errors": [],
+  "failed": [],
+  "records": [
+    {
+      "appearance": "light",
+      "width": 736,
+      "long": false,
+      "font": "original",
+      "ink": "color",
+      "scene": "sample",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 62,
+          "lines": 5,
+          "minGap": 9.9
+        }
+      ],
+      "ids": [
+        "MS / M-01",
+        "MS / M-01"
+      ],
+      "fields": [
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "\"PingFang SC\",\"Microsoft YaHei\",sans-serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 736,
+      "long": false,
+      "font": "original",
+      "ink": "color",
+      "scene": "sample",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 44,
+          "lines": 4,
+          "minGap": 9.3
+        }
+      ],
+      "ids": [
+        "MS / M-01",
+        "MS / M-01"
+      ],
+      "fields": [
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "\"Songti SC\",\"SimSun\",serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 736,
+      "long": false,
+      "font": "original",
+      "ink": "color",
+      "scene": "small",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [],
+      "ids": [],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [
+        16,
+        24,
+        48
+      ],
+      "headingFont": "\"PingFang SC\",\"Microsoft YaHei\",sans-serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 736,
+      "long": false,
+      "font": "original",
+      "ink": "color",
+      "scene": "small",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [],
+      "ids": [],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [
+        16,
+        24,
+        48
+      ],
+      "headingFont": "\"Songti SC\",\"SimSun\",serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 736,
+      "long": false,
+      "font": "original",
+      "ink": "color",
+      "scene": "mobile",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 84,
+          "lines": 7,
+          "minGap": 8.5
+        }
+      ],
+      "ids": [
+        "MS / M-01"
+      ],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "\"PingFang SC\",\"Microsoft YaHei\",sans-serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 736,
+      "long": false,
+      "font": "original",
+      "ink": "color",
+      "scene": "mobile",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 54,
+          "lines": 5,
+          "minGap": 8.6
+        }
+      ],
+      "ids": [
+        "MS / M-01"
+      ],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "\"Songti SC\",\"SimSun\",serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 736,
+      "long": false,
+      "font": "original",
+      "ink": "mono",
+      "scene": "sample",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 61,
+          "lines": 5,
+          "minGap": 9.7
+        }
+      ],
+      "ids": [
+        "MS / M-01",
+        "MS / M-01"
+      ],
+      "fields": [
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "\"PingFang SC\",\"Microsoft YaHei\",sans-serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 736,
+      "long": false,
+      "font": "original",
+      "ink": "mono",
+      "scene": "sample",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 44,
+          "lines": 4,
+          "minGap": 9.3
+        }
+      ],
+      "ids": [
+        "MS / M-01",
+        "MS / M-01"
+      ],
+      "fields": [
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "\"Songti SC\",\"SimSun\",serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 736,
+      "long": false,
+      "font": "original",
+      "ink": "mono",
+      "scene": "small",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [],
+      "ids": [],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [
+        16,
+        24,
+        48
+      ],
+      "headingFont": "\"PingFang SC\",\"Microsoft YaHei\",sans-serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 736,
+      "long": false,
+      "font": "original",
+      "ink": "mono",
+      "scene": "small",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [],
+      "ids": [],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [
+        16,
+        24,
+        48
+      ],
+      "headingFont": "\"Songti SC\",\"SimSun\",serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 736,
+      "long": false,
+      "font": "original",
+      "ink": "mono",
+      "scene": "mobile",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 84,
+          "lines": 7,
+          "minGap": 8.5
+        }
+      ],
+      "ids": [
+        "MS / M-01"
+      ],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "\"PingFang SC\",\"Microsoft YaHei\",sans-serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 736,
+      "long": false,
+      "font": "original",
+      "ink": "mono",
+      "scene": "mobile",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 54,
+          "lines": 5,
+          "minGap": 8.6
+        }
+      ],
+      "ids": [
+        "MS / M-01"
+      ],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "\"Songti SC\",\"SimSun\",serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 736,
+      "long": false,
+      "font": "fallback",
+      "ink": "color",
+      "scene": "sample",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 62,
+          "lines": 5,
+          "minGap": 9.9
+        }
+      ],
+      "ids": [
+        "MS / M-01",
+        "MS / M-01"
+      ],
+      "fields": [
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 736,
+      "long": false,
+      "font": "fallback",
+      "ink": "color",
+      "scene": "sample",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 44,
+          "lines": 4,
+          "minGap": 9.3
+        }
+      ],
+      "ids": [
+        "MS / M-01",
+        "MS / M-01"
+      ],
+      "fields": [
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 736,
+      "long": false,
+      "font": "fallback",
+      "ink": "color",
+      "scene": "small",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [],
+      "ids": [],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [
+        16,
+        24,
+        48
+      ],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 736,
+      "long": false,
+      "font": "fallback",
+      "ink": "color",
+      "scene": "small",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [],
+      "ids": [],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [
+        16,
+        24,
+        48
+      ],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 736,
+      "long": false,
+      "font": "fallback",
+      "ink": "color",
+      "scene": "mobile",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 84,
+          "lines": 7,
+          "minGap": 8.5
+        }
+      ],
+      "ids": [
+        "MS / M-01"
+      ],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 736,
+      "long": false,
+      "font": "fallback",
+      "ink": "color",
+      "scene": "mobile",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 54,
+          "lines": 5,
+          "minGap": 8.6
+        }
+      ],
+      "ids": [
+        "MS / M-01"
+      ],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 736,
+      "long": false,
+      "font": "fallback",
+      "ink": "mono",
+      "scene": "sample",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 61,
+          "lines": 5,
+          "minGap": 9.7
+        }
+      ],
+      "ids": [
+        "MS / M-01",
+        "MS / M-01"
+      ],
+      "fields": [
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 736,
+      "long": false,
+      "font": "fallback",
+      "ink": "mono",
+      "scene": "sample",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 44,
+          "lines": 4,
+          "minGap": 9.3
+        }
+      ],
+      "ids": [
+        "MS / M-01",
+        "MS / M-01"
+      ],
+      "fields": [
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 736,
+      "long": false,
+      "font": "fallback",
+      "ink": "mono",
+      "scene": "small",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [],
+      "ids": [],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [
+        16,
+        24,
+        48
+      ],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 736,
+      "long": false,
+      "font": "fallback",
+      "ink": "mono",
+      "scene": "small",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [],
+      "ids": [],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [
+        16,
+        24,
+        48
+      ],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 736,
+      "long": false,
+      "font": "fallback",
+      "ink": "mono",
+      "scene": "mobile",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 84,
+          "lines": 7,
+          "minGap": 8.5
+        }
+      ],
+      "ids": [
+        "MS / M-01"
+      ],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 736,
+      "long": false,
+      "font": "fallback",
+      "ink": "mono",
+      "scene": "mobile",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 54,
+          "lines": 5,
+          "minGap": 8.6
+        }
+      ],
+      "ids": [
+        "MS / M-01"
+      ],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 736,
+      "long": true,
+      "font": "original",
+      "ink": "color",
+      "scene": "sample",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 62,
+          "lines": 5,
+          "minGap": 9.9
+        }
+      ],
+      "ids": [
+        "MS-PAPER-FIBER-TRIAL-2026-10-01",
+        "MS-PAPER-FIBER-TRIAL-2026-10-01"
+      ],
+      "fields": [
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "\"PingFang SC\",\"Microsoft YaHei\",sans-serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 736,
+      "long": true,
+      "font": "original",
+      "ink": "color",
+      "scene": "sample",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 44,
+          "lines": 4,
+          "minGap": 9.3
+        }
+      ],
+      "ids": [
+        "MS-PAPER-FIBER-TRIAL-2026-10-01",
+        "MS-PAPER-FIBER-TRIAL-2026-10-01"
+      ],
+      "fields": [
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "\"Songti SC\",\"SimSun\",serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 736,
+      "long": true,
+      "font": "original",
+      "ink": "color",
+      "scene": "small",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [],
+      "ids": [],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [
+        16,
+        24,
+        48
+      ],
+      "headingFont": "\"PingFang SC\",\"Microsoft YaHei\",sans-serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 736,
+      "long": true,
+      "font": "original",
+      "ink": "color",
+      "scene": "small",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [],
+      "ids": [],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [
+        16,
+        24,
+        48
+      ],
+      "headingFont": "\"Songti SC\",\"SimSun\",serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 736,
+      "long": true,
+      "font": "original",
+      "ink": "color",
+      "scene": "mobile",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 84,
+          "lines": 7,
+          "minGap": 8.5
+        }
+      ],
+      "ids": [
+        "MS-PAPER-FIBER-TRIAL-2026-10-01"
+      ],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "\"PingFang SC\",\"Microsoft YaHei\",sans-serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 736,
+      "long": true,
+      "font": "original",
+      "ink": "color",
+      "scene": "mobile",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 54,
+          "lines": 5,
+          "minGap": 8.6
+        }
+      ],
+      "ids": [
+        "MS-PAPER-FIBER-TRIAL-2026-10-01"
+      ],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "\"Songti SC\",\"SimSun\",serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 736,
+      "long": true,
+      "font": "original",
+      "ink": "mono",
+      "scene": "sample",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 61,
+          "lines": 5,
+          "minGap": 9.7
+        }
+      ],
+      "ids": [
+        "MS-PAPER-FIBER-TRIAL-2026-10-01",
+        "MS-PAPER-FIBER-TRIAL-2026-10-01"
+      ],
+      "fields": [
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "\"PingFang SC\",\"Microsoft YaHei\",sans-serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 736,
+      "long": true,
+      "font": "original",
+      "ink": "mono",
+      "scene": "sample",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 44,
+          "lines": 4,
+          "minGap": 9.3
+        }
+      ],
+      "ids": [
+        "MS-PAPER-FIBER-TRIAL-2026-10-01",
+        "MS-PAPER-FIBER-TRIAL-2026-10-01"
+      ],
+      "fields": [
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "\"Songti SC\",\"SimSun\",serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 736,
+      "long": true,
+      "font": "original",
+      "ink": "mono",
+      "scene": "small",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [],
+      "ids": [],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [
+        16,
+        24,
+        48
+      ],
+      "headingFont": "\"PingFang SC\",\"Microsoft YaHei\",sans-serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 736,
+      "long": true,
+      "font": "original",
+      "ink": "mono",
+      "scene": "small",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [],
+      "ids": [],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [
+        16,
+        24,
+        48
+      ],
+      "headingFont": "\"Songti SC\",\"SimSun\",serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 736,
+      "long": true,
+      "font": "original",
+      "ink": "mono",
+      "scene": "mobile",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 84,
+          "lines": 7,
+          "minGap": 8.5
+        }
+      ],
+      "ids": [
+        "MS-PAPER-FIBER-TRIAL-2026-10-01"
+      ],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "\"PingFang SC\",\"Microsoft YaHei\",sans-serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 736,
+      "long": true,
+      "font": "original",
+      "ink": "mono",
+      "scene": "mobile",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 54,
+          "lines": 5,
+          "minGap": 8.6
+        }
+      ],
+      "ids": [
+        "MS-PAPER-FIBER-TRIAL-2026-10-01"
+      ],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "\"Songti SC\",\"SimSun\",serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 736,
+      "long": true,
+      "font": "fallback",
+      "ink": "color",
+      "scene": "sample",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 62,
+          "lines": 5,
+          "minGap": 9.9
+        }
+      ],
+      "ids": [
+        "MS-PAPER-FIBER-TRIAL-2026-10-01",
+        "MS-PAPER-FIBER-TRIAL-2026-10-01"
+      ],
+      "fields": [
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 736,
+      "long": true,
+      "font": "fallback",
+      "ink": "color",
+      "scene": "sample",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 44,
+          "lines": 4,
+          "minGap": 9.3
+        }
+      ],
+      "ids": [
+        "MS-PAPER-FIBER-TRIAL-2026-10-01",
+        "MS-PAPER-FIBER-TRIAL-2026-10-01"
+      ],
+      "fields": [
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 736,
+      "long": true,
+      "font": "fallback",
+      "ink": "color",
+      "scene": "small",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [],
+      "ids": [],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [
+        16,
+        24,
+        48
+      ],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 736,
+      "long": true,
+      "font": "fallback",
+      "ink": "color",
+      "scene": "small",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [],
+      "ids": [],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [
+        16,
+        24,
+        48
+      ],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 736,
+      "long": true,
+      "font": "fallback",
+      "ink": "color",
+      "scene": "mobile",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 84,
+          "lines": 7,
+          "minGap": 8.5
+        }
+      ],
+      "ids": [
+        "MS-PAPER-FIBER-TRIAL-2026-10-01"
+      ],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 736,
+      "long": true,
+      "font": "fallback",
+      "ink": "color",
+      "scene": "mobile",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 54,
+          "lines": 5,
+          "minGap": 8.6
+        }
+      ],
+      "ids": [
+        "MS-PAPER-FIBER-TRIAL-2026-10-01"
+      ],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 736,
+      "long": true,
+      "font": "fallback",
+      "ink": "mono",
+      "scene": "sample",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 61,
+          "lines": 5,
+          "minGap": 9.7
+        }
+      ],
+      "ids": [
+        "MS-PAPER-FIBER-TRIAL-2026-10-01",
+        "MS-PAPER-FIBER-TRIAL-2026-10-01"
+      ],
+      "fields": [
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 736,
+      "long": true,
+      "font": "fallback",
+      "ink": "mono",
+      "scene": "sample",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 44,
+          "lines": 4,
+          "minGap": 9.3
+        }
+      ],
+      "ids": [
+        "MS-PAPER-FIBER-TRIAL-2026-10-01",
+        "MS-PAPER-FIBER-TRIAL-2026-10-01"
+      ],
+      "fields": [
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 736,
+      "long": true,
+      "font": "fallback",
+      "ink": "mono",
+      "scene": "small",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [],
+      "ids": [],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [
+        16,
+        24,
+        48
+      ],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 736,
+      "long": true,
+      "font": "fallback",
+      "ink": "mono",
+      "scene": "small",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [],
+      "ids": [],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [
+        16,
+        24,
+        48
+      ],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 736,
+      "long": true,
+      "font": "fallback",
+      "ink": "mono",
+      "scene": "mobile",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 84,
+          "lines": 7,
+          "minGap": 8.5
+        }
+      ],
+      "ids": [
+        "MS-PAPER-FIBER-TRIAL-2026-10-01"
+      ],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 736,
+      "long": true,
+      "font": "fallback",
+      "ink": "mono",
+      "scene": "mobile",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 54,
+          "lines": 5,
+          "minGap": 8.6
+        }
+      ],
+      "ids": [
+        "MS-PAPER-FIBER-TRIAL-2026-10-01"
+      ],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 460,
+      "long": false,
+      "font": "original",
+      "ink": "color",
+      "scene": "sample",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 62,
+          "lines": 5,
+          "minGap": 9.9
+        }
+      ],
+      "ids": [
+        "MS / M-01",
+        "MS / M-01"
+      ],
+      "fields": [
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "\"PingFang SC\",\"Microsoft YaHei\",sans-serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 460,
+      "long": false,
+      "font": "original",
+      "ink": "color",
+      "scene": "sample",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 44,
+          "lines": 4,
+          "minGap": 9.3
+        }
+      ],
+      "ids": [
+        "MS / M-01",
+        "MS / M-01"
+      ],
+      "fields": [
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "\"Songti SC\",\"SimSun\",serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 460,
+      "long": false,
+      "font": "original",
+      "ink": "color",
+      "scene": "small",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [],
+      "ids": [],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [
+        16,
+        24,
+        48
+      ],
+      "headingFont": "\"PingFang SC\",\"Microsoft YaHei\",sans-serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 460,
+      "long": false,
+      "font": "original",
+      "ink": "color",
+      "scene": "small",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [],
+      "ids": [],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [
+        16,
+        24,
+        48
+      ],
+      "headingFont": "\"Songti SC\",\"SimSun\",serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 460,
+      "long": false,
+      "font": "original",
+      "ink": "color",
+      "scene": "mobile",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 84,
+          "lines": 7,
+          "minGap": 8.5
+        }
+      ],
+      "ids": [
+        "MS / M-01"
+      ],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "\"PingFang SC\",\"Microsoft YaHei\",sans-serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 460,
+      "long": false,
+      "font": "original",
+      "ink": "color",
+      "scene": "mobile",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 54,
+          "lines": 5,
+          "minGap": 8.6
+        }
+      ],
+      "ids": [
+        "MS / M-01"
+      ],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "\"Songti SC\",\"SimSun\",serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 460,
+      "long": false,
+      "font": "original",
+      "ink": "mono",
+      "scene": "sample",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 61,
+          "lines": 5,
+          "minGap": 9.7
+        }
+      ],
+      "ids": [
+        "MS / M-01",
+        "MS / M-01"
+      ],
+      "fields": [
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "\"PingFang SC\",\"Microsoft YaHei\",sans-serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 460,
+      "long": false,
+      "font": "original",
+      "ink": "mono",
+      "scene": "sample",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 44,
+          "lines": 4,
+          "minGap": 9.3
+        }
+      ],
+      "ids": [
+        "MS / M-01",
+        "MS / M-01"
+      ],
+      "fields": [
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "\"Songti SC\",\"SimSun\",serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 460,
+      "long": false,
+      "font": "original",
+      "ink": "mono",
+      "scene": "small",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [],
+      "ids": [],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [
+        16,
+        24,
+        48
+      ],
+      "headingFont": "\"PingFang SC\",\"Microsoft YaHei\",sans-serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 460,
+      "long": false,
+      "font": "original",
+      "ink": "mono",
+      "scene": "small",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [],
+      "ids": [],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [
+        16,
+        24,
+        48
+      ],
+      "headingFont": "\"Songti SC\",\"SimSun\",serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 460,
+      "long": false,
+      "font": "original",
+      "ink": "mono",
+      "scene": "mobile",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 84,
+          "lines": 7,
+          "minGap": 8.5
+        }
+      ],
+      "ids": [
+        "MS / M-01"
+      ],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "\"PingFang SC\",\"Microsoft YaHei\",sans-serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 460,
+      "long": false,
+      "font": "original",
+      "ink": "mono",
+      "scene": "mobile",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 54,
+          "lines": 5,
+          "minGap": 8.6
+        }
+      ],
+      "ids": [
+        "MS / M-01"
+      ],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "\"Songti SC\",\"SimSun\",serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 460,
+      "long": false,
+      "font": "fallback",
+      "ink": "color",
+      "scene": "sample",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 62,
+          "lines": 5,
+          "minGap": 9.9
+        }
+      ],
+      "ids": [
+        "MS / M-01",
+        "MS / M-01"
+      ],
+      "fields": [
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 460,
+      "long": false,
+      "font": "fallback",
+      "ink": "color",
+      "scene": "sample",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 44,
+          "lines": 4,
+          "minGap": 9.3
+        }
+      ],
+      "ids": [
+        "MS / M-01",
+        "MS / M-01"
+      ],
+      "fields": [
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 460,
+      "long": false,
+      "font": "fallback",
+      "ink": "color",
+      "scene": "small",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [],
+      "ids": [],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [
+        16,
+        24,
+        48
+      ],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 460,
+      "long": false,
+      "font": "fallback",
+      "ink": "color",
+      "scene": "small",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [],
+      "ids": [],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [
+        16,
+        24,
+        48
+      ],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 460,
+      "long": false,
+      "font": "fallback",
+      "ink": "color",
+      "scene": "mobile",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 84,
+          "lines": 7,
+          "minGap": 8.5
+        }
+      ],
+      "ids": [
+        "MS / M-01"
+      ],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 460,
+      "long": false,
+      "font": "fallback",
+      "ink": "color",
+      "scene": "mobile",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 54,
+          "lines": 5,
+          "minGap": 8.6
+        }
+      ],
+      "ids": [
+        "MS / M-01"
+      ],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 460,
+      "long": false,
+      "font": "fallback",
+      "ink": "mono",
+      "scene": "sample",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 61,
+          "lines": 5,
+          "minGap": 9.7
+        }
+      ],
+      "ids": [
+        "MS / M-01",
+        "MS / M-01"
+      ],
+      "fields": [
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 460,
+      "long": false,
+      "font": "fallback",
+      "ink": "mono",
+      "scene": "sample",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 44,
+          "lines": 4,
+          "minGap": 9.3
+        }
+      ],
+      "ids": [
+        "MS / M-01",
+        "MS / M-01"
+      ],
+      "fields": [
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 460,
+      "long": false,
+      "font": "fallback",
+      "ink": "mono",
+      "scene": "small",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [],
+      "ids": [],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [
+        16,
+        24,
+        48
+      ],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 460,
+      "long": false,
+      "font": "fallback",
+      "ink": "mono",
+      "scene": "small",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [],
+      "ids": [],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [
+        16,
+        24,
+        48
+      ],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 460,
+      "long": false,
+      "font": "fallback",
+      "ink": "mono",
+      "scene": "mobile",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 84,
+          "lines": 7,
+          "minGap": 8.5
+        }
+      ],
+      "ids": [
+        "MS / M-01"
+      ],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 460,
+      "long": false,
+      "font": "fallback",
+      "ink": "mono",
+      "scene": "mobile",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 54,
+          "lines": 5,
+          "minGap": 8.6
+        }
+      ],
+      "ids": [
+        "MS / M-01"
+      ],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 460,
+      "long": true,
+      "font": "original",
+      "ink": "color",
+      "scene": "sample",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 62,
+          "lines": 5,
+          "minGap": 9.9
+        }
+      ],
+      "ids": [
+        "MS-PAPER-FIBER-TRIAL-2026-10-01",
+        "MS-PAPER-FIBER-TRIAL-2026-10-01"
+      ],
+      "fields": [
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "\"PingFang SC\",\"Microsoft YaHei\",sans-serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 460,
+      "long": true,
+      "font": "original",
+      "ink": "color",
+      "scene": "sample",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 44,
+          "lines": 4,
+          "minGap": 9.3
+        }
+      ],
+      "ids": [
+        "MS-PAPER-FIBER-TRIAL-2026-10-01",
+        "MS-PAPER-FIBER-TRIAL-2026-10-01"
+      ],
+      "fields": [
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "\"Songti SC\",\"SimSun\",serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 460,
+      "long": true,
+      "font": "original",
+      "ink": "color",
+      "scene": "small",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [],
+      "ids": [],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [
+        16,
+        24,
+        48
+      ],
+      "headingFont": "\"PingFang SC\",\"Microsoft YaHei\",sans-serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 460,
+      "long": true,
+      "font": "original",
+      "ink": "color",
+      "scene": "small",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [],
+      "ids": [],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [
+        16,
+        24,
+        48
+      ],
+      "headingFont": "\"Songti SC\",\"SimSun\",serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 460,
+      "long": true,
+      "font": "original",
+      "ink": "color",
+      "scene": "mobile",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 84,
+          "lines": 7,
+          "minGap": 8.5
+        }
+      ],
+      "ids": [
+        "MS-PAPER-FIBER-TRIAL-2026-10-01"
+      ],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "\"PingFang SC\",\"Microsoft YaHei\",sans-serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 460,
+      "long": true,
+      "font": "original",
+      "ink": "color",
+      "scene": "mobile",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 54,
+          "lines": 5,
+          "minGap": 8.6
+        }
+      ],
+      "ids": [
+        "MS-PAPER-FIBER-TRIAL-2026-10-01"
+      ],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "\"Songti SC\",\"SimSun\",serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 460,
+      "long": true,
+      "font": "original",
+      "ink": "mono",
+      "scene": "sample",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 61,
+          "lines": 5,
+          "minGap": 9.7
+        }
+      ],
+      "ids": [
+        "MS-PAPER-FIBER-TRIAL-2026-10-01",
+        "MS-PAPER-FIBER-TRIAL-2026-10-01"
+      ],
+      "fields": [
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "\"PingFang SC\",\"Microsoft YaHei\",sans-serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 460,
+      "long": true,
+      "font": "original",
+      "ink": "mono",
+      "scene": "sample",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 44,
+          "lines": 4,
+          "minGap": 9.3
+        }
+      ],
+      "ids": [
+        "MS-PAPER-FIBER-TRIAL-2026-10-01",
+        "MS-PAPER-FIBER-TRIAL-2026-10-01"
+      ],
+      "fields": [
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "\"Songti SC\",\"SimSun\",serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 460,
+      "long": true,
+      "font": "original",
+      "ink": "mono",
+      "scene": "small",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [],
+      "ids": [],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [
+        16,
+        24,
+        48
+      ],
+      "headingFont": "\"PingFang SC\",\"Microsoft YaHei\",sans-serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 460,
+      "long": true,
+      "font": "original",
+      "ink": "mono",
+      "scene": "small",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [],
+      "ids": [],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [
+        16,
+        24,
+        48
+      ],
+      "headingFont": "\"Songti SC\",\"SimSun\",serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 460,
+      "long": true,
+      "font": "original",
+      "ink": "mono",
+      "scene": "mobile",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 84,
+          "lines": 7,
+          "minGap": 8.5
+        }
+      ],
+      "ids": [
+        "MS-PAPER-FIBER-TRIAL-2026-10-01"
+      ],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "\"PingFang SC\",\"Microsoft YaHei\",sans-serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 460,
+      "long": true,
+      "font": "original",
+      "ink": "mono",
+      "scene": "mobile",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 54,
+          "lines": 5,
+          "minGap": 8.6
+        }
+      ],
+      "ids": [
+        "MS-PAPER-FIBER-TRIAL-2026-10-01"
+      ],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "\"Songti SC\",\"SimSun\",serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 460,
+      "long": true,
+      "font": "fallback",
+      "ink": "color",
+      "scene": "sample",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 62,
+          "lines": 5,
+          "minGap": 9.9
+        }
+      ],
+      "ids": [
+        "MS-PAPER-FIBER-TRIAL-2026-10-01",
+        "MS-PAPER-FIBER-TRIAL-2026-10-01"
+      ],
+      "fields": [
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 460,
+      "long": true,
+      "font": "fallback",
+      "ink": "color",
+      "scene": "sample",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 44,
+          "lines": 4,
+          "minGap": 9.3
+        }
+      ],
+      "ids": [
+        "MS-PAPER-FIBER-TRIAL-2026-10-01",
+        "MS-PAPER-FIBER-TRIAL-2026-10-01"
+      ],
+      "fields": [
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 460,
+      "long": true,
+      "font": "fallback",
+      "ink": "color",
+      "scene": "small",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [],
+      "ids": [],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [
+        16,
+        24,
+        48
+      ],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 460,
+      "long": true,
+      "font": "fallback",
+      "ink": "color",
+      "scene": "small",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [],
+      "ids": [],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [
+        16,
+        24,
+        48
+      ],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 460,
+      "long": true,
+      "font": "fallback",
+      "ink": "color",
+      "scene": "mobile",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 84,
+          "lines": 7,
+          "minGap": 8.5
+        }
+      ],
+      "ids": [
+        "MS-PAPER-FIBER-TRIAL-2026-10-01"
+      ],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 460,
+      "long": true,
+      "font": "fallback",
+      "ink": "color",
+      "scene": "mobile",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 54,
+          "lines": 5,
+          "minGap": 8.6
+        }
+      ],
+      "ids": [
+        "MS-PAPER-FIBER-TRIAL-2026-10-01"
+      ],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 460,
+      "long": true,
+      "font": "fallback",
+      "ink": "mono",
+      "scene": "sample",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 61,
+          "lines": 5,
+          "minGap": 9.7
+        }
+      ],
+      "ids": [
+        "MS-PAPER-FIBER-TRIAL-2026-10-01",
+        "MS-PAPER-FIBER-TRIAL-2026-10-01"
+      ],
+      "fields": [
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 460,
+      "long": true,
+      "font": "fallback",
+      "ink": "mono",
+      "scene": "sample",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 44,
+          "lines": 4,
+          "minGap": 9.3
+        }
+      ],
+      "ids": [
+        "MS-PAPER-FIBER-TRIAL-2026-10-01",
+        "MS-PAPER-FIBER-TRIAL-2026-10-01"
+      ],
+      "fields": [
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 460,
+      "long": true,
+      "font": "fallback",
+      "ink": "mono",
+      "scene": "small",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [],
+      "ids": [],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [
+        16,
+        24,
+        48
+      ],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 460,
+      "long": true,
+      "font": "fallback",
+      "ink": "mono",
+      "scene": "small",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [],
+      "ids": [],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [
+        16,
+        24,
+        48
+      ],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 460,
+      "long": true,
+      "font": "fallback",
+      "ink": "mono",
+      "scene": "mobile",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 84,
+          "lines": 7,
+          "minGap": 8.5
+        }
+      ],
+      "ids": [
+        "MS-PAPER-FIBER-TRIAL-2026-10-01"
+      ],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 460,
+      "long": true,
+      "font": "fallback",
+      "ink": "mono",
+      "scene": "mobile",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 54,
+          "lines": 5,
+          "minGap": 8.6
+        }
+      ],
+      "ids": [
+        "MS-PAPER-FIBER-TRIAL-2026-10-01"
+      ],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 320,
+      "long": false,
+      "font": "original",
+      "ink": "color",
+      "scene": "sample",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 62,
+          "lines": 5,
+          "minGap": 9.9
+        }
+      ],
+      "ids": [
+        "MS / M-01",
+        "MS / M-01"
+      ],
+      "fields": [
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "\"PingFang SC\",\"Microsoft YaHei\",sans-serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 320,
+      "long": false,
+      "font": "original",
+      "ink": "color",
+      "scene": "sample",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 44,
+          "lines": 4,
+          "minGap": 9.3
+        }
+      ],
+      "ids": [
+        "MS / M-01",
+        "MS / M-01"
+      ],
+      "fields": [
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "\"Songti SC\",\"SimSun\",serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 320,
+      "long": false,
+      "font": "original",
+      "ink": "color",
+      "scene": "small",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [],
+      "ids": [],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [
+        16,
+        24,
+        48
+      ],
+      "headingFont": "\"PingFang SC\",\"Microsoft YaHei\",sans-serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 320,
+      "long": false,
+      "font": "original",
+      "ink": "color",
+      "scene": "small",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [],
+      "ids": [],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [
+        16,
+        24,
+        48
+      ],
+      "headingFont": "\"Songti SC\",\"SimSun\",serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 320,
+      "long": false,
+      "font": "original",
+      "ink": "color",
+      "scene": "mobile",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 84,
+          "lines": 7,
+          "minGap": 8.6
+        }
+      ],
+      "ids": [
+        "MS / M-01"
+      ],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "\"PingFang SC\",\"Microsoft YaHei\",sans-serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 320,
+      "long": false,
+      "font": "original",
+      "ink": "color",
+      "scene": "mobile",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 54,
+          "lines": 5,
+          "minGap": 8.6
+        }
+      ],
+      "ids": [
+        "MS / M-01"
+      ],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "\"Songti SC\",\"SimSun\",serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 320,
+      "long": false,
+      "font": "original",
+      "ink": "mono",
+      "scene": "sample",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 61,
+          "lines": 5,
+          "minGap": 9.7
+        }
+      ],
+      "ids": [
+        "MS / M-01",
+        "MS / M-01"
+      ],
+      "fields": [
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "\"PingFang SC\",\"Microsoft YaHei\",sans-serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 320,
+      "long": false,
+      "font": "original",
+      "ink": "mono",
+      "scene": "sample",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 44,
+          "lines": 4,
+          "minGap": 9.3
+        }
+      ],
+      "ids": [
+        "MS / M-01",
+        "MS / M-01"
+      ],
+      "fields": [
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "\"Songti SC\",\"SimSun\",serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 320,
+      "long": false,
+      "font": "original",
+      "ink": "mono",
+      "scene": "small",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [],
+      "ids": [],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [
+        16,
+        24,
+        48
+      ],
+      "headingFont": "\"PingFang SC\",\"Microsoft YaHei\",sans-serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 320,
+      "long": false,
+      "font": "original",
+      "ink": "mono",
+      "scene": "small",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [],
+      "ids": [],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [
+        16,
+        24,
+        48
+      ],
+      "headingFont": "\"Songti SC\",\"SimSun\",serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 320,
+      "long": false,
+      "font": "original",
+      "ink": "mono",
+      "scene": "mobile",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 84,
+          "lines": 7,
+          "minGap": 8.6
+        }
+      ],
+      "ids": [
+        "MS / M-01"
+      ],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "\"PingFang SC\",\"Microsoft YaHei\",sans-serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 320,
+      "long": false,
+      "font": "original",
+      "ink": "mono",
+      "scene": "mobile",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 54,
+          "lines": 5,
+          "minGap": 8.6
+        }
+      ],
+      "ids": [
+        "MS / M-01"
+      ],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "\"Songti SC\",\"SimSun\",serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 320,
+      "long": false,
+      "font": "fallback",
+      "ink": "color",
+      "scene": "sample",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 62,
+          "lines": 5,
+          "minGap": 9.9
+        }
+      ],
+      "ids": [
+        "MS / M-01",
+        "MS / M-01"
+      ],
+      "fields": [
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 320,
+      "long": false,
+      "font": "fallback",
+      "ink": "color",
+      "scene": "sample",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 44,
+          "lines": 4,
+          "minGap": 9.3
+        }
+      ],
+      "ids": [
+        "MS / M-01",
+        "MS / M-01"
+      ],
+      "fields": [
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 320,
+      "long": false,
+      "font": "fallback",
+      "ink": "color",
+      "scene": "small",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [],
+      "ids": [],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [
+        16,
+        24,
+        48
+      ],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 320,
+      "long": false,
+      "font": "fallback",
+      "ink": "color",
+      "scene": "small",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [],
+      "ids": [],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [
+        16,
+        24,
+        48
+      ],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 320,
+      "long": false,
+      "font": "fallback",
+      "ink": "color",
+      "scene": "mobile",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 84,
+          "lines": 7,
+          "minGap": 8.6
+        }
+      ],
+      "ids": [
+        "MS / M-01"
+      ],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 320,
+      "long": false,
+      "font": "fallback",
+      "ink": "color",
+      "scene": "mobile",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 54,
+          "lines": 5,
+          "minGap": 8.6
+        }
+      ],
+      "ids": [
+        "MS / M-01"
+      ],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 320,
+      "long": false,
+      "font": "fallback",
+      "ink": "mono",
+      "scene": "sample",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 61,
+          "lines": 5,
+          "minGap": 9.7
+        }
+      ],
+      "ids": [
+        "MS / M-01",
+        "MS / M-01"
+      ],
+      "fields": [
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 320,
+      "long": false,
+      "font": "fallback",
+      "ink": "mono",
+      "scene": "sample",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 44,
+          "lines": 4,
+          "minGap": 9.3
+        }
+      ],
+      "ids": [
+        "MS / M-01",
+        "MS / M-01"
+      ],
+      "fields": [
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 320,
+      "long": false,
+      "font": "fallback",
+      "ink": "mono",
+      "scene": "small",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [],
+      "ids": [],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [
+        16,
+        24,
+        48
+      ],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 320,
+      "long": false,
+      "font": "fallback",
+      "ink": "mono",
+      "scene": "small",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [],
+      "ids": [],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [
+        16,
+        24,
+        48
+      ],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 320,
+      "long": false,
+      "font": "fallback",
+      "ink": "mono",
+      "scene": "mobile",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 84,
+          "lines": 7,
+          "minGap": 8.6
+        }
+      ],
+      "ids": [
+        "MS / M-01"
+      ],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 320,
+      "long": false,
+      "font": "fallback",
+      "ink": "mono",
+      "scene": "mobile",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 54,
+          "lines": 5,
+          "minGap": 8.6
+        }
+      ],
+      "ids": [
+        "MS / M-01"
+      ],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 320,
+      "long": true,
+      "font": "original",
+      "ink": "color",
+      "scene": "sample",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 62,
+          "lines": 5,
+          "minGap": 9.9
+        }
+      ],
+      "ids": [
+        "MS-PAPER-FIBER-TRIAL-2026-10-01",
+        "MS-PAPER-FIBER-TRIAL-2026-10-01"
+      ],
+      "fields": [
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "\"PingFang SC\",\"Microsoft YaHei\",sans-serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 320,
+      "long": true,
+      "font": "original",
+      "ink": "color",
+      "scene": "sample",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 44,
+          "lines": 4,
+          "minGap": 9.3
+        }
+      ],
+      "ids": [
+        "MS-PAPER-FIBER-TRIAL-2026-10-01",
+        "MS-PAPER-FIBER-TRIAL-2026-10-01"
+      ],
+      "fields": [
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "\"Songti SC\",\"SimSun\",serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 320,
+      "long": true,
+      "font": "original",
+      "ink": "color",
+      "scene": "small",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [],
+      "ids": [],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [
+        16,
+        24,
+        48
+      ],
+      "headingFont": "\"PingFang SC\",\"Microsoft YaHei\",sans-serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 320,
+      "long": true,
+      "font": "original",
+      "ink": "color",
+      "scene": "small",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [],
+      "ids": [],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [
+        16,
+        24,
+        48
+      ],
+      "headingFont": "\"Songti SC\",\"SimSun\",serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 320,
+      "long": true,
+      "font": "original",
+      "ink": "color",
+      "scene": "mobile",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 84,
+          "lines": 7,
+          "minGap": 8.6
+        }
+      ],
+      "ids": [
+        "MS-PAPER-FIBER-TRIAL-2026-10-01"
+      ],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "\"PingFang SC\",\"Microsoft YaHei\",sans-serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 320,
+      "long": true,
+      "font": "original",
+      "ink": "color",
+      "scene": "mobile",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 54,
+          "lines": 5,
+          "minGap": 8.6
+        }
+      ],
+      "ids": [
+        "MS-PAPER-FIBER-TRIAL-2026-10-01"
+      ],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "\"Songti SC\",\"SimSun\",serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 320,
+      "long": true,
+      "font": "original",
+      "ink": "mono",
+      "scene": "sample",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 61,
+          "lines": 5,
+          "minGap": 9.7
+        }
+      ],
+      "ids": [
+        "MS-PAPER-FIBER-TRIAL-2026-10-01",
+        "MS-PAPER-FIBER-TRIAL-2026-10-01"
+      ],
+      "fields": [
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "\"PingFang SC\",\"Microsoft YaHei\",sans-serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 320,
+      "long": true,
+      "font": "original",
+      "ink": "mono",
+      "scene": "sample",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 44,
+          "lines": 4,
+          "minGap": 9.3
+        }
+      ],
+      "ids": [
+        "MS-PAPER-FIBER-TRIAL-2026-10-01",
+        "MS-PAPER-FIBER-TRIAL-2026-10-01"
+      ],
+      "fields": [
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "\"Songti SC\",\"SimSun\",serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 320,
+      "long": true,
+      "font": "original",
+      "ink": "mono",
+      "scene": "small",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [],
+      "ids": [],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [
+        16,
+        24,
+        48
+      ],
+      "headingFont": "\"PingFang SC\",\"Microsoft YaHei\",sans-serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 320,
+      "long": true,
+      "font": "original",
+      "ink": "mono",
+      "scene": "small",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [],
+      "ids": [],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [
+        16,
+        24,
+        48
+      ],
+      "headingFont": "\"Songti SC\",\"SimSun\",serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 320,
+      "long": true,
+      "font": "original",
+      "ink": "mono",
+      "scene": "mobile",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 84,
+          "lines": 7,
+          "minGap": 8.6
+        }
+      ],
+      "ids": [
+        "MS-PAPER-FIBER-TRIAL-2026-10-01"
+      ],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "\"PingFang SC\",\"Microsoft YaHei\",sans-serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 320,
+      "long": true,
+      "font": "original",
+      "ink": "mono",
+      "scene": "mobile",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 54,
+          "lines": 5,
+          "minGap": 8.6
+        }
+      ],
+      "ids": [
+        "MS-PAPER-FIBER-TRIAL-2026-10-01"
+      ],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "\"Songti SC\",\"SimSun\",serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 320,
+      "long": true,
+      "font": "fallback",
+      "ink": "color",
+      "scene": "sample",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 62,
+          "lines": 5,
+          "minGap": 9.9
+        }
+      ],
+      "ids": [
+        "MS-PAPER-FIBER-TRIAL-2026-10-01",
+        "MS-PAPER-FIBER-TRIAL-2026-10-01"
+      ],
+      "fields": [
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 320,
+      "long": true,
+      "font": "fallback",
+      "ink": "color",
+      "scene": "sample",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 44,
+          "lines": 4,
+          "minGap": 9.3
+        }
+      ],
+      "ids": [
+        "MS-PAPER-FIBER-TRIAL-2026-10-01",
+        "MS-PAPER-FIBER-TRIAL-2026-10-01"
+      ],
+      "fields": [
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 320,
+      "long": true,
+      "font": "fallback",
+      "ink": "color",
+      "scene": "small",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [],
+      "ids": [],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [
+        16,
+        24,
+        48
+      ],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 320,
+      "long": true,
+      "font": "fallback",
+      "ink": "color",
+      "scene": "small",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [],
+      "ids": [],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [
+        16,
+        24,
+        48
+      ],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 320,
+      "long": true,
+      "font": "fallback",
+      "ink": "color",
+      "scene": "mobile",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 84,
+          "lines": 7,
+          "minGap": 8.6
+        }
+      ],
+      "ids": [
+        "MS-PAPER-FIBER-TRIAL-2026-10-01"
+      ],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 320,
+      "long": true,
+      "font": "fallback",
+      "ink": "color",
+      "scene": "mobile",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 54,
+          "lines": 5,
+          "minGap": 8.6
+        }
+      ],
+      "ids": [
+        "MS-PAPER-FIBER-TRIAL-2026-10-01"
+      ],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 320,
+      "long": true,
+      "font": "fallback",
+      "ink": "mono",
+      "scene": "sample",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 61,
+          "lines": 5,
+          "minGap": 9.7
+        }
+      ],
+      "ids": [
+        "MS-PAPER-FIBER-TRIAL-2026-10-01",
+        "MS-PAPER-FIBER-TRIAL-2026-10-01"
+      ],
+      "fields": [
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 320,
+      "long": true,
+      "font": "fallback",
+      "ink": "mono",
+      "scene": "sample",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 44,
+          "lines": 4,
+          "minGap": 9.3
+        }
+      ],
+      "ids": [
+        "MS-PAPER-FIBER-TRIAL-2026-10-01",
+        "MS-PAPER-FIBER-TRIAL-2026-10-01"
+      ],
+      "fields": [
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 320,
+      "long": true,
+      "font": "fallback",
+      "ink": "mono",
+      "scene": "small",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [],
+      "ids": [],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [
+        16,
+        24,
+        48
+      ],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 320,
+      "long": true,
+      "font": "fallback",
+      "ink": "mono",
+      "scene": "small",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [],
+      "ids": [],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [
+        16,
+        24,
+        48
+      ],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 320,
+      "long": true,
+      "font": "fallback",
+      "ink": "mono",
+      "scene": "mobile",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 84,
+          "lines": 7,
+          "minGap": 8.6
+        }
+      ],
+      "ids": [
+        "MS-PAPER-FIBER-TRIAL-2026-10-01"
+      ],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "light",
+      "width": 320,
+      "long": true,
+      "font": "fallback",
+      "ink": "mono",
+      "scene": "mobile",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 54,
+          "lines": 5,
+          "minGap": 8.6
+        }
+      ],
+      "ids": [
+        "MS-PAPER-FIBER-TRIAL-2026-10-01"
+      ],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 736,
+      "long": false,
+      "font": "original",
+      "ink": "color",
+      "scene": "sample",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 62,
+          "lines": 5,
+          "minGap": 9.9
+        }
+      ],
+      "ids": [
+        "MS / M-01",
+        "MS / M-01"
+      ],
+      "fields": [
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "\"PingFang SC\",\"Microsoft YaHei\",sans-serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 736,
+      "long": false,
+      "font": "original",
+      "ink": "color",
+      "scene": "sample",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 44,
+          "lines": 4,
+          "minGap": 9.3
+        }
+      ],
+      "ids": [
+        "MS / M-01",
+        "MS / M-01"
+      ],
+      "fields": [
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "\"Songti SC\",\"SimSun\",serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 736,
+      "long": false,
+      "font": "original",
+      "ink": "color",
+      "scene": "small",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [],
+      "ids": [],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [
+        16,
+        24,
+        48
+      ],
+      "headingFont": "\"PingFang SC\",\"Microsoft YaHei\",sans-serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 736,
+      "long": false,
+      "font": "original",
+      "ink": "color",
+      "scene": "small",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [],
+      "ids": [],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [
+        16,
+        24,
+        48
+      ],
+      "headingFont": "\"Songti SC\",\"SimSun\",serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 736,
+      "long": false,
+      "font": "original",
+      "ink": "color",
+      "scene": "mobile",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 84,
+          "lines": 7,
+          "minGap": 8.5
+        }
+      ],
+      "ids": [
+        "MS / M-01"
+      ],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "\"PingFang SC\",\"Microsoft YaHei\",sans-serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 736,
+      "long": false,
+      "font": "original",
+      "ink": "color",
+      "scene": "mobile",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 54,
+          "lines": 5,
+          "minGap": 8.6
+        }
+      ],
+      "ids": [
+        "MS / M-01"
+      ],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "\"Songti SC\",\"SimSun\",serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 736,
+      "long": false,
+      "font": "original",
+      "ink": "mono",
+      "scene": "sample",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 61,
+          "lines": 5,
+          "minGap": 9.7
+        }
+      ],
+      "ids": [
+        "MS / M-01",
+        "MS / M-01"
+      ],
+      "fields": [
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "\"PingFang SC\",\"Microsoft YaHei\",sans-serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 736,
+      "long": false,
+      "font": "original",
+      "ink": "mono",
+      "scene": "sample",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 44,
+          "lines": 4,
+          "minGap": 9.3
+        }
+      ],
+      "ids": [
+        "MS / M-01",
+        "MS / M-01"
+      ],
+      "fields": [
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "\"Songti SC\",\"SimSun\",serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 736,
+      "long": false,
+      "font": "original",
+      "ink": "mono",
+      "scene": "small",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [],
+      "ids": [],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [
+        16,
+        24,
+        48
+      ],
+      "headingFont": "\"PingFang SC\",\"Microsoft YaHei\",sans-serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 736,
+      "long": false,
+      "font": "original",
+      "ink": "mono",
+      "scene": "small",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [],
+      "ids": [],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [
+        16,
+        24,
+        48
+      ],
+      "headingFont": "\"Songti SC\",\"SimSun\",serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 736,
+      "long": false,
+      "font": "original",
+      "ink": "mono",
+      "scene": "mobile",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 84,
+          "lines": 7,
+          "minGap": 8.5
+        }
+      ],
+      "ids": [
+        "MS / M-01"
+      ],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "\"PingFang SC\",\"Microsoft YaHei\",sans-serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 736,
+      "long": false,
+      "font": "original",
+      "ink": "mono",
+      "scene": "mobile",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 54,
+          "lines": 5,
+          "minGap": 8.6
+        }
+      ],
+      "ids": [
+        "MS / M-01"
+      ],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "\"Songti SC\",\"SimSun\",serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 736,
+      "long": false,
+      "font": "fallback",
+      "ink": "color",
+      "scene": "sample",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 62,
+          "lines": 5,
+          "minGap": 9.9
+        }
+      ],
+      "ids": [
+        "MS / M-01",
+        "MS / M-01"
+      ],
+      "fields": [
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 736,
+      "long": false,
+      "font": "fallback",
+      "ink": "color",
+      "scene": "sample",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 44,
+          "lines": 4,
+          "minGap": 9.3
+        }
+      ],
+      "ids": [
+        "MS / M-01",
+        "MS / M-01"
+      ],
+      "fields": [
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 736,
+      "long": false,
+      "font": "fallback",
+      "ink": "color",
+      "scene": "small",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [],
+      "ids": [],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [
+        16,
+        24,
+        48
+      ],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 736,
+      "long": false,
+      "font": "fallback",
+      "ink": "color",
+      "scene": "small",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [],
+      "ids": [],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [
+        16,
+        24,
+        48
+      ],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 736,
+      "long": false,
+      "font": "fallback",
+      "ink": "color",
+      "scene": "mobile",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 84,
+          "lines": 7,
+          "minGap": 8.5
+        }
+      ],
+      "ids": [
+        "MS / M-01"
+      ],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 736,
+      "long": false,
+      "font": "fallback",
+      "ink": "color",
+      "scene": "mobile",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 54,
+          "lines": 5,
+          "minGap": 8.6
+        }
+      ],
+      "ids": [
+        "MS / M-01"
+      ],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 736,
+      "long": false,
+      "font": "fallback",
+      "ink": "mono",
+      "scene": "sample",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 61,
+          "lines": 5,
+          "minGap": 9.7
+        }
+      ],
+      "ids": [
+        "MS / M-01",
+        "MS / M-01"
+      ],
+      "fields": [
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 736,
+      "long": false,
+      "font": "fallback",
+      "ink": "mono",
+      "scene": "sample",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 44,
+          "lines": 4,
+          "minGap": 9.3
+        }
+      ],
+      "ids": [
+        "MS / M-01",
+        "MS / M-01"
+      ],
+      "fields": [
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 736,
+      "long": false,
+      "font": "fallback",
+      "ink": "mono",
+      "scene": "small",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [],
+      "ids": [],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [
+        16,
+        24,
+        48
+      ],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 736,
+      "long": false,
+      "font": "fallback",
+      "ink": "mono",
+      "scene": "small",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [],
+      "ids": [],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [
+        16,
+        24,
+        48
+      ],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 736,
+      "long": false,
+      "font": "fallback",
+      "ink": "mono",
+      "scene": "mobile",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 84,
+          "lines": 7,
+          "minGap": 8.5
+        }
+      ],
+      "ids": [
+        "MS / M-01"
+      ],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 736,
+      "long": false,
+      "font": "fallback",
+      "ink": "mono",
+      "scene": "mobile",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 54,
+          "lines": 5,
+          "minGap": 8.6
+        }
+      ],
+      "ids": [
+        "MS / M-01"
+      ],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 736,
+      "long": true,
+      "font": "original",
+      "ink": "color",
+      "scene": "sample",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 62,
+          "lines": 5,
+          "minGap": 9.9
+        }
+      ],
+      "ids": [
+        "MS-PAPER-FIBER-TRIAL-2026-10-01",
+        "MS-PAPER-FIBER-TRIAL-2026-10-01"
+      ],
+      "fields": [
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "\"PingFang SC\",\"Microsoft YaHei\",sans-serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 736,
+      "long": true,
+      "font": "original",
+      "ink": "color",
+      "scene": "sample",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 44,
+          "lines": 4,
+          "minGap": 9.3
+        }
+      ],
+      "ids": [
+        "MS-PAPER-FIBER-TRIAL-2026-10-01",
+        "MS-PAPER-FIBER-TRIAL-2026-10-01"
+      ],
+      "fields": [
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "\"Songti SC\",\"SimSun\",serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 736,
+      "long": true,
+      "font": "original",
+      "ink": "color",
+      "scene": "small",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [],
+      "ids": [],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [
+        16,
+        24,
+        48
+      ],
+      "headingFont": "\"PingFang SC\",\"Microsoft YaHei\",sans-serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 736,
+      "long": true,
+      "font": "original",
+      "ink": "color",
+      "scene": "small",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [],
+      "ids": [],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [
+        16,
+        24,
+        48
+      ],
+      "headingFont": "\"Songti SC\",\"SimSun\",serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 736,
+      "long": true,
+      "font": "original",
+      "ink": "color",
+      "scene": "mobile",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 84,
+          "lines": 7,
+          "minGap": 8.5
+        }
+      ],
+      "ids": [
+        "MS-PAPER-FIBER-TRIAL-2026-10-01"
+      ],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "\"PingFang SC\",\"Microsoft YaHei\",sans-serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 736,
+      "long": true,
+      "font": "original",
+      "ink": "color",
+      "scene": "mobile",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 54,
+          "lines": 5,
+          "minGap": 8.6
+        }
+      ],
+      "ids": [
+        "MS-PAPER-FIBER-TRIAL-2026-10-01"
+      ],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "\"Songti SC\",\"SimSun\",serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 736,
+      "long": true,
+      "font": "original",
+      "ink": "mono",
+      "scene": "sample",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 61,
+          "lines": 5,
+          "minGap": 9.7
+        }
+      ],
+      "ids": [
+        "MS-PAPER-FIBER-TRIAL-2026-10-01",
+        "MS-PAPER-FIBER-TRIAL-2026-10-01"
+      ],
+      "fields": [
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "\"PingFang SC\",\"Microsoft YaHei\",sans-serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 736,
+      "long": true,
+      "font": "original",
+      "ink": "mono",
+      "scene": "sample",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 44,
+          "lines": 4,
+          "minGap": 9.3
+        }
+      ],
+      "ids": [
+        "MS-PAPER-FIBER-TRIAL-2026-10-01",
+        "MS-PAPER-FIBER-TRIAL-2026-10-01"
+      ],
+      "fields": [
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "\"Songti SC\",\"SimSun\",serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 736,
+      "long": true,
+      "font": "original",
+      "ink": "mono",
+      "scene": "small",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [],
+      "ids": [],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [
+        16,
+        24,
+        48
+      ],
+      "headingFont": "\"PingFang SC\",\"Microsoft YaHei\",sans-serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 736,
+      "long": true,
+      "font": "original",
+      "ink": "mono",
+      "scene": "small",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [],
+      "ids": [],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [
+        16,
+        24,
+        48
+      ],
+      "headingFont": "\"Songti SC\",\"SimSun\",serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 736,
+      "long": true,
+      "font": "original",
+      "ink": "mono",
+      "scene": "mobile",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 84,
+          "lines": 7,
+          "minGap": 8.5
+        }
+      ],
+      "ids": [
+        "MS-PAPER-FIBER-TRIAL-2026-10-01"
+      ],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "\"PingFang SC\",\"Microsoft YaHei\",sans-serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 736,
+      "long": true,
+      "font": "original",
+      "ink": "mono",
+      "scene": "mobile",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 54,
+          "lines": 5,
+          "minGap": 8.6
+        }
+      ],
+      "ids": [
+        "MS-PAPER-FIBER-TRIAL-2026-10-01"
+      ],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "\"Songti SC\",\"SimSun\",serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 736,
+      "long": true,
+      "font": "fallback",
+      "ink": "color",
+      "scene": "sample",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 62,
+          "lines": 5,
+          "minGap": 9.9
+        }
+      ],
+      "ids": [
+        "MS-PAPER-FIBER-TRIAL-2026-10-01",
+        "MS-PAPER-FIBER-TRIAL-2026-10-01"
+      ],
+      "fields": [
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 736,
+      "long": true,
+      "font": "fallback",
+      "ink": "color",
+      "scene": "sample",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 44,
+          "lines": 4,
+          "minGap": 9.3
+        }
+      ],
+      "ids": [
+        "MS-PAPER-FIBER-TRIAL-2026-10-01",
+        "MS-PAPER-FIBER-TRIAL-2026-10-01"
+      ],
+      "fields": [
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 736,
+      "long": true,
+      "font": "fallback",
+      "ink": "color",
+      "scene": "small",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [],
+      "ids": [],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [
+        16,
+        24,
+        48
+      ],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 736,
+      "long": true,
+      "font": "fallback",
+      "ink": "color",
+      "scene": "small",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [],
+      "ids": [],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [
+        16,
+        24,
+        48
+      ],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 736,
+      "long": true,
+      "font": "fallback",
+      "ink": "color",
+      "scene": "mobile",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 84,
+          "lines": 7,
+          "minGap": 8.5
+        }
+      ],
+      "ids": [
+        "MS-PAPER-FIBER-TRIAL-2026-10-01"
+      ],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 736,
+      "long": true,
+      "font": "fallback",
+      "ink": "color",
+      "scene": "mobile",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 54,
+          "lines": 5,
+          "minGap": 8.6
+        }
+      ],
+      "ids": [
+        "MS-PAPER-FIBER-TRIAL-2026-10-01"
+      ],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 736,
+      "long": true,
+      "font": "fallback",
+      "ink": "mono",
+      "scene": "sample",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 61,
+          "lines": 5,
+          "minGap": 9.7
+        }
+      ],
+      "ids": [
+        "MS-PAPER-FIBER-TRIAL-2026-10-01",
+        "MS-PAPER-FIBER-TRIAL-2026-10-01"
+      ],
+      "fields": [
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 736,
+      "long": true,
+      "font": "fallback",
+      "ink": "mono",
+      "scene": "sample",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 44,
+          "lines": 4,
+          "minGap": 9.3
+        }
+      ],
+      "ids": [
+        "MS-PAPER-FIBER-TRIAL-2026-10-01",
+        "MS-PAPER-FIBER-TRIAL-2026-10-01"
+      ],
+      "fields": [
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 736,
+      "long": true,
+      "font": "fallback",
+      "ink": "mono",
+      "scene": "small",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [],
+      "ids": [],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [
+        16,
+        24,
+        48
+      ],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 736,
+      "long": true,
+      "font": "fallback",
+      "ink": "mono",
+      "scene": "small",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [],
+      "ids": [],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [
+        16,
+        24,
+        48
+      ],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 736,
+      "long": true,
+      "font": "fallback",
+      "ink": "mono",
+      "scene": "mobile",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 84,
+          "lines": 7,
+          "minGap": 8.5
+        }
+      ],
+      "ids": [
+        "MS-PAPER-FIBER-TRIAL-2026-10-01"
+      ],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 736,
+      "long": true,
+      "font": "fallback",
+      "ink": "mono",
+      "scene": "mobile",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 54,
+          "lines": 5,
+          "minGap": 8.6
+        }
+      ],
+      "ids": [
+        "MS-PAPER-FIBER-TRIAL-2026-10-01"
+      ],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 460,
+      "long": false,
+      "font": "original",
+      "ink": "color",
+      "scene": "sample",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 62,
+          "lines": 5,
+          "minGap": 9.9
+        }
+      ],
+      "ids": [
+        "MS / M-01",
+        "MS / M-01"
+      ],
+      "fields": [
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "\"PingFang SC\",\"Microsoft YaHei\",sans-serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 460,
+      "long": false,
+      "font": "original",
+      "ink": "color",
+      "scene": "sample",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 44,
+          "lines": 4,
+          "minGap": 9.3
+        }
+      ],
+      "ids": [
+        "MS / M-01",
+        "MS / M-01"
+      ],
+      "fields": [
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "\"Songti SC\",\"SimSun\",serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 460,
+      "long": false,
+      "font": "original",
+      "ink": "color",
+      "scene": "small",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [],
+      "ids": [],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [
+        16,
+        24,
+        48
+      ],
+      "headingFont": "\"PingFang SC\",\"Microsoft YaHei\",sans-serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 460,
+      "long": false,
+      "font": "original",
+      "ink": "color",
+      "scene": "small",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [],
+      "ids": [],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [
+        16,
+        24,
+        48
+      ],
+      "headingFont": "\"Songti SC\",\"SimSun\",serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 460,
+      "long": false,
+      "font": "original",
+      "ink": "color",
+      "scene": "mobile",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 84,
+          "lines": 7,
+          "minGap": 8.5
+        }
+      ],
+      "ids": [
+        "MS / M-01"
+      ],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "\"PingFang SC\",\"Microsoft YaHei\",sans-serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 460,
+      "long": false,
+      "font": "original",
+      "ink": "color",
+      "scene": "mobile",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 54,
+          "lines": 5,
+          "minGap": 8.6
+        }
+      ],
+      "ids": [
+        "MS / M-01"
+      ],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "\"Songti SC\",\"SimSun\",serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 460,
+      "long": false,
+      "font": "original",
+      "ink": "mono",
+      "scene": "sample",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 61,
+          "lines": 5,
+          "minGap": 9.7
+        }
+      ],
+      "ids": [
+        "MS / M-01",
+        "MS / M-01"
+      ],
+      "fields": [
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "\"PingFang SC\",\"Microsoft YaHei\",sans-serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 460,
+      "long": false,
+      "font": "original",
+      "ink": "mono",
+      "scene": "sample",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 44,
+          "lines": 4,
+          "minGap": 9.3
+        }
+      ],
+      "ids": [
+        "MS / M-01",
+        "MS / M-01"
+      ],
+      "fields": [
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "\"Songti SC\",\"SimSun\",serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 460,
+      "long": false,
+      "font": "original",
+      "ink": "mono",
+      "scene": "small",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [],
+      "ids": [],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [
+        16,
+        24,
+        48
+      ],
+      "headingFont": "\"PingFang SC\",\"Microsoft YaHei\",sans-serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 460,
+      "long": false,
+      "font": "original",
+      "ink": "mono",
+      "scene": "small",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [],
+      "ids": [],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [
+        16,
+        24,
+        48
+      ],
+      "headingFont": "\"Songti SC\",\"SimSun\",serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 460,
+      "long": false,
+      "font": "original",
+      "ink": "mono",
+      "scene": "mobile",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 84,
+          "lines": 7,
+          "minGap": 8.5
+        }
+      ],
+      "ids": [
+        "MS / M-01"
+      ],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "\"PingFang SC\",\"Microsoft YaHei\",sans-serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 460,
+      "long": false,
+      "font": "original",
+      "ink": "mono",
+      "scene": "mobile",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 54,
+          "lines": 5,
+          "minGap": 8.6
+        }
+      ],
+      "ids": [
+        "MS / M-01"
+      ],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "\"Songti SC\",\"SimSun\",serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 460,
+      "long": false,
+      "font": "fallback",
+      "ink": "color",
+      "scene": "sample",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 62,
+          "lines": 5,
+          "minGap": 9.9
+        }
+      ],
+      "ids": [
+        "MS / M-01",
+        "MS / M-01"
+      ],
+      "fields": [
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 460,
+      "long": false,
+      "font": "fallback",
+      "ink": "color",
+      "scene": "sample",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 44,
+          "lines": 4,
+          "minGap": 9.3
+        }
+      ],
+      "ids": [
+        "MS / M-01",
+        "MS / M-01"
+      ],
+      "fields": [
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 460,
+      "long": false,
+      "font": "fallback",
+      "ink": "color",
+      "scene": "small",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [],
+      "ids": [],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [
+        16,
+        24,
+        48
+      ],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 460,
+      "long": false,
+      "font": "fallback",
+      "ink": "color",
+      "scene": "small",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [],
+      "ids": [],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [
+        16,
+        24,
+        48
+      ],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 460,
+      "long": false,
+      "font": "fallback",
+      "ink": "color",
+      "scene": "mobile",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 84,
+          "lines": 7,
+          "minGap": 8.5
+        }
+      ],
+      "ids": [
+        "MS / M-01"
+      ],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 460,
+      "long": false,
+      "font": "fallback",
+      "ink": "color",
+      "scene": "mobile",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 54,
+          "lines": 5,
+          "minGap": 8.6
+        }
+      ],
+      "ids": [
+        "MS / M-01"
+      ],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 460,
+      "long": false,
+      "font": "fallback",
+      "ink": "mono",
+      "scene": "sample",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 61,
+          "lines": 5,
+          "minGap": 9.7
+        }
+      ],
+      "ids": [
+        "MS / M-01",
+        "MS / M-01"
+      ],
+      "fields": [
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 460,
+      "long": false,
+      "font": "fallback",
+      "ink": "mono",
+      "scene": "sample",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 44,
+          "lines": 4,
+          "minGap": 9.3
+        }
+      ],
+      "ids": [
+        "MS / M-01",
+        "MS / M-01"
+      ],
+      "fields": [
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 460,
+      "long": false,
+      "font": "fallback",
+      "ink": "mono",
+      "scene": "small",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [],
+      "ids": [],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [
+        16,
+        24,
+        48
+      ],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 460,
+      "long": false,
+      "font": "fallback",
+      "ink": "mono",
+      "scene": "small",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [],
+      "ids": [],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [
+        16,
+        24,
+        48
+      ],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 460,
+      "long": false,
+      "font": "fallback",
+      "ink": "mono",
+      "scene": "mobile",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 84,
+          "lines": 7,
+          "minGap": 8.5
+        }
+      ],
+      "ids": [
+        "MS / M-01"
+      ],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 460,
+      "long": false,
+      "font": "fallback",
+      "ink": "mono",
+      "scene": "mobile",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 54,
+          "lines": 5,
+          "minGap": 8.6
+        }
+      ],
+      "ids": [
+        "MS / M-01"
+      ],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 460,
+      "long": true,
+      "font": "original",
+      "ink": "color",
+      "scene": "sample",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 62,
+          "lines": 5,
+          "minGap": 9.9
+        }
+      ],
+      "ids": [
+        "MS-PAPER-FIBER-TRIAL-2026-10-01",
+        "MS-PAPER-FIBER-TRIAL-2026-10-01"
+      ],
+      "fields": [
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "\"PingFang SC\",\"Microsoft YaHei\",sans-serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 460,
+      "long": true,
+      "font": "original",
+      "ink": "color",
+      "scene": "sample",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 44,
+          "lines": 4,
+          "minGap": 9.3
+        }
+      ],
+      "ids": [
+        "MS-PAPER-FIBER-TRIAL-2026-10-01",
+        "MS-PAPER-FIBER-TRIAL-2026-10-01"
+      ],
+      "fields": [
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "\"Songti SC\",\"SimSun\",serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 460,
+      "long": true,
+      "font": "original",
+      "ink": "color",
+      "scene": "small",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [],
+      "ids": [],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [
+        16,
+        24,
+        48
+      ],
+      "headingFont": "\"PingFang SC\",\"Microsoft YaHei\",sans-serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 460,
+      "long": true,
+      "font": "original",
+      "ink": "color",
+      "scene": "small",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [],
+      "ids": [],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [
+        16,
+        24,
+        48
+      ],
+      "headingFont": "\"Songti SC\",\"SimSun\",serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 460,
+      "long": true,
+      "font": "original",
+      "ink": "color",
+      "scene": "mobile",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 84,
+          "lines": 7,
+          "minGap": 8.5
+        }
+      ],
+      "ids": [
+        "MS-PAPER-FIBER-TRIAL-2026-10-01"
+      ],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "\"PingFang SC\",\"Microsoft YaHei\",sans-serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 460,
+      "long": true,
+      "font": "original",
+      "ink": "color",
+      "scene": "mobile",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 54,
+          "lines": 5,
+          "minGap": 8.6
+        }
+      ],
+      "ids": [
+        "MS-PAPER-FIBER-TRIAL-2026-10-01"
+      ],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "\"Songti SC\",\"SimSun\",serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 460,
+      "long": true,
+      "font": "original",
+      "ink": "mono",
+      "scene": "sample",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 61,
+          "lines": 5,
+          "minGap": 9.7
+        }
+      ],
+      "ids": [
+        "MS-PAPER-FIBER-TRIAL-2026-10-01",
+        "MS-PAPER-FIBER-TRIAL-2026-10-01"
+      ],
+      "fields": [
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "\"PingFang SC\",\"Microsoft YaHei\",sans-serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 460,
+      "long": true,
+      "font": "original",
+      "ink": "mono",
+      "scene": "sample",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 44,
+          "lines": 4,
+          "minGap": 9.3
+        }
+      ],
+      "ids": [
+        "MS-PAPER-FIBER-TRIAL-2026-10-01",
+        "MS-PAPER-FIBER-TRIAL-2026-10-01"
+      ],
+      "fields": [
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "\"Songti SC\",\"SimSun\",serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 460,
+      "long": true,
+      "font": "original",
+      "ink": "mono",
+      "scene": "small",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [],
+      "ids": [],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [
+        16,
+        24,
+        48
+      ],
+      "headingFont": "\"PingFang SC\",\"Microsoft YaHei\",sans-serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 460,
+      "long": true,
+      "font": "original",
+      "ink": "mono",
+      "scene": "small",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [],
+      "ids": [],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [
+        16,
+        24,
+        48
+      ],
+      "headingFont": "\"Songti SC\",\"SimSun\",serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 460,
+      "long": true,
+      "font": "original",
+      "ink": "mono",
+      "scene": "mobile",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 84,
+          "lines": 7,
+          "minGap": 8.5
+        }
+      ],
+      "ids": [
+        "MS-PAPER-FIBER-TRIAL-2026-10-01"
+      ],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "\"PingFang SC\",\"Microsoft YaHei\",sans-serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 460,
+      "long": true,
+      "font": "original",
+      "ink": "mono",
+      "scene": "mobile",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 54,
+          "lines": 5,
+          "minGap": 8.6
+        }
+      ],
+      "ids": [
+        "MS-PAPER-FIBER-TRIAL-2026-10-01"
+      ],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "\"Songti SC\",\"SimSun\",serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 460,
+      "long": true,
+      "font": "fallback",
+      "ink": "color",
+      "scene": "sample",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 62,
+          "lines": 5,
+          "minGap": 9.9
+        }
+      ],
+      "ids": [
+        "MS-PAPER-FIBER-TRIAL-2026-10-01",
+        "MS-PAPER-FIBER-TRIAL-2026-10-01"
+      ],
+      "fields": [
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 460,
+      "long": true,
+      "font": "fallback",
+      "ink": "color",
+      "scene": "sample",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 44,
+          "lines": 4,
+          "minGap": 9.3
+        }
+      ],
+      "ids": [
+        "MS-PAPER-FIBER-TRIAL-2026-10-01",
+        "MS-PAPER-FIBER-TRIAL-2026-10-01"
+      ],
+      "fields": [
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 460,
+      "long": true,
+      "font": "fallback",
+      "ink": "color",
+      "scene": "small",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [],
+      "ids": [],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [
+        16,
+        24,
+        48
+      ],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 460,
+      "long": true,
+      "font": "fallback",
+      "ink": "color",
+      "scene": "small",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [],
+      "ids": [],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [
+        16,
+        24,
+        48
+      ],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 460,
+      "long": true,
+      "font": "fallback",
+      "ink": "color",
+      "scene": "mobile",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 84,
+          "lines": 7,
+          "minGap": 8.5
+        }
+      ],
+      "ids": [
+        "MS-PAPER-FIBER-TRIAL-2026-10-01"
+      ],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 460,
+      "long": true,
+      "font": "fallback",
+      "ink": "color",
+      "scene": "mobile",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 54,
+          "lines": 5,
+          "minGap": 8.6
+        }
+      ],
+      "ids": [
+        "MS-PAPER-FIBER-TRIAL-2026-10-01"
+      ],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 460,
+      "long": true,
+      "font": "fallback",
+      "ink": "mono",
+      "scene": "sample",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 61,
+          "lines": 5,
+          "minGap": 9.7
+        }
+      ],
+      "ids": [
+        "MS-PAPER-FIBER-TRIAL-2026-10-01",
+        "MS-PAPER-FIBER-TRIAL-2026-10-01"
+      ],
+      "fields": [
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 460,
+      "long": true,
+      "font": "fallback",
+      "ink": "mono",
+      "scene": "sample",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 44,
+          "lines": 4,
+          "minGap": 9.3
+        }
+      ],
+      "ids": [
+        "MS-PAPER-FIBER-TRIAL-2026-10-01",
+        "MS-PAPER-FIBER-TRIAL-2026-10-01"
+      ],
+      "fields": [
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 460,
+      "long": true,
+      "font": "fallback",
+      "ink": "mono",
+      "scene": "small",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [],
+      "ids": [],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [
+        16,
+        24,
+        48
+      ],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 460,
+      "long": true,
+      "font": "fallback",
+      "ink": "mono",
+      "scene": "small",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [],
+      "ids": [],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [
+        16,
+        24,
+        48
+      ],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 460,
+      "long": true,
+      "font": "fallback",
+      "ink": "mono",
+      "scene": "mobile",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 84,
+          "lines": 7,
+          "minGap": 8.5
+        }
+      ],
+      "ids": [
+        "MS-PAPER-FIBER-TRIAL-2026-10-01"
+      ],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 460,
+      "long": true,
+      "font": "fallback",
+      "ink": "mono",
+      "scene": "mobile",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 54,
+          "lines": 5,
+          "minGap": 8.6
+        }
+      ],
+      "ids": [
+        "MS-PAPER-FIBER-TRIAL-2026-10-01"
+      ],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 320,
+      "long": false,
+      "font": "original",
+      "ink": "color",
+      "scene": "sample",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 62,
+          "lines": 5,
+          "minGap": 9.9
+        }
+      ],
+      "ids": [
+        "MS / M-01",
+        "MS / M-01"
+      ],
+      "fields": [
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "\"PingFang SC\",\"Microsoft YaHei\",sans-serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 320,
+      "long": false,
+      "font": "original",
+      "ink": "color",
+      "scene": "sample",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 44,
+          "lines": 4,
+          "minGap": 9.3
+        }
+      ],
+      "ids": [
+        "MS / M-01",
+        "MS / M-01"
+      ],
+      "fields": [
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "\"Songti SC\",\"SimSun\",serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 320,
+      "long": false,
+      "font": "original",
+      "ink": "color",
+      "scene": "small",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [],
+      "ids": [],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [
+        16,
+        24,
+        48
+      ],
+      "headingFont": "\"PingFang SC\",\"Microsoft YaHei\",sans-serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 320,
+      "long": false,
+      "font": "original",
+      "ink": "color",
+      "scene": "small",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [],
+      "ids": [],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [
+        16,
+        24,
+        48
+      ],
+      "headingFont": "\"Songti SC\",\"SimSun\",serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 320,
+      "long": false,
+      "font": "original",
+      "ink": "color",
+      "scene": "mobile",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 84,
+          "lines": 7,
+          "minGap": 8.6
+        }
+      ],
+      "ids": [
+        "MS / M-01"
+      ],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "\"PingFang SC\",\"Microsoft YaHei\",sans-serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 320,
+      "long": false,
+      "font": "original",
+      "ink": "color",
+      "scene": "mobile",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 54,
+          "lines": 5,
+          "minGap": 8.6
+        }
+      ],
+      "ids": [
+        "MS / M-01"
+      ],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "\"Songti SC\",\"SimSun\",serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 320,
+      "long": false,
+      "font": "original",
+      "ink": "mono",
+      "scene": "sample",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 61,
+          "lines": 5,
+          "minGap": 9.7
+        }
+      ],
+      "ids": [
+        "MS / M-01",
+        "MS / M-01"
+      ],
+      "fields": [
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "\"PingFang SC\",\"Microsoft YaHei\",sans-serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 320,
+      "long": false,
+      "font": "original",
+      "ink": "mono",
+      "scene": "sample",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 44,
+          "lines": 4,
+          "minGap": 9.3
+        }
+      ],
+      "ids": [
+        "MS / M-01",
+        "MS / M-01"
+      ],
+      "fields": [
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "\"Songti SC\",\"SimSun\",serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 320,
+      "long": false,
+      "font": "original",
+      "ink": "mono",
+      "scene": "small",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [],
+      "ids": [],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [
+        16,
+        24,
+        48
+      ],
+      "headingFont": "\"PingFang SC\",\"Microsoft YaHei\",sans-serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 320,
+      "long": false,
+      "font": "original",
+      "ink": "mono",
+      "scene": "small",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [],
+      "ids": [],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [
+        16,
+        24,
+        48
+      ],
+      "headingFont": "\"Songti SC\",\"SimSun\",serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 320,
+      "long": false,
+      "font": "original",
+      "ink": "mono",
+      "scene": "mobile",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 84,
+          "lines": 7,
+          "minGap": 8.6
+        }
+      ],
+      "ids": [
+        "MS / M-01"
+      ],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "\"PingFang SC\",\"Microsoft YaHei\",sans-serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 320,
+      "long": false,
+      "font": "original",
+      "ink": "mono",
+      "scene": "mobile",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 54,
+          "lines": 5,
+          "minGap": 8.6
+        }
+      ],
+      "ids": [
+        "MS / M-01"
+      ],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "\"Songti SC\",\"SimSun\",serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 320,
+      "long": false,
+      "font": "fallback",
+      "ink": "color",
+      "scene": "sample",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 62,
+          "lines": 5,
+          "minGap": 9.9
+        }
+      ],
+      "ids": [
+        "MS / M-01",
+        "MS / M-01"
+      ],
+      "fields": [
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 320,
+      "long": false,
+      "font": "fallback",
+      "ink": "color",
+      "scene": "sample",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 44,
+          "lines": 4,
+          "minGap": 9.3
+        }
+      ],
+      "ids": [
+        "MS / M-01",
+        "MS / M-01"
+      ],
+      "fields": [
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 320,
+      "long": false,
+      "font": "fallback",
+      "ink": "color",
+      "scene": "small",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [],
+      "ids": [],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [
+        16,
+        24,
+        48
+      ],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 320,
+      "long": false,
+      "font": "fallback",
+      "ink": "color",
+      "scene": "small",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [],
+      "ids": [],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [
+        16,
+        24,
+        48
+      ],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 320,
+      "long": false,
+      "font": "fallback",
+      "ink": "color",
+      "scene": "mobile",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 84,
+          "lines": 7,
+          "minGap": 8.6
+        }
+      ],
+      "ids": [
+        "MS / M-01"
+      ],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 320,
+      "long": false,
+      "font": "fallback",
+      "ink": "color",
+      "scene": "mobile",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 54,
+          "lines": 5,
+          "minGap": 8.6
+        }
+      ],
+      "ids": [
+        "MS / M-01"
+      ],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 320,
+      "long": false,
+      "font": "fallback",
+      "ink": "mono",
+      "scene": "sample",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 61,
+          "lines": 5,
+          "minGap": 9.7
+        }
+      ],
+      "ids": [
+        "MS / M-01",
+        "MS / M-01"
+      ],
+      "fields": [
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 320,
+      "long": false,
+      "font": "fallback",
+      "ink": "mono",
+      "scene": "sample",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 44,
+          "lines": 4,
+          "minGap": 9.3
+        }
+      ],
+      "ids": [
+        "MS / M-01",
+        "MS / M-01"
+      ],
+      "fields": [
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 320,
+      "long": false,
+      "font": "fallback",
+      "ink": "mono",
+      "scene": "small",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [],
+      "ids": [],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [
+        16,
+        24,
+        48
+      ],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 320,
+      "long": false,
+      "font": "fallback",
+      "ink": "mono",
+      "scene": "small",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [],
+      "ids": [],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [
+        16,
+        24,
+        48
+      ],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 320,
+      "long": false,
+      "font": "fallback",
+      "ink": "mono",
+      "scene": "mobile",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 84,
+          "lines": 7,
+          "minGap": 8.6
+        }
+      ],
+      "ids": [
+        "MS / M-01"
+      ],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 320,
+      "long": false,
+      "font": "fallback",
+      "ink": "mono",
+      "scene": "mobile",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 54,
+          "lines": 5,
+          "minGap": 8.6
+        }
+      ],
+      "ids": [
+        "MS / M-01"
+      ],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 320,
+      "long": true,
+      "font": "original",
+      "ink": "color",
+      "scene": "sample",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 62,
+          "lines": 5,
+          "minGap": 9.9
+        }
+      ],
+      "ids": [
+        "MS-PAPER-FIBER-TRIAL-2026-10-01",
+        "MS-PAPER-FIBER-TRIAL-2026-10-01"
+      ],
+      "fields": [
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "\"PingFang SC\",\"Microsoft YaHei\",sans-serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 320,
+      "long": true,
+      "font": "original",
+      "ink": "color",
+      "scene": "sample",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 44,
+          "lines": 4,
+          "minGap": 9.3
+        }
+      ],
+      "ids": [
+        "MS-PAPER-FIBER-TRIAL-2026-10-01",
+        "MS-PAPER-FIBER-TRIAL-2026-10-01"
+      ],
+      "fields": [
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "\"Songti SC\",\"SimSun\",serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 320,
+      "long": true,
+      "font": "original",
+      "ink": "color",
+      "scene": "small",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [],
+      "ids": [],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [
+        16,
+        24,
+        48
+      ],
+      "headingFont": "\"PingFang SC\",\"Microsoft YaHei\",sans-serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 320,
+      "long": true,
+      "font": "original",
+      "ink": "color",
+      "scene": "small",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [],
+      "ids": [],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [
+        16,
+        24,
+        48
+      ],
+      "headingFont": "\"Songti SC\",\"SimSun\",serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 320,
+      "long": true,
+      "font": "original",
+      "ink": "color",
+      "scene": "mobile",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 84,
+          "lines": 7,
+          "minGap": 8.6
+        }
+      ],
+      "ids": [
+        "MS-PAPER-FIBER-TRIAL-2026-10-01"
+      ],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "\"PingFang SC\",\"Microsoft YaHei\",sans-serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 320,
+      "long": true,
+      "font": "original",
+      "ink": "color",
+      "scene": "mobile",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 54,
+          "lines": 5,
+          "minGap": 8.6
+        }
+      ],
+      "ids": [
+        "MS-PAPER-FIBER-TRIAL-2026-10-01"
+      ],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "\"Songti SC\",\"SimSun\",serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 320,
+      "long": true,
+      "font": "original",
+      "ink": "mono",
+      "scene": "sample",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 61,
+          "lines": 5,
+          "minGap": 9.7
+        }
+      ],
+      "ids": [
+        "MS-PAPER-FIBER-TRIAL-2026-10-01",
+        "MS-PAPER-FIBER-TRIAL-2026-10-01"
+      ],
+      "fields": [
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "\"PingFang SC\",\"Microsoft YaHei\",sans-serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 320,
+      "long": true,
+      "font": "original",
+      "ink": "mono",
+      "scene": "sample",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 44,
+          "lines": 4,
+          "minGap": 9.3
+        }
+      ],
+      "ids": [
+        "MS-PAPER-FIBER-TRIAL-2026-10-01",
+        "MS-PAPER-FIBER-TRIAL-2026-10-01"
+      ],
+      "fields": [
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "\"Songti SC\",\"SimSun\",serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 320,
+      "long": true,
+      "font": "original",
+      "ink": "mono",
+      "scene": "small",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [],
+      "ids": [],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [
+        16,
+        24,
+        48
+      ],
+      "headingFont": "\"PingFang SC\",\"Microsoft YaHei\",sans-serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 320,
+      "long": true,
+      "font": "original",
+      "ink": "mono",
+      "scene": "small",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [],
+      "ids": [],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [
+        16,
+        24,
+        48
+      ],
+      "headingFont": "\"Songti SC\",\"SimSun\",serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 320,
+      "long": true,
+      "font": "original",
+      "ink": "mono",
+      "scene": "mobile",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 84,
+          "lines": 7,
+          "minGap": 8.6
+        }
+      ],
+      "ids": [
+        "MS-PAPER-FIBER-TRIAL-2026-10-01"
+      ],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "\"PingFang SC\",\"Microsoft YaHei\",sans-serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 320,
+      "long": true,
+      "font": "original",
+      "ink": "mono",
+      "scene": "mobile",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 54,
+          "lines": 5,
+          "minGap": 8.6
+        }
+      ],
+      "ids": [
+        "MS-PAPER-FIBER-TRIAL-2026-10-01"
+      ],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "\"Songti SC\",\"SimSun\",serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 320,
+      "long": true,
+      "font": "fallback",
+      "ink": "color",
+      "scene": "sample",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 62,
+          "lines": 5,
+          "minGap": 9.9
+        }
+      ],
+      "ids": [
+        "MS-PAPER-FIBER-TRIAL-2026-10-01",
+        "MS-PAPER-FIBER-TRIAL-2026-10-01"
+      ],
+      "fields": [
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 320,
+      "long": true,
+      "font": "fallback",
+      "ink": "color",
+      "scene": "sample",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 44,
+          "lines": 4,
+          "minGap": 9.3
+        }
+      ],
+      "ids": [
+        "MS-PAPER-FIBER-TRIAL-2026-10-01",
+        "MS-PAPER-FIBER-TRIAL-2026-10-01"
+      ],
+      "fields": [
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 320,
+      "long": true,
+      "font": "fallback",
+      "ink": "color",
+      "scene": "small",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [],
+      "ids": [],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [
+        16,
+        24,
+        48
+      ],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 320,
+      "long": true,
+      "font": "fallback",
+      "ink": "color",
+      "scene": "small",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [],
+      "ids": [],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [
+        16,
+        24,
+        48
+      ],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 320,
+      "long": true,
+      "font": "fallback",
+      "ink": "color",
+      "scene": "mobile",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 84,
+          "lines": 7,
+          "minGap": 8.6
+        }
+      ],
+      "ids": [
+        "MS-PAPER-FIBER-TRIAL-2026-10-01"
+      ],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 320,
+      "long": true,
+      "font": "fallback",
+      "ink": "color",
+      "scene": "mobile",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 54,
+          "lines": 5,
+          "minGap": 8.6
+        }
+      ],
+      "ids": [
+        "MS-PAPER-FIBER-TRIAL-2026-10-01"
+      ],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": false,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 320,
+      "long": true,
+      "font": "fallback",
+      "ink": "mono",
+      "scene": "sample",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 61,
+          "lines": 5,
+          "minGap": 9.7
+        }
+      ],
+      "ids": [
+        "MS-PAPER-FIBER-TRIAL-2026-10-01",
+        "MS-PAPER-FIBER-TRIAL-2026-10-01"
+      ],
+      "fields": [
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 320,
+      "long": true,
+      "font": "fallback",
+      "ink": "mono",
+      "scene": "sample",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 44,
+          "lines": 4,
+          "minGap": 9.3
+        }
+      ],
+      "ids": [
+        "MS-PAPER-FIBER-TRIAL-2026-10-01",
+        "MS-PAPER-FIBER-TRIAL-2026-10-01"
+      ],
+      "fields": [
+        "操作",
+        "条件",
+        "观察",
+        "未决"
+      ],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 320,
+      "long": true,
+      "font": "fallback",
+      "ink": "mono",
+      "scene": "small",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [],
+      "ids": [],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [
+        16,
+        24,
+        48
+      ],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 320,
+      "long": true,
+      "font": "fallback",
+      "ink": "mono",
+      "scene": "small",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [],
+      "ids": [],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [
+        16,
+        24,
+        48
+      ],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 320,
+      "long": true,
+      "font": "fallback",
+      "ink": "mono",
+      "scene": "mobile",
+      "family": "response",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 84,
+          "lines": 7,
+          "minGap": 8.6
+        }
+      ],
+      "ids": [
+        "MS-PAPER-FIBER-TRIAL-2026-10-01"
+      ],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": true,
+      "footer": true
+    },
+    {
+      "appearance": "dark",
+      "width": 320,
+      "long": true,
+      "font": "fallback",
+      "ink": "mono",
+      "scene": "mobile",
+      "family": "index",
+      "escaped": [],
+      "textEscapes": [],
+      "overlaps": [],
+      "graphics": [
+        {
+          "height": 54,
+          "lines": 5,
+          "minGap": 8.6
+        }
+      ],
+      "ids": [
+        "MS-PAPER-FIBER-TRIAL-2026-10-01"
+      ],
+      "fields": [],
+      "scrollOverflow": false,
+      "sizes": [],
+      "headingFont": "system-ui,sans-serif",
+      "monoColors": true,
+      "footer": true
+    }
+  ]
+}

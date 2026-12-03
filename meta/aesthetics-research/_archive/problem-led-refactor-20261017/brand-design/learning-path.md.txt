@@ -1,0 +1,58 @@
+---
+title: 从当前未知选择构思路径
+type: overview
+layer: brand-design
+group: brand-learning
+status: draft
+confidence: ★★★☆☆
+last_updated: 2026-10-17
+related:
+  - /brand-design/
+  - /brand-design/toolkit
+  - /brand-design/validate
+---
+
+# 从当前未知选择构思路径
+
+先确定本轮需要弄清的问题，再选能产生下一份材料的工作；新发现出现后重新判断入口。
+
+## 从当前材料进入
+
+| 当前状态 | 先做什么 | 带什么回来 |
+|---|---|---|
+| 对象、困难或承诺主要靠猜测 | [观察使用与痕迹](/brand-design/toolkit#观察使用与痕迹)，补[品牌研究](/aesthetics/brand-capabilities/research-strategy) | 事件记录、对象解释、事实与假设 |
+| 任务已有依据，但大家只想到同类外形 | [质疑前提](/brand-design/toolkit#质疑前提)，再选叙事、材料或规则试验 | 新的问题表述与不同机制的候选 |
+| 想研究某个参照怎样转成自己的表达 | 使用下方[参考转译练习](#参考转译练习) | 方向依据、关系解释与自己的样稿 |
+| 从材料、动作或偶然效果起步 | [材料与过程试验](/brand-design/toolkit#材料与过程试验) | 可复现现象、条件与可能任务 |
+| 已有候选，不知道怎样选与改 | [诊断比较](/brand-design/capabilities/diagnosis)与[形式修订](/brand-design/capabilities/critique-revision) | 比较理由、修改稿与待核判断 |
+| 已有联合稿，准备跨触点和交付 | [系统规则](/brand-design/capabilities/system-rules)与[制作校准](/brand-design/capabilities/production-calibration) | 新内容对照、实现条件与交接材料 |
+
+这些分支按当前未知选择，可以相互接续。观察也会产生候选，原型也会暴露任务缺口；用本轮得到的材料决定下一项工作。流程、操作、能力和教学路线的区别，见[构思怎样展开](/brand-design/process-and-methods)。
+
+## 准备任务
+
+写清受众、场景和希望发生的改变，再列出品牌能提供的能力、已有名字或资产、必须保留的承诺。把事实与待核假设分开。任务可以暂定，但要标明哪些发现会让它改变。
+
+若只有“提高转化、变得可信”这类目标，先用[任务建模与取舍](/brand-design/capabilities/task-framing)追到首要阻碍与可承担的回应。缺少依据时先取证；若只是探索一个材料现象，先记下探索问题，形成品牌主张之前再补商业条件。
+
+## 参考转译练习
+
+<BrandPath />
+
+选定本练习后，用下面的问答检查手头记录。它按这条路线定位缺口；方案是否有效，随后用作品、对象与实现结果判断。
+
+<BrandDecisionGuide />
+
+每篇正文说明输入、操作、产物与继续条件。方向能用于取舍，关系能指导转译，候选能体现自己的选择，联合稿能承载实际内容，再带着产物继续。具体动作可从[参考转译工具](/brand-design/toolkit#定调工具)调用；完整一次练习见[邻修演练](/brand-design/walkthrough)。
+
+## 依据怎样交接
+
+首次练习可从一个关键触点开始，取得可比较的样稿；随后增加一种新的内容或使用条件，观察旧解释在哪里延续、哪里需要修订。需要补充输入到输出之间的推导，按缺口进入[能力页](/brand-design/capabilities/)。
+
+每轮留下四项记录：当前问题及依据、做过什么、得到什么、下一轮要区分什么。发现不支持任务时重开任务；材料出现有用变化时发展新候选；候选已经成立时继续求解内容与实现。回返位置由发现决定。
+
+## 相关链接
+
+- [流程与生成方法分别承担什么](/brand-design/process-and-methods)
+- [按问题调用设计武器库](/brand-design/toolkit)
+- [取得结果以后怎样验证与回返](/brand-design/validate)

@@ -1,0 +1,64 @@
+---
+title: 品牌设计知识与能力地图
+type: overview
+layer: aesthetics
+group: aesthetics
+status: draft
+source: 品牌VI既有研究 World Map实践与品牌知识深化
+last_updated: 2026-10-16
+related:
+  - /aesthetics/03-applications/brand-vi
+  - /aesthetics/brand-vi-framework
+  - /meta/brand-vi-research/brand-knowledge-deepening
+---
+
+# 品牌设计知识与能力地图
+
+沿品牌事实、重点选择、概念、作品与判断展开知识，让每个环节都有解释、例子和可以继续推导的关系。
+
+当前先深化知识本体：研究为什么影响选择，概念怎样产生形式，作品如何被精修和评价，品牌的语言、关系与体验如何共同成立。六模块继续组织专项任务，六类认知工作帮助辨认正在解决的问题。
+
+## 从当前产物选择下一项工作
+
+| 当前问题 | 知识入口 | 深入后应理解什么 |
+|---|---|---|
+| 资料很多，重点不清 | [研究与战略](./research-strategy) | 从记录、解释到定位，怎样比较人群、替代和能力 |
+| 有主张，创意差异不足 | [策略到概念](./strategy-to-concept) | 命题、机制与实现怎样分开并相互修正 |
+| 有构造，细节还不协调 | [标志与字标精修](./logo-wordmark-craft) | 正负形、曲线、字距、重心与输出怎样往返 |
+| 作品都合理，难作取舍 | [评价与选优](./evaluation-selection)、[形式品评](/aesthetics/brand-form-critique) | 怎样讨论品质、依据、用途与代价 |
+| 多个名称和成员关系含混 | [品牌关系与命名层级](/aesthetics/brand-architecture) | 内容分类、提供者、背书与合作怎样进入署名 |
+| 有视觉，语言和内容未展开 | [语言与信息主张](/aesthetics/brand-verbal-identity) | 主张、证明、语气和行动怎样共同工作 |
+| 承诺与过程接不起来 | [体验与维护](/aesthetics/brand-experience-maintenance) | 台前表达依赖怎样的能力、劳动和持续照料 |
+| 需要形成可用的输出 | [生产与资产交付](./production-handoff) | 关系怎样成为文件、条件、参照与维护安排 |
+| 要检查整段推导是否有内容 | [贯通知识链](./end-to-end-validation#知识链怎样形成有内容的闭环) | 每次转换的理由、候选、判断与回返是否清楚 |
+
+## 按一条真实问题读下去
+
+例如一间修理工坊希望降低送修不确定：先在研究页比较任务和服务能力，再在概念页提出过程可查、下一步明确或共同确认的不同关系；让语言、图形和服务时刻承担它，进入精修与品评，最后检查输出和维护。这是贯穿多篇的教学设定，各环节继续保留不同实现的空间。
+
+World Map则提供已经形成的作品：从公共品牌目标、三个方向，到用户选定C及真实页面。学习时可对照教学推导和已有实际稿，辨认来源事实、作者解释与观看反馈各自改变了什么。
+
+## 方法与案例怎样接入
+
+[H路由](/aesthetics/brand-vi-thinking-routes)打开解释与操作候选，[十四张操作卡](/aesthetics/brand-vi-operation-library)把选择做成联合稿，[探索流程](/aesthetics/brand-vi-exploration-process)安排当前未知与下一轮。新增知识进入原有卡片的输入、理由和比较，沿用原编号。
+
+[案例采纳记录](/meta/brand-vi-research/capability-integration)保存既有来源，[知识深化记录](/meta/brand-vi-research/brand-knowledge-deepening)保存本轮一手资料、教学图与修改前正文。案例规则提供具体参照，综合方法继续由自己的问题和作品修订。
+
+## 已有一轮实际运行
+
+[第一轮World Map](/meta/brand-vi-research/world-map-brand-round1)已把资料、三命题、标记与五触点接起来。2026-10-15作者曾因结构理由优先B；2026-10-16用户认可三套并偏好C，随后明确C主线，[真实站点](/meta/brand-vi-research/world-map-c-live)完成首页、三个领域和阅读的延展。三套完整保留，已有判断按各自时间与范围使用。
+
+这为知识提供了实际讨论对象。当前继续深化概念、理由、细部比较与内容责任，受众和输出结果在对应条件下持续积累。
+
+## 怎样接续补充
+
+补读围绕具体知识问题进行：某个推导缺事实，回研究；某个概念生成乏力，展开关系与机制；某个形式解释太泛，回作品细部；某项承诺没有承接，补语言、过程与维护。让新增内容改变当前理解与选择。
+
+本阶段按用户安排暂缓[agent执行接口](./agent-execution)与[系统迁移](./system-transfer)的深化，原有内容继续保留。当前知识的丰满度由推导、例子、比较和相邻联系检验。
+
+## 相关链接
+
+- [品牌VI工作台](/aesthetics/03-applications/brand-vi)
+- [VI六模块](/aesthetics/brand-vi-framework)
+- [美学认知骨架](/aesthetics/00-structures/)
+- [内容审查与能力评估](/meta/brand-vi-research/brand-system-audit-20261016)

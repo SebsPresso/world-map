@@ -1,0 +1,331 @@
+{
+  "date": "2026-10-15",
+  "scope": "整理已有VI案例调查；本轮未重读PDF、未重跑调查扫描、未开展品牌项目或受众测试",
+  "before": [
+    {
+      "path": "aesthetics/brand-capabilities/research-strategy.md",
+      "snapshot": "meta/brand-vi-research/capability-integration.assets/before/aesthetics/brand-capabilities/research-strategy.md.txt",
+      "sha256": "e5e87636e5a7c7146719b733b63bf0edcc571beb7fc3d991599f8a02a07f0765"
+    },
+    {
+      "path": "aesthetics/brand-capabilities/index.md",
+      "snapshot": "meta/brand-vi-research/capability-integration.assets/before/aesthetics/brand-capabilities/index.md.txt",
+      "sha256": "1bc6918f6b82d982c07ffb8e5d9f9e139d1dda35473e78bb74f7e3065e062186"
+    },
+    {
+      "path": "aesthetics/brand-capabilities/production-handoff.md",
+      "snapshot": "meta/brand-vi-research/capability-integration.assets/before/aesthetics/brand-capabilities/production-handoff.md.txt",
+      "sha256": "a5cdb115f237e044cb5926d1c51512b2eccaf59291d4ae0e96be71dc21a81f65"
+    },
+    {
+      "path": "aesthetics/brand-capabilities/agent-execution.md",
+      "snapshot": "meta/brand-vi-research/capability-integration.assets/before/aesthetics/brand-capabilities/agent-execution.md.txt",
+      "sha256": "99e121e03be3a0ad2fc2194a611f78b451093756c87ab549fa6e8b3562ac287b"
+    },
+    {
+      "path": "aesthetics/brand-capabilities/system-transfer.md",
+      "snapshot": "meta/brand-vi-research/capability-integration.assets/before/aesthetics/brand-capabilities/system-transfer.md.txt",
+      "sha256": "30b40bf065ff9e04acc1ccbec06939b8be67195a5e9ae40cbd1a0dae98afc7bb"
+    },
+    {
+      "path": "aesthetics/brand-capabilities/end-to-end-validation.md",
+      "snapshot": "meta/brand-vi-research/capability-integration.assets/before/aesthetics/brand-capabilities/end-to-end-validation.md.txt",
+      "sha256": "5a7e51d6d4a0aeedcc0d0398870cfd204b6932be2b01fbe4acfe4669572dcf6e"
+    },
+    {
+      "path": "aesthetics/brand-capabilities/evaluation-selection.md",
+      "snapshot": "meta/brand-vi-research/capability-integration.assets/before/aesthetics/brand-capabilities/evaluation-selection.md.txt",
+      "sha256": "b109aa57fe563f555b9a14c6460bb5d049f330b9828d7179b084bb0f895de2d1"
+    },
+    {
+      "path": "aesthetics/brand-capabilities/strategy-to-concept.md",
+      "snapshot": "meta/brand-vi-research/capability-integration.assets/before/aesthetics/brand-capabilities/strategy-to-concept.md.txt",
+      "sha256": "cacd3c573fc8e31d4c7b49124bb75ff37b582bae73724b2ef778b0353eeb494b"
+    },
+    {
+      "path": "aesthetics/brand-capabilities/logo-wordmark-craft.md",
+      "snapshot": "meta/brand-vi-research/capability-integration.assets/before/aesthetics/brand-capabilities/logo-wordmark-craft.md.txt",
+      "sha256": "6cba2132834d51c83e14b51b3ed0ba07b76d3eecb3992abe834ddee1dfc541ba"
+    },
+    {
+      "path": "aesthetics/brand-capabilities/concept-selection.assets/method-calls.json",
+      "snapshot": "meta/brand-vi-research/capability-integration.assets/before/aesthetics/brand-capabilities/concept-selection.assets/method-calls.json.txt",
+      "sha256": "f10ad3d0e90a999b4dd77fc04344a8499405ce4fc9ec3fbbbc090fd51cc118ec"
+    },
+    {
+      "path": "aesthetics/brand-capabilities/concept-selection.assets/worked-example.json",
+      "snapshot": "meta/brand-vi-research/capability-integration.assets/before/aesthetics/brand-capabilities/concept-selection.assets/worked-example.json.txt",
+      "sha256": "9729ea90f95551108c6e72b9f574012d0659c64f4410fa835e71e38da564f485"
+    },
+    {
+      "path": "meta/brand-vi-research/capability-wiring.md",
+      "snapshot": "meta/brand-vi-research/capability-integration.assets/before/meta/brand-vi-research/capability-wiring.md.txt",
+      "sha256": "0edb34c3aeff3e27e79090cad6b783053e1eb6018ac7cc8a1984ce092b6cd31b"
+    },
+    {
+      "path": "meta/brand-vi-research/capability-case-deep-dive.md",
+      "snapshot": "meta/brand-vi-research/capability-integration.assets/before/meta/brand-vi-research/capability-case-deep-dive.md.txt",
+      "sha256": "8cd439057c488cfbe22baa66fc10ca533530ba228bd0ae93ec2d4171367dfead"
+    },
+    {
+      "path": "meta/brand-vi-research/round-23-adversarial-cases.md",
+      "snapshot": "meta/brand-vi-research/capability-integration.assets/before/meta/brand-vi-research/round-23-adversarial-cases.md.txt",
+      "sha256": "3b96641cb986786fd8cedce0711a7b49e259a1b50b84c4d76c667ddfa07fd46a"
+    },
+    {
+      "path": "meta/brand-vi-research/logo-wordmark-cases.md",
+      "snapshot": "meta/brand-vi-research/capability-integration.assets/before/meta/brand-vi-research/logo-wordmark-cases.md.txt",
+      "sha256": "8c1b92b5b8e6a327b18070a49fe361c3ec0ea6e1fd3a740a2e61c7461bbe5a04"
+    },
+    {
+      "path": "meta/brand-vi-research/production-handoff-cases.md",
+      "snapshot": "meta/brand-vi-research/capability-integration.assets/before/meta/brand-vi-research/production-handoff-cases.md.txt",
+      "sha256": "a98e8a9df942235fbfd5e205919c489eea76dc2dee177b34404c1c3a493e31c0"
+    },
+    {
+      "path": "meta/brand-vi-research/situation-criteria.md",
+      "snapshot": "meta/brand-vi-research/capability-integration.assets/before/meta/brand-vi-research/situation-criteria.md.txt",
+      "sha256": "cc022e9cc3c49500cc6ce7459ae70c18d5df76d244fe9933caaf41e3374c0516"
+    },
+    {
+      "path": "meta/brand-vi-research/index.md",
+      "snapshot": "meta/brand-vi-research/capability-integration.assets/before/meta/brand-vi-research/index.md.txt",
+      "sha256": "10940f0e9b48c32d4d0d43974b6bfeb480c3d4b77dd70e40eac94bb2995516bf"
+    },
+    {
+      "path": "aesthetics/brand-vi-framework.md",
+      "snapshot": "meta/brand-vi-research/capability-integration.assets/before/aesthetics/brand-vi-framework.md.txt",
+      "sha256": "431c50b6930091ca3014c0758d418898436a20d8081301cde803329336ea98c6"
+    },
+    {
+      "path": "aesthetics/brand-vi-operation-library.md",
+      "snapshot": "meta/brand-vi-research/capability-integration.assets/before/aesthetics/brand-vi-operation-library.md.txt",
+      "sha256": "4231c5c3c47a8b2260a6182b498031f00f0219287312671eafcc42e5b3d86add"
+    },
+    {
+      "path": "aesthetics/brand-vi-exploration-process.md",
+      "snapshot": "meta/brand-vi-research/capability-integration.assets/before/aesthetics/brand-vi-exploration-process.md.txt",
+      "sha256": "f89b68605e035521032b7ecccdf79f6b4ff797f499bfdd98774bf9c287747e7f"
+    },
+    {
+      "path": "aesthetics/brand-vi-composition-rules.md",
+      "snapshot": "meta/brand-vi-research/capability-integration.assets/before/aesthetics/brand-vi-composition-rules.md.txt",
+      "sha256": "b2a7a4de7853ba6438d6ff05c00d2e39b2926128edf91a88709e74adca47a4bc"
+    },
+    {
+      "path": "aesthetics/brand-vi-asset-derivation.md",
+      "snapshot": "meta/brand-vi-research/capability-integration.assets/before/aesthetics/brand-vi-asset-derivation.md.txt",
+      "sha256": "b47dcba57f56378ade1d480da8ef03a7821d46aaa1f5e5e7ce0fc3ede71e7469"
+    },
+    {
+      "path": "aesthetics/brand-vi-typography-system.md",
+      "snapshot": "meta/brand-vi-research/capability-integration.assets/before/aesthetics/brand-vi-typography-system.md.txt",
+      "sha256": "6ce433f0f7c7ec87863b44b34cf6c65a365273eb89f28c7dcf55d4d5d89b8688"
+    },
+    {
+      "path": "aesthetics/03-applications/brand-vi.md",
+      "snapshot": "meta/brand-vi-research/capability-integration.assets/before/aesthetics/03-applications/brand-vi.md.txt",
+      "sha256": "a8c2bc33810359692ad71a029102cffc38f03fa104f67a370a22175c0a6095e1"
+    },
+    {
+      "path": "aesthetics/03-applications/vi-rules-handoff.md",
+      "snapshot": "meta/brand-vi-research/capability-integration.assets/before/aesthetics/03-applications/vi-rules-handoff.md.txt",
+      "sha256": "10372bbaf6bf4a4a072562c9f39461cf5f92e458b6d645d9804d2c3a6cf058c2"
+    },
+    {
+      "path": "aesthetics/02-methods/translation-generation.md",
+      "snapshot": "meta/brand-vi-research/capability-integration.assets/before/aesthetics/02-methods/translation-generation.md.txt",
+      "sha256": "a36e326813b640ae6538003498a23516043ed1a982eb7566ed6ff2e77cf464d9"
+    },
+    {
+      "path": "aesthetics/02-methods/critique-transfer.md",
+      "snapshot": "meta/brand-vi-research/capability-integration.assets/before/aesthetics/02-methods/critique-transfer.md.txt",
+      "sha256": "d1117e5ddbdacb782fbb052a0382cdea9144a76d5024c2857d2be476747a1e5e"
+    },
+    {
+      "path": "aesthetics/00-structures/experience-question.md",
+      "snapshot": "meta/brand-vi-research/capability-integration.assets/before/aesthetics/00-structures/experience-question.md.txt",
+      "sha256": "e50a22e9177ac2aa67c0daaf63dfeb1a8dbbc740bfb378cbac6d550892ea8c40"
+    },
+    {
+      "path": "aesthetics/00-structures/form-relations.md",
+      "snapshot": "meta/brand-vi-research/capability-integration.assets/before/aesthetics/00-structures/form-relations.md.txt",
+      "sha256": "0dba3d43da24e3143e0c7e7b0b4caad910856f900c8d574806c2a641c0f754f8"
+    },
+    {
+      "path": "aesthetics/00-structures/medium-generation.md",
+      "snapshot": "meta/brand-vi-research/capability-integration.assets/before/aesthetics/00-structures/medium-generation.md.txt",
+      "sha256": "1485542769b5ba608690551526ee8ffe384e2b6896c3ddee6107b831a83eb783"
+    },
+    {
+      "path": "aesthetics/00-structures/context-interpretation.md",
+      "snapshot": "meta/brand-vi-research/capability-integration.assets/before/aesthetics/00-structures/context-interpretation.md.txt",
+      "sha256": "28a2015dc10e6e1fac6ebbb285a5cc464f8e950fa3234a2aedb896b9567e648c"
+    },
+    {
+      "path": "aesthetics/00-structures/conception-creation.md",
+      "snapshot": "meta/brand-vi-research/capability-integration.assets/before/aesthetics/00-structures/conception-creation.md.txt",
+      "sha256": "6cf6be138b8d15eddb228ce1f74270de100e6a334d9383eb467fb420c678d25d"
+    },
+    {
+      "path": "aesthetics/00-structures/critique-development.md",
+      "snapshot": "meta/brand-vi-research/capability-integration.assets/before/aesthetics/00-structures/critique-development.md.txt",
+      "sha256": "4bd67c842ec62a19ce350bf287cdb7a71a31cc58454dbfc99f8d206c7376a6d1"
+    },
+    {
+      "path": "meta/evolution-log/index.md",
+      "snapshot": "meta/brand-vi-research/capability-integration.assets/before/meta/evolution-log/index.md.txt",
+      "sha256": "079b14c56b39c68670c30eac2e07105c3d60a8f8428a987eb37ee5137011f1cf"
+    },
+    {
+      "path": "meta/aesthetics-research/catalog.assets/documents.json",
+      "snapshot": "meta/brand-vi-research/capability-integration.assets/before/meta/aesthetics-research/catalog.assets/documents.json.txt",
+      "sha256": "b0c43f13cf3d6694fbb3f7c7a64b88aabe588369b9fc52fd42d73b3c9f2e59c6"
+    },
+    {
+      "path": "meta/aesthetics-research/content-register.md",
+      "snapshot": "meta/brand-vi-research/capability-integration.assets/before/meta/aesthetics-research/content-register.md.txt",
+      "sha256": "3ac444fe5270acf0c1fed73baeac4539202af0ab2ce29132fe682566b3f90959"
+    },
+    {
+      "path": ".vitepress/config.mts",
+      "snapshot": "meta/brand-vi-research/capability-integration.assets/before/.vitepress/config.mts.txt",
+      "sha256": "c809e71b4bfed05beb6b4d3eb272e815a93efaa8ad8f477b42cd4979692ae5b6"
+    },
+    {
+      "path": "meta/aesthetics-research/index.md",
+      "snapshot": "meta/brand-vi-research/capability-integration.assets/before/meta/aesthetics-research/index.md.txt",
+      "sha256": "9522d9faf680d65bb587c7e2ef33f7322a2bb3c2031d6723a47ee1ae4edb1664",
+      "snapshot_method": "撤去本轮唯一新增段落以恢复紧邻修订前内容"
+    }
+  ],
+  "research_files": [
+    {
+      "original": "/tmp/vi-agents/GAP-concept-research-cases.md",
+      "snapshot": "meta/brand-vi-research/capability-integration.assets/research/GAP-concept-research-cases.txt",
+      "sha256": "338653127f6e1e5ebcc07ce3e4a6a2ff32ca4d411bda5b5a3a854d86e69acee7"
+    },
+    {
+      "original": "/tmp/vi-agents/GAP-concept-research-notes.md",
+      "snapshot": "meta/brand-vi-research/capability-integration.assets/research/GAP-concept-research-notes.txt",
+      "sha256": "379030a004b9c4342970890b1c1e2be43713fe943234869f61d38513b96debba"
+    },
+    {
+      "original": "/tmp/vi-agents/GAP-evaluation-cases.md",
+      "snapshot": "meta/brand-vi-research/capability-integration.assets/research/GAP-evaluation-cases.txt",
+      "sha256": "c634dc4abc5f65a039537bcc3b0264c4648ca22e1907940a76849544521cad0c"
+    },
+    {
+      "original": "/tmp/vi-agents/GAP-evaluation-notes.md",
+      "snapshot": "meta/brand-vi-research/capability-integration.assets/research/GAP-evaluation-notes.txt",
+      "sha256": "4ac6eeaf66b19c371bfd99259df9821a2b0842f83e80481e608eee8911f00e8b"
+    },
+    {
+      "original": "/tmp/vi-agents/GAP-transfer-agent-cases.md",
+      "snapshot": "meta/brand-vi-research/capability-integration.assets/research/GAP-transfer-agent-cases.txt",
+      "sha256": "0272a0d88393be41a613dcb8ab5798ae68929ed6d6ca32c942c8ba8c89c1c965"
+    },
+    {
+      "original": "/tmp/vi-agents/GAP-transfer-agent-notes.md",
+      "snapshot": "meta/brand-vi-research/capability-integration.assets/research/GAP-transfer-agent-notes.txt",
+      "sha256": "4a4b165d4b66f248ad88e98ef270e2f209cf9e0fcbb2ba99d098b317a06ebf96"
+    },
+    {
+      "original": "/tmp/vi-agents/CASE-DEEP-DIVE-ROUND2.md",
+      "snapshot": "meta/brand-vi-research/capability-integration.assets/research/CASE-DEEP-DIVE-ROUND2.txt",
+      "sha256": "6d1648175258dff626973ef637dee01cd0e6924692eb50a70b0fdbd1ec13710a"
+    },
+    {
+      "original": "/tmp/vi-agents/CAP-logo-wordmark-notes.md",
+      "snapshot": "meta/brand-vi-research/capability-integration.assets/research/CAP-logo-wordmark-notes.txt",
+      "sha256": "153946086800945a2505977935cc23349a04e2ac93f6a2c583ff0c011789d9e4"
+    },
+    {
+      "original": "/tmp/vi-agents/CAP-case-notes.md",
+      "snapshot": "meta/brand-vi-research/capability-integration.assets/research/CAP-case-notes.txt",
+      "sha256": "4239a7ba51a97797b74ff9a666cac18b172a8f98f3128541ba354dfb783f815a"
+    },
+    {
+      "original": "/tmp/vi-agents/CAP-production-handoff-notes.md",
+      "snapshot": "meta/brand-vi-research/capability-integration.assets/research/CAP-production-handoff-notes.txt",
+      "sha256": "00cf041dd731ba9a112d07baf4e08216ded49444f1b85fda1f1503f3545182ff"
+    },
+    {
+      "original": "/tmp/vi-agents/CAP-e2e-validation-protocol.md",
+      "snapshot": "meta/brand-vi-research/capability-integration.assets/research/CAP-e2e-validation-protocol.txt",
+      "sha256": "41c50846d75d1fe9033c6c98b0e0be17c755465b60d4cb8fa50226bfbafe7e5c"
+    },
+    {
+      "original": "/tmp/vi-agents/CAP-e2e-gap-list.md",
+      "snapshot": "meta/brand-vi-research/capability-integration.assets/research/CAP-e2e-gap-list.txt",
+      "sha256": "486957d0c2e6b29a13927d4b3203c0583e8064ac69bf8b64fa7a56fb9052094b"
+    },
+    {
+      "original": "/tmp/vi-agents/B6-batch2.md",
+      "snapshot": "meta/brand-vi-research/capability-integration.assets/research/B6-batch2.txt",
+      "sha256": "e3d3f5a19be87762898422f7801b58765b307c16cb4a210006018f4112c54d98"
+    },
+    {
+      "original": "/tmp/vi-agents/C2-TESTABILITY.md",
+      "snapshot": "meta/brand-vi-research/capability-integration.assets/research/C2-TESTABILITY.txt",
+      "sha256": "d828a3d9e4c8e213fd294b1575c1a74dbb6d7ca627cc54439b6a9a7a47846a95"
+    }
+  ],
+  "current_artifacts": [
+    {
+      "path": "aesthetics/brand-capabilities/agent-execution.assets/handoff-record.example.json",
+      "sha256": "4d8704d6b2c7848595ffdda6bbfba420b81605fa685272cd777ab598339b3591"
+    },
+    {
+      "path": "meta/brand-vi-research/capability-integration.md",
+      "sha256": "be5f07663abadb1ddabf50cc7c4b59283a7b969918ff4ad5d7f18c12854476f6"
+    }
+  ],
+  "preserved_structures": {
+    "cognitive_nodes": 6,
+    "vi_modules": 6,
+    "thinking_routes": 8,
+    "operation_cards": 14,
+    "common_methods": 15
+  },
+  "changed_existing_files": [
+    "aesthetics/brand-capabilities/research-strategy.md",
+    "aesthetics/brand-capabilities/index.md",
+    "aesthetics/brand-capabilities/production-handoff.md",
+    "aesthetics/brand-capabilities/agent-execution.md",
+    "aesthetics/brand-capabilities/system-transfer.md",
+    "aesthetics/brand-capabilities/end-to-end-validation.md",
+    "aesthetics/brand-capabilities/evaluation-selection.md",
+    "aesthetics/brand-capabilities/strategy-to-concept.md",
+    "aesthetics/brand-capabilities/logo-wordmark-craft.md",
+    "aesthetics/brand-capabilities/concept-selection.assets/method-calls.json",
+    "meta/brand-vi-research/capability-wiring.md",
+    "meta/brand-vi-research/capability-case-deep-dive.md",
+    "meta/brand-vi-research/round-23-adversarial-cases.md",
+    "meta/brand-vi-research/logo-wordmark-cases.md",
+    "meta/brand-vi-research/production-handoff-cases.md",
+    "meta/brand-vi-research/situation-criteria.md",
+    "meta/brand-vi-research/index.md",
+    "aesthetics/brand-vi-framework.md",
+    "aesthetics/brand-vi-operation-library.md",
+    "aesthetics/brand-vi-exploration-process.md",
+    "aesthetics/brand-vi-composition-rules.md",
+    "aesthetics/brand-vi-asset-derivation.md",
+    "aesthetics/brand-vi-typography-system.md",
+    "aesthetics/03-applications/brand-vi.md",
+    "aesthetics/03-applications/vi-rules-handoff.md",
+    "aesthetics/02-methods/translation-generation.md",
+    "aesthetics/02-methods/critique-transfer.md",
+    "aesthetics/00-structures/experience-question.md",
+    "aesthetics/00-structures/form-relations.md",
+    "aesthetics/00-structures/medium-generation.md",
+    "aesthetics/00-structures/context-interpretation.md",
+    "aesthetics/00-structures/conception-creation.md",
+    "aesthetics/00-structures/critique-development.md",
+    "meta/evolution-log/index.md",
+    "meta/aesthetics-research/catalog.assets/documents.json",
+    "meta/aesthetics-research/content-register.md",
+    ".vitepress/config.mts",
+    "meta/aesthetics-research/index.md"
+  ]
+}

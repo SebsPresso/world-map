@@ -1,0 +1,91 @@
+# REPORT-AUDIT · 第 1 段（模式三十四 ~ 模式三十五，20 条引文）
+
+审计对象：`meta/brand-vi-research/situation-entries.md` 模式三十四 ~ 模式四十四
+审计人：Worker（审计轮）｜**只读审计，未改动仓库任何文件**
+封存预判：`/tmp/vi-agents/SEALED-AUDIT.md`（写于开任何 PDF 之前）
+
+---
+
+## 一句话结论（阶段性）
+
+**已审 20 条，2 条有实质问题**：亚朵 6 条全部逐字/逐像素命中；F1/巴黎 14 条中 **巴黎「p40 存在冲突条款」不成立**，**F1 p2「本指南不授予任何权利」属语义改写而非逐字**。当前错误率 **2/20 = 10%**，低于我在 SEALED-AUDIT 里写的 P5 预判（≥20%）——**但这是 B/C 类前 20 条里 A 类与高置信引文占比偏高的结果，全量结论待后段**。
+
+---
+
+## 统计表（第 1 段）
+
+| 类别 | 已审 | 对 | 错 |
+|---|---:|---:|---:|
+| A（父验／文本层交叉） | 3 | 3 | 0 |
+| B（转述／agent 目视） | 0 | 0 | 0 |
+| C（无来源标注） | 17 | 15 | **2** |
+
+---
+
+## 错误清单
+
+### 错 1（严重度：高 · 承重）—— 模式三十四 `situation-entries.md:4434` 与 `:4455`
+
+- **原引文（照抄）**：
+  - 表格行：`| 冲突条款 | 不存在 | **存在**（p40 核心） |`
+  - 已知缺口行：「四份中仅巴黎存在真正的冲突条款，**n=1，不能说「这类手册会写冲突条款」**」
+- **实测内容**：`【手册VI 1051】巴黎奥运会品牌VIS手册.pdf`（43 页，Adobe PDF Library 17.0，文本层 37,586 字／874 字每页，**工具正常**）
+  - 物理 p40 目视＋文本层双重核对：全页为「3.1 La propriété intellectuelle」——IOC/IPC 独占产权、伏击营销认定、假冒禁令，以及三个**转交指针**（`La Charte Olympique, Section 7.4`／`IPC Handbook Chapter 2.9`／`Règles … 8-14 ci-dessous`）。
+  - **全书 43 页检索：`conflit` 0、`Conflit` 0、`prévaloir` 0、`prime sur` 0、`priorité` 0、`tranche` 0、`à défaut` 0、`dérogation` 0、`contredit` 0。**
+  - 唯一接近「层级叠加」的表述是 `In addition to the requirements of this Bylaw, the Paralympic properties will only be used as set out in …` —— 这是**义务叠加**，方向与「冲突时以谁为准」相反。
+- **差异类型**：**该断言不成立**（不是措辞出入，是断言的对象在文件中不存在）
+- **影响面**：这是模式三十四的**判决性对照**。全节论证是「处置权不在手上 → 不写冲突条款」，其唯一反例（巴黎有、F1 没有）塌掉后，「四份样本里三份零命中、一份存在」变成 **4 份全部零命中**。
+  - 反过来看，这**加强了**核心论点（可核的证据是 4/4 零命中），但 已知缺口 那句「n=1」的自我设限必须删掉，且表格里「存在」必须改成「不存在（转交指针 3 处）」。
+
+### 错 2（严重度：中 · 措辞）—— 模式三十四 `situation-entries.md:4415`
+
+- **原引文（照抄）**：`| **否认授权** | 不谈优先级，改为声明「本指南不授予任何权利」 | F1 p2 免责声明 |`
+- **实测内容**（`【必看187】F1-Master-品牌指南.pdf` 物理 p2 全文字层）：
+  > `They do not provide permission or a licence to use trade marks owned by Formula 1. You need a specific licence or written permission from us to use our trade marks. And you must use them in accordance with specific guidelines. We'll issue those guidelines soon.`
+- **差异类型**：**措辞有出入（语义漂移）**
+  - 「不授予**任何权利**」比原文宽：原文限定在 **permission or a licence to use trade marks**（商标使用许可），不是「任何权利」。
+  - **更关键：仓库截掉了后半句。** 同一段还有 `And you must use them in accordance with specific guidelines. We'll issue those guidelines soon.`——这是一条**指向尚未发布文件的转交型出口**，正是模式三十七「转交出口」的对象。模式三十四把它整段略过，导致 F1 被塑造成「只否认授权、不转交」的样本。**实测 p2 就是转交型出口的一例。**
+
+---
+
+## 命中项（本段 18 条，附实测依据）
+
+| 仓库位置 | 引文 | 实测 |
+|---|---|---|
+| :4492／:5151 | 亚朵 p39 `1.5mm厚不锈钢围边箱体,深灰色烤漆` | **600dpi 裁切逐字命中** |
+| :4492／:5151 | 亚朵 p39 `3mm厚灰白板面板` | **600dpi 逐字命中** |
+| :4492／:5151 | 亚朵 p39 `2mm厚铝板压边框深灰色烤漆,蚀刻螺丝` | **600dpi 逐字命中** |
+| :4492 | 「p39 无「7mm」、无「铝板烤漆」、无「银粉银漆」」 | **确认**（p39 另印 `PANTONE 3645 C`，无上述三词） |
+| :4490／:4942 | 亚朵 p116 「8mm亚克力雕刻 专色喷漆」＋`PANTONE® 179-15 C` | **逐字命中** |
+| :4942 | 亚朵 p116 金属色印成平涂 `#454649` | **像素级命中**：(69,70,73)=`#454649`，四点采样全同 |
+| :4943 | 亚朵 p154 「烫金」印成平涂 `#F9AD83` | **像素级命中**：(249,173,131)=`#F9AD83`，该值是色笔画芯的众数（52 px） |
+| :4480 | 亚朵 p154 「牙刷包装（亚朵S酒店）」＝烫金＋激凸＋无印刷 | **逐字命中**：`工艺：图形做无色激凸／颜色烫金（Pantone 34-3 C）`、`印刷：无印刷` |
+| :4481 | 亚朵 p155 「牙刷包装（亚朵酒店）」＝专色印刷 | **逐字命中**：`印刷：专色印刷` |
+| :4405／:4407 | F1 205 页 | **确认**（pdfinfo Pages=205） |
+| :4407 | F1 `precedence`/`prevail`/`conflict` 全 205 页零命中 | **确认零命中**（文本层 133,991 字／653.6 字每页，**产出正常，非工具故障**） |
+| :4421 | F1「两位高管的邮箱」 | **确认**：p183 `ELLIE NORMAN Director of Marketing ENorman@F1.com`／`ALEX LOWE Head of Brand Marketing ALowe@F1.com` |
+| :4815 | F1 p2「from us」 | **确认**（`written permission from us`，p2） |
+| :4440 | 巴黎 p3 `03. LES RÈGLES DE PROTECTION` | **确认**（p3 目录第三板块，物理=印刷，偏移 0） |
+| :4416 | 巴黎 p21 地域围栏 | **确认且仓库记少了**：原文为 `Paris 2024 garantit un usage paisible de ses emblèmes exclusivement sur le territoire français. Par conséquent, Paris 2024 ne saurait être tenu responsable…sur un territoire tiers.`，且**漏了例外条款**「`Les activations digitales ne sont pas concernées par cette limite territoriale. Cependant, le ciblage géographique vers d'autres pays est strictement interdit.`」 |
+| :4440 | 巴黎页脚 `Emblème｜Usages｜Protection` 常驻 | **确认**：33 页三者齐备 |
+| :4432 | 巴黎 `le devoir de protéger` | **确认**，位于物理 p40 |
+| :4456 | 「F1 不含赛事技术规则」 | **维持**：`FOM` 0 命中；但 `FIA` **6 命中**，p54 写明 `Our F1 Championship logo is comprised of our F1 logo, the FIA logo and Championship wordmark`——F1 把 FIA 标识并入自有组合标却无任何优先级条款，**这条比原表述更有力** |
+
+---
+
+## 我自己的两次工具故障（须记录，不可归入仓库错误）
+
+1. **假阴性 1**：用 `re.search('RÈGLES DE PROTECTION')` 检索巴黎全文得 0 命中，**实际该串被 PDF 换行拆成 `LES RÈGLES` / `DE PROTECTION` 两行**。若不复核 p3 原文，会把一条正确的仓库引文误报为错。→ 印证 PITFALLS 36「零命中先怀疑取词方式」。
+2. **假阴性 2 / 自造事故**：`pdftotext` 输出被我写到了与路径文件同名的 `paris.txt`，覆盖了路径，随后 `pdftoppm` 把整段文本当 PDF 打开而 I/O 失败。已改正为 `p_*.path` 分离命名。**任何工具链的临时产物与输入必须不同名。**
+
+---
+
+## 待办（后段继续）
+
+- 模式三十五余项：假日 p191 四个 `@ihg.com`、全季 44 份计数、`ihgbrandcentral.com` 零命中、167 页「仅版式级目视」的对象归属。
+- 模式三十六：Volvo p2 九角色引文、华为 SI p4、华为 p127 张浩、汉堡王 p121、斯柯达 p174。
+- 模式三十七：蔚来 398p 断链表、全季母册封面 `V 4.0` vs 文件名 `V1.0`、汉庭物21＝印17。
+- 模式三十八 B 类转述全集（SETU 15mm/45px、NatGeo fox.com、HKUST Public Affairs Office）。
+- 模式三十九 / 四十：招行 p3/p5 多条被重复引用的引文、星巴克 WPS p11、微软印84。
+- 模式四十一 / 四十二：广汽丰田 p25 色值、联想 p35/p46 与 35mm→49mm、创维三条、伏牛山泉 p17 印07。
+- 模式四十三 / 四十四：广发 p4 页脚 6/7、pidan p6 跨页、凯迪拉克 p181/p112、Kia p32 映射表、滴滴 p16。

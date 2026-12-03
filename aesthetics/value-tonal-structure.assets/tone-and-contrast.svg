@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="570" viewBox="0 0 900 570" role="img" aria-labelledby="title desc">
+  <title id="title">整体调子与局部对比分开观察</title>
+  <desc id="desc">四组位置和面积相同的矩形，分别组合偏亮或偏暗的背景与较大或较小的局部明暗差。</desc>
+  <rect width="900" height="570" rx="16" fill="#f4f3ef"/>
+  <g font-family="'Microsoft YaHei',sans-serif" fill="#252525">
+    <text x="38" y="48" font-size="25" font-weight="700">整体调子 × 局部明暗差</text>
+    <text x="38" y="78" font-size="16">形状、位置与面积固定；分别观察背景明暗与邻接差异。</text>
+    <rect x="38" y="106" width="396" height="150" rx="4" fill="#dedede"/>
+    <rect x="180" y="149" width="112" height="64" fill="#c2c2c2"/>
+    <text x="38" y="284" font-size="19">A　整体偏亮 · 局部差异较小</text>
+    <rect x="466" y="106" width="396" height="150" rx="4" fill="#dedede"/>
+    <rect x="608" y="149" width="112" height="64" fill="#303030"/>
+    <text x="466" y="284" font-size="19">B　整体偏亮 · 局部差异较大</text>
+    <rect x="38" y="322" width="396" height="150" rx="4" fill="#333333"/>
+    <rect x="180" y="365" width="112" height="64" fill="#505050"/>
+    <text x="38" y="500" font-size="19">C　整体偏暗 · 局部差异较小</text>
+    <rect x="466" y="322" width="396" height="150" rx="4" fill="#333333"/>
+    <rect x="608" y="365" width="112" height="64" fill="#dedede"/>
+    <text x="466" y="500" font-size="19">D　整体偏暗 · 局部差异较大</text>
+    <text x="38" y="545" font-size="15" fill="#555">本项目教学示意：比较关系，保留个人观看记录。</text>
+  </g>
+</svg>

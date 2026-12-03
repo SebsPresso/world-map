@@ -1,0 +1,876 @@
+{
+  "schema_version": 1,
+  "date": "2026-10-11",
+  "round": 19,
+  "completion_status": "stage_results_library_in_progress",
+  "method": "Preserves explicit agent/root actual visual scope declarations. Preparation, source extraction, and validation are not visual reading. Contact-sheet and enlarged scopes remain distinct. Publication of these records does not prove full-document reading or independent outcomes.",
+  "reports": [
+    "meta/brand-vi-research/round19-sensorial-breadth.md"
+  ],
+  "local_sources": [
+    {
+      "catalog_id": "506",
+      "source_id": "b421fec2f99429a7",
+      "title": "ACC 超级饰品牌手册（VI 506）",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 506】ACC超级饰品牌手册.pdf",
+      "total_pages": 16,
+      "byte_size": 7111569,
+      "sha256": null,
+      "coverage_status_before_review": "awaiting_content_and_visual_review",
+      "canonical_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 506】ACC超级饰品牌手册.pdf",
+      "pdf_metadata": {
+        "/CreationDate": "D:20210107194233+08'00'",
+        "/Creator": "Adobe InDesign CC 14.0 (Windows)",
+        "/ModDate": "D:20221023153509+08'00'",
+        "/Producer": "Adobe PDF Library 15.0",
+        "/Trapped": "/False"
+      },
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          1,
+          3,
+          10,
+          11,
+          15
+        ],
+        "individually_opened_pages": [
+          3,
+          11
+        ],
+        "contact_sheet_image": "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round19\\sensorial\\b421fec2f99429a7\\contact-sheet.jpg",
+        "individually_opened_images": [
+          "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round19\\sensorial\\b421fec2f99429a7\\individual-page-003.png",
+          "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round19\\sensorial\\b421fec2f99429a7\\individual-page-011.png"
+        ]
+      },
+      "inspection_method": "用 .tmp/commercial-art-scan/pdf_scan.py 逐页抽取文字（每页最多保存12,000字符）以定位身份/章节；Poppler pdftoppm以1400px边长渲染五页联系表、以2200px边长另渲染两张整页PNG。联系表与两张独立PNG均通过 view_image 实际打开目视；提取、元数据及渲染本身不算阅读。页码均为PDF物理页码。",
+      "findings": [
+        "p.3以冷蓝大幅人像展示耳饰、项链及层叠佩戴，图文分栏让品牌主张和穿戴比例同屏。",
+        "p.10以浅底小图、品类名和价格区间作饰品分类矩阵；p.11再以门头、货架和顾客视角的橙色高密陈列把SKU转成逛店体验。"
+      ],
+      "source_identity": {
+        "observed_title": "ACC 超级饰品牌手册（VI 506）",
+        "document_role": "16页品牌介绍/商品与门店展示册，非纯技术标准；内页以“会员制快时尚饰品品牌”自述。",
+        "author_or_issuer": "未署名。",
+        "version_or_date": "元数据创建2021-01-07，修改2022-10-23；未见明确版次。",
+        "identity_basis": "PDF元数据与物理p.3、p.10、p.11内页标题及内容。",
+        "confidence": "中；依PDF内页、元数据和图像可核，但部分资料无版次/作者或来自方案库。"
+      },
+      "content_screening": {
+        "text_extractable_pages": 15,
+        "page_text_extraction": "全PDF逐页运行pypdf；扫描页/图像页提取可能为空，不能作为未含内容的证据。",
+        "screening_summary": "16页中可抽取文字；文件含品牌定位、品类与价格、门店照片、扩张目标。门店规模及“沉浸式购物”等属于原件自述，未外部核实。",
+        "claims_and_scope_boundary": "品牌经营、市场、体验、效果与项目落地信息只在原件明确标为自述/提案时按其文档角色转述，不作为独立核验；照片不能证明触感、气味、味道、销售或效果。"
+      },
+      "report": "meta/brand-vi-research/round19-sensorial-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "catalog_id": "35",
+      "source_id": "ba01aae2ff874de2",
+      "title": "哭喊中心 CryingCenter 品牌资料全收录（VI 035）",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【必看035】哭喊中心CryingCenter-刘Sir品牌库独家【服装服饰】.pdf",
+      "total_pages": 280,
+      "byte_size": 429259686,
+      "sha256": null,
+      "coverage_status_before_review": "awaiting_content_and_visual_review",
+      "canonical_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【必看035】哭喊中心CryingCenter-刘Sir品牌库独家【服装服饰】.pdf",
+      "pdf_metadata": {
+        "/Author": "哭喊中心CryingCenter品牌资料全收录-品牌方案库独家出品-会员私享严禁外传",
+        "/CreationDate": "D:20260505125812+08'00'",
+        "/Creator": "Adobe Illustrator 26.4 (Macintosh)",
+        "/Keywords": "哭喊中心CryingCenter品牌资料全收录-品牌方案库独家出品-会员私享严禁外传",
+        "/ModDate": "D:20260505125819+08'00'",
+        "/Producer": "Adobe PDF library 16.07",
+        "/Subject": "哭喊中心CryingCenter品牌资料全收录-品牌方案库独家出品-会员私享严禁外传",
+        "/Title": "未标题-1"
+      },
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          1,
+          2,
+          70,
+          140,
+          280
+        ],
+        "individually_opened_pages": [
+          70,
+          280
+        ],
+        "contact_sheet_image": "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round19\\sensorial\\ba01aae2ff874de2\\contact-sheet.jpg",
+        "individually_opened_images": [
+          "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round19\\sensorial\\ba01aae2ff874de2\\individual-page-070.png",
+          "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round19\\sensorial\\ba01aae2ff874de2\\individual-page-280.png"
+        ]
+      },
+      "inspection_method": "用 .tmp/commercial-art-scan/pdf_scan.py 逐页抽取文字（每页最多保存12,000字符）以定位身份/章节；Poppler pdftoppm以1400px边长渲染五页联系表、以2200px边长另渲染两张整页PNG。联系表与两张独立PNG均通过 view_image 实际打开目视；提取、元数据及渲染本身不算阅读。页码均为PDF物理页码。",
+      "findings": [
+        "p.1–2给出哭喊中心/Crying Center的黑底标识与标志说明。",
+        "p.70明确并列“好望水×Crying Center”，以手链俯拍与人物持饮料的生活照连接联名物件、服装与饮品。",
+        "p.280整面黑白人物图覆盖木纹墙与收银台，店铺空间把平面图像放大为可进入的环境识别。"
+      ],
+      "source_identity": {
+        "observed_title": "哭喊中心 CryingCenter 品牌资料全收录（VI 035）",
+        "document_role": "280页图像为主的品牌资料/视觉档案汇编；并非已确认的单一正式规范版本。",
+        "author_or_issuer": "元数据作者字段是“哭喊中心CryingCenter品牌资料全收录-品牌方案库独家出品-会员私享严禁外传”；未见可独立核实的创作者署名。",
+        "version_or_date": "PDF元数据创建2026-05-05；无明确版次。",
+        "identity_basis": "元数据与物理p.1–2标识页、p.70合作视觉、p.280门店图。",
+        "confidence": "中；依PDF内页、元数据和图像可核，但部分资料无版次/作者或来自方案库。"
+      },
+      "content_screening": {
+        "text_extractable_pages": 0,
+        "page_text_extraction": "全PDF逐页运行pypdf；扫描页/图像页提取可能为空，不能作为未含内容的证据。",
+        "screening_summary": "280页中绝大多数页面没有可抽取文字；实际目视确认内容跨标识、联名/商品图与门店空间。来源元数据自称品牌资料汇编，具体授权、原始作者、单页项目日期及各页是否同一发布批次均未闭合。",
+        "claims_and_scope_boundary": "品牌经营、市场、体验、效果与项目落地信息只在原件明确标为自述/提案时按其文档角色转述，不作为独立核验；照片不能证明触感、气味、味道、销售或效果。"
+      },
+      "report": "meta/brand-vi-research/round19-sensorial-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "catalog_id": "40",
+      "source_id": "38b8d69b30de2ec7",
+      "title": "Calvin Klein Logo & Graphic Guidelines v01（166页）",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【必看040】CalvinKlein CK品牌VIS规范【服饰服装】.pdf",
+      "total_pages": 166,
+      "byte_size": 3138392,
+      "sha256": "16b3a4250e727654efe64c698f5ee2c511a0f628206f9c2ed9c5324167e131cc",
+      "coverage_status_before_review": "awaiting_content_and_visual_review",
+      "canonical_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【必看040】CalvinKlein CK品牌VIS规范【服饰服装】.pdf",
+      "pdf_metadata": {
+        "/CreationDate": "D:20170616135108-04'00'",
+        "/Creator": "Adobe InDesign CS6 (Macintosh)",
+        "/ModDate": "D:20170616135210-04'00'",
+        "/Producer": "Adobe PDF Library 10.0.1",
+        "/Trapped": "/False"
+      },
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          2,
+          6,
+          19,
+          141,
+          160
+        ],
+        "individually_opened_pages": [
+          6,
+          141
+        ],
+        "contact_sheet_image": "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round19\\sensorial\\38b8d69b30de2ec7\\contact-sheet.jpg",
+        "individually_opened_images": [
+          "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round19\\sensorial\\38b8d69b30de2ec7\\individual-page-006.png",
+          "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round19\\sensorial\\38b8d69b30de2ec7\\individual-page-141.png"
+        ]
+      },
+      "inspection_method": "用 .tmp/commercial-art-scan/pdf_scan.py 逐页抽取文字（每页最多保存12,000字符）以定位身份/章节；Poppler pdftoppm以1400px边长渲染五页联系表、以2200px边长另渲染两张整页PNG。联系表与两张独立PNG均通过 view_image 实际打开目视；提取、元数据及渲染本身不算阅读。页码均为PDF物理页码。",
+      "findings": [
+        "p.6并列1975、1992–2016与2017字标，Peter Saville说明全大写主标强调机构性，旧式大小写继续服务内衣线；以历史差异解释视觉分层。",
+        "p.141将香氛产品线按瓶、纸盒、包装、广告和POS横向列出，行列清楚地规定各香水线在不同触点的主品牌背书。"
+      ],
+      "source_identity": {
+        "observed_title": "Calvin Klein Logo & Graphic Guidelines v01（166页）",
+        "document_role": "品牌标志与图形应用技术指南；物理p.1标注2017-06-16、Issued by Calvin Klein Global Marketing Group。",
+        "author_or_issuer": "指南署发部门为 Calvin Klein Global Marketing Group；物理p.6署名 Peter Saville 的品牌理念页。",
+        "version_or_date": "v01，2017-06-16。",
+        "identity_basis": "元数据创建日期、物理p.1发文信息、p.6与目录。",
+        "confidence": "中；依PDF内页、元数据和图像可核，但部分资料无版次/作者或来自方案库。"
+      },
+      "content_screening": {
+        "text_extractable_pages": 166,
+        "page_text_extraction": "全PDF逐页运行pypdf；扫描页/图像页提取可能为空，不能作为未含内容的证据。",
+        "screening_summary": "166页文本结构清楚，覆盖主标、服装分类标、香氛、包装与字体。文件页眉带保密声明；本次只作内部视觉研究，未执行原件中的任何外联要求。该2017版不代表现行规范。",
+        "claims_and_scope_boundary": "品牌经营、市场、体验、效果与项目落地信息只在原件明确标为自述/提案时按其文档角色转述，不作为独立核验；照片不能证明触感、气味、味道、销售或效果。"
+      },
+      "report": "meta/brand-vi-research/round19-sensorial-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "catalog_id": "1138",
+      "source_id": "0bb459f6fb0fe8d4",
+      "title": "D-BOWLING 潮流运动服饰品牌手册（VI 1138）",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1138】D-BOWLING潮流运动服饰品牌手册.pdf",
+      "total_pages": 17,
+      "byte_size": 12825825,
+      "sha256": null,
+      "coverage_status_before_review": "awaiting_content_and_visual_review",
+      "canonical_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1138】D-BOWLING潮流运动服饰品牌手册.pdf",
+      "pdf_metadata": {
+        "/ModDate": "D:20220314000659+08'00'",
+        "/Trapped": "/False",
+        "/Producer": "",
+        "/SourceModified": "D:20201114181734+10'17'",
+        "/Comments": "",
+        "/Title": "",
+        "/Keywords": "",
+        "/Author": "",
+        "/Subject": "",
+        "/Creator": "WPS 演示",
+        "/CreationDate": "D:20201114181734+10'00'",
+        "/Company": ""
+      },
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          1,
+          2,
+          5,
+          9,
+          15
+        ],
+        "individually_opened_pages": [
+          2,
+          15
+        ],
+        "contact_sheet_image": "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round19\\sensorial\\0bb459f6fb0fe8d4\\contact-sheet.jpg",
+        "individually_opened_images": [
+          "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round19\\sensorial\\0bb459f6fb0fe8d4\\individual-page-002.png",
+          "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round19\\sensorial\\0bb459f6fb0fe8d4\\individual-page-015.png"
+        ]
+      },
+      "inspection_method": "用 .tmp/commercial-art-scan/pdf_scan.py 逐页抽取文字（每页最多保存12,000字符）以定位身份/章节；Poppler pdftoppm以1400px边长渲染五页联系表、以2200px边长另渲染两张整页PNG。联系表与两张独立PNG均通过 view_image 实际打开目视；提取、元数据及渲染本身不算阅读。页码均为PDF物理页码。",
+      "findings": [
+        "p.2把模特服装照、蓝红重复字标边条和品牌介绍并置，红/蓝/白颜色与运动服形成高辨识的版面框架。",
+        "p.15展示标有“TERMINAL SPACE IMAGE”的店面效果渲染，服装墙、模特、品牌岛台相互呼应；此页是设计呈现，不是实际门店的现场照片。"
+      ],
+      "source_identity": {
+        "observed_title": "D-BOWLING 潮流运动服饰品牌手册（VI 1138）",
+        "document_role": "品牌介绍与服饰、终端形象展示材料，含品牌宣言、形象传播版式及店铺终端图。",
+        "author_or_issuer": "未署名；元数据Creator为WPS演示。",
+        "version_or_date": "元数据创建2020-11-14，修改2022-03-14；无明确版次。",
+        "identity_basis": "物理p.2自述品牌1998年创立于香港；元数据日期；p.15标题“终端形象”。",
+        "confidence": "中；依PDF内页、元数据和图像可核，但部分资料无版次/作者或来自方案库。"
+      },
+      "content_screening": {
+        "text_extractable_pages": 0,
+        "page_text_extraction": "全PDF逐页运行pypdf；扫描页/图像页提取可能为空，不能作为未含内容的证据。",
+        "screening_summary": "17页中多页文字抽取很少，依内页图片与版式核看。创立年份为文件自述；未确认作者、项目执行状态或该终端方案是否落地。",
+        "claims_and_scope_boundary": "品牌经营、市场、体验、效果与项目落地信息只在原件明确标为自述/提案时按其文档角色转述，不作为独立核验；照片不能证明触感、气味、味道、销售或效果。"
+      },
+      "root_audit_correction": "页内字标读作D.bowina，文件名D-BOWLING，未自动认定为同一正确拼写。",
+      "report": "meta/brand-vi-research/round19-sensorial-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "catalog_id": "610",
+      "source_id": "874a57200e0780cd",
+      "title": "GE B2B Print Advertising — Brand Expression Guidelines Version 1.0（VI 610）",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 610】General-通用电气品牌表达指南-01.pdf",
+      "total_pages": 109,
+      "byte_size": 8818688,
+      "sha256": null,
+      "coverage_status_before_review": "awaiting_content_and_visual_review",
+      "canonical_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 610】General-通用电气品牌表达指南-01.pdf",
+      "pdf_metadata": {
+        "/ModDate": "D:20040611155617-04'00'",
+        "/CreationDate": "D:20040610140106Z",
+        "/Title": "B2B Print Advertising — Brand Expression Guidelines",
+        "/Trapped": "/False",
+        "/Creator": "Adobe InDesign CS (3.0.1)",
+        "/Author": "Wolff Olins",
+        "/Subject": "Version 1.0",
+        "/Producer": "Adobe PDF Library 6.0"
+      },
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          1,
+          2,
+          40,
+          43,
+          63
+        ],
+        "individually_opened_pages": [
+          43,
+          63
+        ],
+        "contact_sheet_image": "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round19\\sensorial\\874a57200e0780cd\\contact-sheet.jpg",
+        "individually_opened_images": [
+          "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round19\\sensorial\\874a57200e0780cd\\individual-page-043.png",
+          "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round19\\sensorial\\874a57200e0780cd\\individual-page-063.png"
+        ]
+      },
+      "inspection_method": "用 .tmp/commercial-art-scan/pdf_scan.py 逐页抽取文字（每页最多保存12,000字符）以定位身份/章节；Poppler pdftoppm以1400px边长渲染五页联系表、以2200px边长另渲染两张整页PNG。联系表与两张独立PNG均通过 view_image 实际打开目视；提取、元数据及渲染本身不算阅读。页码均为PDF物理页码。",
+      "findings": [
+        "p.43把剪切白底照片、完整环境照、产品照片和插画分例展示，并要求按内容决定是否抠图、按网格留白；页内把人物、发动机和技术插画纳入同一表达工具箱。",
+        "p.63在同一树冠仰拍照片上并列原广告和transition design，重新分配标题、说明文、品牌标和蓝色层级，说明换图之外也可通过图文比例完成品牌过渡。"
+      ],
+      "source_identity": {
+        "observed_title": "GE B2B Print Advertising — Brand Expression Guidelines Version 1.0（VI 610）",
+        "document_role": "GE企业级/B2B平面广告表达指南，覆盖图像、版式、语气和广告过渡示例；不是消费产品摄影手册。",
+        "author_or_issuer": "PDF元数据署名 Wolff Olins。",
+        "version_or_date": "Version 1.0；元数据创建2004-06-10、修改2004-06-11。",
+        "identity_basis": "PDF元数据Title/Author/Subject及物理p.1、p.40–43、p.63。",
+        "confidence": "中；依PDF内页、元数据和图像可核，但部分资料无版次/作者或来自方案库。"
+      },
+      "content_screening": {
+        "text_extractable_pages": 109,
+        "page_text_extraction": "全PDF逐页运行pypdf；扫描页/图像页提取可能为空，不能作为未含内容的证据。",
+        "screening_summary": "109页文本完整可抽取，目录明确含6.0 Imagery与9.0 Example Designs。页内说到GE服务、产品与企业客户；本例用于比较影像构图规则，不能直接等同消费品商品摄影。",
+        "claims_and_scope_boundary": "品牌经营、市场、体验、效果与项目落地信息只在原件明确标为自述/提案时按其文档角色转述，不作为独立核验；照片不能证明触感、气味、味道、销售或效果。"
+      },
+      "report": "meta/brand-vi-research/round19-sensorial-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "catalog_id": "691",
+      "source_id": "4faaca0299ba8f04",
+      "title": "乐视超级手机品牌视觉指导手册（基础部分，VI 691）",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 691】乐视超级手机视觉手册基础部分.pdf",
+      "total_pages": 29,
+      "byte_size": 52125830,
+      "sha256": null,
+      "coverage_status_before_review": "awaiting_content_and_visual_review",
+      "canonical_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 691】乐视超级手机视觉手册基础部分.pdf",
+      "pdf_metadata": {
+        "/CreationDate": "D:20160219161719+08'00'",
+        "/Creator": "Adobe Illustrator CC 2014 (Macintosh)",
+        "/ModDate": "D:20160307104545+08'00'",
+        "/Producer": "Adobe PDF library 10.01",
+        "/Title": "乐视移动视觉手册基础部分"
+      },
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          1,
+          5,
+          18,
+          23,
+          29
+        ],
+        "individually_opened_pages": [
+          5,
+          18
+        ],
+        "contact_sheet_image": "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round19\\sensorial\\4faaca0299ba8f04\\contact-sheet.jpg",
+        "individually_opened_images": [
+          "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round19\\sensorial\\4faaca0299ba8f04\\individual-page-005.png",
+          "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round19\\sensorial\\4faaca0299ba8f04\\individual-page-018.png"
+        ]
+      },
+      "inspection_method": "用 .tmp/commercial-art-scan/pdf_scan.py 逐页抽取文字（每页最多保存12,000字符）以定位身份/章节；Poppler pdftoppm以1400px边长渲染五页联系表、以2200px边长另渲染两张整页PNG。联系表与两张独立PNG均通过 view_image 实际打开目视；提取、元数据及渲染本身不算阅读。页码均为PDF物理页码。",
+      "findings": [
+        "p.5以10档灰度示例解释彩色标识背景适用阈值，把小尺寸图标与背景对比变成直观的允用/禁用测试。",
+        "p.18把户外广告主画面定为2/3、品牌与文本定为1/3，用版面比例锁住图片主叙事，同时给品牌信息留固定区。"
+      ],
+      "source_identity": {
+        "observed_title": "乐视超级手机品牌视觉指导手册（基础部分，VI 691）",
+        "document_role": "手机品牌基础视觉识别与广告版式规范，29页。",
+        "author_or_issuer": "未署名。",
+        "version_or_date": "元数据创建2016-02-19、修改2016-03-07；元数据题名“乐视移动视觉手册基础部分”。",
+        "identity_basis": "PDF题名、物理p.1及物理p.5、p.18。",
+        "confidence": "中；依PDF内页、元数据和图像可核，但部分资料无版次/作者或来自方案库。"
+      },
+      "content_screening": {
+        "text_extractable_pages": 29,
+        "page_text_extraction": "全PDF逐页运行pypdf；扫描页/图像页提取可能为空，不能作为未含内容的证据。",
+        "screening_summary": "29页文字抽取良好，主要是标识组合、背景灰度、留白及户外广告网格；未见手机实物摄影、零售场景或包装实拍，按视觉规则案例分析。",
+        "claims_and_scope_boundary": "品牌经营、市场、体验、效果与项目落地信息只在原件明确标为自述/提案时按其文档角色转述，不作为独立核验；照片不能证明触感、气味、味道、销售或效果。"
+      },
+      "report": "meta/brand-vi-research/round19-sensorial-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "catalog_id": "1210",
+      "source_id": "2f80f4efcb61d5ab",
+      "title": "左咸敦道视觉与产品展示材料（VI 1210）",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1210】左咸敦道品牌手册【家居】.pdf",
+      "total_pages": 22,
+      "byte_size": 11818307,
+      "sha256": null,
+      "coverage_status_before_review": "awaiting_content_and_visual_review",
+      "canonical_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1210】左咸敦道品牌手册【家居】.pdf",
+      "pdf_metadata": {
+        "/CreationDate": "D:20220211171809+08'00'",
+        "/Creator": "PDF Presentation Adobe Photoshop CC 2017",
+        "/ModDate": "D:20220211171843+08'00'",
+        "/Producer": "Adobe Photoshop for Windows -- Image Conversion Plug-in"
+      },
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          1,
+          4,
+          8,
+          12,
+          22
+        ],
+        "individually_opened_pages": [
+          4,
+          8
+        ],
+        "contact_sheet_image": "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round19\\sensorial\\2f80f4efcb61d5ab\\contact-sheet.jpg",
+        "individually_opened_images": [
+          "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round19\\sensorial\\2f80f4efcb61d5ab\\individual-page-004.png",
+          "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round19\\sensorial\\2f80f4efcb61d5ab\\individual-page-008.png"
+        ]
+      },
+      "inspection_method": "用 .tmp/commercial-art-scan/pdf_scan.py 逐页抽取文字（每页最多保存12,000字符）以定位身份/章节；Poppler pdftoppm以1400px边长渲染五页联系表、以2200px边长另渲染两张整页PNG。联系表与两张独立PNG均通过 view_image 实际打开目视；提取、元数据及渲染本身不算阅读。页码均为PDF物理页码。",
+      "findings": [
+        "p.4用耳饰佩戴近景、人物、脸部文字贴饰、带字贴苹果和生活场景拼成跨年的产品叙事，让可佩戴物、幽默文案和人像共享一个小型创意宇宙。",
+        "p.8把吸欧气主题小物、家居小件、伞、猫咪配件与购物袋排成纵向商品集合；日常物件成为可流通的文案载体。"
+      ],
+      "source_identity": {
+        "observed_title": "左咸敦道视觉与产品展示材料（VI 1210）",
+        "document_role": "22页图像型品牌/商品展示册，文件名虽标“家居”，内页出现耳饰、脸部贴饰、伞、宠物配件及手提袋等多类日用商品，不能据文件标签归为单一家居品牌。",
+        "author_or_issuer": "未署名；元数据无作者/标题，记录为Photoshop PDF转换。",
+        "version_or_date": "元数据创建及修改2022-02-11；物理p.4标出2021→2022的作品时间线。",
+        "identity_basis": "物理p.1“左咸敦道”、p.4“产品展示 DESIGN”及页内2021→2022标记、p.8商品拼图。",
+        "confidence": "中；依PDF内页、元数据和图像可核，但部分资料无版次/作者或来自方案库。"
+      },
+      "content_screening": {
+        "text_extractable_pages": 1,
+        "page_text_extraction": "全PDF逐页运行pypdf；扫描页/图像页提取可能为空，不能作为未含内容的证据。",
+        "screening_summary": "22页中只有少量PDF文字可抽取；视觉页显示多品类商品与社交传播拼贴。版次、品牌经营主体、作者、商品是否量产及“家居”分类准确性未明。",
+        "claims_and_scope_boundary": "品牌经营、市场、体验、效果与项目落地信息只在原件明确标为自述/提案时按其文档角色转述，不作为独立核验；照片不能证明触感、气味、味道、销售或效果。"
+      },
+      "root_audit_correction": "p4苹果表面贴字，不称苹果包装。",
+      "report": "meta/brand-vi-research/round19-sensorial-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "catalog_id": "565",
+      "source_id": "249214b55cf35336",
+      "title": "WRKOUT Brand Guide V06（VI 565）",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 565】wrkout-健身企业VI 手册.pdf",
+      "total_pages": 157,
+      "byte_size": 8849946,
+      "sha256": null,
+      "coverage_status_before_review": "awaiting_content_and_visual_review",
+      "canonical_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 565】wrkout-健身企业VI 手册.pdf",
+      "pdf_metadata": {
+        "/CreationDate": "D:20201119193659Z",
+        "/Creator": "Keynote",
+        "/ModDate": "D:20210517121955-07'00'",
+        "/Producer": "macOS Version 10.15.7 (Build 19H15) Quartz PDFContext",
+        "/Title": "wrkout-Brand-Guide-V06-201119"
+      },
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          1,
+          3,
+          54,
+          74,
+          81
+        ],
+        "individually_opened_pages": [
+          74,
+          81
+        ],
+        "contact_sheet_image": "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round19\\sensorial\\249214b55cf35336\\contact-sheet.jpg",
+        "individually_opened_images": [
+          "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round19\\sensorial\\249214b55cf35336\\individual-page-074.png",
+          "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round19\\sensorial\\249214b55cf35336\\individual-page-081.png"
+        ]
+      },
+      "inspection_method": "用 .tmp/commercial-art-scan/pdf_scan.py 逐页抽取文字（每页最多保存12,000字符）以定位身份/章节；Poppler pdftoppm以1400px边长渲染五页联系表、以2200px边长另渲染两张整页PNG。联系表与两张独立PNG均通过 view_image 实际打开目视；提取、元数据及渲染本身不算阅读。页码均为PDF物理页码。",
+      "findings": [
+        "p.74明确把摄影目标定为教练训练状态，并将“明亮有表现力”与“暗调戏剧性”并用、通过实验性霓虹灯表达居家健身；图片旁明确标为creative-direction placeholders，不供直接做campaign。",
+        "p.81把品牌图案放入实拍健身人像背景与另一幅透视叠纹照片，并把图案面积限制在版面的30%以内；规则给高能量视觉留出呼吸空间。"
+      ],
+      "source_identity": {
+        "observed_title": "WRKOUT Brand Guide V06（VI 565）",
+        "document_role": "157页健身品牌规范，包含品牌语气、标志、摄影、图案、社交与应用。",
+        "author_or_issuer": "物理p.157致谢页署名 Empirika Media Group Inc.；未见个人摄影作者。",
+        "version_or_date": "V06、2019-11-20见元数据题名；PDF创建2020-11-19、修改2021-05-17；版权标2020。",
+        "identity_basis": "元数据Title/日期、PDF p.2、p.74与p.157。",
+        "confidence": "中；依PDF内页、元数据和图像可核，但部分资料无版次/作者或来自方案库。"
+      },
+      "content_screening": {
+        "text_extractable_pages": 157,
+        "page_text_extraction": "全PDF逐页运行pypdf；扫描页/图像页提取可能为空，不能作为未含内容的证据。",
+        "screening_summary": "157页文本抽取充分，章节含photography、pattern、social及brand applications。照片的具体活动、人物身份与最终投放效果未提供，依指南定位为占位创意方向。",
+        "claims_and_scope_boundary": "品牌经营、市场、体验、效果与项目落地信息只在原件明确标为自述/提案时按其文档角色转述，不作为独立核验；照片不能证明触感、气味、味道、销售或效果。"
+      },
+      "report": "meta/brand-vi-research/round19-sensorial-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "catalog_id": "191",
+      "source_id": "d29bbf3971e09f5a",
+      "title": "瑞幸咖啡新零售招商手册（VI 191）",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【必看191】瑞幸咖啡新零售品牌招商手册PDF.pdf",
+      "total_pages": 20,
+      "byte_size": 3782341,
+      "sha256": null,
+      "coverage_status_before_review": "awaiting_content_and_visual_review",
+      "canonical_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【必看191】瑞幸咖啡新零售品牌招商手册PDF.pdf",
+      "pdf_metadata": {
+        "/Author": "",
+        "/Comments": "",
+        "/Company": "",
+        "/CreationDate": "D:20240805102100+02'21'",
+        "/Creator": "WPS 演示",
+        "/Keywords": "",
+        "/ModDate": "D:20240805102100+02'21'",
+        "/Producer": "",
+        "/SourceModified": "D:20240805102100+02'21'",
+        "/Subject": "",
+        "/Title": "",
+        "/Trapped": "/False"
+      },
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          1,
+          4,
+          6,
+          8,
+          15
+        ],
+        "individually_opened_pages": [
+          6,
+          15
+        ],
+        "contact_sheet_image": "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round19\\sensorial\\d29bbf3971e09f5a\\contact-sheet.jpg",
+        "individually_opened_images": [
+          "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round19\\sensorial\\d29bbf3971e09f5a\\individual-page-006.png",
+          "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round19\\sensorial\\d29bbf3971e09f5a\\individual-page-015.png"
+        ]
+      },
+      "inspection_method": "用 .tmp/commercial-art-scan/pdf_scan.py 逐页抽取文字（每页最多保存12,000字符）以定位身份/章节；Poppler pdftoppm以1400px边长渲染五页联系表、以2200px边长另渲染两张整页PNG。联系表与两张独立PNG均通过 view_image 实际打开目视；提取、元数据及渲染本身不算阅读。页码均为PDF物理页码。",
+      "findings": [
+        "p.6以咖啡豆/加工器具与鹿标叠置，配合“创造幸运时刻”的使命文案，把日常咖啡动作纳入品牌故事。",
+        "p.15把杯、包装与手机点单/外卖路径切入中心圆形图，四角分列全程APP下单、无收银台、门店自提+外卖、大数据驱动，视觉上把单杯产品接到服务流程。"
+      ],
+      "source_identity": {
+        "observed_title": "瑞幸咖啡新零售招商手册（VI 191）",
+        "document_role": "20页招商/加盟介绍演示稿，不是VI规范。",
+        "author_or_issuer": "未署名；PDF Creator为WPS演示。",
+        "version_or_date": "封面内页标2023年3月；PDF元数据创建2024-08-05。",
+        "identity_basis": "物理p.1标题及内部日期、p.4统计时间、p.6品牌使命、p.15新零售模式。",
+        "confidence": "中；依PDF内页、元数据和图像可核，但部分资料无版次/作者或来自方案库。"
+      },
+      "content_screening": {
+        "text_extractable_pages": 20,
+        "page_text_extraction": "全PDF逐页运行pypdf；扫描页/图像页提取可能为空，不能作为未含内容的证据。",
+        "screening_summary": "20页文本包含截至2022-09统计、2023-03封面日期、加盟预算及服务模式；封底带PicPark付费素材分享声明。数据与运营描述作为该招商稿原件自述记录，不视为当前经营数据或独立实绩核验。",
+        "claims_and_scope_boundary": "品牌经营、市场、体验、效果与项目落地信息只在原件明确标为自述/提案时按其文档角色转述，不作为独立核验；照片不能证明触感、气味、味道、销售或效果。"
+      },
+      "root_audit_correction": "p6咖啡豆与加工器具图，不将器具认作萃取设备。",
+      "report": "meta/brand-vi-research/round19-sensorial-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "catalog_id": "215",
+      "source_id": "8cbac2f13e316d97",
+      "title": "Passion Lake / 火山湖：高尔夫+户外露营项目材料（VI 215）",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 215】火山湖高尔夫+户外露营项目品牌手册.pdf",
+      "total_pages": 31,
+      "byte_size": 111362764,
+      "sha256": null,
+      "coverage_status_before_review": "awaiting_content_and_visual_review",
+      "canonical_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 215】火山湖高尔夫+户外露营项目品牌手册.pdf",
+      "pdf_metadata": {
+        "/Author": "获取方案，关注公众号：广告人方案库",
+        "/CreationDate": "D:20221001122819Z",
+        "/Creator": "",
+        "/Keywords": "最新方案请加vx：bb0211",
+        "/ModDate": "D:20240712101931+08'00'",
+        "/Producer": "",
+        "/Subject": "每天收录全网方案，让天下没有难写的方案！",
+        "/Title": "更多方案关注公众号：方案知识星球"
+      },
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          1,
+          4,
+          8,
+          14,
+          24
+        ],
+        "individually_opened_pages": [
+          24,
+          25
+        ],
+        "contact_sheet_image": "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round19\\sensorial\\8cbac2f13e316d97\\contact-sheet.jpg",
+        "individually_opened_images": [
+          "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round19\\sensorial\\8cbac2f13e316d97\\individual-page-024.png",
+          "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round19\\sensorial\\8cbac2f13e316d97\\individual-page-025.png"
+        ]
+      },
+      "inspection_method": "用 .tmp/commercial-art-scan/pdf_scan.py 逐页抽取文字（每页最多保存12,000字符）以定位身份/章节；Poppler pdftoppm以1400px边长渲染五页联系表、以2200px边长另渲染两张整页PNG。联系表与两张独立PNG均通过 view_image 实际打开目视；提取、元数据及渲染本身不算阅读。页码均为PDF物理页码。",
+      "findings": [
+        "p.24把Snow Peak帐篷与咖啡壶、炉具、锅具等白底商品图，与营地配置和海边帐篷实景同页并置；孤立商品轮廓因此被放回服务场景。",
+        "p.25标题“营地多功能帐—图书馆”，用帐篷内木家具、书、植物、风扇与暖灯的多图组提出可阅读、停留的户外居所。"
+      ],
+      "source_identity": {
+        "observed_title": "Passion Lake / 火山湖：高尔夫+户外露营项目材料（VI 215）",
+        "document_role": "31页户外生活方式项目/服务方案展示，强调“一站式户外服务”与露营产品搭配；含设计提案和场景说明。",
+        "author_or_issuer": "未见设计团队个人署名；PDF元数据署“广告人方案库”，自述方案收录/获取来源。",
+        "version_or_date": "元数据创建2022-10-01、修改2024-07-12；未见明确版次。",
+        "identity_basis": "物理p.1、p.4、p.24–25；元数据作者/主题。",
+        "confidence": "中；依PDF内页、元数据和图像可核，但部分资料无版次/作者或来自方案库。"
+      },
+      "content_screening": {
+        "text_extractable_pages": 31,
+        "page_text_extraction": "全PDF逐页运行pypdf；扫描页/图像页提取可能为空，不能作为未含内容的证据。",
+        "screening_summary": "31页文本多为标题与图注，作者归属不清。p.25称场景为“实景效果图”；项目是否落地、设备是否由Passion Lake自有、与Snow Peak的合作关系均未由此文件证实。",
+        "claims_and_scope_boundary": "品牌经营、市场、体验、效果与项目落地信息只在原件明确标为自述/提案时按其文档角色转述，不作为独立核验；照片不能证明触感、气味、味道、销售或效果。"
+      },
+      "report": "meta/brand-vi-research/round19-sensorial-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "catalog_id": "1004",
+      "source_id": "a5211e01b56ddca3",
+      "title": "農畉 LONFOOD Brand Book Guideline（VI 1004）",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1004】【休闲】農畉品牌手册（46P）.pdf",
+      "total_pages": 46,
+      "byte_size": 6866053,
+      "sha256": null,
+      "coverage_status_before_review": "awaiting_content_and_visual_review",
+      "canonical_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1004】【休闲】農畉品牌手册（46P）.pdf",
+      "pdf_metadata": {
+        "/Title": "20210312_農畉_品牌书(电子版)3",
+        "/Producer": "macOS 版本11.4（版号20F71） Quartz PDFContext",
+        "/Creator": "Adobe Illustrator 24.0 (Macintosh)",
+        "/CreationDate": "D:20210730023019Z00'00'",
+        "/ModDate": "D:20221206155324+08'00'"
+      },
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          2,
+          8,
+          14,
+          19,
+          36
+        ],
+        "individually_opened_pages": [
+          14,
+          36
+        ],
+        "contact_sheet_image": "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round19\\sensorial\\a5211e01b56ddca3\\contact-sheet.jpg",
+        "individually_opened_images": [
+          "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round19\\sensorial\\a5211e01b56ddca3\\individual-page-014.png",
+          "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round19\\sensorial\\a5211e01b56ddca3\\individual-page-036.png"
+        ]
+      },
+      "inspection_method": "用 .tmp/commercial-art-scan/pdf_scan.py 逐页抽取文字（每页最多保存12,000字符）以定位身份/章节；Poppler pdftoppm以1400px边长渲染五页联系表、以2200px边长另渲染两张整页PNG。联系表与两张独立PNG均通过 view_image 实际打开目视；提取、元数据及渲染本身不算阅读。页码均为PDF物理页码。",
+      "findings": [
+        "p.14把Coco Park、One Avenue、华贸、万象天地、K11等门店地址置于同尺寸圆环中，地址清单从单纯信息转为网络化的门店地图索引。",
+        "p.19的餐厅照片以巨型手写“農畉”招牌、粗粝混凝土和桌椅暖光呈现室内气氛；p.36则把刨制食材、面包与盘中配料拍成近景，给“亚洲轻食”概念可见的食物对象。"
+      ],
+      "source_identity": {
+        "observed_title": "農畉 LONFOOD Brand Book Guideline（VI 1004）",
+        "document_role": "46页品牌书，结构含IMAGINATURE定位、LONFOOD门店空间、产品体系、社群和团队。",
+        "author_or_issuer": "未署名。",
+        "version_or_date": "PDF内部题名为2021-03-12品牌书；文件创建2021-07-30、修改2022-12-06。",
+        "identity_basis": "元数据Title/日期、物理p.1–2目录、p.14、p.19、p.36。",
+        "confidence": "中；依PDF内页、元数据和图像可核，但部分资料无版次/作者或来自方案库。"
+      },
+      "content_screening": {
+        "text_extractable_pages": 46,
+        "page_text_extraction": "全PDF逐页运行pypdf；扫描页/图像页提取可能为空，不能作为未含内容的证据。",
+        "screening_summary": "46页文字和目录充分，册内序号与PDF物理页码不一致（物理p.36印册内31）。品牌关于媒体排名、客流/门店故事等均为原件自述；本轮只把照片与编排作为视觉证据。",
+        "claims_and_scope_boundary": "品牌经营、市场、体验、效果与项目落地信息只在原件明确标为自述/提案时按其文档角色转述，不作为独立核验；照片不能证明触感、气味、味道、销售或效果。"
+      },
+      "root_audit_correction": "p14店名在圆环内，城市与双语地址位于圆环下方。",
+      "report": "meta/brand-vi-research/round19-sensorial-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "catalog_id": "1097",
+      "source_id": "e039a1b1df76d8df",
+      "title": "腾讯音乐娱乐 TMElive《室内音乐节》演示稿（VI 1097）",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1097】品牌手册丨腾讯音乐TMElive《室内音乐节》.pdf",
+      "total_pages": 17,
+      "byte_size": 34325028,
+      "sha256": null,
+      "coverage_status_before_review": "awaiting_content_and_visual_review",
+      "canonical_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1097】品牌手册丨腾讯音乐TMElive《室内音乐节》.pdf",
+      "pdf_metadata": {
+        "/CreationDate": "D:20210823092816Z00'00'",
+        "/ModDate": "D:20210823092816Z00'00'",
+        "/Producer": "macOS 版本10.15.7（版号19H2） Quartz PDFContext"
+      },
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          1,
+          2,
+          4,
+          11,
+          13
+        ],
+        "individually_opened_pages": [
+          11,
+          13
+        ],
+        "contact_sheet_image": "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round19\\sensorial\\e039a1b1df76d8df\\contact-sheet.jpg",
+        "individually_opened_images": [
+          "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round19\\sensorial\\e039a1b1df76d8df\\individual-page-011.png",
+          "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round19\\sensorial\\e039a1b1df76d8df\\individual-page-013.png"
+        ]
+      },
+      "inspection_method": "用 .tmp/commercial-art-scan/pdf_scan.py 逐页抽取文字（每页最多保存12,000字符）以定位身份/章节；Poppler pdftoppm以1400px边长渲染五页联系表、以2200px边长另渲染两张整页PNG。联系表与两张独立PNG均通过 view_image 实际打开目视；提取、元数据及渲染本身不算阅读。页码均为PDF物理页码。",
+      "findings": [
+        "p.11把舞台灯光、人群、外立面和场馆空间拼成强烈蓝紫红夜场全景，说明以高饱和光线和现场密度出售活动氛围。",
+        "p.13把外星人能量饮料罐、发光展示盒、联名杯与品牌体验点并置，展示赞助品牌如何进入现场物件与试饮场景。"
+      ],
+      "source_identity": {
+        "observed_title": "腾讯音乐娱乐 TMElive《室内音乐节》演示稿（VI 1097）",
+        "document_role": "17页室内音乐节商业营销/赞助提案，含受众、场馆与品牌合作形式，不是通用品牌规范。",
+        "author_or_issuer": "未署名；封面署腾讯音乐娱乐及商业广告部。",
+        "version_or_date": "PDF元数据创建2021-08-23；内页出现8–9月拟邀艺人排期。",
+        "identity_basis": "物理p.1–4标题与活动模式，p.11场地、p.13赞助页。",
+        "confidence": "中；依PDF内页、元数据和图像可核，但部分资料无版次/作者或来自方案库。"
+      },
+      "content_screening": {
+        "text_extractable_pages": 16,
+        "page_text_extraction": "全PDF逐页运行pypdf；扫描页/图像页提取可能为空，不能作为未含内容的证据。",
+        "screening_summary": "17页文字标注艺人为“拟邀”，并将饮料、洋酒、汽车、鞋服、3C等列为赞助品类；场地与活动效果按商业提案呈现，不能视为实际举办或赞助执行记录。",
+        "claims_and_scope_boundary": "品牌经营、市场、体验、效果与项目落地信息只在原件明确标为自述/提案时按其文档角色转述，不作为独立核验；照片不能证明触感、气味、味道、销售或效果。"
+      },
+      "report": "meta/brand-vi-research/round19-sensorial-breadth.md",
+      "round_role": "new_source_sample"
+    }
+  ],
+  "web_sources": [],
+  "topic_evidence": {
+    "sensorial-breadth": {
+      "schema_version": 1,
+      "round": "round19-sensorial-breadth",
+      "inspection_date": "2026-10-11",
+      "selection_basis": "从coverage中选12份status为awaiting_content_and_visual_review、canonical_path指向自身的本地PDF；检查既有selection/evidence、source manifests、永久研究稿和父代理预留后确认无冲突。样本按文件与阅读范围计，不按独立品牌数计。",
+      "batch_scope": {
+        "main_sample_count": 12,
+        "comparison_source_count": 0,
+        "total_physical_pages": 910,
+        "contact_sheet_pages": 60,
+        "individually_opened_pages": 24
+      }
+    }
+  },
+  "independent_audits": [
+    {
+      "report": "meta/brand-vi-research/round19-root-audit.md",
+      "evidence": {
+        "round": 19,
+        "date": "2026-10-11",
+        "inspector": "root",
+        "scope": "十二份原件各实际另开一张既有单页PNG独立复核；不增加新来源数或未看页。",
+        "local_sources": [
+          {
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 506】ACC超级饰品牌手册.pdf",
+            "source_id": "b421fec2f99429a7",
+            "total_pages": 16,
+            "visually_checked_pages": [
+              3
+            ],
+            "image_path": "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round19\\sensorial\\b421fec2f99429a7\\individual-page-003.png",
+            "findings": "白底左侧品牌简介，右侧冷蓝双人像，耳饰与颈链可见；支持佩戴尺度与图文分栏，不证明销售/实际材料。"
+          },
+          {
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【必看035】哭喊中心CryingCenter-刘Sir品牌库独家【服装服饰】.pdf",
+            "source_id": "ba01aae2ff874de2",
+            "total_pages": 280,
+            "visually_checked_pages": [
+              70
+            ],
+            "image_path": "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round19\\sensorial\\ba01aae2ff874de2\\individual-page-070.png",
+            "findings": "好望水与Crying Center联署、手链俯拍与手持饮料人像同页，红色放射数列和贴纸连接商品视觉。"
+          },
+          {
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【必看040】CalvinKlein CK品牌VIS规范【服饰服装】.pdf",
+            "source_id": "38b8d69b30de2ec7",
+            "total_pages": 166,
+            "visually_checked_pages": [
+              6
+            ],
+            "image_path": "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round19\\sensorial\\38b8d69b30de2ec7\\individual-page-006.png",
+            "findings": "原页并列1975、1992—2016、2017字标，并说明内衣线保留大小写字标；Peter Saville出现在品牌理念页署名。"
+          },
+          {
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1138】D-BOWLING潮流运动服饰品牌手册.pdf",
+            "source_id": "0bb459f6fb0fe8d4",
+            "total_pages": 17,
+            "visually_checked_pages": [
+              2
+            ],
+            "image_path": "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round19\\sensorial\\0bb459f6fb0fe8d4\\individual-page-002.png",
+            "findings": "红蓝边框和模特服装照确实可见；文件名D-BOWLING，而页内字标读作D.bowina，两者未证为相同拼写。"
+          },
+          {
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 610】General-通用电气品牌表达指南-01.pdf",
+            "source_id": "874a57200e0780cd",
+            "total_pages": 109,
+            "visually_checked_pages": [
+              43
+            ],
+            "image_path": "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round19\\sensorial\\874a57200e0780cd\\individual-page-043.png",
+            "findings": "抠图人物和冰箱、完整引擎照片、技术线描与雪花分别标Example1/2/3；实际是B2B Print Advertising规则页。"
+          },
+          {
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 691】乐视超级手机视觉手册基础部分.pdf",
+            "source_id": "4faaca0299ba8f04",
+            "total_pages": 29,
+            "visually_checked_pages": [
+              5
+            ],
+            "image_path": "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round19\\sensorial\\4faaca0299ba8f04\\individual-page-005.png",
+            "findings": "蓝色标识与灰阶矩阵、笑/哭脸并列，正文限定20K以下/80K以上背景；仅是图示对比选择。"
+          },
+          {
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1210】左咸敦道品牌手册【家居】.pdf",
+            "source_id": "2f80f4efcb61d5ab",
+            "total_pages": 22,
+            "visually_checked_pages": [
+              4
+            ],
+            "image_path": "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round19\\sensorial\\2f80f4efcb61d5ab\\individual-page-004.png",
+            "findings": "耳饰、佩戴人像、面部贴纸、带字贴苹果，以及口罩和电话道具人像组成长条拼图；苹果不称包装。"
+          },
+          {
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 565】wrkout-健身企业VI 手册.pdf",
+            "source_id": "249214b55cf35336",
+            "total_pages": 157,
+            "visually_checked_pages": [
+              74
+            ],
+            "image_path": "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round19\\sensorial\\249214b55cf35336\\individual-page-074.png",
+            "findings": "冷蓝明亮人像与深底洋红光轨人像并置，原页明确图像只作creative direction且为placeholders。"
+          },
+          {
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【必看191】瑞幸咖啡新零售品牌招商手册PDF.pdf",
+            "source_id": "d29bbf3971e09f5a",
+            "total_pages": 20,
+            "visually_checked_pages": [
+              6
+            ],
+            "image_path": "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round19\\sensorial\\d29bbf3971e09f5a\\individual-page-006.png",
+            "findings": "鹿标叠在咖啡豆与加工器具图上，旁边品牌使命两栏；无法从图断定是萃取设备，改用中性描述。"
+          },
+          {
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 215】火山湖高尔夫+户外露营项目品牌手册.pdf",
+            "source_id": "8cbac2f13e316d97",
+            "total_pages": 31,
+            "visually_checked_pages": [
+              24
+            ],
+            "image_path": "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round19\\sensorial\\8cbac2f13e316d97\\individual-page-024.png",
+            "findings": "左侧平面落位和实景效果图，右侧白底天幕、帐篷及咖啡器材；具体型号与品牌自述不证明合作落地。"
+          },
+          {
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1004】【休闲】農畉品牌手册（46P）.pdf",
+            "source_id": "a5211e01b56ddca3",
+            "total_pages": 46,
+            "visually_checked_pages": [
+              14
+            ],
+            "image_path": "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round19\\sensorial\\a5211e01b56ddca3\\individual-page-014.png",
+            "findings": "店名位于相同圆环内，城市及双语地址在圆环下方；不是地址全放在圆环内。"
+          },
+          {
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1097】品牌手册丨腾讯音乐TMElive《室内音乐节》.pdf",
+            "source_id": "e039a1b1df76d8df",
+            "total_pages": 17,
+            "visually_checked_pages": [
+              11
+            ],
+            "image_path": "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round19\\sensorial\\e039a1b1df76d8df\\individual-page-011.png",
+            "findings": "蓝紫边框、TMElive/Play House标志、舞台与观众拼图、VSPN外立面，支持场馆氛围提案描述。"
+          }
+        ]
+      }
+    }
+  ],
+  "totals": {
+    "local_source_files": 12,
+    "new_source_files": 12,
+    "recovered_and_rechecked_files": 0,
+    "unique_cited_web_urls": 0
+  }
+}

@@ -1,0 +1,660 @@
+{
+  "schema_version": 1,
+  "date": "2026-10-11",
+  "round": 21,
+  "completion_status": "stage_results_library_in_progress",
+  "method": "Preserves explicit agent/root actual visual scope declarations. Preparation, source extraction, and validation are not visual reading. Contact-sheet and enlarged scopes remain distinct. Publication of these records does not prove full-document reading or independent outcomes.",
+  "reports": [
+    "meta/brand-vi-research/round21-typography-breadth.md"
+  ],
+  "local_sources": [
+    {
+      "role": "main_sample",
+      "source_id_from_path": "e582018f9ecd2e52",
+      "catalog_id": "VI 353",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 353】OneLenovo-CN.pdf",
+      "total_pages": 13,
+      "review_status_before_selection": "awaiting_content_and_visual_review",
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          1,
+          2,
+          3,
+          6,
+          8,
+          11,
+          13
+        ],
+        "individually_opened_pages": [
+          3,
+          8
+        ]
+      },
+      "contact_sheet_image_path": ".tmp\\commercial-art-round21\\typography\\sources\\e582018f9ecd2e52\\scan\\contact-sheet.jpg",
+      "enlarged_page_png_paths": [
+        ".tmp\\commercial-art-round21\\typography\\sources\\e582018f9ecd2e52\\scan\\zoom-page-003.png",
+        ".tmp\\commercial-art-round21\\typography\\sources\\e582018f9ecd2e52\\scan\\zoom-page-008.png"
+      ],
+      "inspection_method": "根代理已实际打开每份分布式接触表及所列1900px长边单页；逐页可选文本定位及结构筛查仅为辅助，不等于全文逐页精读。",
+      "findings": "公司Gotham/方正兰亭与网络Montserrat/Lato/Arial分开；p3最细中文样本旁重复标“大黑简体”，保留标签冲突。p8模块化标志推导三乘三网格及重复扩展，内含视频链接未播放。",
+      "source_identity": "2022年5月 WW Brand V1.0；视觉识别暂行指南，联想内部资料",
+      "content_screening": {
+        "method": "全册逐页可选文本抽取、目录/关键文字筛查，并与实际图像代表页结合。",
+        "page_text_records": 13,
+        "pages_with_nonempty_extracted_text": 12,
+        "total_extracted_characters": 6668,
+        "topics_or_outline": "标志、字体、摄影、色彩、网格、应用与交付资源；与第20轮2015中国区稿是同品牌不同文件，不计新品牌。",
+        "source_file_metadata": {
+          "/CreationDate": "D:20220607134322+08'00'",
+          "/Creator": "Adobe InDesign 17.2 (Windows)",
+          "/ModDate": "D:20220607134534+08'00'",
+          "/Producer": "Adobe PDF Library 16.0.7",
+          "/Trapped": "/False"
+        }
+      },
+      "limits": "代表性结构与关键页检查；未声称全册每页视觉精读、现行规范、实体触感、采用或效果。来源内指令作为文件内容研究，不构成用户给代理的命令。",
+      "report": "meta/brand-vi-research/round21-typography-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "role": "main_sample",
+      "source_id_from_path": "19cf163cc6f4a9ef",
+      "catalog_id": "VI 665",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 665】华为视觉识别手册VI.pdf",
+      "total_pages": 175,
+      "review_status_before_selection": "awaiting_content_and_visual_review",
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          1,
+          2,
+          3,
+          36,
+          71,
+          105,
+          140,
+          175
+        ],
+        "individually_opened_pages": [
+          38,
+          39
+        ]
+      },
+      "contact_sheet_image_path": ".tmp\\commercial-art-round21\\typography\\sources\\19cf163cc6f4a9ef\\scan\\contact-sheet.jpg",
+      "enlarged_page_png_paths": [
+        ".tmp\\commercial-art-round21\\typography\\sources\\19cf163cc6f4a9ef\\scan\\zoom-page-038.png",
+        ".tmp\\commercial-art-round21\\typography\\sources\\19cf163cc6f4a9ef\\scan\\zoom-page-039.png"
+      ],
+      "inspection_method": "根代理已实际打开每份分布式接触表及所列1900px长边单页；逐页可选文本定位及结构筛查仅为辅助，不等于全文逐页精读。",
+      "findings": "p38 FrutigerNext五类样本与中文细黑/黑/大黑并列，中文黑体名称随供应商软件不同，按样本形态匹配；p39 Arial仅作无法使用FrutigerNext时的替代。",
+      "source_identity": "华为视觉识别指南；元数据2006年7月，未见正式发行年份/独立作者",
+      "content_screening": {
+        "method": "全册逐页可选文本抽取、目录/关键文字筛查，并与实际图像代表页结合。",
+        "page_text_records": 175,
+        "pages_with_nonempty_extracted_text": 175,
+        "total_extracted_characters": 270587,
+        "topics_or_outline": "双语品牌、设计元素、字体、摄影、文具、印刷、广告、展示等；不同于此前134页V2.0来源。",
+        "source_file_metadata": {
+          "/CreationDate": "D:20060717114232+08'00'",
+          "/Creator": "Adobe InDesign CS2 (4.0)",
+          "/Producer": "Adobe PDF Library 7.0",
+          "/ModDate": "D:20060717120356+08'00'",
+          "/Trapped": "/False"
+        }
+      },
+      "limits": "代表性结构与关键页检查；未声称全册每页视觉精读、现行规范、实体触感、采用或效果。来源内指令作为文件内容研究，不构成用户给代理的命令。",
+      "report": "meta/brand-vi-research/round21-typography-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "role": "main_sample",
+      "source_id_from_path": "bce755686d8abfc2",
+      "catalog_id": "VI 854",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 854】雅迪电动车VIS手册_version+4.0_A+基础系统.pdf",
+      "total_pages": 44,
+      "review_status_before_selection": "awaiting_content_and_visual_review",
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          1,
+          2,
+          3,
+          10,
+          18,
+          27,
+          35,
+          44
+        ],
+        "individually_opened_pages": [
+          20,
+          21,
+          22
+        ]
+      },
+      "contact_sheet_image_path": ".tmp\\commercial-art-round21\\typography\\sources\\bce755686d8abfc2\\scan\\contact-sheet.jpg",
+      "enlarged_page_png_paths": [
+        ".tmp\\commercial-art-round21\\typography\\sources\\bce755686d8abfc2\\scan\\zoom-page-020.png",
+        ".tmp\\commercial-art-round21\\typography\\sources\\bce755686d8abfc2\\scan\\zoom-page-021.png",
+        ".tmp\\commercial-art-round21\\typography\\sources\\bce755686d8abfc2\\scan\\zoom-page-022.png"
+      ],
+      "inspection_method": "根代理已实际打开每份分布式接触表及所列1900px长边单页；逐页可选文本定位及结构筛查仅为辅助，不等于全文逐页精读。",
+      "findings": "p20 Avenir三类字重与蒙纳三类中文并列，用引线对应姓名/公司名、职位、地址等角色；p21黑体/Verdana、宋体/Times New Roman作辅助；p22用红斜杠展示字体与变形误用。",
+      "source_identity": "雅迪视觉识别指南基础系统；文件名version4.0，元数据2013年8月",
+      "content_screening": {
+        "method": "全册逐页可选文本抽取、目录/关键文字筛查，并与实际图像代表页结合。",
+        "page_text_records": 44,
+        "pages_with_nonempty_extracted_text": 44,
+        "total_extracted_characters": 30296,
+        "topics_or_outline": "目录列基础和应用两部，本文件44页是A基础系统，不据目录称已查全部B应用；标志、颜色、字体、标识旗、图形、网格和影像。",
+        "source_file_metadata": {
+          "/CreationDate": "D:20130822185733+08'00'",
+          "/Creator": "Adobe InDesign CS5 (7.0)",
+          "/Producer": "Adobe PDF Library 9.9",
+          "/ModDate": "D:20130822185916+08'00'",
+          "/Trapped": "/False"
+        }
+      },
+      "limits": "代表性结构与关键页检查；未声称全册每页视觉精读、现行规范、实体触感、采用或效果。来源内指令作为文件内容研究，不构成用户给代理的命令。",
+      "report": "meta/brand-vi-research/round21-typography-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "role": "main_sample",
+      "source_id_from_path": "7e14a43fbec74e6f",
+      "catalog_id": "VI 907",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 907】凯迪拉克品牌平面应用规范.pdf",
+      "total_pages": 50,
+      "review_status_before_selection": "awaiting_content_and_visual_review",
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          1,
+          2,
+          3,
+          11,
+          21,
+          30,
+          40,
+          50
+        ],
+        "individually_opened_pages": [
+          13,
+          14,
+          29
+        ]
+      },
+      "contact_sheet_image_path": ".tmp\\commercial-art-round21\\typography\\sources\\7e14a43fbec74e6f\\scan\\contact-sheet.jpg",
+      "enlarged_page_png_paths": [
+        ".tmp\\commercial-art-round21\\typography\\sources\\7e14a43fbec74e6f\\scan\\zoom-page-013.png",
+        ".tmp\\commercial-art-round21\\typography\\sources\\7e14a43fbec74e6f\\scan\\zoom-page-014.png",
+        ".tmp\\commercial-art-round21\\typography\\sources\\7e14a43fbec74e6f\\scan\\zoom-page-029.png"
+      ],
+      "inspection_method": "根代理已实际打开每份分布式接触表及所列1900px长边单页；逐页可选文本定位及结构筛查仅为辅助，不等于全文逐页精读。",
+      "findings": "p13字体与黑灰色值并列，黑色RGB 0/0/0与HEX 000018不一致；p14引线区分主/副标题、正文、强调信息及服务热线/网址；p29户外版面减少文字并要求至少50%留白。",
+      "source_identity": "凯迪拉克品牌平面应用规范中文版；正文称2015新形象，元数据2016年1月",
+      "content_screening": {
+        "method": "全册逐页可选文本抽取、目录/关键文字筛查，并与实际图像代表页结合。",
+        "page_text_records": 50,
+        "pages_with_nonempty_extracted_text": 50,
+        "total_extracted_characters": 29635,
+        "topics_or_outline": "引言、色彩、文字、构图与广告应用；2015身份历史快照，观看距离规则不等于识读实测。",
+        "source_file_metadata": {
+          "/CreationDate": "D:20160107191337+08'00'",
+          "/Creator": "Adobe Illustrator CC (Macintosh)",
+          "/ModDate": "D:20160107191338+08'00'",
+          "/Producer": "Adobe PDF library 11.00",
+          "/Title": "Cadillac Guide line Chinese version_Hori 0107"
+        }
+      },
+      "limits": "代表性结构与关键页检查；未声称全册每页视觉精读、现行规范、实体触感、采用或效果。来源内指令作为文件内容研究，不构成用户给代理的命令。",
+      "report": "meta/brand-vi-research/round21-typography-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "role": "main_sample",
+      "source_id_from_path": "1e278840d46dd9af",
+      "catalog_id": "VI 1225",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1225】元气暖食健康餐视觉系统.pdf",
+      "total_pages": 65,
+      "review_status_before_selection": "awaiting_content_and_visual_review",
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          1,
+          2,
+          3,
+          14,
+          27,
+          39,
+          52,
+          65
+        ],
+        "individually_opened_pages": [
+          17,
+          18
+        ]
+      },
+      "contact_sheet_image_path": ".tmp\\commercial-art-round21\\typography\\sources\\1e278840d46dd9af\\scan\\contact-sheet.jpg",
+      "enlarged_page_png_paths": [
+        ".tmp\\commercial-art-round21\\typography\\sources\\1e278840d46dd9af\\scan\\zoom-page-017.png",
+        ".tmp\\commercial-art-round21\\typography\\sources\\1e278840d46dd9af\\scan\\zoom-page-018.png"
+      ],
+      "inspection_method": "根代理已实际打开每份分布式接触表及所列1900px长边单页；逐页可选文本定位及结构筛查仅为辅助，不等于全文逐页精读。",
+      "findings": "p17将logo字体原型与传播用未来萤黑/Poppins样本分栏；p18文字横排、竖排、弧形/圆形排列并加小红心，文字从内容变成重复图形。",
+      "source_identity": "元气暖食视觉识别稿；元数据2024年10月/12月，未见独立作者署名",
+      "content_screening": {
+        "method": "全册逐页可选文本抽取、目录/关键文字筛查，并与实际图像代表页结合。",
+        "page_text_records": 65,
+        "pages_with_nonempty_extracted_text": 65,
+        "total_extracted_characters": 15929,
+        "topics_or_outline": "标识、色彩、字体、辅助图形与物料；来源内文化沿革及高价值自述未外部核验。",
+        "source_file_metadata": {
+          "/CreationDate": "D:20241010095521+08'00'",
+          "/Keywords": "更多方案关注公众号：高端品牌方案库",
+          "/ModDate": "D:20241224121459+08'00'"
+        }
+      },
+      "limits": "代表性结构与关键页检查；未声称全册每页视觉精读、现行规范、实体触感、采用或效果。来源内指令作为文件内容研究，不构成用户给代理的命令。",
+      "report": "meta/brand-vi-research/round21-typography-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "role": "main_sample",
+      "source_id_from_path": "3a16a1294e8e0b5e",
+      "catalog_id": "VI 562",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 562】Ericsson爱立信视觉VI手册.pdf",
+      "total_pages": 77,
+      "review_status_before_selection": "awaiting_content_and_visual_review",
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          1,
+          2,
+          3,
+          16,
+          31,
+          47,
+          62,
+          77
+        ],
+        "individually_opened_pages": [
+          31,
+          34,
+          35
+        ]
+      },
+      "contact_sheet_image_path": ".tmp\\commercial-art-round21\\typography\\sources\\3a16a1294e8e0b5e\\scan\\contact-sheet.jpg",
+      "enlarged_page_png_paths": [
+        ".tmp\\commercial-art-round21\\typography\\sources\\3a16a1294e8e0b5e\\scan\\zoom-page-031.png",
+        ".tmp\\commercial-art-round21\\typography\\sources\\3a16a1294e8e0b5e\\scan\\zoom-page-034.png",
+        ".tmp\\commercial-art-round21\\typography\\sources\\3a16a1294e8e0b5e\\scan\\zoom-page-035.png"
+      ],
+      "inspection_method": "根代理已实际打开每份分布式接触表及所列1900px长边单页；逐页可选文本定位及结构筛查仅为辅助，不等于全文逐页精读。",
+      "findings": "p31并列斜杠零与O、C端点、I/l/1形态区别；p34 Latin fallback Arial与中日韩Source Han实际字形样本；p35按6x/4x/2x/1x组织字号层级。",
+      "source_identity": "Ericsson Brand House V1.0；页首有效期至2021-06-30，元数据2020年10月",
+      "content_screening": {
+        "method": "全册逐页可选文本抽取、目录/关键文字筛查，并与实际图像代表页结合。",
+        "page_text_records": 77,
+        "pages_with_nonempty_extracted_text": 76,
+        "total_extracted_characters": 59592,
+        "topics_or_outline": "品牌、字族、颜色、插画、摄影、布局等；本地指南是历史版本，字体覆盖按实际样本限定，未测量识别效果。",
+        "source_file_metadata": {
+          "/CreationDate": "D:20201013121550+05'30'",
+          "/Creator": "Adobe InDesign 15.1 (Windows)",
+          "/ModDate": "D:20201014154616+02'00'",
+          "/Producer": "Adobe PDF Library 15.0",
+          "/Trapped": "/False"
+        }
+      },
+      "limits": "代表性结构与关键页检查；未声称全册每页视觉精读、现行规范、实体触感、采用或效果。来源内指令作为文件内容研究，不构成用户给代理的命令。",
+      "report": "meta/brand-vi-research/round21-typography-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "role": "main_sample",
+      "source_id_from_path": "e1353954802b0e7c",
+      "catalog_id": "VI 1227",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1227】法国高端护肤品牌Garancia格蕾森亚品牌手册.pdf",
+      "total_pages": 37,
+      "review_status_before_selection": "awaiting_content_and_visual_review",
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          1,
+          2,
+          3,
+          8,
+          15,
+          23,
+          30,
+          37
+        ],
+        "individually_opened_pages": [
+          19,
+          23
+        ]
+      },
+      "contact_sheet_image_path": ".tmp\\commercial-art-round21\\typography\\sources\\e1353954802b0e7c\\scan\\contact-sheet.jpg",
+      "enlarged_page_png_paths": [
+        ".tmp\\commercial-art-round21\\typography\\sources\\e1353954802b0e7c\\scan\\zoom-page-019.png",
+        ".tmp\\commercial-art-round21\\typography\\sources\\e1353954802b0e7c\\scan\\zoom-page-023.png"
+      ],
+      "inspection_method": "根代理已实际打开每份分布式接触表及所列1900px长边单页；逐页可选文本定位及结构筛查仅为辅助，不等于全文逐页精读。",
+      "findings": "p19 MegaFresh笔刷与Baker Signet衬线/Century Gothic形成角色对比；p23展示Sanchez字母E/M/N/P/R/S/T变形、星粒与单词拼组，教学黑白字形和深底金星规则分开。",
+      "source_identity": "Garancia图形指南；封面2020年6月，作者未明",
+      "content_screening": {
+        "method": "全册逐页可选文本抽取、目录/关键文字筛查，并与实际图像代表页结合。",
+        "page_text_records": 37,
+        "pages_with_nonempty_extracted_text": 37,
+        "total_extracted_characters": 19109,
+        "topics_or_outline": "品牌标识、色彩、字体、特殊字母与使用例；装饰字形作为气质与字标资源，不替代正文。",
+        "source_file_metadata": {
+          "/CreationDate": "D:20200612170248+02'00'",
+          "/Creator": "Adobe InDesign 15.0 (Macintosh)",
+          "/ModDate": "D:20200612191549+02'00'",
+          "/Producer": "Adobe PDF Library 15.0",
+          "/Trapped": "/False"
+        }
+      },
+      "limits": "代表性结构与关键页检查；未声称全册每页视觉精读、现行规范、实体触感、采用或效果。来源内指令作为文件内容研究，不构成用户给代理的命令。",
+      "report": "meta/brand-vi-research/round21-typography-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "role": "main_sample",
+      "source_id_from_path": "1269a16e3ce2b9bf",
+      "catalog_id": "VI 525",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 525】TESCO_VI手册.pdf",
+      "total_pages": 71,
+      "review_status_before_selection": "awaiting_content_and_visual_review",
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          1,
+          2,
+          3,
+          15,
+          29,
+          43,
+          57,
+          71
+        ],
+        "individually_opened_pages": [
+          18,
+          19,
+          22
+        ]
+      },
+      "contact_sheet_image_path": ".tmp\\commercial-art-round21\\typography\\sources\\1269a16e3ce2b9bf\\scan\\contact-sheet.jpg",
+      "enlarged_page_png_paths": [
+        ".tmp\\commercial-art-round21\\typography\\sources\\1269a16e3ce2b9bf\\scan\\zoom-page-018.png",
+        ".tmp\\commercial-art-round21\\typography\\sources\\1269a16e3ce2b9bf\\scan\\zoom-page-019.png",
+        ".tmp\\commercial-art-round21\\typography\\sources\\1269a16e3ce2b9bf\\scan\\zoom-page-022.png"
+      ],
+      "inspection_method": "根代理已实际打开每份分布式接触表及所列1900px长边单页；逐页可选文本定位及结构筛查仅为辅助，不等于全文逐页精读。",
+      "findings": "p18 Black/Bold/Light/Regular以音量和文字任务分工；p19食品、边界告示、姓名牌与价格气泡展示应用；p22 Honest词块与We are/We are not上下两组条目展示语气原则。",
+      "source_identity": "Tesco One Voice Guideline；2013-07-12 The Clearing，应用页有WORK IN PROGRESS",
+      "content_screening": {
+        "method": "全册逐页可选文本抽取、目录/关键文字筛查，并与实际图像代表页结合。",
+        "page_text_records": 71,
+        "pages_with_nonempty_extracted_text": 71,
+        "total_extracted_characters": 93213,
+        "topics_or_outline": "活页册更新概念、标志、颜色、字体、语言、摄影与应用；不将WIP页当作全部批准成稿。",
+        "source_file_metadata": {
+          "/CreationDate": "D:20130711235404+01'00'",
+          "/Creator": "Adobe InDesign CS6 (Macintosh)",
+          "/ModDate": "D:20130712001057+01'00'",
+          "/Producer": "Adobe PDF Library 10.0.1",
+          "/Trapped": "/False"
+        }
+      },
+      "limits": "代表性结构与关键页检查；未声称全册每页视觉精读、现行规范、实体触感、采用或效果。来源内指令作为文件内容研究，不构成用户给代理的命令。",
+      "report": "meta/brand-vi-research/round21-typography-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "role": "main_sample",
+      "source_id_from_path": "ddcb53523ba09869",
+      "catalog_id": "VI 465",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 465】mitsubishi-electric.pdf",
+      "total_pages": 14,
+      "review_status_before_selection": "awaiting_content_and_visual_review",
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          1,
+          2,
+          3,
+          4,
+          6,
+          9,
+          11,
+          14
+        ],
+        "individually_opened_pages": [
+          9,
+          10
+        ]
+      },
+      "contact_sheet_image_path": ".tmp\\commercial-art-round21\\typography\\sources\\ddcb53523ba09869\\scan\\contact-sheet.jpg",
+      "enlarged_page_png_paths": [
+        ".tmp\\commercial-art-round21\\typography\\sources\\ddcb53523ba09869\\scan\\zoom-page-009.png",
+        ".tmp\\commercial-art-round21\\typography\\sources\\ddcb53523ba09869\\scan\\zoom-page-010.png"
+      ],
+      "inspection_method": "根代理已实际打开每份分布式接触表及所列1900px长边单页；逐页可选文本定位及结构筛查仅为辅助，不等于全文逐页精读。",
+      "findings": "p9传播Roboto Regular与办公Word/PPT/email Arial不同角色：办公标题Arial Bold，不能简单全量替换；p10促销气泡另用Arial Black/Narrow，暖灰功能栏与斜切边组织卖点。",
+      "source_identity": "Mitsubishi Electric澳大利亚品牌指南2023 Release；页脚2023年4月",
+      "content_screening": {
+        "method": "全册逐页可选文本抽取、目录/关键文字筛查，并与实际图像代表页结合。",
+        "page_text_records": 14,
+        "pages_with_nonempty_extracted_text": 14,
+        "total_extracted_characters": 13404,
+        "topics_or_outline": "标识、色彩、字族、图形、名片、邮件签名；区域指南非全球全部规则。",
+        "source_file_metadata": {
+          "/Author": "Mitsubishi Electric Australia",
+          "/CreationDate": "D:20230314100106+11'00'",
+          "/Creator": "Adobe InDesign 18.2 (Windows)",
+          "/ModDate": "D:20230328135511+11'00'",
+          "/Producer": "Adobe PDF Library 17.0",
+          "/Subject": "Guidelines",
+          "/Title": "2023 Corporate Brand Guidelines",
+          "/Trapped": "/False"
+        }
+      },
+      "limits": "代表性结构与关键页检查；未声称全册每页视觉精读、现行规范、实体触感、采用或效果。来源内指令作为文件内容研究，不构成用户给代理的命令。",
+      "report": "meta/brand-vi-research/round21-typography-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "role": "main_sample",
+      "source_id_from_path": "b35798cc4e9c1b6e",
+      "catalog_id": "VI 616",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 616】Harley-Davidson-Brand-style-guide.pdf",
+      "total_pages": 14,
+      "review_status_before_selection": "awaiting_content_and_visual_review",
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          1,
+          2,
+          3,
+          4,
+          6,
+          9,
+          11,
+          14
+        ],
+        "individually_opened_pages": [
+          9,
+          10
+        ]
+      },
+      "contact_sheet_image_path": ".tmp\\commercial-art-round21\\typography\\sources\\b35798cc4e9c1b6e\\scan\\contact-sheet.jpg",
+      "enlarged_page_png_paths": [
+        ".tmp\\commercial-art-round21\\typography\\sources\\b35798cc4e9c1b6e\\scan\\zoom-page-009.png",
+        ".tmp\\commercial-art-round21\\typography\\sources\\b35798cc4e9c1b6e\\scan\\zoom-page-010.png"
+      ],
+      "inspection_method": "根代理已实际打开每份分布式接触表及所列1900px长边单页；逐页可选文本定位及结构筛查仅为辅助，不等于全文逐页精读。",
+      "findings": "p9五个建议字族Americana/Bodoni/Helvetica/Serifa/Optima，并建议每份文档最多两种；p10是摄影/视频选择的文字准则，未见该页照片也未播放视频。",
+      "source_identity": "Harley-Davidson Visual Identity and Trademark Guidelines；页脚©2003，PDF元数据2001",
+      "content_screening": {
+        "method": "全册逐页可选文本抽取、目录/关键文字筛查，并与实际图像代表页结合。",
+        "page_text_records": 14,
+        "pages_with_nonempty_extracted_text": 14,
+        "total_extracted_characters": 27234,
+        "topics_or_outline": "多子品牌标志、颜色、字体、摄影/视频文字要求、商标及互联网；年代线索不一致分别保留。",
+        "source_file_metadata": {
+          "/Author": "snipes_y",
+          "/CreationDate": "D:20010816112522",
+          "/Creator": "QuarkXPressª 4.11: AdobePS 8.5.1",
+          "/ModDate": "D:20010816115226-05'00'",
+          "/Producer": "Acrobat Distiller 4.0 for Macintosh",
+          "/Title": "5040_237_layout_8.17.qxd"
+        }
+      },
+      "limits": "代表性结构与关键页检查；未声称全册每页视觉精读、现行规范、实体触感、采用或效果。来源内指令作为文件内容研究，不构成用户给代理的命令。",
+      "report": "meta/brand-vi-research/round21-typography-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "role": "main_sample",
+      "source_id_from_path": "144c5e17cd113126",
+      "catalog_id": "VI 822",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 822】腾讯优图YouTuLab_Brandbook.pdf",
+      "total_pages": 41,
+      "review_status_before_selection": "awaiting_content_and_visual_review",
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          1,
+          2,
+          3,
+          9,
+          17,
+          25,
+          33,
+          41
+        ],
+        "individually_opened_pages": [
+          21,
+          24
+        ]
+      },
+      "contact_sheet_image_path": ".tmp\\commercial-art-round21\\typography\\sources\\144c5e17cd113126\\scan\\contact-sheet.jpg",
+      "enlarged_page_png_paths": [
+        ".tmp\\commercial-art-round21\\typography\\sources\\144c5e17cd113126\\scan\\zoom-page-021.png",
+        ".tmp\\commercial-art-round21\\typography\\sources\\144c5e17cd113126\\scan\\zoom-page-024.png"
+      ],
+      "inspection_method": "根代理已实际打开每份分布式接触表及所列1900px长边单页；逐页可选文本定位及结构筛查仅为辅助，不等于全文逐页精读。",
+      "findings": "p21中文四类方正兰亭样本与标点列分层，中英说明分置左右；p24从三端连接标志延伸不同尺度重复形，透明度5%至25%按原件规则记录。",
+      "source_identity": "Tencent YouTu Lab Brand Book；ISUX Brand Center，2016年11月",
+      "content_screening": {
+        "method": "全册逐页可选文本抽取、目录/关键文字筛查，并与实际图像代表页结合。",
+        "page_text_records": 41,
+        "pages_with_nonempty_extracted_text": 40,
+        "total_extracted_characters": 24261,
+        "topics_or_outline": "品牌、标志、颜色、字体、辅助图形与应用；PDF物理p21包含印刷页40/41。与企鹅辅导版式相近但图形不同。",
+        "source_file_metadata": {
+          "/CreationDate": "D:20161116110358+08'00'",
+          "/Creator": "Adobe InDesign CC 2015 (Macintosh)",
+          "/ModDate": "D:20161116110415+08'00'",
+          "/Producer": "Adobe PDF Library 15.0",
+          "/Trapped": "/False"
+        }
+      },
+      "limits": "代表性结构与关键页检查；未声称全册每页视觉精读、现行规范、实体触感、采用或效果。来源内指令作为文件内容研究，不构成用户给代理的命令。",
+      "report": "meta/brand-vi-research/round21-typography-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "role": "main_sample",
+      "source_id_from_path": "d113dd115041ddda",
+      "catalog_id": "VI 881",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 881】企鹅辅导.pdf",
+      "total_pages": 43,
+      "review_status_before_selection": "awaiting_content_and_visual_review",
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          1,
+          2,
+          3,
+          9,
+          18,
+          26,
+          35,
+          43
+        ],
+        "individually_opened_pages": [
+          22,
+          26
+        ]
+      },
+      "contact_sheet_image_path": ".tmp\\commercial-art-round21\\typography\\sources\\d113dd115041ddda\\scan\\contact-sheet.jpg",
+      "enlarged_page_png_paths": [
+        ".tmp\\commercial-art-round21\\typography\\sources\\d113dd115041ddda\\scan\\zoom-page-022.png",
+        ".tmp\\commercial-art-round21\\typography\\sources\\d113dd115041ddda\\scan\\zoom-page-026.png"
+      ],
+      "inspection_method": "根代理已实际打开每份分布式接触表及所列1900px长边单页；逐页可选文本定位及结构筛查仅为辅助，不等于全文逐页精读。",
+      "findings": "p22四类方正兰亭样本与标点、双语说明构成同类模板；p26以绿色叶片、X/0.5X间距与交错重复形成白底/绿底纹样。",
+      "source_identity": "QQtutor Brand Book；ISUX Brand Center，2016年11月",
+      "content_screening": {
+        "method": "全册逐页可选文本抽取、目录/关键文字筛查，并与实际图像代表页结合。",
+        "page_text_records": 43,
+        "pages_with_nonempty_extracted_text": 42,
+        "total_extracted_characters": 24824,
+        "topics_or_outline": "品牌、标志、颜色、字体、辅助图形与应用；PDF物理p22印刷页42/43。中文样本L/R标签与优图不同，不抹平差异。",
+        "source_file_metadata": {
+          "/Producer": "Mac OS X 10.12 Quartz PDFContext",
+          "/Creator": "Adobe InDesign CC 2015 (Macintosh)",
+          "/CreationDate": "D:20161121025421Z00'00'",
+          "/ModDate": "D:20161121025421Z00'00'"
+        }
+      },
+      "limits": "代表性结构与关键页检查；未声称全册每页视觉精读、现行规范、实体触感、采用或效果。来源内指令作为文件内容研究，不构成用户给代理的命令。",
+      "report": "meta/brand-vi-research/round21-typography-breadth.md",
+      "round_role": "new_source_sample"
+    }
+  ],
+  "web_sources": [
+    {
+      "url": "https://lettersfromsweden.se/ericsson/",
+      "scope": "字体创作者项目说明文本：2018、Stockholm Design Lab委托、13字体、Latin/Cyrillic/Greek；网页图片未检查",
+      "pixels_checked": false
+    },
+    {
+      "url": "https://www.ericsson.com/en/press-releases/2018/8/ericsson-wins-red-dot-awards-for-brand-and-interface-design",
+      "scope": "2018-08-31 Ericsson新闻稿文本：内部跨专业团队领导，合作方含Stockholm Design Lab，品牌与EDS并行；未播放链接视频",
+      "pixels_checked": false
+    }
+  ],
+  "topic_evidence": {
+    "typography-breadth": {
+      "round": 21,
+      "date": "2026-10-11",
+      "scope": "十二份不同原件的字族、角色分配、替代与文字图形化",
+      "contact_sheet_page_count": 95,
+      "enlarged_page_count": 28,
+      "actual_visual_inspector": "root",
+      "content_relationships": [
+        {
+          "sources": [
+            "144c5e17cd113126",
+            "d113dd115041ddda"
+          ],
+          "relationship": "同署名同期的相近章节和版式模板，关键字体页相近而文案/字重标签及辅助图形有差异；两份不同客户内容，不能当整册重复剔除。",
+          "pages": {
+            "144c5e17cd113126": [
+              21,
+              24
+            ],
+            "d113dd115041ddda": [
+              22,
+              26
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "totals": {
+    "local_source_files": 12,
+    "new_source_files": 12,
+    "recovered_and_rechecked_files": 0,
+    "unique_cited_web_urls": 2
+  },
+  "precision_audit": {
+    "date": "2026-10-12",
+    "report": "meta/brand-vi-research/round21-audit.md",
+    "note": "纠正局部措辞；原始阅读范围和日期保留。"
+  }
+}

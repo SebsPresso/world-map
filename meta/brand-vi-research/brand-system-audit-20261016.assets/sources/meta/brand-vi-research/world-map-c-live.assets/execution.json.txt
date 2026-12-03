@@ -1,0 +1,120 @@
+{
+  "date": "2026-10-16",
+  "status": "local_implementation_and_browser_checks_completed",
+  "record_type": "author_work_retrospectively_structured",
+  "user_direction": "以C持续修订的图谱为主线深化真实首页、文章与不同主题；A/B完整保留；回写骨架和武器库",
+  "target": "existing VitePress site; no remote deployment",
+  "decision": {
+    "mainline": "c",
+    "retained": [
+      "a",
+      "b",
+      "c"
+    ],
+    "authority": "direct_owner_instruction",
+    "first_round_files": "unchanged; preservation.json contains SHA256 fingerprints"
+  },
+  "actual_inputs": [
+    "../world-map-brand-round1.assets/owner-feedback-2026-10-16.json",
+    "../world-map-brand-round1.assets/studio.htm",
+    "before/index.md.txt",
+    "before/aesthetics/index.md.txt",
+    "before/thought/index.md.txt",
+    "before/engineering/index.md.txt"
+  ],
+  "methods": [
+    {
+      "entry": "M09",
+      "definition": "aesthetics/02-methods/translation-generation.md",
+      "input_snapshot": "before/aesthetics/02-methods/translation-generation.md.txt",
+      "input_sha256": "565831c4d3cc0c656592106ab1b5fff1f9b0f20dbebf93fb198803be5bd48235",
+      "reason": "按首页、主题与阅读重新分配表达职责"
+    },
+    {
+      "entry": "M10",
+      "definition": "aesthetics/02-methods/translation-generation.md",
+      "input_snapshot": "before/aesthetics/02-methods/translation-generation.md.txt",
+      "input_sha256": "565831c4d3cc0c656592106ab1b5fff1f9b0f20dbebf93fb198803be5bd48235",
+      "reason": "以真实长标题、密集内容与跨页路径检查实现"
+    },
+    {
+      "entry": "E1",
+      "definition": "aesthetics/brand-vi-operation-library.md",
+      "input_snapshot": "before/aesthetics/brand-vi-operation-library.md.txt",
+      "input_sha256": "408b2d036ba2b7986dbf5b5ff5c348ca4368a9a3ce3880bc43ef56d7c461cf5b",
+      "reason": "为同一品牌生成三种表达强度"
+    },
+    {
+      "entry": "E3",
+      "definition": "aesthetics/brand-vi-operation-library.md",
+      "input_snapshot": "before/aesthetics/brand-vi-operation-library.md.txt",
+      "input_sha256": "408b2d036ba2b7986dbf5b5ff5c348ca4368a9a3ce3880bc43ef56d7c461cf5b",
+      "reason": "检查宽窄容器和实际使用状态"
+    },
+    {
+      "entry": "evaluation-selection / 分开依据、偏好与未知",
+      "definition": "aesthetics/brand-capabilities/evaluation-selection.md",
+      "input_snapshot": "before/aesthetics/brand-capabilities/evaluation-selection.md.txt",
+      "input_sha256": "774f203e4dcb296b9793455dfd0f969138906ebbd4c1c5483d9094cf43451df4",
+      "reason": "保留三套完整基准，接续用户明确选定的C主线"
+    }
+  ],
+  "actual_outputs": [
+    "/.vitepress/theme/RevisionHome.vue",
+    "/.vitepress/theme/RevisionFigure.vue",
+    "/.vitepress/theme/RevisionContext.vue",
+    "/.vitepress/theme/revision.css",
+    "/index.md",
+    "/aesthetics/index.md",
+    "/thought/index.md",
+    "/engineering/index.md"
+  ],
+  "knowledge_integration": {
+    "A2": "保留共同关系，表达强度按任务改变",
+    "A5": "概念同时生成视觉选择与内容责任",
+    "A6": "观看判断、明确授权与下一轮投入分别记录",
+    "M09_E1": "职责、稳定项、退出者与接续者",
+    "M10_E3": "单页几何与跨页行程分别检查",
+    "transfer": "真实内容与路由、维护字段一起接续",
+    "evaluation": "按当前明确授权深化，保留旧判断范围"
+  },
+  "review": {
+    "independent_agent_review": true,
+    "finding": "meta页面父级导航范围错误",
+    "action": "按具体子目录映射；无实际父索引时保留文字标签",
+    "usage_study": false
+  },
+  "handoff": {
+    "consumer": null,
+    "actual_usage_confirmed": false,
+    "entry_points": [
+      "/",
+      "/aesthetics/",
+      "/thought/",
+      "/engineering/",
+      "/aesthetics/brand-creative-mechanisms",
+      "/engineering/change-management"
+    ],
+    "next_questions": [
+      "真实读者从问题到文章是否顺畅",
+      "长时间阅读与识别效果",
+      "其他平台字体及换行",
+      "新主题内容是否需要另一布局分支"
+    ],
+    "editable": "内容、构图、表达强度与实现参数可依当前目标修订，第一轮保全文件另存版本",
+    "on_new_feedback": "先定位支持对象与维度，再按当前授权更新投入方向与受影响页面；历史记录保持原范围"
+  },
+  "verification": {
+    "screen_check": "screen-check.json",
+    "page_width_combinations": 36,
+    "native_controls": "mobile nav, outline, provenance disclosure, persisted appearance",
+    "first_round_hashes": "all match",
+    "topic_bodies": "three preserved byte-for-byte",
+    "frontmatter": "491 files passed",
+    "deadlinks": "530 files, 4538 links, zero deadlinks",
+    "semantic": "943 files, zero errors, two existing warnings",
+    "built_content_links": "15 pages, 1977 links, zero missing targets or anchors",
+    "independent_review": "reported metadata-parent bug fixed and verified; no further blockers",
+    "audience_observation": false
+  }
+}

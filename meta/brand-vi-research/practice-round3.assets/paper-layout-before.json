@@ -1,0 +1,339 @@
+{
+  "cards": [
+    {
+      "family": "response",
+      "ink": "color",
+      "content": "normal",
+      "face": "front",
+      "widthMm": 89.99967447916667,
+      "heightMm": 54.996126302083326,
+      "escaped": [
+        "mp-front-heading",
+        "mp-lines mp-local",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "mp-status",
+        "mp-material",
+        "mp-front-field",
+        "mp-lines",
+        "",
+        "",
+        "",
+        "",
+        "mp-card-footer",
+        "",
+        ""
+      ],
+      "lineRects": [
+        "观察计划 / 尚未形成结果",
+        "假设纸纤维样品；来源待确定。",
+        "构造示意",
+        "样品与记录共同保存",
+        "概念样稿"
+      ]
+    },
+    {
+      "family": "response",
+      "ink": "color",
+      "content": "normal",
+      "face": "back",
+      "widthMm": 89.99967447916667,
+      "heightMm": 54.996126302083326,
+      "escaped": [
+        "mp-card-footer",
+        "",
+        ""
+      ],
+      "lineRects": [
+        "两面使用同一索引",
+        "信息为练习设定"
+      ]
+    },
+    {
+      "family": "response",
+      "ink": "color",
+      "content": "long",
+      "face": "front",
+      "widthMm": 89.99967447916667,
+      "heightMm": 54.996126302083326,
+      "escaped": [
+        "mp-front-heading",
+        "mp-lines mp-local",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "mp-status",
+        "mp-material",
+        "mp-front-field",
+        "mp-lines",
+        "",
+        "",
+        "",
+        "",
+        "mp-card-footer",
+        "",
+        ""
+      ],
+      "lineRects": [
+        "观察计划 / 尚未形成结果",
+        "拟使用未涂布纸纤维；来源、制备方式与规格待确定。",
+        "构造示意",
+        "样品与记录共同保存",
+        "概念样稿"
+      ]
+    },
+    {
+      "family": "response",
+      "ink": "color",
+      "content": "long",
+      "face": "back",
+      "widthMm": 89.99967447916667,
+      "heightMm": 54.996126302083326,
+      "escaped": [
+        "mp-card-footer",
+        "",
+        ""
+      ],
+      "lineRects": [
+        "两面使用同一索引",
+        "信息为练习设定"
+      ]
+    },
+    {
+      "family": "response",
+      "ink": "mono",
+      "content": "normal",
+      "face": "front",
+      "widthMm": 89.99967447916667,
+      "heightMm": 54.996126302083326,
+      "escaped": [
+        "mp-front-heading",
+        "mp-lines mp-local",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "mp-status",
+        "mp-material",
+        "mp-front-field",
+        "mp-lines",
+        "",
+        "",
+        "",
+        "",
+        "mp-card-footer",
+        "",
+        ""
+      ],
+      "lineRects": [
+        "观察计划 / 尚未形成结果",
+        "假设纸纤维样品；来源待确定。",
+        "构造示意",
+        "样品与记录共同保存",
+        "概念样稿"
+      ]
+    },
+    {
+      "family": "response",
+      "ink": "mono",
+      "content": "normal",
+      "face": "back",
+      "widthMm": 89.99967447916667,
+      "heightMm": 54.996126302083326,
+      "escaped": [
+        "mp-card-footer",
+        "",
+        ""
+      ],
+      "lineRects": [
+        "两面使用同一索引",
+        "信息为练习设定"
+      ]
+    },
+    {
+      "family": "response",
+      "ink": "mono",
+      "content": "long",
+      "face": "front",
+      "widthMm": 89.99967447916667,
+      "heightMm": 54.996126302083326,
+      "escaped": [
+        "mp-front-heading",
+        "mp-lines mp-local",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "mp-status",
+        "mp-material",
+        "mp-front-field",
+        "mp-lines",
+        "",
+        "",
+        "",
+        "",
+        "mp-card-footer",
+        "",
+        ""
+      ],
+      "lineRects": [
+        "观察计划 / 尚未形成结果",
+        "拟使用未涂布纸纤维；来源、制备方式与规格待确定。",
+        "构造示意",
+        "样品与记录共同保存",
+        "概念样稿"
+      ]
+    },
+    {
+      "family": "response",
+      "ink": "mono",
+      "content": "long",
+      "face": "back",
+      "widthMm": 89.99967447916667,
+      "heightMm": 54.996126302083326,
+      "escaped": [
+        "mp-card-footer",
+        "",
+        ""
+      ],
+      "lineRects": [
+        "两面使用同一索引",
+        "信息为练习设定"
+      ]
+    },
+    {
+      "family": "index",
+      "ink": "color",
+      "content": "normal",
+      "face": "front",
+      "widthMm": 89.99967447916667,
+      "heightMm": 54.996126302083326,
+      "escaped": [],
+      "lineRects": []
+    },
+    {
+      "family": "index",
+      "ink": "color",
+      "content": "normal",
+      "face": "back",
+      "widthMm": 89.99967447916667,
+      "heightMm": 54.996126302083326,
+      "escaped": [
+        "mp-card-footer",
+        "",
+        ""
+      ],
+      "lineRects": [
+        "两面使用同一索引",
+        "信息为练习设定"
+      ]
+    },
+    {
+      "family": "index",
+      "ink": "color",
+      "content": "long",
+      "face": "front",
+      "widthMm": 89.99967447916667,
+      "heightMm": 54.996126302083326,
+      "escaped": [],
+      "lineRects": []
+    },
+    {
+      "family": "index",
+      "ink": "color",
+      "content": "long",
+      "face": "back",
+      "widthMm": 89.99967447916667,
+      "heightMm": 54.996126302083326,
+      "escaped": [
+        "mp-card-footer",
+        "",
+        ""
+      ],
+      "lineRects": [
+        "两面使用同一索引",
+        "信息为练习设定"
+      ]
+    },
+    {
+      "family": "index",
+      "ink": "mono",
+      "content": "normal",
+      "face": "front",
+      "widthMm": 89.99967447916667,
+      "heightMm": 54.996126302083326,
+      "escaped": [],
+      "lineRects": []
+    },
+    {
+      "family": "index",
+      "ink": "mono",
+      "content": "normal",
+      "face": "back",
+      "widthMm": 89.99967447916667,
+      "heightMm": 54.996126302083326,
+      "escaped": [
+        "mp-card-footer",
+        "",
+        ""
+      ],
+      "lineRects": [
+        "两面使用同一索引",
+        "信息为练习设定"
+      ]
+    },
+    {
+      "family": "index",
+      "ink": "mono",
+      "content": "long",
+      "face": "front",
+      "widthMm": 89.99967447916667,
+      "heightMm": 54.996126302083326,
+      "escaped": [],
+      "lineRects": []
+    },
+    {
+      "family": "index",
+      "ink": "mono",
+      "content": "long",
+      "face": "back",
+      "widthMm": 89.99967447916667,
+      "heightMm": 54.996126302083326,
+      "escaped": [
+        "mp-card-footer",
+        "",
+        ""
+      ],
+      "lineRects": [
+        "两面使用同一索引",
+        "信息为练习设定"
+      ]
+    }
+  ],
+  "passed": false
+}

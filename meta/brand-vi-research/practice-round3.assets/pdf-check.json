@@ -1,0 +1,112 @@
+{
+  "pages": [
+    {
+      "width_mm": 209.88865255555555,
+      "height_mm": 297.0106596111111,
+      "cards": 4,
+      "card_sizes_mm": [
+        [
+          89.95832958506944,
+          55.033331040277766
+        ],
+        [
+          89.95832958506941,
+          55.033331040277766
+        ],
+        [
+          89.95832958506944,
+          55.033331040277766
+        ],
+        [
+          89.95832958506941,
+          55.033331040277766
+        ]
+      ],
+      "contains_fields": true
+    },
+    {
+      "width_mm": 209.88865255555555,
+      "height_mm": 297.0106596111111,
+      "cards": 4,
+      "card_sizes_mm": [
+        [
+          89.95832958506944,
+          55.033331040277716
+        ],
+        [
+          89.95832958506941,
+          55.033331040277716
+        ],
+        [
+          89.95832958506944,
+          55.0333310402778
+        ],
+        [
+          89.95832958506941,
+          55.0333310402778
+        ]
+      ],
+      "contains_fields": true
+    },
+    {
+      "width_mm": 209.88865255555555,
+      "height_mm": 297.0106596111111,
+      "cards": 4,
+      "card_sizes_mm": [
+        [
+          89.95832958506944,
+          55.033331040277716
+        ],
+        [
+          89.95832958506941,
+          55.033331040277716
+        ],
+        [
+          89.95832958506944,
+          55.0333310402778
+        ],
+        [
+          89.95832958506941,
+          55.0333310402778
+        ]
+      ],
+      "contains_fields": true
+    },
+    {
+      "width_mm": 209.88865255555555,
+      "height_mm": 297.0106596111111,
+      "cards": 4,
+      "card_sizes_mm": [
+        [
+          89.95832958506944,
+          55.0333310402778
+        ],
+        [
+          89.95832958506941,
+          55.0333310402778
+        ],
+        [
+          89.95832958506944,
+          55.0333310402778
+        ],
+        [
+          89.95832958506941,
+          55.0333310402778
+        ]
+      ],
+      "contains_fields": true
+    }
+  ],
+  "page_count": 4,
+  "all_fonts_embedded": true,
+  "font_names": [
+    ".SFNS-Regular",
+    "Courier",
+    "Menlo-Regular",
+    "PingFangSC-Medium",
+    "PingFangSC-Regular",
+    "STSongti-SC-Regular"
+  ],
+  "passed": true,
+  "render_note": "Poppler reported Type 3 glyph bounding-box warnings; all four final page renders visually reviewed, no visible missing or clipped glyphs. This is a digital layout proof, not a press-ready PDF."
+}

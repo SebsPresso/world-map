@@ -1,0 +1,744 @@
+{
+  "date": "2026-10-11",
+  "phase": "second detailed commercial art investigation",
+  "method": "Five delegated topic investigations, one root motion supplement, one independent audit. Web URL counts describe citations, not completeness of reading. Original documents, raw photos, sampled frames and video are excluded from the published artifact.",
+  "totals": {
+    "topic_reports": 6,
+    "independent_audits": 1,
+    "unique_web_urls_cited_by_topic_reports": 61,
+    "topic_web_urls_not_in_first_round_topic_index": 43,
+    "local_documents_with_explicit_second_round_page_checks": 2,
+    "new_local_pdf_files_added": 0
+  },
+  "topic_reports": [
+    "meta/brand-vi-research/round2-packaging-release.md",
+    "meta/brand-vi-research/round2-objects-use.md",
+    "meta/brand-vi-research/round2-space-making.md",
+    "meta/brand-vi-research/round2-production-credits.md",
+    "meta/brand-vi-research/round2-history-touchpoints.md",
+    "meta/brand-vi-research/round2-motion-evidence.md"
+  ],
+  "audit_reports": [
+    "meta/brand-vi-research/round2-audit.md"
+  ],
+  "local_page_check_records": [
+    {
+      "file": "【必看027】三顿半Saturnbird Coffee-刘Sir品牌库独家-咖啡.pdf",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【必看027】三顿半Saturnbird Coffee-刘Sir品牌库独家-咖啡.pdf",
+      "source_total_pages": 207,
+      "second_round_agent_reported_visual_checks": [
+        1,
+        15,
+        30,
+        45,
+        60
+      ],
+      "scope_report": "meta/brand-vi-research/round2-objects-use.md",
+      "note": "Reused original document and previously prepared images. This is not a newly added PDF; this list records the second-round declared visual checks only."
+    },
+    {
+      "file": "【必看052】Tagi塔皮2026品牌手册VIS规范【品牌定位】【品牌推广策略】.pdf",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【必看052】Tagi塔皮2026品牌手册VIS规范【品牌定位】【品牌推广策略】.pdf",
+      "source_total_pages": 139,
+      "second_round_agent_reported_visual_checks": [
+        139
+      ],
+      "scope_report": "meta/brand-vi-research/round2-objects-use.md",
+      "note": "Reused original document and previously prepared images. This is not a newly added PDF; this list records the second-round declared visual checks only."
+    }
+  ],
+  "web_source_index": [
+    {
+      "url": "https://ablackcover.com/CHOCDAY",
+      "domain": "ablackcover.com",
+      "scope_reports": [
+        "meta/brand-vi-research/round2-packaging-release.md"
+      ],
+      "not_in_first_round_topic_index": false,
+      "note": "Report text states source role, version/date limits and whether original imagery was viewed. A cited URL is not a certification of all site content."
+    },
+    {
+      "url": "https://archive.animade.tv/work/dropbox-brand-designs",
+      "domain": "archive.animade.tv",
+      "scope_reports": [
+        "meta/brand-vi-research/round2-motion-evidence.md"
+      ],
+      "not_in_first_round_topic_index": false,
+      "note": "Report text states source role, version/date limits and whether original imagery was viewed. A cited URL is not a certification of all site content."
+    },
+    {
+      "url": "https://city.cri.cn/2020-06-19/2543ae32-2418-de4d-5be5-7e92abd8183c.html",
+      "domain": "city.cri.cn",
+      "scope_reports": [
+        "meta/brand-vi-research/round2-production-credits.md"
+      ],
+      "not_in_first_round_topic_index": false,
+      "note": "Report text states source role, version/date limits and whether original imagery was viewed. A cited URL is not a certification of all site content."
+    },
+    {
+      "url": "https://detail.youzan.com/show/goods?alias=35zl6rh6sdfhqvh&from_source=gbox_seo",
+      "domain": "detail.youzan.com",
+      "scope_reports": [
+        "meta/brand-vi-research/round2-packaging-release.md"
+      ],
+      "not_in_first_round_topic_index": true,
+      "note": "Report text states source role, version/date limits and whether original imagery was viewed. A cited URL is not a certification of all site content."
+    },
+    {
+      "url": "https://fangsuo.com/exploring-the-asian-cultures/",
+      "domain": "fangsuo.com",
+      "scope_reports": [
+        "meta/brand-vi-research/round2-production-credits.md"
+      ],
+      "not_in_first_round_topic_index": false,
+      "note": "Report text states source role, version/date limits and whether original imagery was viewed. A cited URL is not a certification of all site content."
+    },
+    {
+      "url": "https://finance.sina.cn/2020-10-22/detail-iiznezxr7351532.d.html",
+      "domain": "finance.sina.cn",
+      "scope_reports": [
+        "meta/brand-vi-research/round2-objects-use.md"
+      ],
+      "not_in_first_round_topic_index": true,
+      "note": "Report text states source role, version/date limits and whether original imagery was viewed. A cited URL is not a certification of all site content."
+    },
+    {
+      "url": "https://finance.sina.cn/2024-07-26/detail-incfmawk5571434.d.html?vt=4",
+      "domain": "finance.sina.cn",
+      "scope_reports": [
+        "meta/brand-vi-research/round2-objects-use.md"
+      ],
+      "not_in_first_round_topic_index": true,
+      "note": "Report text states source role, version/date limits and whether original imagery was viewed. A cited URL is not a certification of all site content."
+    },
+    {
+      "url": "https://florasis.com/blogs/makeup-community/your-florasis-wonderland-welcome-to-our-flagship-store",
+      "domain": "florasis.com",
+      "scope_reports": [
+        "meta/brand-vi-research/round2-space-making.md"
+      ],
+      "not_in_first_round_topic_index": true,
+      "note": "Report text states source role, version/date limits and whether original imagery was viewed. A cited URL is not a certification of all site content."
+    },
+    {
+      "url": "https://goldenhorse.org.tw/fpp/completed/detail/7383",
+      "domain": "goldenhorse.org.tw",
+      "scope_reports": [
+        "meta/brand-vi-research/round2-production-credits.md"
+      ],
+      "not_in_first_round_topic_index": false,
+      "note": "Report text states source role, version/date limits and whether original imagery was viewed. A cited URL is not a certification of all site content."
+    },
+    {
+      "url": "https://jp.florasis.com/blogs/all-blogs/a-dream-in-gold-florasis-wins-at-the-adesign-award-competition",
+      "domain": "jp.florasis.com",
+      "scope_reports": [
+        "meta/brand-vi-research/round2-space-making.md"
+      ],
+      "not_in_first_round_topic_index": true,
+      "note": "Report text states source role, version/date limits and whether original imagery was viewed. A cited URL is not a certification of all site content."
+    },
+    {
+      "url": "https://jp.florasis.com/pages/aaaaa",
+      "domain": "jp.florasis.com",
+      "scope_reports": [
+        "meta/brand-vi-research/round2-space-making.md"
+      ],
+      "not_in_first_round_topic_index": true,
+      "note": "Report text states source role, version/date limits and whether original imagery was viewed. A cited URL is not a certification of all site content."
+    },
+    {
+      "url": "https://k.sina.com.cn/article_1643986137_v61fd3cd901901xwdi.html",
+      "domain": "k.sina.com.cn",
+      "scope_reports": [
+        "meta/brand-vi-research/round2-production-credits.md"
+      ],
+      "not_in_first_round_topic_index": false,
+      "note": "Report text states source role, version/date limits and whether original imagery was viewed. A cited URL is not a certification of all site content."
+    },
+    {
+      "url": "https://m.thepaper.cn/newsDetail_forward_10702815",
+      "domain": "m.thepaper.cn",
+      "scope_reports": [
+        "meta/brand-vi-research/round2-objects-use.md"
+      ],
+      "not_in_first_round_topic_index": false,
+      "note": "Report text states source role, version/date limits and whether original imagery was viewed. A cited URL is not a certification of all site content."
+    },
+    {
+      "url": "https://saturnbird.cn/h-col-112.html",
+      "domain": "saturnbird.cn",
+      "scope_reports": [
+        "meta/brand-vi-research/round2-objects-use.md"
+      ],
+      "not_in_first_round_topic_index": false,
+      "note": "Report text states source role, version/date limits and whether original imagery was viewed. A cited URL is not a certification of all site content."
+    },
+    {
+      "url": "https://socialbeta.com/article/106480",
+      "domain": "socialbeta.com",
+      "scope_reports": [
+        "meta/brand-vi-research/round2-production-credits.md"
+      ],
+      "not_in_first_round_topic_index": false,
+      "note": "Report text states source role, version/date limits and whether original imagery was viewed. A cited URL is not a certification of all site content."
+    },
+    {
+      "url": "https://socialbeta.com/campaign/19080",
+      "domain": "socialbeta.com",
+      "scope_reports": [
+        "meta/brand-vi-research/round2-objects-use.md"
+      ],
+      "not_in_first_round_topic_index": false,
+      "note": "Report text states source role, version/date limits and whether original imagery was viewed. A cited URL is not a certification of all site content."
+    },
+    {
+      "url": "https://svs.gsfc.nasa.gov/13604",
+      "domain": "svs.gsfc.nasa.gov",
+      "scope_reports": [
+        "meta/brand-vi-research/round2-motion-evidence.md"
+      ],
+      "not_in_first_round_topic_index": true,
+      "note": "Report text states source role, version/date limits and whether original imagery was viewed. A cited URL is not a certification of all site content."
+    },
+    {
+      "url": "https://t.cj.sina.com.cn/articles/view/1734726933/6765d515019010bzi",
+      "domain": "t.cj.sina.com.cn",
+      "scope_reports": [
+        "meta/brand-vi-research/round2-objects-use.md"
+      ],
+      "not_in_first_round_topic_index": true,
+      "note": "Report text states source role, version/date limits and whether original imagery was viewed. A cited URL is not a certification of all site content."
+    },
+    {
+      "url": "https://tagiofficial.com/pages/tagi",
+      "domain": "tagiofficial.com",
+      "scope_reports": [
+        "meta/brand-vi-research/round2-objects-use.md"
+      ],
+      "not_in_first_round_topic_index": true,
+      "note": "Report text states source role, version/date limits and whether original imagery was viewed. A cited URL is not a certification of all site content."
+    },
+    {
+      "url": "https://us.burberry.com/reversible-leather-tb-belt-p80718341",
+      "domain": "us.burberry.com",
+      "scope_reports": [
+        "meta/brand-vi-research/round2-history-touchpoints.md"
+      ],
+      "not_in_first_round_topic_index": true,
+      "note": "Report text states source role, version/date limits and whether original imagery was viewed. A cited URL is not a certification of all site content."
+    },
+    {
+      "url": "https://weibo.com/7058837445/NwXrfek9C",
+      "domain": "weibo.com",
+      "scope_reports": [
+        "meta/brand-vi-research/round2-objects-use.md"
+      ],
+      "not_in_first_round_topic_index": false,
+      "note": "Report text states source role, version/date limits and whether original imagery was viewed. A cited URL is not a certification of all site content."
+    },
+    {
+      "url": "https://www.1905.com/mdb/film/2253541/",
+      "domain": "www.1905.com",
+      "scope_reports": [
+        "meta/brand-vi-research/round2-production-credits.md"
+      ],
+      "not_in_first_round_topic_index": true,
+      "note": "Report text states source role, version/date limits and whether original imagery was viewed. A cited URL is not a certification of all site content."
+    },
+    {
+      "url": "https://www.1905.com/mdb/film/2253541/info/",
+      "domain": "www.1905.com",
+      "scope_reports": [
+        "meta/brand-vi-research/round2-production-credits.md"
+      ],
+      "not_in_first_round_topic_index": true,
+      "note": "Report text states source role, version/date limits and whether original imagery was viewed. A cited URL is not a certification of all site content."
+    },
+    {
+      "url": "https://www.1905.com/mdb/film/2253541/performer/",
+      "domain": "www.1905.com",
+      "scope_reports": [
+        "meta/brand-vi-research/round2-production-credits.md"
+      ],
+      "not_in_first_round_topic_index": true,
+      "note": "Report text states source role, version/date limits and whether original imagery was viewed. A cited URL is not a certification of all site content."
+    },
+    {
+      "url": "https://www.1905.com/mdb/film/2253541/video/",
+      "domain": "www.1905.com",
+      "scope_reports": [
+        "meta/brand-vi-research/round2-production-credits.md"
+      ],
+      "not_in_first_round_topic_index": true,
+      "note": "Report text states source role, version/date limits and whether original imagery was viewed. A cited URL is not a certification of all site content."
+    },
+    {
+      "url": "https://www.archdaily.com/990887/super-seed-concept-store-fog-architecture",
+      "domain": "www.archdaily.com",
+      "scope_reports": [
+        "meta/brand-vi-research/round2-space-making.md"
+      ],
+      "not_in_first_round_topic_index": true,
+      "note": "Report text states source role, version/date limits and whether original imagery was viewed. A cited URL is not a certification of all site content."
+    },
+    {
+      "url": "https://www.archiposition.com/items/20220928110724",
+      "domain": "www.archiposition.com",
+      "scope_reports": [
+        "meta/brand-vi-research/round2-space-making.md"
+      ],
+      "not_in_first_round_topic_index": true,
+      "note": "Report text states source role, version/date limits and whether original imagery was viewed. A cited URL is not a certification of all site content."
+    },
+    {
+      "url": "https://www.archiposition.com/items/b9e9be8a76",
+      "domain": "www.archiposition.com",
+      "scope_reports": [
+        "meta/brand-vi-research/round2-objects-use.md"
+      ],
+      "not_in_first_round_topic_index": true,
+      "note": "Report text states source role, version/date limits and whether original imagery was viewed. A cited URL is not a certification of all site content."
+    },
+    {
+      "url": "https://www.behance.net/gallery/189350191/Blank-ME-Global-Rebrand",
+      "domain": "www.behance.net",
+      "scope_reports": [
+        "meta/brand-vi-research/round2-packaging-release.md"
+      ],
+      "not_in_first_round_topic_index": true,
+      "note": "Report text states source role, version/date limits and whether original imagery was viewed. A cited URL is not a certification of all site content."
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1R741187tr/",
+      "domain": "www.bilibili.com",
+      "scope_reports": [
+        "meta/brand-vi-research/round2-production-credits.md"
+      ],
+      "not_in_first_round_topic_index": true,
+      "note": "Report text states source role, version/date limits and whether original imagery was viewed. A cited URL is not a certification of all site content."
+    },
+    {
+      "url": "https://www.brandstar.com.cn/in-depth/7262",
+      "domain": "www.brandstar.com.cn",
+      "scope_reports": [
+        "meta/brand-vi-research/round2-objects-use.md"
+      ],
+      "not_in_first_round_topic_index": true,
+      "note": "Report text states source role, version/date limits and whether original imagery was viewed. A cited URL is not a certification of all site content."
+    },
+    {
+      "url": "https://www.brandstar.com.cn/news/4003",
+      "domain": "www.brandstar.com.cn",
+      "scope_reports": [
+        "meta/brand-vi-research/round2-objects-use.md"
+      ],
+      "not_in_first_round_topic_index": true,
+      "note": "Report text states source role, version/date limits and whether original imagery was viewed. A cited URL is not a certification of all site content."
+    },
+    {
+      "url": "https://www.burberryplc.com/content/dam/burberryplc/corporate/oar-2022-23/business-update-2022-23.pdf",
+      "domain": "www.burberryplc.com",
+      "scope_reports": [
+        "meta/brand-vi-research/round2-history-touchpoints.md"
+      ],
+      "not_in_first_round_topic_index": true,
+      "note": "Report text states source role, version/date limits and whether original imagery was viewed. A cited URL is not a certification of all site content."
+    },
+    {
+      "url": "https://www.burberryplc.com/news/brand/2024/burberry-celebrates-the-rocking-horse-bag-in-a-new-campaign",
+      "domain": "www.burberryplc.com",
+      "scope_reports": [
+        "meta/brand-vi-research/round2-history-touchpoints.md"
+      ],
+      "not_in_first_round_topic_index": true,
+      "note": "Report text states source role, version/date limits and whether original imagery was viewed. A cited URL is not a certification of all site content."
+    },
+    {
+      "url": "https://www.burberryplc.com/news/brand/2024/burberry-opens-a-new-store-in-china",
+      "domain": "www.burberryplc.com",
+      "scope_reports": [
+        "meta/brand-vi-research/round2-history-touchpoints.md"
+      ],
+      "not_in_first_round_topic_index": true,
+      "note": "Report text states source role, version/date limits and whether original imagery was viewed. A cited URL is not a certification of all site content."
+    },
+    {
+      "url": "https://www.burberryplc.com/news/sustainability/2024/a-new-expression-of-core-dressing-by-burberry",
+      "domain": "www.burberryplc.com",
+      "scope_reports": [
+        "meta/brand-vi-research/round2-history-touchpoints.md"
+      ],
+      "not_in_first_round_topic_index": true,
+      "note": "Report text states source role, version/date limits and whether original imagery was viewed. A cited URL is not a certification of all site content."
+    },
+    {
+      "url": "https://www.chocday.com/product/16",
+      "domain": "www.chocday.com",
+      "scope_reports": [
+        "meta/brand-vi-research/round2-packaging-release.md"
+      ],
+      "not_in_first_round_topic_index": true,
+      "note": "Report text states source role, version/date limits and whether original imagery was viewed. A cited URL is not a certification of all site content."
+    },
+    {
+      "url": "https://www.chocday.com/product/48",
+      "domain": "www.chocday.com",
+      "scope_reports": [
+        "meta/brand-vi-research/round2-packaging-release.md"
+      ],
+      "not_in_first_round_topic_index": true,
+      "note": "Report text states source role, version/date limits and whether original imagery was viewed. A cited URL is not a certification of all site content."
+    },
+    {
+      "url": "https://www.chocday.com/product/9",
+      "domain": "www.chocday.com",
+      "scope_reports": [
+        "meta/brand-vi-research/round2-packaging-release.md"
+      ],
+      "not_in_first_round_topic_index": true,
+      "note": "Report text states source role, version/date limits and whether original imagery was viewed. A cited URL is not a certification of all site content."
+    },
+    {
+      "url": "https://www.digitaling.com/articles/883273.html",
+      "domain": "www.digitaling.com",
+      "scope_reports": [
+        "meta/brand-vi-research/round2-space-making.md"
+      ],
+      "not_in_first_round_topic_index": false,
+      "note": "Report text states source role, version/date limits and whether original imagery was viewed. A cited URL is not a certification of all site content."
+    },
+    {
+      "url": "https://www.digitaling.com/projects/213548.html",
+      "domain": "www.digitaling.com",
+      "scope_reports": [
+        "meta/brand-vi-research/round2-packaging-release.md"
+      ],
+      "not_in_first_round_topic_index": true,
+      "note": "Report text states source role, version/date limits and whether original imagery was viewed. A cited URL is not a certification of all site content."
+    },
+    {
+      "url": "https://www.eastgarden.com/worth/",
+      "domain": "www.eastgarden.com",
+      "scope_reports": [
+        "meta/brand-vi-research/round2-space-making.md"
+      ],
+      "not_in_first_round_topic_index": false,
+      "note": "Report text states source role, version/date limits and whether original imagery was viewed. A cited URL is not a certification of all site content."
+    },
+    {
+      "url": "https://www.foodaily.com/articles/27404",
+      "domain": "www.foodaily.com",
+      "scope_reports": [
+        "meta/brand-vi-research/round2-packaging-release.md"
+      ],
+      "not_in_first_round_topic_index": true,
+      "note": "Report text states source role, version/date limits and whether original imagery was viewed. A cited URL is not a certification of all site content."
+    },
+    {
+      "url": "https://www.foodtalks.cn/fbifwowfoodawards/gallery/wowfood/detail/5482",
+      "domain": "www.foodtalks.cn",
+      "scope_reports": [
+        "meta/brand-vi-research/round2-packaging-release.md"
+      ],
+      "not_in_first_round_topic_index": false,
+      "note": "Report text states source role, version/date limits and whether original imagery was viewed. A cited URL is not a certification of all site content."
+    },
+    {
+      "url": "https://www.foodtalks.cn/fbifwowfoodawards/gallery/wowpackaging/detail/4074",
+      "domain": "www.foodtalks.cn",
+      "scope_reports": [
+        "meta/brand-vi-research/round2-packaging-release.md"
+      ],
+      "not_in_first_round_topic_index": true,
+      "note": "Report text states source role, version/date limits and whether original imagery was viewed. A cited URL is not a certification of all site content."
+    },
+    {
+      "url": "https://www.hooyigroup.com/news-?article_id=343",
+      "domain": "www.hooyigroup.com",
+      "scope_reports": [
+        "meta/brand-vi-research/round2-space-making.md"
+      ],
+      "not_in_first_round_topic_index": true,
+      "note": "Report text states source role, version/date limits and whether original imagery was viewed. A cited URL is not a certification of all site content."
+    },
+    {
+      "url": "https://www.leapingcreative.com/2023/02/15/%E8%8A%B1%E8%A5%BF%E5%AD%90%E5%85%A8%E7%90%83%E9%A6%96%E5%AE%B6%E6%97%97%E8%88%B0%E5%BA%97/",
+      "domain": "www.leapingcreative.com",
+      "scope_reports": [
+        "meta/brand-vi-research/round2-space-making.md"
+      ],
+      "not_in_first_round_topic_index": true,
+      "note": "Report text states source role, version/date limits and whether original imagery was viewed. A cited URL is not a certification of all site content."
+    },
+    {
+      "url": "https://www.nasa.gov/centers-and-facilities/kennedy/teams-add-iconic-nasa-worm-logo-to-artemis-ii-rocket-spacecraft/",
+      "domain": "www.nasa.gov",
+      "scope_reports": [
+        "meta/brand-vi-research/round2-history-touchpoints.md"
+      ],
+      "not_in_first_round_topic_index": true,
+      "note": "Report text states source role, version/date limits and whether original imagery was viewed. A cited URL is not a certification of all site content."
+    },
+    {
+      "url": "https://www.nuanque.com/gallery/toys/48592.html",
+      "domain": "www.nuanque.com",
+      "scope_reports": [
+        "meta/brand-vi-research/round2-production-credits.md"
+      ],
+      "not_in_first_round_topic_index": true,
+      "note": "Report text states source role, version/date limits and whether original imagery was viewed. A cited URL is not a certification of all site content."
+    },
+    {
+      "url": "https://www.onsiteclub.com/case/NEW-STORE-DOCUMENTS-BLUSHING-HOUSE-STORE-SZ-2022-10-30",
+      "domain": "www.onsiteclub.com",
+      "scope_reports": [
+        "meta/brand-vi-research/round2-space-making.md"
+      ],
+      "not_in_first_round_topic_index": true,
+      "note": "Report text states source role, version/date limits and whether original imagery was viewed. A cited URL is not a certification of all site content."
+    },
+    {
+      "url": "https://www.onsiteclub.com/case/TAGI-APPLE-POP-UP-STORE-ANAYA-2023-12-18",
+      "domain": "www.onsiteclub.com",
+      "scope_reports": [
+        "meta/brand-vi-research/round2-objects-use.md"
+      ],
+      "not_in_first_round_topic_index": true,
+      "note": "Report text states source role, version/date limits and whether original imagery was viewed. A cited URL is not a certification of all site content."
+    },
+    {
+      "url": "https://www.sandunban.com/h-col-113.html",
+      "domain": "www.sandunban.com",
+      "scope_reports": [
+        "meta/brand-vi-research/round2-objects-use.md"
+      ],
+      "not_in_first_round_topic_index": false,
+      "note": "Report text states source role, version/date limits and whether original imagery was viewed. A cited URL is not a certification of all site content."
+    },
+    {
+      "url": "https://www.saturnbird.cn/",
+      "domain": "www.saturnbird.cn",
+      "scope_reports": [
+        "meta/brand-vi-research/round2-objects-use.md"
+      ],
+      "not_in_first_round_topic_index": false,
+      "note": "Report text states source role, version/date limits and whether original imagery was viewed. A cited URL is not a certification of all site content."
+    },
+    {
+      "url": "https://www.shadowplaymagazine.com/master-itw2/shaking-things-up",
+      "domain": "www.shadowplaymagazine.com",
+      "scope_reports": [
+        "meta/brand-vi-research/round2-history-touchpoints.md"
+      ],
+      "not_in_first_round_topic_index": true,
+      "note": "Report text states source role, version/date limits and whether original imagery was viewed. A cited URL is not a certification of all site content."
+    },
+    {
+      "url": "https://www.siff.com/english/content?aid=import-cms-4041",
+      "domain": "www.siff.com",
+      "scope_reports": [
+        "meta/brand-vi-research/round2-production-credits.md"
+      ],
+      "not_in_first_round_topic_index": true,
+      "note": "Report text states source role, version/date limits and whether original imagery was viewed. A cited URL is not a certification of all site content."
+    },
+    {
+      "url": "https://www.sohu.com/a/439395412_718166",
+      "domain": "www.sohu.com",
+      "scope_reports": [
+        "meta/brand-vi-research/round2-packaging-release.md"
+      ],
+      "not_in_first_round_topic_index": true,
+      "note": "Report text states source role, version/date limits and whether original imagery was viewed. A cited URL is not a certification of all site content."
+    },
+    {
+      "url": "https://www.visitbeijing.com.cn/article/4F8vDXRjIqy",
+      "domain": "www.visitbeijing.com.cn",
+      "scope_reports": [
+        "meta/brand-vi-research/round2-objects-use.md"
+      ],
+      "not_in_first_round_topic_index": true,
+      "note": "Report text states source role, version/date limits and whether original imagery was viewed. A cited URL is not a certification of all site content."
+    },
+    {
+      "url": "https://www.vogue.com.cn/beauty/new-in-store/news_1734091e18baa1ec.html",
+      "domain": "www.vogue.com.cn",
+      "scope_reports": [
+        "meta/brand-vi-research/round2-packaging-release.md"
+      ],
+      "not_in_first_round_topic_index": false,
+      "note": "Report text states source role, version/date limits and whether original imagery was viewed. A cited URL is not a certification of all site content."
+    },
+    {
+      "url": "https://www.wuwu-design.com/detailsblankme",
+      "domain": "www.wuwu-design.com",
+      "scope_reports": [
+        "meta/brand-vi-research/round2-packaging-release.md"
+      ],
+      "not_in_first_round_topic_index": true,
+      "note": "Report text states source role, version/date limits and whether original imagery was viewed. A cited URL is not a certification of all site content."
+    },
+    {
+      "url": "https://www.zcool.com.cn/work/ZNTAzMzY4Njg%3D.html",
+      "domain": "www.zcool.com.cn",
+      "scope_reports": [
+        "meta/brand-vi-research/round2-production-credits.md"
+      ],
+      "not_in_first_round_topic_index": false,
+      "note": "Report text states source role, version/date limits and whether original imagery was viewed. A cited URL is not a certification of all site content."
+    },
+    {
+      "url": "https://www.zhujingbamboo.com/product/44.html",
+      "domain": "www.zhujingbamboo.com",
+      "scope_reports": [
+        "meta/brand-vi-research/round2-objects-use.md"
+      ],
+      "not_in_first_round_topic_index": true,
+      "note": "Report text states source role, version/date limits and whether original imagery was viewed. A cited URL is not a certification of all site content."
+    }
+  ],
+  "reported_original_image_checks": [
+    {
+      "agent": "round2_packaging",
+      "report": "round2-packaging-release",
+      "objects": [
+        "StudioPros/Behance B and AS IS/TO BE application boards",
+        "Blank ME 2022 campaign stills and end card",
+        "Wuwu product design images",
+        "Current official Blank ME cushion product images",
+        "CHOCDAY 2019 project image set",
+        "2021 oat packaging and two shelf photos",
+        "2023 Fresh triangular product/packaging images",
+        "Current Daily Choc Fresh/Milk/Gift images"
+      ],
+      "qualification": "Image descriptions are grounded in the agent's actual inspections. Product renders, shelf images and current shop images have different date/implementation authority."
+    },
+    {
+      "agent": "round2_spaces",
+      "report": "round2-space-making",
+      "objects": [
+        "DOCUMENTS exterior and interior photos",
+        "Florasis full project thumbnail sequence and enlarged facade/circulation/stair/display photos",
+        "Florasis mall-location axonometric",
+        "F.O.G. Super Seed store floorplan and installation photos"
+      ],
+      "qualification": "Florasis Axon is not an interior floorplan or section. Full image-set preview is distinct from enlargement of selected images; no visitor behavior was measured."
+    },
+    {
+      "agent": "root",
+      "report": "round2-motion-evidence",
+      "project": "https://svs.gsfc.nasa.gov/13604",
+      "public_media": "https://svs.gsfc.nasa.gov/vis/a010000/a013600/a013604/Demo-2_b-roll.webm",
+      "current_file_metadata": {
+        "duration_seconds": 125.149,
+        "width": 1280,
+        "height": 720,
+        "fps_approximate": 59.94,
+        "has_audio": true
+      },
+      "exact_source_time_seconds_checked": [
+        0,
+        4,
+        8,
+        12,
+        16,
+        20,
+        24,
+        28,
+        32,
+        36,
+        40,
+        44,
+        48,
+        52,
+        56,
+        60,
+        64,
+        68,
+        72,
+        76,
+        112,
+        116,
+        120,
+        124
+      ],
+      "earlier_sparse_contact_sheet_frames_checked": 13,
+      "qualification": "Actual static frame inspections, not continuous full-video playback or audio listening. Current transcode metadata is not original production date. Public B-roll is not the broadcast template implementation record."
+    },
+    {
+      "agent": "root",
+      "report": "round2-motion-evidence",
+      "project": "https://archive.animade.tv/work/dropbox-brand-designs",
+      "images_checked": [
+        "dropbox-Development.png",
+        "dropbox-Development-2.png",
+        "Dropbox_Collage.png"
+      ],
+      "qualification": "Original static development art inspected. Vimeo playback stream returned 403; no animated frames or continuous playback were inspected."
+    },
+    {
+      "agent": "root",
+      "report": "round2-packaging-release",
+      "objects": [
+        "FBIF5482 triangular chocolate photo",
+        "FBIF5482 triangular packaging photo",
+        "FBIF4074 shelf photo1",
+        "FBIF4074 shelf photo2"
+      ],
+      "qualification": "Independent visual recheck of four source images. Dates remain those in entry metadata, not independent photo capture dates."
+    },
+    {
+      "agent": "root",
+      "report": "round2-space-making",
+      "objects": [
+        "ArchDaily Super Seed 29-photo plus plan contact sheet",
+        "Enlarged Super Seed floorplan"
+      ],
+      "qualification": "The contact sheet was visually inspected; floorplan separately enlarged. This does not establish box movements or visitor behavior."
+    },
+    {
+      "agent": "round2_history and root",
+      "report": "round2-history-touchpoints",
+      "objects": [
+        "NASA first-coat photo",
+        "NASA page composite containing booster photos and Orion image",
+        "Burberry official TB belt image"
+      ],
+      "qualification": "Both delegated agent and root independently inspected source images. Rocking Horse/Hangzhou image requests returned403; those findings are official text-based, not original-image inspection."
+    },
+    {
+      "agent": "round2_production and root",
+      "report": "round2-production-credits",
+      "public_clip": "https://www.bilibili.com/video/BV1R741187tr/",
+      "exact_source_time_seconds_checked": [
+        8,
+        30,
+        60,
+        90,
+        120,
+        150
+      ],
+      "qualification": "Delegated agent inspected six static frames; root independently viewed their contact sheet. No complete feature film or clip playback, and no soundtrack listening. Promotional card in the150-second frame says2019; actual2020 release is established separately."
+    }
+  ],
+  "access_limits": [
+    {
+      "project": "Tagi Aranya Apple Gift House",
+      "details": "Official Weibo unavailable by robots policy; archive-hosted original images returned timeout/403. Physical page139 in the local compilation was inspected. Archive event time does not date the compilation photo."
+    },
+    {
+      "project": "Animade Dropbox video",
+      "details": "Public player embedded, but playback stream unavailable with403; static original development images only."
+    },
+    {
+      "project": "Burberry Rocking Horse and Hangzhou store",
+      "details": "Official text readable, original image URLs returned403; no visual conclusions drawn about unviewed images."
+    },
+    {
+      "project": "MVM2020 original project and Beijing retrospective clip",
+      "details": "MVM direct project access405, searchable creator descriptions only; Beijing embedded video stream502/TLS error, no frame or soundtrack inspection."
+    }
+  ],
+  "visual_record_note": "Production sampling is specified in its topic report; audit findings are recorded separately. No rendering inventory is treated as pages read."
+}

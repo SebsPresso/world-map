@@ -1,0 +1,83 @@
+<section id="wm-grain-perception">
+  <h2>颗粒尺度与局部受光</h2>
+  <div class="viz-grid">
+    <figure>
+      <canvas data-scale="1" role="img" aria-label="灰度纹理，采样间隔为一个CSS像素，直接显示灰度场"></canvas>
+      <figcaption>细灰度 · 1px采样</figcaption>
+    </figure>
+    <figure>
+      <canvas data-scale="4" role="img" aria-label="灰度纹理，采样间隔为四个CSS像素，与第一块使用相同平均灰度和编码值标准差"></canvas>
+      <figcaption>灰度团簇 · 4px采样</figcaption>
+    </figure>
+    <figure>
+      <canvas data-scale="4" data-light="true" role="img" aria-label="使用第二块的同一灰度场作为高度场，加入简化局部侧光，保持相同平均灰度和编码值标准差"></canvas>
+      <figcaption>同一团簇 · 简化侧光</figcaption>
+    </figure>
+  </div>
+</section>
+<style>
+  #wm-grain-perception { --grain-base: light-dark(#b8b8b8,#878787); color:var(--foreground); }
+  #wm-grain-perception figure { margin:0; min-width:0; }
+  #wm-grain-perception canvas { display:block; width:100%; height:180px; background:var(--grain-base); }
+  #wm-grain-perception figcaption { margin-top:10px; }
+  @media (max-width:540px) {
+    #wm-grain-perception .viz-grid { grid-template-columns:1fr; }
+  }
+</style>
+<script>
+(() => {
+  const root=document.getElementById('wm-grain-perception');
+  const canvases=[...root.querySelectorAll('canvas')];
+  const smooth=v=>v*v*(3-2*v);
+  const random=(x,y)=>{
+    let k=Math.imul(x+913,374761393)^Math.imul(y+37,668265263);
+    k=Math.imul(k^(k>>>13),1274126177);
+    return ((k^(k>>>16))>>>0)/4294967295;
+  };
+  function noise(x,y) {
+    const ix=Math.floor(x),iy=Math.floor(y),u=smooth(x-ix),v=smooth(y-iy);
+    const a=random(ix,iy),b=random(ix+1,iy),c=random(ix,iy+1),d=random(ix+1,iy+1);
+    return (a+(b-a)*u)*(1-v)+(c+(d-c)*u)*v;
+  }
+  function field(x,y) { return noise(x,y)*.8+noise(x*2.13+18,y*2.13-42)*.2; }
+  function draw(canvas) {
+    const width=canvas.getBoundingClientRect().width;
+    if(!width)return;
+    const dpr=Math.min(devicePixelRatio||1,2);
+    const w=Math.round(width*dpr),h=Math.round(180*dpr);
+    canvas.width=w;canvas.height=h;
+    const ctx=canvas.getContext('2d');
+    const values=new Float32Array(w*h);
+    const scale=Number(canvas.dataset.scale);
+    let sum=0,squared=0;
+    for(let y=0;y<h;y++) for(let x=0;x<w;x++) {
+      const u=x/dpr/scale,v=y/dpr/scale;
+      let value=field(u,v);
+      if(canvas.dataset.light) {
+        const epsilon=.12;
+        const dx=(field(u+epsilon,v)-field(u-epsilon,v))/(2*epsilon);
+        const dy=(field(u,v+epsilon)-field(u,v-epsilon))/(2*epsilon);
+        const nx=-dx*1.3,ny=-dy*1.3,nz=1;
+        const length=Math.hypot(nx,ny,nz);
+        value=(nx*(-.55)+ny*(-.45)+nz*.704)/length;
+      }
+      values[y*w+x]=value;sum+=value;squared+=value*value;
+    }
+    const mean=sum/values.length,sd=Math.sqrt(squared/values.length-mean*mean);
+    ctx.fillStyle=getComputedStyle(canvas).backgroundColor;
+    ctx.fillRect(0,0,1,1);
+    const center=ctx.getImageData(0,0,1,1).data[0];
+    const image=ctx.createImageData(w,h);
+    for(let i=0;i<values.length;i++) {
+      const gray=Math.max(0,Math.min(255,center+(values[i]-mean)/sd*17));
+      image.data[i*4]=gray;image.data[i*4+1]=gray;image.data[i*4+2]=gray;image.data[i*4+3]=255;
+    }
+    ctx.putImageData(image,0,0);
+  }
+  const render=()=>canvases.forEach(draw);
+  const observer=new ResizeObserver(render);canvases.forEach(canvas=>observer.observe(canvas));
+  const theme=new MutationObserver(render);theme.observe(document.documentElement,{attributes:true,attributeFilter:['class','style','data-theme']});
+  matchMedia('(prefers-color-scheme: dark)').addEventListener('change',render);
+  render();
+})();
+</script>

@@ -1,0 +1,37 @@
+---
+title: 视觉生成与系统的跨题材迁移
+type: stub
+layer: aesthetics
+group: aesthetics
+status: stub
+source: 本项目品牌推导能力盘点与用户确认的待补计划
+last_updated: 2026-10-15
+related:
+  - /aesthetics/brand-capabilities/
+  - /aesthetics/brand-vi-composition-rules
+  - /aesthetics/brand-sensory-direction
+---
+
+# 视觉生成与系统的跨题材迁移
+
+**待补充。**后续完善本项能力的知识、操作与实际验证。补充安排：专项补充。
+
+## 已有基础
+
+已有材料转译、资产配套、多触点和内容变化的试作；换题材、审美目标与媒介后的适用范围仍待检验。
+
+## 待补内容
+
+- 在不同品牌任务中重新选择视觉语言，记录哪些方法保留、改写或失效。
+- 跨语言、复杂内容和多成员身份下的系统协调。
+- 静态、动态、实体与空间之间的转译及替代条件。
+
+## 补充完成条件
+
+用区别于现有纸材料题材的新任务，保存方向、资产、应用与变化输入的比较，明确迁移后的有效范围。
+
+## 相关链接
+
+- [品牌推导能力补充计划](./)
+- [VI组合与变化规则](/aesthetics/brand-vi-composition-rules)
+- [感知方向](/aesthetics/brand-sensory-direction)

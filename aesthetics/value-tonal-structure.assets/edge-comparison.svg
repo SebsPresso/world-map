@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="330" viewBox="0 0 900 330" role="img" aria-labelledby="title desc">
+  <title id="title">同样两端灰阶，不同过渡方式</title>
+  <desc id="desc">左侧较亮和较暗区域以清晰边界相接，右侧相同两端灰阶以宽渐变相接。</desc>
+  <defs><linearGradient id="edge"><stop offset="0" stop-color="#dedede"/><stop offset="0.28" stop-color="#dedede"/><stop offset="0.72" stop-color="#333333"/><stop offset="1" stop-color="#333333"/></linearGradient></defs>
+  <rect width="900" height="330" rx="16" fill="#f4f3ef"/>
+  <g font-family="'Microsoft YaHei',sans-serif" fill="#252525">
+    <text x="38" y="48" font-size="25" font-weight="700">相同明暗端点，不同边缘</text>
+    <text x="38" y="78" font-size="16">观察分离、连接与形体联想，再返回整体构图核对。</text>
+    <rect x="38" y="106" width="396" height="150" fill="#dedede"/>
+    <rect x="236" y="106" width="198" height="150" fill="#333333"/>
+    <rect x="466" y="106" width="396" height="150" fill="url(#edge)"/>
+    <text x="38" y="286" font-size="19">A　清晰分界</text>
+    <text x="466" y="286" font-size="19">B　宽渐变过渡</text>
+    <text x="38" y="315" font-size="15" fill="#555">本项目教学示意：渐变的意义需要结合轮廓、方向与其他区域。</text>
+  </g>
+</svg>

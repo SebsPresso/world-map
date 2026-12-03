@@ -1,0 +1,165 @@
+{
+  "cards": [
+    {
+      "family": "response",
+      "ink": "color",
+      "content": "normal",
+      "face": "front",
+      "widthMm": 89.99967447916667,
+      "heightMm": 54.996126302083326,
+      "escaped": [],
+      "lineRects": []
+    },
+    {
+      "family": "response",
+      "ink": "color",
+      "content": "normal",
+      "face": "back",
+      "widthMm": 89.99967447916667,
+      "heightMm": 54.996126302083326,
+      "escaped": [],
+      "lineRects": []
+    },
+    {
+      "family": "response",
+      "ink": "color",
+      "content": "long",
+      "face": "front",
+      "widthMm": 89.99967447916667,
+      "heightMm": 54.996126302083326,
+      "escaped": [],
+      "lineRects": []
+    },
+    {
+      "family": "response",
+      "ink": "color",
+      "content": "long",
+      "face": "back",
+      "widthMm": 89.99967447916667,
+      "heightMm": 54.996126302083326,
+      "escaped": [],
+      "lineRects": []
+    },
+    {
+      "family": "response",
+      "ink": "mono",
+      "content": "normal",
+      "face": "front",
+      "widthMm": 89.99967447916667,
+      "heightMm": 54.996126302083326,
+      "escaped": [],
+      "lineRects": []
+    },
+    {
+      "family": "response",
+      "ink": "mono",
+      "content": "normal",
+      "face": "back",
+      "widthMm": 89.99967447916667,
+      "heightMm": 54.996126302083326,
+      "escaped": [],
+      "lineRects": []
+    },
+    {
+      "family": "response",
+      "ink": "mono",
+      "content": "long",
+      "face": "front",
+      "widthMm": 89.99967447916667,
+      "heightMm": 54.996126302083326,
+      "escaped": [],
+      "lineRects": []
+    },
+    {
+      "family": "response",
+      "ink": "mono",
+      "content": "long",
+      "face": "back",
+      "widthMm": 89.99967447916667,
+      "heightMm": 54.996126302083326,
+      "escaped": [],
+      "lineRects": []
+    },
+    {
+      "family": "index",
+      "ink": "color",
+      "content": "normal",
+      "face": "front",
+      "widthMm": 89.99967447916667,
+      "heightMm": 54.996126302083326,
+      "escaped": [],
+      "lineRects": []
+    },
+    {
+      "family": "index",
+      "ink": "color",
+      "content": "normal",
+      "face": "back",
+      "widthMm": 89.99967447916667,
+      "heightMm": 54.996126302083326,
+      "escaped": [],
+      "lineRects": []
+    },
+    {
+      "family": "index",
+      "ink": "color",
+      "content": "long",
+      "face": "front",
+      "widthMm": 89.99967447916667,
+      "heightMm": 54.996126302083326,
+      "escaped": [],
+      "lineRects": []
+    },
+    {
+      "family": "index",
+      "ink": "color",
+      "content": "long",
+      "face": "back",
+      "widthMm": 89.99967447916667,
+      "heightMm": 54.996126302083326,
+      "escaped": [],
+      "lineRects": []
+    },
+    {
+      "family": "index",
+      "ink": "mono",
+      "content": "normal",
+      "face": "front",
+      "widthMm": 89.99967447916667,
+      "heightMm": 54.996126302083326,
+      "escaped": [],
+      "lineRects": []
+    },
+    {
+      "family": "index",
+      "ink": "mono",
+      "content": "normal",
+      "face": "back",
+      "widthMm": 89.99967447916667,
+      "heightMm": 54.996126302083326,
+      "escaped": [],
+      "lineRects": []
+    },
+    {
+      "family": "index",
+      "ink": "mono",
+      "content": "long",
+      "face": "front",
+      "widthMm": 89.99967447916667,
+      "heightMm": 54.996126302083326,
+      "escaped": [],
+      "lineRects": []
+    },
+    {
+      "family": "index",
+      "ink": "mono",
+      "content": "long",
+      "face": "back",
+      "widthMm": 89.99967447916667,
+      "heightMm": 54.996126302083326,
+      "escaped": [],
+      "lineRects": []
+    }
+  ],
+  "passed": true
+}

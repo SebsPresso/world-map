@@ -1,0 +1,57 @@
+{
+  "version": "0.1",
+  "status": "provisional_author_selection",
+  "brief_version": "0.2",
+  "priority": "b",
+  "selection_scope": "优先进入公共入口与核心标识的下一轮验证和精修",
+  "basis": [
+    {
+      "type": "owner_instruction",
+      "record": "用户明确选择公共知识品牌",
+      "effect": "问题入口、首次接触与阅读衔接成为重点"
+    },
+    {
+      "type": "local_content_audit",
+      "record": "世界观共同参照及三个并行领域确实存在",
+      "effect": "B的共同参照与分支可由具体内容约束"
+    },
+    {
+      "type": "author_comparison",
+      "record": "B的标记、分支、章节局部路径与阅读定位形成连续职责",
+      "effect": "优先继续B；其通用知识图谱联想仍需比较"
+    },
+    {
+      "type": "screen_implementation_check",
+      "record": "三候选在相应尺寸、标记、入口及边界检查中通过",
+      "effect": "排除已发现的具体实现问题，不单独用于审美排名"
+    },
+    {
+      "type": "reported_historical_owner_feedback",
+      "record": "A的灰度阈口曾获认可",
+      "effect": "保留其视觉基准，不移用为新公共目标下整套胜出的证明"
+    }
+  ],
+  "actions": {
+    "a": "保留完整备选，作为后续受众比较中的历史表达参照",
+    "b": "继续公共入口、核心标记及阅读系统精修；安排陌生读者观察",
+    "c": "保留专题出版与过程表达备选；保持与真实版本状态的分工"
+  },
+  "not_observed": [
+    "陌生读者第一眼理解",
+    "品牌辨认",
+    "受众偏好赢家",
+    "阅读后实际帮助",
+    "独立agent接手",
+    "实物生产"
+  ],
+  "change_history": [
+    {
+      "from": "个人认知体系与对外表达的假设；A初步优先",
+      "to": "公共知识品牌v0.2；B阶段优先",
+      "trigger": "用户明确目标",
+      "what_changed": "简报、公共入口、比较重点和阶段决定",
+      "what_remains": "A局部历史认可、原有真实内容、三候选完整稿"
+    }
+  ],
+  "next_evidence": "同一接触条件先取得自由描述，再给同一实际问题，观察入口选择、阅读与回查；结果可改写当前优先级"
+}

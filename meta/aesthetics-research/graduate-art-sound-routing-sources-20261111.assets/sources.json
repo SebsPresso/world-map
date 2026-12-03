@@ -1,0 +1,613 @@
+{
+  "scope": "第十九批两篇有限文本深读、两篇西美旧例原图补读；Phonotriene与未竟之跃保留候选，另核两条声音候选。",
+  "sources": [
+    {
+      "id": "X01",
+      "case": "summer-solstice",
+      "url": "https://sid.gzarts.edu.cn/info/2398/61804.htm",
+      "read": "official_body_and_html_fields",
+      "supports": [
+        "署名、方案说明；主辅视频为空，推荐字段为否"
+      ],
+      "limits": [
+        "无实物制作、识别或输出运行证据；空字段不证明从未制作"
+      ],
+      "image_viewed": false,
+      "quote": "",
+      "quote_words": 0,
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "X02",
+      "case": "summer-solstice",
+      "url": "https://sid.gzarts.edu.cn/bysjz/ex2024.htm",
+      "read": "official_graduation_index",
+      "supports": [
+        "2024毕业目录及单作入口"
+      ],
+      "limits": [
+        "普通目录，不以通用栏目推定获奖"
+      ],
+      "image_viewed": false,
+      "quote": "",
+      "quote_words": 0,
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "X03",
+      "case": "summer-solstice",
+      "url": "https://sid.gzarts.edu.cn/__local/0/28/F8/F86FAD883BF7EB51CB3263669F5_3B18FE06_D9B12.jpg?e=.jpg",
+      "read": "image_visually_reviewed",
+      "supports": [
+        "项目长图，白底形态与夜景效果；第十六批旧图复看"
+      ],
+      "limits": [
+        "效果呈现，不作制作、实物、运行或生态效果证据"
+      ],
+      "image_viewed": true,
+      "quote": "",
+      "quote_words": 0,
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "X04",
+      "case": "summer-solstice",
+      "url": "https://sid.gzarts.edu.cn/__local/A/0D/53/33CA09786C5BD50AA3E7474FA06_1DCC2939_62B66.jpg?e=.jpg",
+      "read": "image_visually_reviewed",
+      "supports": [
+        "主题横幅，夜景与题名"
+      ],
+      "limits": [
+        "效果呈现，不作制作、实物、运行或生态效果证据"
+      ],
+      "image_viewed": true,
+      "quote": "",
+      "quote_words": 0,
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "X05",
+      "case": "summer-solstice",
+      "url": "https://sid.gzarts.edu.cn/__local/6/B0/67/9C48D131D8E187078C2FC6B0346_B0572C6F_B263.jpg?e=.jpg",
+      "read": "image_visually_reviewed",
+      "supports": [
+        "竖版封面，同一效果视角"
+      ],
+      "limits": [
+        "效果呈现，不作制作、实物、运行或生态效果证据"
+      ],
+      "image_viewed": true,
+      "quote": "",
+      "quote_words": 0,
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "X06",
+      "case": "summer-solstice",
+      "url": "https://sid.gzarts.edu.cn/__local/C/54/3A/E74526F74CF943CECA6059C8AA9_5BAE94F9_1893D.jpg?e=.jpg",
+      "read": "image_visually_reviewed",
+      "supports": [
+        "署名标题卡"
+      ],
+      "limits": [
+        "效果呈现，不作制作、实物、运行或生态效果证据"
+      ],
+      "image_viewed": true,
+      "quote": "",
+      "quote_words": 0,
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "X07",
+      "case": "summer-solstice",
+      "url": "https://sid.gzarts.edu.cn/__local/0/96/F7/84C9EB29C108E974A2EAEEB7314_DF624B2D_49FE9.jpg?e=.jpg",
+      "read": "image_visually_reviewed",
+      "supports": [
+        "导师卡含占位评语，只作排除依据"
+      ],
+      "limits": [
+        "效果呈现，不作制作、实物、运行或生态效果证据"
+      ],
+      "image_viewed": true,
+      "quote": "",
+      "quote_words": 0,
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "W01",
+      "case": "water-as-a-home",
+      "url": "https://graduation.kabk.nl/2023/aleida-van-dijk",
+      "read": "official_body_and_captions",
+      "supports": [
+        "2023 Bachelor Fine Arts，9分钟循环、乐手制作及作者编排；五音箱分层、绘画拼贴媒介尺寸"
+      ],
+      "limits": [
+        "未试听；四类署名声源不能直接配对五音箱；普通毕业目录"
+      ],
+      "image_viewed": false,
+      "quote": "",
+      "quote_words": 0,
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "W02",
+      "case": "water-as-a-home",
+      "url": "https://aleidavandijk.com/",
+      "read": "http_403",
+      "supports": [
+        "官方所链作者入口"
+      ],
+      "limits": [
+        "未取得正文或制作日志"
+      ],
+      "image_viewed": false,
+      "quote": "",
+      "quote_words": 0,
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "W03",
+      "case": "water-as-a-home",
+      "url": "https://graduation.kabk.nl/media/pages/2023/aleida-van-dijk/9a3838bb1e-1687445331/img_3988-1600x-q80-sharpen10.jpg",
+      "read": "image_visually_reviewed",
+      "supports": [
+        "楼梯不同高度至少两只音箱；不是全部五只"
+      ],
+      "limits": [
+        "未听声或核制图工序；原站JPEG不作原作"
+      ],
+      "image_viewed": true,
+      "quote": "",
+      "quote_words": 0,
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "W04",
+      "case": "water-as-a-home",
+      "url": "https://graduation.kabk.nl/media/pages/2023/aleida-van-dijk/4d81b37e1b-1687445202/img_3977-1600x-q80-sharpen10.jpg",
+      "read": "image_visually_reviewed",
+      "supports": [
+        "拼贴整体及接缝、外缘"
+      ],
+      "limits": [
+        "未听声或核制图工序；原站JPEG不作原作"
+      ],
+      "image_viewed": true,
+      "quote": "",
+      "quote_words": 0,
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "W05",
+      "case": "water-as-a-home",
+      "url": "https://graduation.kabk.nl/media/pages/2023/aleida-van-dijk/66cb1ff11c-1687984440/img_4020-1600x-q80-sharpen10.jpg",
+      "read": "image_visually_reviewed",
+      "supports": [
+        "绘画局部纹理与图幅边界"
+      ],
+      "limits": [
+        "未听声或核制图工序；原站JPEG不作原作"
+      ],
+      "image_viewed": true,
+      "quote": "",
+      "quote_words": 0,
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "W06",
+      "case": "water-as-a-home",
+      "url": "https://graduation.kabk.nl/media/pages/2023/aleida-van-dijk/62c6400922-1687445224/img_4003-1600x-q80-sharpen10.jpg",
+      "read": "link_located_not_visually_reviewed",
+      "supports": [
+        "仅定位官网图片地址"
+      ],
+      "limits": [
+        "不计看图数量"
+      ],
+      "image_viewed": false,
+      "quote": "",
+      "quote_words": 0,
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "W07",
+      "case": "water-as-a-home",
+      "url": "https://graduation.kabk.nl/media/pages/2023/aleida-van-dijk/4091e3e3e8-1687985530/img_4001-1600x-q80-sharpen10.jpg",
+      "read": "link_located_not_visually_reviewed",
+      "supports": [
+        "仅定位官网图片地址"
+      ],
+      "limits": [
+        "不计看图数量"
+      ],
+      "image_viewed": false,
+      "quote": "",
+      "quote_words": 0,
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "W08",
+      "case": "water-as-a-home",
+      "url": "https://graduation.kabk.nl/media/pages/2023/aleida-van-dijk/9c56b7c2db-1687445289/img_3998-1600x-q80-sharpen10.jpg",
+      "read": "link_located_not_visually_reviewed",
+      "supports": [
+        "仅定位官网图片地址"
+      ],
+      "limits": [
+        "不计看图数量"
+      ],
+      "image_viewed": false,
+      "quote": "",
+      "quote_words": 0,
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "P01",
+      "case": "phonotriene-candidate",
+      "url": "https://konstfack2026.se/en/master-en/ma-cg/ricardo-lima/",
+      "read": "official_body_and_html",
+      "supports": [
+        "2026硕士陶瓷玻璃毕业档案及文化／仪式意图"
+      ],
+      "limits": [
+        "未核实际演出、发声方法或陶瓷工序"
+      ],
+      "image_viewed": false,
+      "quote": "",
+      "quote_words": 0,
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "P02",
+      "case": "phonotriene-candidate",
+      "url": "https://konstfack2026.se/master/ma-kg/ricardo-lima/",
+      "read": "search_returned_body",
+      "supports": [
+        "同源瑞典文版本"
+      ],
+      "limits": [
+        "非独立佐证，非正文直读"
+      ],
+      "image_viewed": false,
+      "quote": "",
+      "quote_words": 0,
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "P03",
+      "case": "phonotriene-candidate",
+      "url": "https://konstfack2026.se/wp-content/uploads/ma_cg_ricardo_lima_01.jpg",
+      "read": "image_visually_reviewed",
+      "supports": [
+        "粗糙大体量与精细小件、圆洞与纹样"
+      ],
+      "limits": [
+        "照片只支持形态和陈列，不证声学作用、材料配方或工序"
+      ],
+      "image_viewed": true,
+      "quote": "",
+      "quote_words": 0,
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "P04",
+      "case": "phonotriene-candidate",
+      "url": "https://konstfack2026.se/wp-content/uploads/ma_cg_ricardo_lima_02.jpg",
+      "read": "image_visually_reviewed",
+      "supports": [
+        "开口、长条小件及孔列；不命名为已核乐器"
+      ],
+      "limits": [
+        "照片只支持形态和陈列，不证声学作用、材料配方或工序"
+      ],
+      "image_viewed": true,
+      "quote": "",
+      "quote_words": 0,
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "P05",
+      "case": "phonotriene-candidate",
+      "url": "https://konstfack2026.se/wp-content/uploads/ma_cg_ricardo_lima_03.jpg",
+      "read": "image_visually_reviewed",
+      "supports": [
+        "直立、悬吊与地面分置；无演奏动作"
+      ],
+      "limits": [
+        "照片只支持形态和陈列，不证声学作用、材料配方或工序"
+      ],
+      "image_viewed": true,
+      "quote": "",
+      "quote_words": 0,
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "P06",
+      "case": "phonotriene-candidate",
+      "url": "https://konstfack2026.se/en/events/",
+      "read": "search_returned_body",
+      "supports": [
+        "5月15／16日16:00演出安排"
+      ],
+      "limits": [
+        "日程不等于实际发生；未核持续时间或参与角色"
+      ],
+      "image_viewed": false,
+      "quote": "",
+      "quote_words": 0,
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "P07",
+      "case": "phonotriene-candidate",
+      "url": "https://www.konstfack.se/en/News/Calendar/2026/CRAFT-Master-Degree-Exhibition/",
+      "read": "search_returned_body",
+      "supports": [
+        "Ricardo Lima列入CRAFT硕士展名单"
+      ],
+      "limits": [
+        "四月公告未逐作列题，不证明本作参加四月展"
+      ],
+      "image_viewed": false,
+      "quote": "",
+      "quote_words": 0,
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "P08",
+      "case": "phonotriene-candidate",
+      "url": "https://www.instagram.com/andycalabozo/",
+      "read": "fetch_throttled",
+      "supports": [
+        "官方回链的作者入口"
+      ],
+      "limits": [
+        "未读取帖子或媒体；不作新增工序证据"
+      ],
+      "image_viewed": false,
+      "quote": "",
+      "quote_words": 0,
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "C01",
+      "case": "xafa-old-and-candidate",
+      "url": "https://publicart.xafa.edu.cn/info/1013/7193.htm",
+      "read": "official_body_reread",
+      "supports": [
+        "三件的署名、材质、奖项与尺寸字段；作品阐述"
+      ],
+      "limits": [
+        "确切毕业届别未知；未竟之跃尺寸排字有误，不自行修正或按图排序分配"
+      ],
+      "image_viewed": false,
+      "quote": "",
+      "quote_words": 0,
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "C02",
+      "case": "peach-mountain",
+      "url": "https://publicart.xafa.edu.cn/__local/D/CE/F5/20FF72B5938AC757690987EC9AF_38A39343_7CE18.png",
+      "read": "image_individually_reviewed",
+      "supports": [
+        "向桃山斜视及底部反射"
+      ],
+      "limits": [
+        "原站发布图；未核工序、内部连接、受力或原物尺寸"
+      ],
+      "image_viewed": true,
+      "quote": "",
+      "quote_words": 0,
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "C03",
+      "case": "peach-mountain",
+      "url": "https://publicart.xafa.edu.cn/__local/4/5A/5F/B06B43573768E76B7D80AAAA4FD_733D870E_7DF0F.png",
+      "read": "image_individually_reviewed",
+      "supports": [
+        "向桃山前后遮挡与不同表面"
+      ],
+      "limits": [
+        "原站发布图；未核工序、内部连接、受力或原物尺寸"
+      ],
+      "image_viewed": true,
+      "quote": "",
+      "quote_words": 0,
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "C04",
+      "case": "peach-mountain",
+      "url": "https://publicart.xafa.edu.cn/__local/F/B4/A0/672F7D09A1A850B0DC81D7BB949_32F70DAC_7F527.png",
+      "read": "image_individually_reviewed",
+      "supports": [
+        "向桃山横向总览，图中八个陈列单元"
+      ],
+      "limits": [
+        "原站发布图；未核工序、内部连接、受力或原物尺寸"
+      ],
+      "image_viewed": true,
+      "quote": "",
+      "quote_words": 0,
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "C05",
+      "case": "peach-mountain",
+      "url": "https://publicart.xafa.edu.cn/__local/2/F7/3A/F3F609653AE888601B221D36259_E7095FBD_7E536.png",
+      "read": "image_individually_reviewed",
+      "supports": [
+        "向桃山另一斜视；不由前后虚实推材料性质"
+      ],
+      "limits": [
+        "原站发布图；未核工序、内部连接、受力或原物尺寸"
+      ],
+      "image_viewed": true,
+      "quote": "",
+      "quote_words": 0,
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "C06",
+      "case": "winged-spiral",
+      "url": "https://publicart.xafa.edu.cn/__local/D/B5/CC/EBBC0042FD8DC97A3F3F2D553AE_569D225F_826C7.png",
+      "read": "image_individually_reviewed",
+      "supports": [
+        "翼螺灵姿卷曲形体近景"
+      ],
+      "limits": [
+        "原站发布图；未核工序、内部连接、受力或原物尺寸"
+      ],
+      "image_viewed": true,
+      "quote": "",
+      "quote_words": 0,
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "C07",
+      "case": "winged-spiral",
+      "url": "https://publicart.xafa.edu.cn/__local/1/4F/CB/8C2299E847AADFC086C3CBF7935_774737CD_D0E04.png",
+      "read": "image_individually_reviewed",
+      "supports": [
+        "翼螺灵姿三体分置悬吊总览"
+      ],
+      "limits": [
+        "原站发布图；未核工序、内部连接、受力或原物尺寸"
+      ],
+      "image_viewed": true,
+      "quote": "",
+      "quote_words": 0,
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "C08",
+      "case": "winged-spiral",
+      "url": "https://publicart.xafa.edu.cn/__local/4/FE/36/74171951C4CF84AA013C8CDE247_7462D253_DC178.png",
+      "read": "image_contact_sheet_review",
+      "supports": [
+        "翼螺灵姿近似同一总览构图；不算新增独立视角"
+      ],
+      "limits": [
+        "原站发布图；未核工序、内部连接、受力或原物尺寸"
+      ],
+      "image_viewed": true,
+      "quote": "",
+      "quote_words": 0,
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "C09",
+      "case": "winged-spiral",
+      "url": "https://publicart.xafa.edu.cn/__local/9/B2/D6/6CA7DD4D5030315CD383A4AC82A_2F05C782_9B96C.png",
+      "read": "image_individually_reviewed",
+      "supports": [
+        "翼螺灵姿展开面近景"
+      ],
+      "limits": [
+        "原站发布图；未核工序、内部连接、受力或原物尺寸"
+      ],
+      "image_viewed": true,
+      "quote": "",
+      "quote_words": 0,
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "C10",
+      "case": "unfinished-leap-candidate",
+      "url": "https://publicart.xafa.edu.cn/__local/8/8B/F8/E661AA2A2A9551AADDD310DB8EB_8F85F974_1371F.jpg",
+      "read": "image_contact_sheet_review",
+      "supports": [
+        "未竟之跃组照；含多件，次序不作动作时间线"
+      ],
+      "limits": [
+        "原站发布图；未核工序、内部连接、受力或原物尺寸"
+      ],
+      "image_viewed": true,
+      "quote": "",
+      "quote_words": 0,
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "C11",
+      "case": "unfinished-leap-candidate",
+      "url": "https://publicart.xafa.edu.cn/__local/D/F4/98/9A97865742C36EEF9168711564F_45E2FF23_1DC74.jpg",
+      "read": "image_contact_sheet_review",
+      "supports": [
+        "未竟之跃重复片状轮廓局部"
+      ],
+      "limits": [
+        "原站发布图；未核工序、内部连接、受力或原物尺寸"
+      ],
+      "image_viewed": true,
+      "quote": "",
+      "quote_words": 0,
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "C12",
+      "case": "unfinished-leap-candidate",
+      "url": "https://publicart.xafa.edu.cn/__local/B/C0/4C/38DE31869E76E6AB99AB0C29471_1381DD64_1CBED.jpg",
+      "read": "image_contact_sheet_review",
+      "supports": [
+        "未竟之跃拱形局部"
+      ],
+      "limits": [
+        "原站发布图；未核工序、内部连接、受力或原物尺寸"
+      ],
+      "image_viewed": true,
+      "quote": "",
+      "quote_words": 0,
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "C13",
+      "case": "unfinished-leap-candidate",
+      "url": "https://publicart.xafa.edu.cn/__local/5/1A/15/8590E137103132B6789D30D5DA3_8E1692C7_1F6A0.jpg",
+      "read": "image_individually_reviewed",
+      "supports": [
+        "未竟之跃拱形局部；不由尖薄表面推制作工序"
+      ],
+      "limits": [
+        "原站发布图；未核工序、内部连接、受力或原物尺寸"
+      ],
+      "image_viewed": true,
+      "quote": "",
+      "quote_words": 0,
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "S01",
+      "case": "sound23-p2-candidate",
+      "url": "https://graduation.kabk.nl/2023/christian-schwarz",
+      "read": "official_body",
+      "supports": [
+        "题名Somewhere Around 900MHz、2023 Bachelor ArtScience、作者对数据转声的陈述"
+      ],
+      "limits": [
+        "未读论文或图像；未运行或收集设备数据，不把非自愿输入当共同授权"
+      ],
+      "image_viewed": false,
+      "quote": "",
+      "quote_words": 0,
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "S02",
+      "case": "sound23-p4-candidate",
+      "url": "https://www.2023.graduateshow.eca.ed.ac.uk/portfolio/owen-mcdonnell",
+      "read": "official_body",
+      "supports": [
+        "2023 MSc Sound Design作品集含2022 Asteria合作及2022课程配乐"
+      ],
+      "limits": [
+        "2023目录不将2022课程／合作项目自动变成2023终期毕业作；未看视频"
+      ],
+      "image_viewed": false,
+      "quote": "",
+      "quote_words": 0,
+      "checked_date": "2026-11-11"
+    }
+  ]
+}

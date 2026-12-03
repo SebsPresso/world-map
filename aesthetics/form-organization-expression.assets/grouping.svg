@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="284" viewBox="0 0 1000 284" role="img" aria-labelledby="title desc">
+<title id="title">接近与相似的合作和竞争</title><desc id="desc">每幅六个圆点。第一幅由间隔提供配对，第二幅由明暗提供配对，第三幅明暗与间隔产生不同分组线索。教学变式，未声称实验结果。</desc>
+<rect width="1000" height="284" fill="#f4eee5"/>
+<g font-family="sans-serif" fill="#332b28">
+<g transform="translate(22,0)"><text x="12" y="42" font-size="22">接近</text><line x1="12" y1="61" x2="300" y2="61" stroke="#b8aa9b"/>
+<circle cx="32" cy="125" r="10" fill="#332b28"/>
+<circle cx="64" cy="125" r="10" fill="#332b28"/>
+<circle cx="136" cy="125" r="10" fill="#332b28"/>
+<circle cx="168" cy="125" r="10" fill="#332b28"/>
+<circle cx="240" cy="125" r="10" fill="#332b28"/>
+<circle cx="272" cy="125" r="10" fill="#332b28"/>
+<text x="12" y="190" font-size="16">间隔提供两两成组的线索</text></g>
+<g transform="translate(352,0)"><text x="12" y="42" font-size="22">相似</text><line x1="12" y1="61" x2="300" y2="61" stroke="#b8aa9b"/>
+<circle cx="32" cy="125" r="10" fill="#332b28"/>
+<circle cx="80" cy="125" r="10" fill="#332b28"/>
+<circle cx="128" cy="125" r="10" fill="#a89d90"/>
+<circle cx="176" cy="125" r="10" fill="#a89d90"/>
+<circle cx="224" cy="125" r="10" fill="#332b28"/>
+<circle cx="272" cy="125" r="10" fill="#332b28"/>
+<text x="12" y="190" font-size="16">等间隔，明暗提供分组线索</text></g>
+<g transform="translate(682,0)"><text x="12" y="42" font-size="22">因素竞争</text><line x1="12" y1="61" x2="300" y2="61" stroke="#b8aa9b"/>
+<circle cx="32" cy="125" r="10" fill="#332b28"/>
+<circle cx="64" cy="125" r="10" fill="#a89d90"/>
+<circle cx="136" cy="125" r="10" fill="#a89d90"/>
+<circle cx="168" cy="125" r="10" fill="#332b28"/>
+<circle cx="240" cy="125" r="10" fill="#332b28"/>
+<circle cx="272" cy="125" r="10" fill="#a89d90"/>
+<text x="12" y="190" font-size="16">间隔与明暗支持不同的组合</text></g>
+<text x="34" y="250" font-size="14">依据Wertheimer知觉组织问题自绘；用于观察和讨论，非观者实验结果。</text></g></svg>

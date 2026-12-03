@@ -1,0 +1,156 @@
+# 非商业主体 VI：十个样本横向对读
+
+> **⚠️ 本报告由父会话重建，不是 agent 原报告。**
+>
+> 原 agent（`bg_82947e74`）完成了全部取证——十份全部通览、几十页高分辨率转写、偏移实测——但在写报告文件之前结束，`REPORT-PUBLIC.md` 未落盘。补写任务 `bg_c92c1de5` 又因 `net::ERR_CONNECTION_CLOSED` 失败。
+>
+> 取证产物**全部保留**在 `/tmp/vipub/`（42 张渲染图、9 份文本层）。本报告由父会话依据「agent 过程记录 ＋ 父会话亲自目视复核」重建。
+
+## 证据等级标注（全文通用）
+
+| 标记 | 含义 |
+|---|---|
+| **【父验】** | 父会话本轮亲自打开渲染图目视确认 |
+| **【转述】** | agent 过程记录中声称已目视，父会话**未**独立复核 |
+| **【文本】** | 文本层可读处交叉核对（已确认这些文件文本层无替换密码） |
+
+---
+
+## 一句话结论
+
+**非商业主体的一致性不是靠「品牌收益」，是靠「合法性」和「对外解释」两件事；它的约束生效机制也与商业主体不同——用角色而不是用 KPI。**
+
+---
+
+## 对账表：封存答案 vs 实测
+
+封存时间 2026-10-14 14:20，在打开任何 PDF 之前写定。
+
+| # | 封存预判 | 结果 | 关键证据 |
+|---|---|---|---|
+| Q1 | 理由句会写出来 | **部分成立** | CUNY、WWF、SETU 均写；NSW、EMN、NatGeo 未见 |
+| Q2 | 页数由主体规模决定 | **证伪** | NSW 6p vs HKUST 144p，差 24 倍；**akbild 把页数花在秘书信函惯例上**【转述】 |
+| Q3 | 执行者有名字 | **成立但形式不同** | HKUST 点名部门、SETU **点名角色而非人**【转述】 |
+| Q4 | 会有乙方署名 | **一半成立** | akbild **版权归代理 Beton**【父验】；但 NSW、HKUST **无代理**【父验】 |
+| Q5 | 多语言是独有难点 | **未检验** | 本轮未取得决定性证据 |
+| Q6 | 合同层是采购 | **成立** | UCL p28 指向 `ucl.ac.uk/procurement/agreements`【文本】 |
+| — | **「商业 vs 公共」分界线** | **降级**（与封存预判一致） | 见下节 |
+
+> **预判被自己兑现了**：封存时写的是「降级——保留为处境类别，不作为分类维度」。实测支持这个判决。**这是本项目第一次出现封存预判准确且被验证的情况。**
+
+---
+
+## 核心判决：「商业 vs 公共」分界线降级
+
+分界线**不是错的**，但它**不是最有解释力的**。真正的分界不是「卖不卖东西」，而是：
+
+> **有没有一个必须向外部陌生人解释自己的品牌故事的需求。**
+
+依据：
+
+- **NSW 政府**（卖不卖东西：不卖）——**不解释自己**，只给授权规则
+- **WWF**（不卖东西，但**必须向捐赠者解释自己**）——理由句写得最直白【转述】
+- **SETU**——理由是**同行竞争者之间的证据性信任**，并附**禁止贬低同行**条款【转述】
+
+> 州政府与基金会都是「非商业」，但它们写出的东西完全不同。**「非商业」这个标签内部方差，和商业主体一样大。**
+
+---
+
+## 三条自验证据（父会话亲验）
+
+### 1. NSW 政府：连自己的机构用都要书面同意 —— 且用「去官网确认最新版」代替版号
+
+**【父验】200dpi，`【手册VI 1014】` p6**
+
+> `© Crown in right of NSW through the Department of Customer Service 2022.`
+>
+> `This publication is copyright. Other than for the purposes of and subject to the conditions prescribed under the Copyright Act, no part of it may, in any form or by any means, be reproduced, altered, manipulated, stored in a retrieval system or transmitted without prior written consent of the copyright owner. **Any inquiries relating to consents and use of this publication, including by NSW Government agencies must be addressed to NSW Government branding, Department of Customer Service.**`
+>
+> `This document is subject to regular review and updating. **Please visit nsw.gov.au to ensure you have the latest version.**`
+>
+> `Email nswgovbranding@customerservice.nsw.gov.au`
+
+三点值得记：
+
+1. **版权主体是「NSW 的王冠」而不是某个部门**——公共主体的版权写法与商业公司完全不同。
+2. **NSW 政府自己的机构用这份文件，也要向 brand team 申请书面同意**——**它把自己也当成了外部使用者**。
+3. **它给出了更新机制，却不给版号**——「请去官网确认最新版」。
+
+> 第 3 点与模式三十七「给不给日期是执行信号」呼应：**NSW 给了「去哪拿」，没给「现在这版是哪版」。** 蔚来 398 页给日期 0 条，NSW 连「去哪拿」都给了——**两种沉默，两种代价。**
+
+### 2. akbild（维也纳美术学院）：版权归设计公司，不归学院
+
+**【父验】`© 2022 Beton, office@beton.studio`**
+
+一件公立艺术院校的 VI 手册，**版权归设计事务所**。
+
+这直接加固了既有的「文件所有权轴」（M Stand 页眉「Brand Solution Library」、文新署「大碗品牌工作室 / Brand director」、苏州博物馆水印「新世相｜千鲤文化」）。
+
+> **三个公共／半公共主体的 VI，署名都落在外部公司上。**
+> 这不是疏漏——**是 VI 交付物的默认产权安排。**
+
+另【转述】：akbild 有一整章写**日期与时间、电话与地址、货币与英式拼写惯例**——**页数花在秘书信函惯例上，不是品牌抱负上。**
+
+### 3. CUNY：一个已经定稿的手册里留着未填的 `xxxx`
+
+**【父验】`【手册VI 259】` 物理 p8 = 印刷 p6**
+
+> `...the pentagon enclosing the CUNY letters, created in **xxxx** and used until the end of 2004.`
+
+**一个占位符活到了定稿版本里。**
+
+同页三个禁用标识，第三个是 **PSC-CUNY WELFARE FUND** 印章（Professional Staff Congress 工会基金会）——**禁的是「看起来像学校但不是学校」的机构**。
+
+---
+
+## 其余七份（agent 目视，父会话文本层交叉）
+
+| 文件 | 页数 | 一致性理由 | 执行者 / 生效机制 | 署名归属 | 合同层 |
+|---|---:|---|---|---|---|
+| NSW 政府 | **6** | 不写理由，只给授权规则 | `nswgovbranding@customerservice.nsw.gov.au`【父验】 | **Crown in right of NSW，无代理**【父验】 | 无 |
+| CUNY | 54 | **区分外部受众与内部受众**【转述】 | — | — | 无 |
+| HKUST | **144** | — | **Public Affairs Office 署名，无代理**【转述】；p107 共用 logo「must go through proper approval process based on **Policy on University Logo Usage**」【文本】→ **又是转交到另一份文件** | 自有部门【转述】 | 无 |
+| SETU | 49 | **同行竞争者之间的证据性信任 ＋ 禁止贬低同行**【转述】 | 许可闸门**点名角色而非人**【转述】；最小尺寸 **15mm / 45px**（500dpi 已验）【转述】 | — | 无 |
+| akbild | 32 | — | — | **代理 Beton**【父验】 | 有 |
+| UCL | 38 | — | p28 指向 `procurement/agreements`【文本】 | — | **采购，不是合同** |
+| EMN 欧洲博物馆之夜 | **12** | 不写 | 12 页全部通览【转述】 | **封底完整代理署名块**；版权页只有工作室标 ＋ 两个人名 ＋ 手机号，**无职务、无版权行**【转述】 | 无 |
+| NatGeo | 113 | 使命 | — | 联系方式是 **fox.com**（母公司域名，非杂志） | 无 |
+| WWF | 18 | 理由句最直白【转述】 | — | — | 无 |
+| BAFTA | 34 | — | **代理／版权文本零命中**【转述】 | — | 无 |
+
+---
+
+## 三条可迁移条目
+
+1. **公共主体把自己也当成外部使用者。**
+   NSW 政府规定「including by NSW Government agencies」必须书面申请。**它对内部部门与对外部广告商用的是同一道闸门。**
+
+2. **代理署名是 VI 的默认产权安排，不是例外。**
+   akbild 版权归 Beton、EMN 封底整块代理署名、苏州博物馆水印千鲤文化、文新署署「大碗品牌工作室」——**至少四个样本，署名都落在外部公司上**。判断一份 VI 的真实所有者，**看版权行，不看封面**。
+
+3. **「去哪拿最新版」不等于「给你版本号」。**
+   NSW 写了 `visit nsw.gov.au to ensure you have the latest version`，**却不印版号**。这与蔚来 398 页给日期 0 条是同一类空缺的不同变体。**给更新渠道是廉价的，给版本号要承担后果。**
+
+---
+
+## 库源偏差：页数到底由什么决定
+
+**证伪了「页数＝主体规模」。**
+
+- NSW **6 页** vs HKUST **144 页**，差 24 倍，两者都是政府／高校
+- akbild 32 页里**有一整章写日期格式、电话地址、货币与英式拼写**
+- NatGeo **113 页**却联系方式落在母公司域名
+
+**结论：页数由「职责范围的宽窄」决定，不由主体规模决定。** akbild 是极端样本——它需要规定的不只是标志怎么用，还有**一封信怎么写**。
+
+> 这个发现对本项目有直接影响：**页数不能用来当样本的代表性强弱指标。** 一份 6 页的州政府文件完全可能比一份 144 页的更有代表性。
+
+---
+
+## 诚实边界
+
+- **本报告为父会话重建**，agent 原报告缺失。agent 过程记录中声称的目视转写，除标 **【父验】** 的三条外**均未经父会话独立复核**。
+- Q5（多语言／多校区）**本轮未取得决定性证据**，该栏留空。
+- 偏移实测：HKUST **+3（61 个锚点全部一致，零例外）**【转述】、CUNY **+2**【转述】、SETU **0**【转述】。**均未经父会话复核。**
+- 「HKUST p107 五阶段签核链」这一条**父会话文本层检索未能复现**，只在文本层找到 approval process 引用。**该条按未证实处理。**
+- 十份中 BAFTA、EMN、NatGeo 的「代理／版权零命中」**是 agent 的检索结论，父会话未逐页通览**。

@@ -1,0 +1,186 @@
+{
+  "date": "2026-10-16",
+  "original_content_modified": false,
+  "source_files": [
+    {
+      "path": "aesthetics/brand-vi-working-conclusions.md",
+      "sha256": "f16ee28973a0420b00ed230aa087077c2fe8d72c5141a85bcd9dd04428b5db21",
+      "bytes": 12348,
+      "role": "审查对象或交叉依据；不代表全文每句已获理论验证"
+    },
+    {
+      "path": "aesthetics/texture-material-perception.md",
+      "sha256": "6c23ff9e1fa601615f24ccdd5c37b77ff6bb21f5ec5c3e96800b4efd3b7774cd",
+      "bytes": 44096,
+      "role": "审查对象或交叉依据；不代表全文每句已获理论验证"
+    },
+    {
+      "path": "aesthetics/brand-form-critique.md",
+      "sha256": "6f9af84559ee537fd4e87b33d012c6fa88694bd4da1fb906ad3f187b9944dcea",
+      "bytes": 5112,
+      "role": "审查对象或交叉依据；不代表全文每句已获理论验证"
+    },
+    {
+      "path": "aesthetics/brand-sensory-direction.md",
+      "sha256": "0387fae98da84fd2705c1314f5ed8f459b97cb58c985b655192090b6708e3fca",
+      "bytes": 18307,
+      "role": "审查对象或交叉依据；不代表全文每句已获理论验证"
+    },
+    {
+      "path": "aesthetics/02-methods/translation-generation.md",
+      "sha256": "0e36729b5ec08f36064a33fb88fb629607de87dc4e2add4ae677a6532ddccb6d",
+      "bytes": 8311,
+      "role": "审查对象或交叉依据；不代表全文每句已获理论验证"
+    },
+    {
+      "path": "aesthetics/brand-vi-typography-system.md",
+      "sha256": "22c52e1c255901606560c7999267ae89e07f51805899a686ed487bd97e4e23d0",
+      "bytes": 12807,
+      "role": "审查对象或交叉依据；不代表全文每句已获理论验证"
+    },
+    {
+      "path": "aesthetics/brand-capabilities/strategy-to-concept.md",
+      "sha256": "098ac6dbaa13c527a401d05e0ed260afea16cc4eab7977b9b097c16174bdac44",
+      "bytes": 15882,
+      "role": "审查对象或交叉依据；不代表全文每句已获理论验证"
+    },
+    {
+      "path": "aesthetics/realm-conception.md",
+      "sha256": "4a1358384c02b191372dfbcad9b2ffc8ea33a699e8468b53199da0fe2323dd71",
+      "bytes": 7288,
+      "role": "审查对象或交叉依据；不代表全文每句已获理论验证"
+    },
+    {
+      "path": "aesthetics/perception-body-mediation.md",
+      "sha256": "acab527244c2900c8f3731cfd60ce8301e55a3f34d44e51659447cb08d89b212",
+      "bytes": 4883,
+      "role": "审查对象或交叉依据；不代表全文每句已获理论验证"
+    },
+    {
+      "path": "aesthetics/maintenance-labor.md",
+      "sha256": "929eda6021747ec9c33a4df211c10038aa2c7a0a906df30d5d4021dc1f2ecb56",
+      "bytes": 5376,
+      "role": "审查对象或交叉依据；不代表全文每句已获理论验证"
+    },
+    {
+      "path": "aesthetics/brand-capabilities/evaluation-selection.md",
+      "sha256": "f3771410f29a55ce9c144bd69108201d3d1ea635ade7b5878e59a62208e9636e",
+      "bytes": 18291,
+      "role": "审查对象或交叉依据；不代表全文每句已获理论验证"
+    },
+    {
+      "path": "aesthetics/color-relations-perception.md",
+      "sha256": "51339fb1b35ca288d455219bf12840801bbd140a955bc6f4ce956aa788228b55",
+      "bytes": 34524,
+      "role": "审查对象或交叉依据；不代表全文每句已获理论验证"
+    },
+    {
+      "path": "aesthetics/brand-capabilities/logo-wordmark-craft.md",
+      "sha256": "67e81a9525dbefb7c27809402b2645b6a115f1c4b993e21c3942c7c3748a0a05",
+      "bytes": 10793,
+      "role": "审查对象或交叉依据；不代表全文每句已获理论验证"
+    },
+    {
+      "path": "aesthetics/life-environment.md",
+      "sha256": "6f760f6f9d6837436e6c326a2b930e39d6ff7525dc5456e0e4a216ce77da142f",
+      "bytes": 5564,
+      "role": "审查对象或交叉依据；不代表全文每句已获理论验证"
+    },
+    {
+      "path": "aesthetics/brand-capabilities/research-strategy.md",
+      "sha256": "78509558b897f62e4a2828ec1484caaaa77f733c73ccd95f7f0d93a21317e8f3",
+      "bytes": 9684,
+      "role": "审查对象或交叉依据；不代表全文每句已获理论验证"
+    },
+    {
+      "path": "aesthetics/brand-capabilities/production-handoff.md",
+      "sha256": "67e596d8d5782bc595bd1c3498129033ce30d3acc7902aaac8bb9f3c68eeec7c",
+      "bytes": 9310,
+      "role": "审查对象或交叉依据；不代表全文每句已获理论验证"
+    },
+    {
+      "path": "aesthetics/form-meaning.md",
+      "sha256": "bab526361af6c4a8b1987f9b8f8d93ec3faeb4126742c65e4a3c0ff95e5376bb",
+      "bytes": 8453,
+      "role": "审查对象或交叉依据；不代表全文每句已获理论验证"
+    },
+    {
+      "path": "aesthetics/aesthetic-experience.md",
+      "sha256": "8ac1ab0f703c577a93b5271d69692880e99af7ffaadcae3c4a95606f116b2eb2",
+      "bytes": 7678,
+      "role": "审查对象或交叉依据；不代表全文每句已获理论验证"
+    },
+    {
+      "path": "aesthetics/value-tonal-structure.md",
+      "sha256": "aed8035b9e03a5449e5a6aa53b527c0dbf5022b279d3dc4c7cc56155bc439e79",
+      "bytes": 32718,
+      "role": "审查对象或交叉依据；不代表全文每句已获理论验证"
+    },
+    {
+      "path": "aesthetics/brand-tone-strategy.md",
+      "sha256": "2f1a02f7d247c4fcd47671065c22a7139c5443e19fc0d01fdbf26f4e68bfc000",
+      "bytes": 10991,
+      "role": "审查对象或交叉依据；不代表全文每句已获理论验证"
+    },
+    {
+      "path": "aesthetics/brand-creative-mechanisms.md",
+      "sha256": "a534ca08f8b41b346e7a4bac017eddb2ab2d15fd5f2731f545708d42902e3ecc",
+      "bytes": 10647,
+      "role": "审查对象或交叉依据；不代表全文每句已获理论验证"
+    },
+    {
+      "path": "aesthetics/brand-vi-asset-derivation.md",
+      "sha256": "187641619789d480136850645404d25c116945f78a1bedc81fc9ce03c54a6511",
+      "bytes": 10434,
+      "role": "审查对象或交叉依据；不代表全文每句已获理论验证"
+    },
+    {
+      "path": "aesthetics/brand-vi-composition-rules.md",
+      "sha256": "f06e03453b386c1408a9bced07c01866289dd0569f9e49ce907e4bd849f04803",
+      "bytes": 7784,
+      "role": "审查对象或交叉依据；不代表全文每句已获理论验证"
+    },
+    {
+      "path": "aesthetics/brand-vi-thinking-routes.md",
+      "sha256": "db32e16c177b84d4317fdbb40f9d7a40d5c983903aea967c8ca31b0979119cdd",
+      "bytes": 17989,
+      "role": "审查对象或交叉依据；不代表全文每句已获理论验证"
+    },
+    {
+      "path": "aesthetics/brand-vi-design-reasoning.md",
+      "sha256": "274a2fba0603299618f829b9d4277b33eddbe4d3d82cbc39d017eefde3ead4d6",
+      "bytes": 17750,
+      "role": "审查对象或交叉依据；不代表全文每句已获理论验证"
+    },
+    {
+      "path": "aesthetics/brand-vi-operation-library.md",
+      "sha256": "bb254e69103f6979fcfdea6318b21094e4088ff6abd4e980e9854cd8ee89af0b",
+      "bytes": 30570,
+      "role": "审查对象或交叉依据；不代表全文每句已获理论验证"
+    },
+    {
+      "path": "aesthetics/02-methods/observation-comparison.md",
+      "sha256": "2b05b34fcd841592818916e0416d6c13cc4ced5e2e7c6c6f5deb00ea2b60c34b",
+      "bytes": 4455,
+      "role": "审查对象或交叉依据；不代表全文每句已获理论验证"
+    },
+    {
+      "path": "aesthetics/02-methods/critique-transfer.md",
+      "sha256": "7ec0654dee8ffbd667988ea9e468cba0bc2b58eba95a9da92cb3e0aaec62ff4d",
+      "bytes": 8923,
+      "role": "审查对象或交叉依据；不代表全文每句已获理论验证"
+    },
+    {
+      "path": "meta/aesthetics-research/open-questions.md",
+      "sha256": "a61a65c675f27ba32cdc8a959c43b521481c54f6aa8ad1be9c0874b7b40ca21d",
+      "bytes": 15427,
+      "role": "审查对象或交叉依据；不代表全文每句已获理论验证"
+    },
+    {
+      "path": "meta/brand-vi-research/brand-knowledge-deepening.md",
+      "sha256": "6498d8b07a60f8086834bf0b3d172f3eb4b55709426fd5694215709cb2b7b1b4",
+      "bytes": 7397,
+      "role": "审查对象或交叉依据；不代表全文每句已获理论验证"
+    }
+  ]
+}

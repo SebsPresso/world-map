@@ -1,0 +1,583 @@
+{
+  "schema_version": 1,
+  "date": "2026-10-11",
+  "round": 9,
+  "completion_status": "stage_results_library_in_progress",
+  "method": "Preserves explicit agent/root actual visual scope declarations. Preparation, source extraction, and validation are not visual reading. Contact-sheet and enlarged scopes remain distinct. Publication of these records does not prove full-document reading or independent outcomes.",
+  "reports": [
+    "meta/brand-vi-research/round9-information-breadth.md"
+  ],
+  "local_sources": [
+    {
+      "catalog_id": "430",
+      "title": "Lowe’s Canada Visual Standards Guidelines, July 2015",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 430】lowes-canada.pdf",
+      "total_pages": 11,
+      "visually_checked_pages": [
+        4,
+        5,
+        6,
+        7,
+        9
+      ],
+      "contact_sheet_pages": [
+        4,
+        5,
+        6,
+        7,
+        9
+      ],
+      "full_page_zoom_pages": [
+        5,
+        6,
+        9
+      ],
+      "contact_sheet_path": "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round9\\information\\430\\contact-sheet.jpg",
+      "full_page_zoom_files": [
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round9\\information\\430\\zoom\\zoom-page-005.png",
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round9\\information\\430\\zoom\\zoom-page-006.png",
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round9\\information\\430\\zoom\\zoom-page-009.png"
+      ],
+      "inspection_method": "先读该PDF全页文字抽取的目录/章节与相关段落并据此选页；pdf_scan.py按所列physical page numbers生成contact-sheet.jpg，联系表按450px页片核看；随后将full_page_zoom_pages列出的原页以Poppler 200dpi输出并逐张实际放大核读。visually_checked_pages为联系表与原页放大页的并集；文字抽取和缩略页不计作放大检查。",
+      "findings": "第5–6物理页用人形、视距和标牌高度把部门导向、通道导向、眼平商品说明分开，并为不同位置给出字级；第9页用色带和服务短名区分承包商、商业、安装、免费居家咨询等类别。图示属于内部制作建议，页内没有读者任务或可读距离实测。",
+      "source_identity": "封面/标题标识为Lowe’s Canada Visual Standards Guidelines，日期July 2015；PDF元数据由Adobe InDesign CS5生成（2015-07-15），修订时间为2018-01-26。未找到可公开核验的同版官方原件。",
+      "content_screening": "已抽取11页PDF文字并按目录、字体、视距/导向、颜色分类与服务标识段落筛查；联系表核看4、5、6、7、9页；200dpi放大核读5、6、9页。纳入原因：三段空间/视距层级、字级示意、短文案规则和服务类别例图相互对应。",
+      "root_followup_visual_checks": [
+        {
+          "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 430】lowes-canada.pdf",
+          "total_pages": 11,
+          "visually_checked_pages": [
+            6
+          ],
+          "rendered_file": ".tmp/commercial-art-round9/information/430/zoom/zoom-page-006.png",
+          "inspection_method": "Actually opened agent-rendered enlarged original-PDF PNG, read visible page and compared to report. Viewer resized200dpi render to fit.",
+          "findings": "Three zones relate department/aisle/product tasks to height, distance and type-size recommendations."
+        }
+      ],
+      "report": "meta/brand-vi-research/round9-information-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "catalog_id": "361",
+      "title": "HYUNDAI WIA Corporate Identity Standard Manual",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 361】Hyundai-wai-CI_Manual.pdf",
+      "total_pages": 92,
+      "visually_checked_pages": [
+        54,
+        58,
+        60,
+        67,
+        69,
+        73
+      ],
+      "contact_sheet_pages": [
+        54,
+        58,
+        60,
+        67,
+        69,
+        73
+      ],
+      "full_page_zoom_pages": [
+        58,
+        60,
+        67,
+        69,
+        73
+      ],
+      "contact_sheet_path": "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round9\\information\\361\\contact-sheet.jpg",
+      "full_page_zoom_files": [
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round9\\information\\361\\zoom\\zoom-page-058.png",
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round9\\information\\361\\zoom\\zoom-page-060.png",
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round9\\information\\361\\zoom\\zoom-page-067.png",
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round9\\information\\361\\zoom\\zoom-page-069.png",
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round9\\information\\361\\zoom\\zoom-page-073.png"
+      ],
+      "inspection_method": "先读该PDF全页文字抽取的目录/章节与相关段落并据此选页；pdf_scan.py按所列physical page numbers生成contact-sheet.jpg，联系表按450px页片核看；随后将full_page_zoom_pages列出的原页以Poppler 200dpi输出并逐张实际放大核读。visually_checked_pages为联系表与原页放大页的并集；文字抽取和缩略页不计作放大检查。",
+      "findings": "第58、60物理页显示左右目的地、箭头与可延展名单模块；第67页平面路径把五个展示点串联；第69页提示入口展示的业务状态应随变化更新；第73页以楼层分组员工/房间目录。手册含安装照片，但并非所有场地的实施核验。",
+      "source_identity": "封面及页眉署名HYUNDAI WIA Corporate Identity Standard Manual；第2物理页署名Public Relations, HYUNDAI WIA。PDF元数据显示2015-09-15创建、2017-09-01修改；官方Hyundai WIA英文站存在同名CI手册下载链接。",
+      "content_screening": "已抽取92页PDF文字并按目录、building signage、indoor directional sign、lobby、floor directory段落筛查；联系表核看54、58、60、67、69、73页；200dpi放大核读58、60、67、69、73页。纳入原因：牌面模块、可扩展目录和空间参观顺序同时可见。",
+      "root_followup_visual_checks": [
+        {
+          "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 361】Hyundai-wai-CI_Manual.pdf",
+          "total_pages": 92,
+          "visually_checked_pages": [
+            67
+          ],
+          "rendered_file": ".tmp/commercial-art-round9/information/361/zoom/zoom-page-067.png",
+          "inspection_method": "Actually opened agent-rendered enlarged original-PDF PNG, read visible page and compared to report. Viewer resized200dpi render to fit.",
+          "findings": "Blue visitor route has both outward/return arrows; five numbered points with six example photos, number3 covers Awards and Business status. Refined manuscript route wording."
+        }
+      ],
+      "report": "meta/brand-vi-research/round9-information-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "catalog_id": "339",
+      "title": "HEINEKEN Visual Identity Guidelines v2.1, 2011",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 339】HEINEKEN_喜力视觉识别指南-淘宝-今日素材呀.pdf",
+      "total_pages": 70,
+      "visually_checked_pages": [
+        47,
+        52,
+        53,
+        54,
+        55
+      ],
+      "contact_sheet_pages": [
+        47,
+        52,
+        53,
+        54,
+        55
+      ],
+      "full_page_zoom_pages": [
+        52,
+        53,
+        54,
+        55
+      ],
+      "contact_sheet_path": "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round9\\information\\339\\contact-sheet.jpg",
+      "full_page_zoom_files": [
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round9\\information\\339\\zoom\\zoom-page-052.png",
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round9\\information\\339\\zoom\\zoom-page-053.png",
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round9\\information\\339\\zoom\\zoom-page-054.png",
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round9\\information\\339\\zoom\\zoom-page-055.png"
+      ],
+      "inspection_method": "先读该PDF全页文字抽取的目录/章节与相关段落并据此选页；pdf_scan.py按所列physical page numbers生成contact-sheet.jpg，联系表按450px页片核看；随后将full_page_zoom_pages列出的原页以Poppler 200dpi输出并逐张实际放大核读。visually_checked_pages为联系表与原页放大页的并集；文字抽取和缩略页不计作放大检查。",
+      "findings": "第53物理页把字母高度、影响距离和可读距离列成参考表，旁文建议通过现场调查确定字号；第52页展示接待台、蚀刻玻璃、入口和地面字等应用；第54页安排副品牌署名，第55页以九宫格禁用示例约束颜色、字形、图标、背景和共署名。所有性能距离均为指南建议而非实测。",
+      "source_identity": "页脚署名HEINEKEN Visual Identity Guidelines, Version 2.1；PDF元数据显示2011-09-07创建和修订，Adobe InDesign CS4生成。未找到可公开核验的同版官方原件。",
+      "content_screening": "已抽取70页PDF文字并按目录、signage原则、letter visibility、endorsement和禁用例筛查；联系表核看47、52、53、54、55页；200dpi放大核读52–55页。纳入原因：字高/距离参考表与实景应用、共署名规则及反例同组呈现。",
+      "root_followup_visual_checks": [
+        {
+          "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 339】HEINEKEN_喜力视觉识别指南-淘宝-今日素材呀.pdf",
+          "total_pages": 70,
+          "visually_checked_pages": [
+            53
+          ],
+          "rendered_file": ".tmp/commercial-art-round9/information/339/zoom/zoom-page-053.png",
+          "inspection_method": "Actually opened agent-rendered enlarged original-PDF PNG, read visible page and compared to report. Viewer resized200dpi render to fit.",
+          "findings": "Sign front/side samples and letter-height starting-reference table; source explicitly recommends site survey. No independent distance measurement."
+        }
+      ],
+      "report": "meta/brand-vi-research/round9-information-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "catalog_id": "381",
+      "title": "Área Metropolitana de Lisboa, Manual de Normas da Identidade Visual",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 381】area-metropolitana-de-lisboa-identidade-visual.pdf",
+      "total_pages": 28,
+      "visually_checked_pages": [
+        2,
+        3,
+        4,
+        22,
+        25
+      ],
+      "contact_sheet_pages": [
+        2,
+        3,
+        4,
+        22,
+        25
+      ],
+      "full_page_zoom_pages": [
+        2,
+        3,
+        4,
+        22
+      ],
+      "contact_sheet_path": "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round9\\information\\381\\contact-sheet.jpg",
+      "full_page_zoom_files": [
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round9\\information\\381\\zoom\\zoom-page-002.png",
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round9\\information\\381\\zoom\\zoom-page-003.png",
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round9\\information\\381\\zoom\\zoom-page-004.png",
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round9\\information\\381\\zoom\\zoom-page-022.png"
+      ],
+      "inspection_method": "先读该PDF全页文字抽取的目录/章节与相关段落并据此选页；pdf_scan.py按所列physical page numbers生成contact-sheet.jpg，联系表按450px页片核看；随后将full_page_zoom_pages列出的原页以Poppler 200dpi输出并逐张实际放大核读。visually_checked_pages为联系表与原页放大页的并集；文字抽取和缩略页不计作放大检查。",
+      "findings": "第2页表述机构面对多元且异质公众、跨书面/图形/口头传播保持清晰一致；第3页分别给价值、性格、定位；第4页展示3×3点阵在100%、200%、300%下的尺度变化，并说明网格可作为隐性构图结构、领域连接线负责区分工作域；第22页只留“一地区面向所有人”短语。属于身份手册，不是实施中的地区导视证据。",
+      "source_identity": "文件标题为Área Metropolitana de Lisboa, Manual de Normas da Identidade Visual；第28页页脚标注Junho de 2016。PDF元数据由Adobe InDesign CC生成，创建日2016-06-16、修改日2016-06-17。未找到公开官方同版来源。",
+      "content_screening": "已抽取28页PDF文字并按目录、机构定位、视觉概念、尺度、口号和字体段落筛查；联系表核看2、3、4、22、25页；200dpi放大核读2、3、4、22页。纳入原因：同一份公共机构视觉规范清楚区分机构信息层级和点阵/连接线构图机制。",
+      "root_followup_visual_checks": [
+        {
+          "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 381】area-metropolitana-de-lisboa-identidade-visual.pdf",
+          "total_pages": 28,
+          "visually_checked_pages": [
+            4
+          ],
+          "rendered_file": ".tmp/commercial-art-round9/information/381/zoom/zoom-page-004.png",
+          "inspection_method": "Actually opened agent-rendered enlarged original-PDF PNG, read visible page and compared to report. Viewer resized200dpi render to fit.",
+          "findings": "Entire3x3 grid is scaled100/200/300%, including point size and spacing; not merely dot enlargement."
+        }
+      ],
+      "report": "meta/brand-vi-research/round9-information-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "catalog_id": "856",
+      "title": "Manual de Identidade Visual do Governo Federal do Brasil",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 856】巴西联邦政府形象VI手册.pdf",
+      "total_pages": 45,
+      "visually_checked_pages": [
+        18,
+        20,
+        23,
+        34,
+        41
+      ],
+      "contact_sheet_pages": [
+        18,
+        20,
+        23,
+        34,
+        41
+      ],
+      "full_page_zoom_pages": [
+        18,
+        20,
+        23,
+        41
+      ],
+      "contact_sheet_path": "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round9\\information\\856\\contact-sheet.jpg",
+      "full_page_zoom_files": [
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round9\\information\\856\\zoom\\zoom-page-018.png",
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round9\\information\\856\\zoom\\zoom-page-020.png",
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round9\\information\\856\\zoom\\zoom-page-023.png",
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round9\\information\\856\\zoom\\zoom-page-041.png"
+      ],
+      "inspection_method": "先读该PDF全页文字抽取的目录/章节与相关段落并据此选页；pdf_scan.py按所列physical page numbers生成contact-sheet.jpg，联系表按450px页片核看；随后将full_page_zoom_pages列出的原页以Poppler 200dpi输出并逐张实际放大核读。visually_checked_pages为联系表与原页放大页的并集；文字抽取和缩略页不计作放大检查。",
+      "findings": "第18、20物理页分别示范部委名以两行、四行与政府主标组合；第23页对直属机构及项目品牌给出相对大小、分隔和对齐；第41页要求标志语言配合传播语言，另备多语言标志文件。文本不说明完整传播品翻译质量；此处作为2023版机制记录，不当作现行规定。",
+      "source_identity": "封面为Manual de Uso da Marca do Governo Federal, v.1.1 – JAN/2023；PDF元数据显示Adobe Illustrator 27.0生成，创建于2023-01-12、修改于2023-01-14。gov.br的官方档案页保存同名v1.1文件；官方SECOM法规页面列有2025年新批准并取代既往规定的手册。",
+      "content_screening": "已抽取45页PDF文字并按目录、联合署名、机构/项目品牌和其他语言段落筛查；联系表核看18、20、23、34、41页；200dpi放大核读18、20、23、41页。纳入原因：把跨层级的机构、项目和联邦归属映射为具体的署名行数、比例与对齐关系。",
+      "root_followup_visual_checks": [
+        {
+          "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 856】巴西联邦政府形象VI手册.pdf",
+          "total_pages": 45,
+          "visually_checked_pages": [
+            23
+          ],
+          "rendered_file": ".tmp/commercial-art-round9/information/856/zoom/zoom-page-023.png",
+          "inspection_method": "Actually opened agent-rendered enlarged original-PDF PNG, read visible page and compared to report. Viewer resized200dpi render to fit.",
+          "findings": "IBGE/ProUni, ministry name and federal government mark arranged horizontally, with height guides and program separator. Historical source examples only."
+        }
+      ],
+      "report": "meta/brand-vi-research/round9-information-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "catalog_id": "743",
+      "title": "PBS Visual Identity Guidelines",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 743】美国公共广播电视台PBS VI手册规范.pdf",
+      "total_pages": 28,
+      "visually_checked_pages": [
+        11,
+        16,
+        17,
+        19,
+        21
+      ],
+      "contact_sheet_pages": [
+        11,
+        16,
+        17,
+        19,
+        21
+      ],
+      "full_page_zoom_pages": [
+        16,
+        17,
+        19,
+        21
+      ],
+      "contact_sheet_path": "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round9\\information\\743\\contact-sheet.jpg",
+      "full_page_zoom_files": [
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round9\\information\\743\\zoom\\zoom-page-016.png",
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round9\\information\\743\\zoom\\zoom-page-017.png",
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round9\\information\\743\\zoom\\zoom-page-019.png",
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round9\\information\\743\\zoom\\zoom-page-021.png"
+      ],
+      "inspection_method": "先读该PDF全页文字抽取的目录/章节与相关段落并据此选页；pdf_scan.py按所列physical page numbers生成contact-sheet.jpg，联系表按450px页片核看；随后将full_page_zoom_pages列出的原页以Poppler 200dpi输出并逐张实际放大核读。visually_checked_pages为联系表与原页放大页的并集；文字抽取和缩略页不计作放大检查。",
+      "findings": "第16–17物理页用行列矩阵、勾选和禁用斜线标记可用/不可用色对；第17页文字概括强调色与主色的许可配对；第19页用节目标题、副标题、正文和短促播出提示示范Title Case、Sentence case、左对齐及全大写的不同角色。页内未见对比率、测试流程或阅读结果。",
+      "source_identity": "封面标识PBS Visual Identity Guidelines, November 2019；PDF元数据显示2019-10-22创建/修改。PBS官方品牌资源页与2019年公告确认PBS曾发布相应的品牌更新；本地副本的逐字节同一性未核验。",
+      "content_screening": "已抽取28页PDF文字并按目录、color accessibility、typography、digital样张段落筛查；联系表核看11、16、17、19、21页；200dpi放大核读16、17、19、21页。纳入原因：颜色配对的合格矩阵和层级文字样张把判断规则直接可视化。",
+      "root_followup_visual_checks": [
+        {
+          "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 743】美国公共广播电视台PBS VI手册规范.pdf",
+          "total_pages": 28,
+          "visually_checked_pages": [
+            17
+          ],
+          "rendered_file": ".tmp/commercial-art-round9/information/743/zoom/zoom-page-017.png",
+          "inspection_method": "Actually opened agent-rendered enlarged original-PDF PNG, read visible page and compared to report. Viewer resized200dpi render to fit.",
+          "findings": "Teal/yellow with PBS Blue pass; all three accents with Navy/Medium Blue pass; accents with white fail as source matrix. Source guidelines, no independent color test."
+        }
+      ],
+      "report": "meta/brand-vi-research/round9-information-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "catalog_id": "887",
+      "title": "UCL Working with our brand: Visual identity guidelines, January 2024",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 887】ucl.pdf",
+      "total_pages": 22,
+      "visually_checked_pages": [
+        11,
+        12,
+        15,
+        17,
+        19
+      ],
+      "contact_sheet_pages": [
+        11,
+        12,
+        15,
+        17,
+        19
+      ],
+      "full_page_zoom_pages": [
+        12,
+        15,
+        17,
+        19
+      ],
+      "contact_sheet_path": "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round9\\information\\887\\contact-sheet.jpg",
+      "full_page_zoom_files": [
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round9\\information\\887\\zoom\\zoom-page-012.png",
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round9\\information\\887\\zoom\\zoom-page-015.png",
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round9\\information\\887\\zoom\\zoom-page-017.png",
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round9\\information\\887\\zoom\\zoom-page-019.png"
+      ],
+      "inspection_method": "先读该PDF全页文字抽取的目录/章节与相关段落并据此选页；pdf_scan.py按所列physical page numbers生成contact-sheet.jpg，联系表按450px页片核看；随后将full_page_zoom_pages列出的原页以Poppler 200dpi输出并逐张实际放大核读。visually_checked_pages为联系表与原页放大页的并集；文字抽取和缩略页不计作放大检查。",
+      "findings": "第12物理页建议最小4.5:1对比并列主题配色；第15页示意桌面、平板、手机模板；第17页要求视频字幕并展示标题、人物名条与字幕条；第19页规定机构全称、院系格式和“and”用法。第11页称其为过渡指导并预告刷新；不能把2024版当作当下规范。",
+      "source_identity": "封面标题Working with our brand: Visual identity guidelines, January 2024；PDF元数据显示Adobe InDesign 19.1，创建于2024-01-30。UCL 2024年公告确认当年有更新版视觉指南；原PDF URL现返回404，现行官方站另列当前品牌/设计系统资源。",
+      "content_screening": "已抽取22页PDF文字并按目录、accessible colour pairings、website CMS、video captions、naming protocol与品牌刷新提示筛查；联系表核看11、12、15、17、19页；200dpi放大核读12、15、17、19页。纳入原因：可及性要求贯穿配色、数字网页、视频字幕和机构命名。",
+      "root_followup_visual_checks": [
+        {
+          "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 887】ucl.pdf",
+          "total_pages": 22,
+          "visually_checked_pages": [
+            17
+          ],
+          "rendered_file": ".tmp/commercial-art-round9/information/887/zoom/zoom-page-017.png",
+          "inspection_method": "Actually opened agent-rendered enlarged original-PDF PNG, read visible page and compared to report. Viewer resized200dpi render to fit.",
+          "findings": "Blue background film-title example; purple name-caption panel prescribed60% transparency, gray subtitles panel50%; all-video subtitles instruction visible. Refined text so title itself is not described as transparent panel."
+        }
+      ],
+      "report": "meta/brand-vi-research/round9-information-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "catalog_id": "788",
+      "title": "Oxford SU Guidelines",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 788】Oxford_SU-Guidelines.pdf",
+      "total_pages": 65,
+      "visually_checked_pages": [
+        49,
+        50,
+        52,
+        53,
+        57
+      ],
+      "contact_sheet_pages": [
+        49,
+        50,
+        52,
+        53,
+        57
+      ],
+      "full_page_zoom_pages": [
+        49,
+        50,
+        52,
+        53,
+        57
+      ],
+      "contact_sheet_path": "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round9\\information\\788\\contact-sheet.jpg",
+      "full_page_zoom_files": [
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round9\\information\\788\\zoom\\zoom-page-049.png",
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round9\\information\\788\\zoom\\zoom-page-050.png",
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round9\\information\\788\\zoom\\zoom-page-052.png",
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round9\\information\\788\\zoom\\zoom-page-053.png",
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round9\\information\\788\\zoom\\zoom-page-057.png"
+      ],
+      "inspection_method": "先读该PDF全页文字抽取的目录/章节与相关段落并据此选页；pdf_scan.py按所列physical page numbers生成contact-sheet.jpg，联系表按450px页片核看；随后将full_page_zoom_pages列出的原页以Poppler 200dpi输出并逐张实际放大核读。visually_checked_pages为联系表与原页放大页的并集；文字抽取和缩略页不计作放大检查。",
+      "findings": "第49页提供机构介绍长/短版本；第50页提出短句、日常词汇、主动语态、先讲重点；第52–53页对照毕业生电子通讯/焦点小组招募的长短写法，改写稿突出活动标题、时间、地点、补贴和报名动作；第57页展示学生建议服务的after海报（服务范围、开放时段、三步使用方法、联系方式），并将选举信息改为待选席位数量、四步投票流程和求助方式。示例文案包含历史年份与旧网址，不代表当前服务。",
+      "source_identity": "页脚署名Oxford SU – Guidelines；PDF元数据显示Adobe InDesign CC 2017，创建于2017-08-22。物理页57的内容明确是2017–18选举文案。未核验原始发布页或实施版本。",
+      "content_screening": "已抽取65页PDF文字并按目录、tone of voice、before-and-after、student advice和election段落筛查；联系表核看49、50、52、53、57页；200dpi放大核读49、50、52、53、57页。纳入原因：实际改写前后展示如何将解释性长文变成包含时间、地点、数量和动作步骤的信息。",
+      "root_followup_visual_checks": [
+        {
+          "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 788】Oxford_SU-Guidelines.pdf",
+          "total_pages": 65,
+          "visually_checked_pages": [
+            57
+          ],
+          "rendered_file": ".tmp/commercial-art-round9/information/788/zoom/zoom-page-057.png",
+          "inspection_method": "Actually opened agent-rendered enlarged original-PDF PNG, read visible page and compared to report. Viewer resized200dpi render to fit.",
+          "findings": "Two before/after pairs: Student Advice Service and Election Notices; service3 steps, election4 steps, contact/support information retained. Historical2017–18 examples."
+        }
+      ],
+      "report": "meta/brand-vi-research/round9-information-breadth.md",
+      "round_role": "new_source_sample"
+    }
+  ],
+  "web_sources": [
+    {
+      "url": "https://www.pbs.org/brand",
+      "source_role": "PBS current official brand portal; consulted for official provenance and whether color/brand guide resources remain listed.",
+      "images_checked": [],
+      "access_limits": "The search result exposed current page text and its linked resources; direct open returned an internal error. No remote webpage pixels or downloadable PDF pages were visually reviewed."
+    },
+    {
+      "url": "https://www.pbs.org/about/about-pbs/blogs/news/pbs-unveils-new-look-on-eve-of-50th-anniversary/",
+      "source_role": "PBS official 2019 announcement of the brand update; corroborates timing and commissioning context.",
+      "images_checked": [],
+      "access_limits": "Search-result text was available; no web images inspected. Article itself was not opened in this pass."
+    },
+    {
+      "url": "https://en.hyundai-wia.com/lib/common/download.asp?file=%2Fupload%2Fdownload%2FCI_Manual_en.pdf",
+      "source_role": "Official Hyundai WIA English download for the Corporate Identity Standard Manual; corroborates organizational authorship and that the PDF covers outdoor and interior signage.",
+      "images_checked": [],
+      "access_limits": "Search index returned the official PDF title and contents; browser open rejected application/octet-stream. Visual page review used the local PDF copy, not this remote response."
+    },
+    {
+      "url": "https://www.ucl.ac.uk/brand-and-experience/",
+      "source_role": "Current UCL brand/digital experience portal; establishes current visual-guidelines, writing-guidelines and design-system entry points and two identities in 2026.",
+      "images_checked": [],
+      "access_limits": "Page text was opened and read. Linked imagery was not opened or visually inspected."
+    },
+    {
+      "url": "https://www.ucl.ac.uk/news/2024/mar/ucl-knowledge-ucls-brand",
+      "source_role": "Official UCL March 2024 announcement referencing 2024 visual identity guidance and planned brand refresh.",
+      "images_checked": [],
+      "access_limits": "Page text was opened and read; embedded images were not visually inspected."
+    },
+    {
+      "url": "https://www.ucl.ac.uk/brand/sites/brand/files/ucl-brand-guidelines-2024.pdf",
+      "source_role": "UCL-hosted URL for the 2024 visual-identity PDF, checked against current access.",
+      "images_checked": [],
+      "access_limits": "Current URL returned 404. Identity and page-level findings come from the local PDF copy; the official current portal was checked separately."
+    },
+    {
+      "url": "https://www.gov.br/mj/pt-br/centrais-de-conteudo/identidade-visual-mjsp/2023-jan_br_govfederal_manual-de-uso_v1-1.pdf/view",
+      "source_role": "Official Brazilian Ministry of Justice and Public Security page archiving the Manual de uso da marca do Governo Federal v1.1, January 2023.",
+      "images_checked": [],
+      "access_limits": "Official HTML page text was opened and confirms the archived v1.1 filename; the embedded PDF was not visually re-opened from the web."
+    },
+    {
+      "url": "https://www.gov.br/secom/pt-br/acesso-a-informacao/legislacao/portarias",
+      "source_role": "Official SECOM regulation index; confirms a 28 August 2025 entry approving newer Federal Government brand manuals and revoking prior dispositions.",
+      "images_checked": [],
+      "access_limits": "The regulation index text was opened; underlying official-gazette act and newer manual were not independently opened in this pass; no page images inspected."
+    }
+  ],
+  "topic_evidence": {
+    "information": {
+      "schema_version": 1,
+      "round": "round9-information-breadth",
+      "date": "2026-10-11",
+      "review_scope": "Eight selected local PDFs were screened using extracted full-document text and contents/section structure, then inspected visually via selected-page contact sheets and enlarged original PDF pages. Page numbers below are physical PDF page numbers; printed page numbers may differ."
+    }
+  },
+  "independent_audits": [
+    {
+      "report": "meta/brand-vi-research/round9-audit.md",
+      "evidence": {
+        "schema_version": 1,
+        "date": "2026-10-11",
+        "round": 9,
+        "reviewer": "root independent visual follow-up",
+        "new_source_files": 0,
+        "scope": "Eight already sampled originals, one actual enlarged PNG per source. External web claims not independently rechecked here.",
+        "local_sources": [
+          {
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 430】lowes-canada.pdf",
+            "total_pages": 11,
+            "visually_checked_pages": [
+              6
+            ],
+            "rendered_file": ".tmp/commercial-art-round9/information/430/zoom/zoom-page-006.png",
+            "inspection_method": "Actually opened agent-rendered enlarged original-PDF PNG, read visible page and compared to report. Viewer resized200dpi render to fit.",
+            "findings": "Three zones relate department/aisle/product tasks to height, distance and type-size recommendations."
+          },
+          {
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 361】Hyundai-wai-CI_Manual.pdf",
+            "total_pages": 92,
+            "visually_checked_pages": [
+              67
+            ],
+            "rendered_file": ".tmp/commercial-art-round9/information/361/zoom/zoom-page-067.png",
+            "inspection_method": "Actually opened agent-rendered enlarged original-PDF PNG, read visible page and compared to report. Viewer resized200dpi render to fit.",
+            "findings": "Blue visitor route has both outward/return arrows; five numbered points with six example photos, number3 covers Awards and Business status. Refined manuscript route wording."
+          },
+          {
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 339】HEINEKEN_喜力视觉识别指南-淘宝-今日素材呀.pdf",
+            "total_pages": 70,
+            "visually_checked_pages": [
+              53
+            ],
+            "rendered_file": ".tmp/commercial-art-round9/information/339/zoom/zoom-page-053.png",
+            "inspection_method": "Actually opened agent-rendered enlarged original-PDF PNG, read visible page and compared to report. Viewer resized200dpi render to fit.",
+            "findings": "Sign front/side samples and letter-height starting-reference table; source explicitly recommends site survey. No independent distance measurement."
+          },
+          {
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 381】area-metropolitana-de-lisboa-identidade-visual.pdf",
+            "total_pages": 28,
+            "visually_checked_pages": [
+              4
+            ],
+            "rendered_file": ".tmp/commercial-art-round9/information/381/zoom/zoom-page-004.png",
+            "inspection_method": "Actually opened agent-rendered enlarged original-PDF PNG, read visible page and compared to report. Viewer resized200dpi render to fit.",
+            "findings": "Entire3x3 grid is scaled100/200/300%, including point size and spacing; not merely dot enlargement."
+          },
+          {
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 856】巴西联邦政府形象VI手册.pdf",
+            "total_pages": 45,
+            "visually_checked_pages": [
+              23
+            ],
+            "rendered_file": ".tmp/commercial-art-round9/information/856/zoom/zoom-page-023.png",
+            "inspection_method": "Actually opened agent-rendered enlarged original-PDF PNG, read visible page and compared to report. Viewer resized200dpi render to fit.",
+            "findings": "IBGE/ProUni, ministry name and federal government mark arranged horizontally, with height guides and program separator. Historical source examples only."
+          },
+          {
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 743】美国公共广播电视台PBS VI手册规范.pdf",
+            "total_pages": 28,
+            "visually_checked_pages": [
+              17
+            ],
+            "rendered_file": ".tmp/commercial-art-round9/information/743/zoom/zoom-page-017.png",
+            "inspection_method": "Actually opened agent-rendered enlarged original-PDF PNG, read visible page and compared to report. Viewer resized200dpi render to fit.",
+            "findings": "Teal/yellow with PBS Blue pass; all three accents with Navy/Medium Blue pass; accents with white fail as source matrix. Source guidelines, no independent color test."
+          },
+          {
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 887】ucl.pdf",
+            "total_pages": 22,
+            "visually_checked_pages": [
+              17
+            ],
+            "rendered_file": ".tmp/commercial-art-round9/information/887/zoom/zoom-page-017.png",
+            "inspection_method": "Actually opened agent-rendered enlarged original-PDF PNG, read visible page and compared to report. Viewer resized200dpi render to fit.",
+            "findings": "Blue background film-title example; purple name-caption panel prescribed60% transparency, gray subtitles panel50%; all-video subtitles instruction visible. Refined text so title itself is not described as transparent panel."
+          },
+          {
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 788】Oxford_SU-Guidelines.pdf",
+            "total_pages": 65,
+            "visually_checked_pages": [
+              57
+            ],
+            "rendered_file": ".tmp/commercial-art-round9/information/788/zoom/zoom-page-057.png",
+            "inspection_method": "Actually opened agent-rendered enlarged original-PDF PNG, read visible page and compared to report. Viewer resized200dpi render to fit.",
+            "findings": "Two before/after pairs: Student Advice Service and Election Notices; service3 steps, election4 steps, contact/support information retained. Historical2017–18 examples."
+          }
+        ]
+      }
+    }
+  ],
+  "totals": {
+    "local_source_files": 8,
+    "new_source_files": 8,
+    "recovered_and_rechecked_files": 0,
+    "unique_cited_web_urls": 8
+  }
+}

@@ -1,0 +1,239 @@
+{
+  "scope": "第五批新增四篇、补证两篇；来源记录与独立作品数量分开，未完成全量调查",
+  "sources": [
+    {
+      "url": "https://www.tamabi.ac.jp/works/21083/",
+      "title": "栗原 智美 leather Ⅱ：official work record with separately attributed author and faculty comments",
+      "read_scope": "Entire text lines 4–37, author, faculty, materials, all three dimensions and catalogue identity",
+      "supports": "2023 catalogue identity; 2024 copyright/upload path is not work date",
+      "limits": "No firing log, item-by-item material map, full installation or touch permissions",
+      "checked_date": "2026-11-11",
+      "id": "V01"
+    },
+    {
+      "url": "https://gnatsuka.com/tamabiyaki-2022-1/",
+      "title": "栗原智美《leather》前作：2022画廊展览及作者陈述",
+      "read_scope": "Exhibition title/date lines 47–52 and Kurihara block lines 155–180; no predecessor images inspected",
+      "supports": "2022 leather, not 2023 leather II; establishes earlier concern only",
+      "limits": "Do not transfer predecessor installation/components to graduation version",
+      "checked_date": "2026-11-11",
+      "id": "V02"
+    },
+    {
+      "url": "https://www.tamabi.ac.jp/wp-content/uploads/2024/01/img_01-116.jpg",
+      "title": "栗原 智美 leather Ⅱ：official photograph",
+      "read_scope": "Downloaded and actual pixels inspected with view_image",
+      "supports": "对应作品条目图像；只支持已检视范围",
+      "limits": "Single oblique overall view; no tactile or weight inference",
+      "checked_date": "2026-11-11",
+      "id": "V03"
+    },
+    {
+      "url": "https://www.tamabi.ac.jp/works/22000/",
+      "title": "中島 里紗 circulation：official work record with separately attributed author and faculty comments",
+      "read_scope": "Entire text lines 2–62 including author, faculty and final format/material list",
+      "supports": "2023 catalogue identity; 2024 image upload/copyright is not work date",
+      "limits": "Author mentions ceramic recycling but no evidence this work uses recycled material or achieves lower footprint; teacher supposes possible failures, not verified failure log",
+      "checked_date": "2026-11-11",
+      "id": "V04"
+    },
+    {
+      "url": "https://www.tamabi.ac.jp/wp-content/uploads/2024/01/img_01-191.jpg",
+      "title": "中島 里紗 circulation：official image 1 of 11",
+      "read_scope": "Downloaded and pixels inspected, complete layout captioned land life cycle",
+      "supports": "对应作品条目图像；只支持已检视范围",
+      "limits": "网页图像，未检视原物、其他角度及完整六件",
+      "checked_date": "2026-11-11",
+      "id": "V05"
+    },
+    {
+      "url": "https://www.tamabi.ac.jp/wp-content/uploads/2024/01/img_02-122.jpg",
+      "title": "中島 里紗 circulation：official image 2 of 11",
+      "read_scope": "Downloaded and pixels inspected, local relief detail",
+      "supports": "对应作品条目图像；只支持已检视范围",
+      "limits": "网页图像，未检视原物、其他角度及完整六件",
+      "checked_date": "2026-11-11",
+      "id": "V06"
+    },
+    {
+      "url": "https://www.tamabi.ac.jp/wp-content/uploads/2024/01/img_07-36.jpg",
+      "title": "中島 里紗 circulation：official image 7 of 11",
+      "read_scope": "Downloaded and pixels inspected, complete layout captioned life cycle",
+      "supports": "对应作品条目图像；只支持已检视范围",
+      "limits": "网页图像，未检视原物、其他角度及完整六件",
+      "checked_date": "2026-11-11",
+      "id": "V07"
+    },
+    {
+      "url": "https://www.tamabi.ac.jp/works/filters/?works_category=graduation-works-2023",
+      "title": "多摩美2023优秀毕业作品集入口",
+      "read_scope": "Catalogue year heading readable; dynamic works list remains Loading, not claimed as full catalogue inspection",
+      "supports": "年度目录身份",
+      "limits": "动态列表未完整读取，不能作普查计数",
+      "checked_date": "2026-11-11",
+      "id": "V08"
+    },
+    {
+      "url": "https://msxy.gxau.edu.cn/xyxw/xyxw1/content_292820",
+      "title": "广西艺术学院美术学院2023优秀毕业作品选展",
+      "read_scope": "直接正文；定点读两位作者陈述、作品元数据、届别及标题",
+      "supports": "李钦毅《造船厂》与蔡世君三作的毕业、媒介、尺寸与选展身份",
+      "limits": "不是已核单件奖；同一选展来源不算两次独立佐证",
+      "checked_date": "2026-11-11",
+      "id": "V09"
+    },
+    {
+      "url": "https://msxy.gxau.edu.cn/upload/msxy/contentmanage/article/image/2023/06/02/9f034e80feaf4a5f8f02016f31718020.jpg",
+      "title": "李钦毅作品图",
+      "read_scope": "下载并view_image检视1000×200完整图。仅构图，不声称颜料工序。",
+      "supports": "整体构图观察",
+      "limits": "2023-06-02毕业选展图文；后续版本未知；未核原作表面与过程",
+      "checked_date": "2026-11-11",
+      "id": "V10"
+    },
+    {
+      "url": "https://msxy.gxau.edu.cn/upload/msxy/contentmanage/article/image/2023/06/02/d0e873eff3cf4f7882c468c7ced64300.jpeg",
+      "title": "蔡世君作品图",
+      "read_scope": "下载并view_image检视1080×1307完整图",
+      "supports": "已检视者用于形式比较；失败者不采用视觉信息",
+      "limits": "第三幅未检视；网页图像不等同原物观看",
+      "checked_date": "2026-11-11",
+      "id": "V11"
+    },
+    {
+      "url": "https://msxy.gxau.edu.cn/upload/msxy/contentmanage/article/image/2023/06/02/8efe50d855074aea89d73f8449bac363.jpeg",
+      "title": "蔡世君作品图",
+      "read_scope": "下载并view_image检视1080×1306完整图",
+      "supports": "已检视者用于形式比较；失败者不采用视觉信息",
+      "limits": "第三幅未检视；网页图像不等同原物观看",
+      "checked_date": "2026-11-11",
+      "id": "V12"
+    },
+    {
+      "url": "https://msxy.gxau.edu.cn/upload/msxy/contentmanage/article/image/2023/06/02/b947255b8e6f443eb3f90a74b0dc1017.jpeg",
+      "title": "蔡世君作品图",
+      "read_scope": "网页取图超时，curl也超时仅得不完整文件；未检视，不做该作视觉判断",
+      "supports": "已检视者用于形式比较；失败者不采用视觉信息",
+      "limits": "第三幅未检视；网页图像不等同原物观看",
+      "checked_date": "2026-11-11",
+      "id": "V13"
+    },
+    {
+      "url": "https://iapa.cafa.edu.cn/iapa/c/?s=3314961",
+      "title": "未发展成案例的发现入口",
+      "read_scope": "川美2023本科铜版毕业展；搜索索引有正文片段，直接open超时；未发展案例",
+      "supports": "只保留后续线索",
+      "limits": "不计完成案例，不混用不同作品图像",
+      "checked_date": "2026-11-11",
+      "id": "V14"
+    },
+    {
+      "url": "https://www.scfai.edu.cn/museum/info/1611/2671.htm",
+      "title": "未发展成案例的发现入口",
+      "read_scope": "川美林继东官方页全文；核丝之歌2023学院奖，但图为另一件行走的人；未混用，未发展案例",
+      "supports": "只保留后续线索",
+      "limits": "不计完成案例，不混用不同作品图像",
+      "checked_date": "2026-11-11",
+      "id": "V15"
+    },
+    {
+      "url": "https://jwc.hifa.edu.cn/info/1091/2016.htm",
+      "title": "未发展成案例的发现入口",
+      "read_scope": "湖美2022奖项搜索发现陈宝麟消毒，未找到自述与图，未发展案例",
+      "supports": "只保留后续线索",
+      "limits": "不计完成案例，不混用不同作品图像",
+      "checked_date": "2026-11-11",
+      "id": "V16"
+    },
+    {
+      "url": "https://www.thepaper.cn/newsDetail_forward_18808115",
+      "title": "央美2022优秀本科作品政务转载",
+      "read_scope": "重新读取李劲弈相关段落并定位图像",
+      "supports": "单作一等奖、题名、材料、阐述",
+      "limits": "与前批同源；新增的是图像核对，不当作新独立文本证据",
+      "checked_date": "2026-11-11",
+      "id": "V17"
+    },
+    {
+      "url": "https://imagepphcloud.thepaper.cn/pph/image/203/414/627.jpg",
+      "title": "穹顶之下组合图",
+      "read_scope": "下载并实际检视1080×700像素",
+      "supports": "三幅图面及局部黑白、轮廓差异",
+      "limits": "网页编排不等于布展；全系列数量、原作比例仍未知",
+      "checked_date": "2026-11-11",
+      "id": "V18"
+    },
+    {
+      "url": "https://muzhiart.com/cms/show-3075.html",
+      "title": "2022央美版画毕业展转载",
+      "read_scope": "定点读李劲弈正文、两种尺寸并定位单幅图",
+      "supports": "与组合图右幅可对应；两种尺寸和作者阐述",
+      "limits": "网站标互联网收集，可能同源；非新独立访谈",
+      "checked_date": "2026-11-11",
+      "id": "V19"
+    },
+    {
+      "url": "https://muzhiart.com/public/uploads/images/20220628/48161656425551.jpeg",
+      "title": "穹顶之下单幅转载图",
+      "read_scope": "下载并实际检视1080×1485像素",
+      "supports": "与组合图右侧相符的线条、亮暗和形体关系",
+      "limits": "不推测刀具、木版与印刷参数",
+      "checked_date": "2026-11-11",
+      "id": "V20"
+    },
+    {
+      "url": "https://www.sohu.com/a/454453071_694286",
+      "title": "央美版画系2021三十二刻课堂记录",
+      "read_scope": "读课程身份及李劲弈署名发言，未检视课程图",
+      "supports": "作者曾讨论人物／背景与黑白灰推演",
+      "limits": "是2021课程前史，不是2022毕业作过程；教师普遍断言不作为研究结论",
+      "checked_date": "2026-11-11",
+      "id": "V21"
+    },
+    {
+      "url": "https://art.fjsen.com/2025-05/07/content_31898308.htm",
+      "title": "东南网转载央美馆方中国画特辑",
+      "read_scope": "直接读取樊令超条目及来源署名",
+      "supports": "绢本水墨240×169cm、2025及图像归属",
+      "limits": "馆方内容转载，不当作完整作者访谈",
+      "checked_date": "2026-11-11",
+      "id": "V22"
+    },
+    {
+      "url": "https://art.fjsen.com/images/2025-05/07/31898308_58b93c65-6cce-4ad0-83c8-fa64bbdaa5da.jpg",
+      "title": "响风山全图",
+      "read_scope": "下载并实际检视800×1137像素",
+      "supports": "峰顶、林木、楼阁、浅色带及文字的相对关系",
+      "limits": "不能识别全部小字或还原工序，未作色彩校准",
+      "checked_date": "2026-11-11",
+      "id": "V23"
+    },
+    {
+      "url": "https://www.sohu.com/a/899542359_121124033",
+      "title": "央美2025中国画研究生推介转载",
+      "read_scope": "定点读取樊令超图注，核全图与局部关联",
+      "supports": "与东南网元数据及构图对应",
+      "limits": "来源标教学视频分享，不冒充官方独立证据",
+      "checked_date": "2026-11-11",
+      "id": "V24"
+    },
+    {
+      "url": "https://q2.itc.cn/q_70/images03/20250528/f84e599922884802b240bfcb731a7fae.jpeg",
+      "title": "响风山局部转载图",
+      "read_scope": "下载并实际检视1080×1542像素",
+      "supports": "局部楼阁、边缘、文字与竖向纹理",
+      "limits": "同件局部不算另一件作品，不由纹理鉴定绢纹与笔法",
+      "checked_date": "2026-11-11",
+      "id": "V25"
+    },
+    {
+      "url": "https://news.cafa.edu.cn/MobileNews/independenWeixinContent?contentId=225465093",
+      "title": "央美2025千里行官方移动页",
+      "read_scope": "搜索索引补读作者段；直接HTTP重取返回503",
+      "supports": "继续保留作者对雨景、总览与未来版本的索引说明",
+      "limits": "仍未取得完整正文，未提高未来系列完成度判断",
+      "checked_date": "2026-11-11",
+      "id": "V26"
+    }
+  ]
+}

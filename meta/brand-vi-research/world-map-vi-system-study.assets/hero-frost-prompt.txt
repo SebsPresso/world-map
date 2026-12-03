@@ -1,0 +1,14 @@
+Mode: built-in image_gen; edit with one local target image.
+Target: hero-depth-background.png.
+Output: hero-frost-background.png.
+Stage: achromatic grain and frosted surface candidate, 2026-10-12.
+
+Use case: style-transfer
+Asset type: World Map digital brand Hero background, neutral frosted-grain surface study.
+Input image 1: edit target, the grayscale spatial draft. Keep its composition, camera, curving aperture, continuous outer planes, edge thickness, and broad upper-left illumination. Edit surface microstructure and its local light response only.
+Primary request: make a tactile, visibly granular frosted surface while retaining the calm sculptural depth. The key is achromatic light-dark grain clusters, clearly perceptible when this 1536x1024 image is displayed at roughly 736px wide. Create a dense, irregular field of soft-edged grain islands about 6–10 source pixels across, with smaller grains nested among them. Grain must be visible at ordinary viewing size, not merely one-pixel noise revealed by zooming.
+Surface: neutral gray, satin-matte virtual material with shallow granular relief; soft mottled gray islands and delicate paired light/dark local response suggest sandblasted frosting. Granules are integrated into a continuous surface, not loose particles. Keep height amplitude shallow and visually controlled. On outer planes, grain has moderate local light-dark variation and softly blurred boundaries; near the aperture lips grazing light gently reveals the same structure. The inner plane is calmer and slightly smoother, retaining its dark depth and broad tonal roll.
+Distribution: grain is readable across the surface, with less contrast in the left reading zone but still enough size and tonal differentiation to perceive it. Strongest subtle relief appears near the turning edges. Maintain clear separation between macro-scale aperture, meso-scale thickness, and grain.
+Lighting: preserve the single broad soft light from upper left and the original shadow direction. Wide smooth highlights. No razor-sharp bright rim, shiny varnish, emissive glow, or bright scattered sparkles.
+Color: strictly achromatic grayscale. Every grain changes brightness only; no independently red, green, or blue speckles, no colored base or chromatic noise. Preserve the original overall lightness distribution.
+Constraints: no text, UI, logo or watermark. No added geometry, cracks, wrinkles, ribs, folds, pits, stone chips, pebbles, concrete pores, leather pattern, wallpaper, regular halftone dots, strong angular flakes, dusty dirt or scratches. Do not turn the surface into a rock wall. Preserve a precise digital-art brand composition. Same landscape 3:2 frame. Deliver one image.

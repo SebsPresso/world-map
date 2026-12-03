@@ -1,0 +1,64 @@
+{
+  "version": "0.1",
+  "status": "example_derived_from_existing_authored_exercise",
+  "new_agent_handoff_performed": false,
+  "audience_test_performed": false,
+  "brand_project_completed": false,
+  "task_and_scope": {
+    "task": "检查共餐教学邀请的初始信息配置",
+    "basis_type": "hypothetical_brief_and_authored_diagram",
+    "completion": "图示是否列出约定的时间、地点、参与方式；实际阅读效果不在本次结果内"
+  },
+  "actual_inputs": {
+    "source_record": "aesthetics/brand-capabilities/concept-selection.assets/worked-example.json",
+    "used_fields": [
+      "/brief/mandatory_requirements/0",
+      "/brief/planned_content",
+      "/candidates/1",
+      "/candidates/2"
+    ],
+    "artifact": "aesthetics/brand-capabilities/concept-selection.assets/progressive-invitation.svg",
+    "panel_ids": [
+      "progressive-initial",
+      "progressive-revised"
+    ],
+    "resources_status": "图示与教学规格存在；真实受众和运营资料未提供"
+  },
+  "method_call": {
+    "id": "compare-decision",
+    "method_version": "0.2",
+    "execution_status": "对既有作者图示检查的结构化转录；未进行新的工具执行或接手试验"
+  },
+  "decision_and_artifacts": {
+    "action": "revise_implementation",
+    "upstream_treatment": "保留一步步加入命题，改写必要信息的显露层次",
+    "reason": "初稿未满足教学简报的初始信息要求",
+    "affected_artifact": "SVG的progressive-revised面板",
+    "basis_type": "authored_artifact_inspection",
+    "overall_winner": null
+  },
+  "next_use": {
+    "task": "准备可比较的视觉联合稿，并分开研究必要信息取得与继续探索",
+    "fields_to_preserve": [
+      "必要信息要求",
+      "命题与实现的区分",
+      "本轮仅为图示配置检查"
+    ],
+    "actual_consumer": null,
+    "actual_usage_confirmed": false,
+    "on_failure": {
+      "triggering_condition": "真实资料推翻当前命题或必要内容改变",
+      "missing_or_conflicting_input": "对应品牌或参与资料",
+      "lookup_or_return_target": "简报与concept-claim",
+      "expected_next_artifact": "修订后的依据、命题及受影响稿件",
+      "remaining_unknown": "受众理解、偏好与品牌归属"
+    }
+  },
+  "unresolved": [
+    "真实品牌依据",
+    "受众使用结果",
+    "原创视觉质量",
+    "新agent能否据此接续"
+  ],
+  "reference_resolution": "source_record与artifact按仓库相对路径解析；used_fields为JSON Pointer。页面下载URL由文档站构建生成。"
+}

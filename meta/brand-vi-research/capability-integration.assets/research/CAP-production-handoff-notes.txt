@@ -1,0 +1,286 @@
+# 品牌生产与资产交付 · 目视取证记录
+
+> 纪律：内容判断必须基于 `pdftoppm` 渲染图并真正目视；文本层只用于定位候选。
+> 排版元素/数值 400–600dpi（本轮一律 600dpi）；中文条文 200dpi 亦可，但本轮统一 600dpi 以免降级。
+> 每条记录含：门禁（fontcheck 退出码）、零字节产出、取证读法、逐字转写、可迁移判据。
+
+---
+
+## 案例 1 · 伏牛山泉（快消品）— 唯一实测到「挂网线数」按纸张分档的件
+
+- **五字段**：`【手册VI 1139】伏牛山泉·天然水品牌手册 46p`
+  - MD5 前 12、页码偏移：本轮不引用（未测偏移，见下「自陈的洞」）
+- **文件**：`1.【总包】1000+品牌手册合集/【手册VI 1139】天然水品牌伏牛山泉品牌手册【快消品】.pdf`
+- **fontcheck**：`FONT_ROWS:16`、`NON_EMBEDDED_ROWS:0`、`VERDICT: OK`，**退出码 0**
+- **渲染**：`--page 17` → `RENDER_OK p17 266389 bytes`；裁切条 `f1139_p17_linecount.png` 173143 bytes
+  **零字节产出数 = 0**
+- **取证读法**：两段式。整页 100dpi 定位 → `-bbox` 取坐标 → 600dpi 裁切条。
+  `-bbox` 给的坐标 x=71.6–231.6pt、y=307.5–400.4pt（页 841.89×595.28pt）；
+  换算 ×600/72 ⇒ 裁切 `-x 500 -y 2500 -W 1583 -H 917`
+
+### 1-A　p17 正文注释块（600dpi 逐字）
+
+> 注：为了确保标准色在不同纸张印刷中的色彩一致，特规定以下几种常用
+> 纸张的印刷输出精度（挂网线数）：
+> 铜版纸印刷175线，胶版纸（国产）印刷133线，胶版纸张（进口）印刷
+> 150线，新闻纸张印刷100线。
+
+**判读要点（不是转写，是判断）**
+
+1. **这是「相对关系」而不是绝对值**。175/133/150/100 四个数都不是「分辨率」，
+   它们是**在给定纸张下**的挂网线数。手册把「纸张」写成自变量、把「线数」写成因变量——
+   ⇒ **换纸就作废**，而手册没有给任何 fallback。
+2. **条款自陈的目的与条款实际给的东西不对账**。
+   它说「为了确保标准色在**不同纸张**印刷中的**色彩一致**」，
+   而它给的是**一个工序参数**。跨纸张色彩一致需要的是各纸的分色特性曲线、总墨量（TAC）
+   与灰平衡，线数只决定加网角度与网纹频率，**三者都不管**。
+   ⇒ **这是一条「以结果口吻交付一个过程参数」的条款**——执行者照做会以为已经完成校色。
+3. **同一材料的两种写法**：`胶版纸（国产）` 与 `胶版纸张（进口）`——600dpi 下确认前者无「张」字、
+   后者有。「胶版纸」与「胶版纸张」在这条里指同一种纸，但采购单上不是同一个词。
+
+### 1-B　同页正文与版面并存双套色值（6 组 CMYK＋RGB）
+
+文本层与 600dpi 一致：p17 版面并列 6 组 `印刷色 CMYK:… / 显示色 RGB:…`
+（0 40 100 0／246 171 0；100 80 0 10／0 59 144；0 20 100 0／253 208 0；
+100 20 0 10／0 132 202；0 0 0 50／159 160 160；100 0 0 0／0 160 233；
+末组 0 0 0 100／35 24 21 共 7 组）。
+⇒ 这是**印刷／屏幕双轨**，但**没有写转换规则**（无 ICC、无禁用自动转换条款），
+而挂网线数那条恰好就在这一页。**同页给了双套色值，却没给两套值之间的关系条款。**
+
+---
+
+## 案例 2 · 亚朵酒店 VI（大堂楼体标识·施工图）— 「不可检索的生产规格」
+
+- **五字段**：`【手册VI 1134】亚朵·酒店VI全部 179p`，MD5/偏移本轮未取
+- **文件**：`1.【总包】1000+品牌手册合集/【手册VI 1134】亚朵酒店VI全部.pdf`
+- **fontcheck**：`FONT_ROWS: 0`、`VERDICT: NO_FONT_INFO`、**退出码 3**
+  ⇒ 按 `PITFALLS 78`，**不得据此判「损坏」**；实际渲染正常，如下。
+- **渲染**：`--page 39` → `RENDER_OK p39 291013 bytes`；裁切条 `atour_p39_note.png` 80317 bytes
+  **零字节产出数 = 0**
+
+### 2-A　文本层实测：这份手册的规格检索不到
+
+| 检索词 | 全件 179 页命中页 |
+|---|---|
+| `不锈钢` | **0** |
+| `烤漆` | **0** |
+| `围边` | **0** |
+| `材质` | **0** |
+| `mm` | **0** |
+| `施工图` | **0** |
+
+p39 页面文本长度 = **0 字符**。
+⇒ **手册里存在可执行生产规格，但它不能被检索到，也不能被复制。**
+
+### 2-B　p39 施工图标注（600dpi 逐字，页面内容旋转 90°，已 `sips -r 270` 转正）
+
+> LED光源
+> **1.5mm厚不锈钢围边箱体，深灰色烤漆**
+> **3mm厚灰白板面板**
+> **2mm厚铝板压边框深灰色烤漆，侧锁螺丝**
+> 围边宽度向外30mm
+> PANTONE® 179-15 C
+> （图注：牌侧面平面图／牌剖面图；尺寸标注 `120`）
+
+**判读要点**
+
+1. **这是全库少见的「厚度＋表面处理＋连接方式」三合一的可执行规格**：
+   `1.5mm 厚不锈钢围边箱体＋深灰色烤漆`、`3mm 厚灰白板面板`、
+   `2mm 厚铝板压边框＋深灰色烤漆＋侧锁螺丝`、`围边宽度向外 30mm`。
+   它给的是**绝对数值**，不是相对关系——与伏牛山泉的挂网线数正好相反。
+2. 🔴 **交付陷阱①（不可检索）**：这一页是**纯图件**（`pdffonts` 0 行、页面文本 0 字符）。
+   **接手者按关键词检索这份手册，一个数字都取不到。**
+   规格存在，但「可取得性」为 0——这正是
+   [`C-2`](/meta/brand-vi-research/situation-criteria) 与本轮《生产与交付》要分开处理的两件事。
+3. ⚠️ 尺寸标注 `120` 在图上**不带单位**（本页其它三处都写 mm）。
+   ⇒ **同一页上单位标注不一致**；沿用「mm」是推断，不是手册写的。
+4. `PANTONE® 179-15 C` 是**专色＋阶调**写法（`-15` 指 15% tint/箔材代号），
+   它**不是 CMYK 值**——把它当四色值用会直接改变颜色。
+
+---
+
+## 案例 3 · NASA 品牌手册（经典第一版）— 全库最完整的一次「从设计稿到实物」交付
+
+- **五字段**：`【必看049】NASA·品牌手册（经典第一版）60p`
+  页码：以下均为 **PDF 物理页**；本轮**未测页码偏移**（见「自陈的洞」）
+- **文件**：`1.【总包】1000+品牌手册合集/【必看049】NASA品牌手册【经典第一版】.pdf`
+- **fontcheck**：`FONT_ROWS:253`、`NON_EMBEDDED_ROWS:238`、`VERDICT: OK`，**退出码 0**
+  ⚠️ 238/253 未嵌入是异常高比例，但退出码 0 且实渲正常；按 `PITFALLS 78` 三条，`emb=no` 是风险标记不是判决。
+- **渲染**：`--page 47` → `RENDER_OK p47 2000547 bytes`；裁切条 286894／933420 bytes
+  **零字节产出数 = 0**
+- **章节**：p47–48 `NASA Motor Vehicle Identification`
+
+### 3-A　四要素 cap height（600dpi 逐字）
+
+> the government use identification (**¾" / 1.9 cm** cap height), the NASA
+> logotype (**3⅛" / 7.9 cm** cap height), the agency identification (**1" / 2.54 cm**
+> cap height), and the installation identification (**1" / 2.54 cm** cap height).
+
+🔴 **交付陷阱②（单位被文本层替换，且替换后仍然「读得通」）**
+**文本层给的是 `(%" / 1.9 em cap height)`、`(3 Vs "/7 .9 em cap height)`、`(1" / 2.54 em cap height)`。**
+600dpi 目视的真值是 **`cm`，不是 `em`**；分数真值是 `¾"` 与 `3⅛"`。
+- `em` 与 `cm` **只差一个字母**，且 `1" / 2.54 em` 读起来**像一句合法的排版陈述**（cap height 的 em 值）。
+  ⇒ **错误不是靠「荒谬」暴露的，只能靠量纲核对暴露。**（`PITFALLS 25` 的生产版）
+- ⚠️ 顺带自查记录：我第一次据文本层推算时把 `3⅛"` 当成 `3⅛"=8.255cm`，得出「手册英制与公制互不换算」的**假矛盾**；
+  600dpi 复核后 `3.125in × 2.54 = 7.9375cm ≈ 7.9cm` **完全自洽**。
+  ⇒ **本条假矛盾已作废，保留在此作为「文本层能凭空造出矛盾」的实例。**
+
+### 3-B　字号档与「两倍 cap height」规则（600dpi 逐字）
+
+> tractor-trailer vans…and the cap height of the typography is **3½"**.
+> For buses…the cap height of the typography is **2¾"**.
+> …the center identification appears in one line positioned below the agency name at
+> a distance of **two-times the cap height, baseline to baseline**.
+> For example, on a tractor-trailer van, the cap height…is **3½"** and the center name is
+> positioned **7"** below the second line of the agency name, baseline to baseline.
+> When **2¾"** cap height type is used, the center name is positioned **5½"** below…
+> An intermediate size of **1¾"** cap height typography…(tractors, trucks, vans, small buses)
+> to be used with a **5" or larger logo**.
+
+**核算**：2×3½=**7** ✓；2×2¾=**5½** ✓。**规则与两个示例完全吻合。**
+⚠️ 但**文本层给的是 `3%"`、`2%"`、`5%"`、`1 %"`**——若据文本层判定「规则与示例不一致」，
+会造出一条**不存在**的矛盾。**这是本轮「同页多值／正文与版面不一致」家族的反向形态：
+不是手册错，是读法错。**
+
+### 3-C　这条为什么是「生产与交付」而不是「标志规范」
+
+1. **工艺写到了物料层**：`pre-spaced, dry-transfer, mylar lettering`（预排、干转印、mylar 贴膜字）
+   ⇒ 交付物不是「一个 logo 文件」，而是**一种可贴的物料**。
+2. **判定工具是手册里的实物**：p47 印 **10 级灰阶尺**（10% 灰 → 实黑），
+   判定规则是 `≤40% value` 用黑、>`40%` 用白；不确定时
+   「place this scale up to the color of vehicle in question…The edge of one step should nearly disappear」。
+   ⇒ **规则依赖一本手册的物理尺寸**——PDF 里它只是一块可任意缩放的图像。
+3. **有指定的审批角色**：`Proposed designs for such vehicles should be submitted to the NASA Graphics Coordinator.`
+   ⇒ 「例外怎么办」这一格有名字，不是空话。
+4. **规格与载体绑定**：三轮车/卡车/厢车/小巴用 `1¾"` 且**必须配 `5" or larger logo`**——
+   换资产就要换字号，是真正的条件依赖。
+
+---
+
+## 案例 4 · 阿德莱德大学导视系统 — 全库最完整的一次「构造＋物料＋胶」交付规格
+
+- **五字段**：`【手册VI 260】阿德莱德·大学导视系统 109p MD5 0070a86fb35d 偏移未测（本轮只用物理页）`
+- **fontcheck**：`FONT_ROWS:628`、`NON_EMBEDDED_ROWS:0`、`VERDICT: OK`，**退出码 0**
+- **渲染**：裁切条 `adl_p26_spec.png` 108907 bytes（页面 1190.55×841.89pt）
+  **零字节产出数 = 0**
+- **取证读法**：`-bbox` 定位 x=555–975pt / y=68–105pt ⇒ ×600/72 ⇒ `-x 4560 -y 545 -W 3700 -H 400`
+
+### 4-A　p26 标注（600dpi 逐字）
+
+> **3mm thick aluminium face panels** 2 pack gloss automotive **Sikkens**
+> paint finished gloss White **with clear coat over**. **Double return at top**
+> **50mm wide × 30mm deep**. Face panels fixed to fabricated **25 × 19 × 3mm** angles
+> using **1mm thick × 24mm wide 3M 4941F V.H.B. acrylic**
+
+**判读要点**
+
+1. **六个可执行维度齐备**：基材（3mm 铝）· 表面（2K 汽车漆／品牌 Sikkens／白色高光＋罩光清漆）
+   · 构造（顶部双折边 50mm 宽 × 30mm 深）· 背衬角钢（25×19×3mm）· 胶（1mm×24mm）· 胶的产品号。
+2. 🔴 **交付陷阱③（指到产品族，没指到配方）**：
+   `2 pack gloss automotive` 说明了漆的**体系**，但手册**没有给配比、黏度、闪干与固化时间**。
+   采购单上写「按手册的 2K 汽车漆」是可执行的；写「2 pack gloss automotive Sikkens」**不是**——
+   执行者必须自己找到配比表。**手册把「需要外部知识」伪装成了「已经给定」。**
+3. 🔴 **交付陷阱④（资产清单与资产格式不符）**：`3M 4941F` 是一个**具体产品号**。
+   它不是可以从「亚克力胶／双面胶／VHB」推导出来的描述——
+   **替换成另一种胶，规格在字面上仍然成立，在物理上已经不成立。**
+   ⇒ **凡规格里出现产品号，交接时必须验证「拿到的是不是这个号」；写材料名等于没写。**
+4. 页面同属一套完整的施工图体系（p14 为店面立面，含 `450mm／1301mm／1383mm／156mm／246mm／1123mm／100mm／16mm` 等尺寸标注）。
+
+---
+
+## 案例 5 · Calvin Klein Master Brand VIS — 同页三值 + 格式×色彩模式矩阵 + 清单文件名错配
+
+- **五字段**：`【必看040】CalvinKlein·CK 品牌 VIS 规范 166p MD5 0b231f8aad64 偏移未测（本轮只用物理页）`
+- **fontcheck**：`FONT_ROWS:100`、`NON_EMBEDDED_ROWS:0`、`VERDICT: OK`，**退出码 0**
+- **渲染**：四条裁切条 136539／24548／26902／22381 bytes（页面 1224×792pt）
+  **零字节产出数 = 0**
+- **取证读法**：`-bbox` 按 y 分行定位 ⇒ ×600/72 四次裁切（最小尺寸块 y=585–690pt；文件名块 y=664–678pt）
+
+### 5-A　p16 同页三值（600dpi 逐字）
+
+> **Calvin Klein Master Logo: Small**
+> A version of the logo has been created for improved legibility between **14pt and 5** [pt]
+> Use in all instances where the cap height is smaller than **14pt (5mm)**.
+>
+> **Minimum size 5pt. Preferred minimum size 6pt. Avoid any use smaller than 5pt.**
+
+🔴 **交付陷阱⑤（同页同主语三个值，且唯一的异值只出现一次）**
+同一行里 `5pt` 出现**两次**（硬下限），`6pt` 出现**一次**（"Preferred"）。
+- 「最小尺寸是多少」在这页上**有两个自洽的答案**：5pt 与 6pt。
+- `6pt` **没有任何说明**——手册没说「低于 6pt 要谁批」，也没说 6pt 是建议还是门槛。
+- ⚠️ 与星巴克 p6 的差别很重要：星巴克是**两个不同主语**（Siren vs Wordmark），
+  CK 是**同一主语的三个值**。**前者靠数主语能拆开，后者数主语拆不开——只能靠数句子。**
+- 交接风险：印厂问「最小能做多小」，答 5pt 会被印；答 6pt 会退单。**手册把决定权留空了，而决定权正是生产里最贵的。**
+
+### 5-B　p16 资产清单：格式×色彩模式矩阵（这一半是好的）
+
+| 版面标签 | 色彩模式 | 背景 | 文件名（600dpi 目视） |
+|---|---|---|---|
+| EPS format | CMYK | transparent | `CalvinKlein_MasterBrand_logo_black.eps` |
+| EPS format | CMYK | transparent | `CalvinKlein_MasterBrand_logo_white.eps` |
+| PNG format | **RGB** | transparent | `CalvinKlein_MasterBrand_logo_black.**eps**` |
+| PNG format | **RGB** | transparent | `CalvinKlein_MasterBrand_logo_white.**eps**` |
+| JPEG format | **RGB** | **white** | `CalvinKlein_MasterBrand_logo_black.**eps**` |
+| EPS format small | CMYK | transparent | （同上 `.eps`） |
+
+🔴 **交付陷阱⑥（清单里的文件名与它自己那一行的格式不符）**
+**600dpi 三处独立确认**：EPS、PNG、JPEG 三个区块印的是**同一对 `.eps` 文件名**。
+- ⇒ **PNG 行与 JPEG 行给的扩展名是错的。** 这不是排版走样，是**资产清单本身不可机读**。
+- 后果很具体：接手者若把这一页当清单照抄，得到的是「三份 `.eps`」，
+  **「要一份透明底 PNG」这个需求在清单里没有任何一行能回答。**
+- ⚠️ 这与`PITFALLS 69`（中粮 `Bold` 印成 `Blod`）同族，但危害更大：
+  **字面拼错只毁一个名字，格式错配毁的是「这一格能不能被取到」。**
+
+### 5-C　这一页同时也是「输出规格转换」的正例
+
+`EPS/CMYK` ↔ `PNG/JPEG/RGB`、透明底 ↔ 白底、常规版 ↔ small 版，
+**六格给出六个不同的「格式＋色彩模式＋背景」组合**——
+这是全库少数把「同一资产按输出规格切成多版并逐版标注」的写法，
+可与伏牛山泉 p17 的「印刷 CMYK／显示 RGB 双套色值」并列为两种不同解法。
+
+---
+
+## 案例 6 · 可口可乐 Icon Design System — 唯一一条「禁止把源文件的性质带进输出物」的明文
+
+- **五字段**：`【必看025】可口可乐·Icon Design System 67p MD5 220eab63f44d 偏移未测（本轮只用物理页）`
+  （印刷页 = 物理页 + 4 系前轮记录，本轮**未复核**，故一律用物理页）
+- **fontcheck**：`FONT_ROWS:60`、`NON_EMBEDDED_ROWS:0`、`VERDICT: OK`，**退出码 0**
+  （本页字体含 `CID TrueType Identity-H`，但 **emb=yes**，故不构成 `PITFALLS 78` 的真豆腐块条件）
+- **渲染**：`RENDER_OK p49 395641 bytes`；裁切条 `coke_p49_bleed.png` 12769 bytes
+  **零字节产出数 = 0**
+- **取证读法**：`-bbox` 定位 y=326.2–338.2pt ⇒ ×600/72 ⇒ `-x 3600 -y 2620 -W 2400 -H 300`
+
+### 6-A　p49（600dpi 逐字）
+
+版面构成：`Graphic System / The Dynamic Ribbon`，含四组标注
+`Minimum Size 16mm` · `Center Position` · `Cropping` · **`DO NOT PRINT THE RIBBON BLEED!`**
+
+🔴 **交付陷阱⑦（最贵的一种：条款禁止的是「源文件的性质」，而不是「看起来不对的样子」）**
+
+1. **飘带在源文件里带出血**（否则印刷后裁切会露白边），这是**母版资产的正常属性**。
+2. 手册却明文写 **`DO NOT PRINT THE RIBBON BLEED!`**
+   ⇒ **它禁止的是「按常规生产做法把出血印进去」。**
+3. 为什么危险：印厂的**默认行为就是加出血**。
+   **一个完全称职的执行者照行业惯例做，会做出手册明令禁止的东西，而且当时没有任何异常信号。**
+4. 这条同时是**最纯粹的「载体作废」样本**：
+   **出血是矢量母版的属性，不是印刷品的属性。**
+   母版 PDF 里有出血、印件里没有——**同一件东西在两个载体上的正确状态相反。**
+5. ⚠️ 它**没有给理由**，也**没有说「那要怎么裁」**；
+   只在 `Cropping` 一节里放了一行禁令，**版面没有把它标成特殊条款**。
+
+### 6-B　同页也有本轮的正例
+
+`Minimum Size 16mm` 与 `Center Position`、`Cropping` 并列——
+**同一页同时给了最小尺寸、位置规则、裁切规则与一条反向禁令**，
+是「规格 + 禁令同页」密度较高的一页。
+
+---
+
+## 附带复核（非本项目本轮目视，登记为「文本层已核、目视未做」）
+
+### 星巴克 Logo 指南 p6 —— 复现本项目已登记的陷阱①
+- 文件：`【手册VI 520】Starbucks-星巴克-Logo-指南.pdf`（12p MD5 `de60f3806784`）
+- 本轮**用文本层**复核：p6 同页 `MINIMUM SIZE` 出现 2 次，
+  同行数值集合为 `{.375", .5", 9.5mm, 12.7mm, .04", 25%, 150%, 1"}`
+  ⇒ 与 `PITFALLS 73` 记录的「p6 两个 MINIMUM SIZE 块、`.375"` 属 Siren」一致。
+- ⚠️ **本轮没有渲染这一页**，故此条**只作召回验证**，不作为新增目视证据。

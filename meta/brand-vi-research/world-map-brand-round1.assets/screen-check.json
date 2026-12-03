@@ -1,0 +1,477 @@
+{
+  "status": "screen_checks_passed",
+  "viewports": [
+    {
+      "width": 320,
+      "scroll": 320,
+      "heroes": [
+        {
+          "id": "hero-a",
+          "overlap": 0,
+          "signatureVisible": true,
+          "primary": "#entry-a",
+          "readingPaths": [
+            "/aesthetics/",
+            "/thought/",
+            "/engineering/"
+          ]
+        },
+        {
+          "id": "hero-b",
+          "overlap": 0,
+          "signatureVisible": true,
+          "primary": "#entry-b",
+          "readingPaths": [
+            "/aesthetics/",
+            "/thought/",
+            "/engineering/"
+          ]
+        },
+        {
+          "id": "hero-c",
+          "overlap": 0,
+          "signatureVisible": true,
+          "primary": "#entry-c",
+          "readingPaths": [
+            "/aesthetics/",
+            "/thought/",
+            "/engineering/"
+          ]
+        }
+      ],
+      "textOverflow": [],
+      "fontC": "\"Songti SC\", STSong, serif",
+      "cSmallVisible": true,
+      "landmarks": [
+        {
+          "role": "aesthetics",
+          "visible": true
+        },
+        {
+          "role": "thought",
+          "visible": true
+        },
+        {
+          "role": "engineering",
+          "visible": true
+        },
+        {
+          "role": "worldview",
+          "visible": true
+        },
+        {
+          "role": "aesthetics",
+          "visible": true
+        },
+        {
+          "role": "thought",
+          "visible": true
+        },
+        {
+          "role": "engineering",
+          "visible": true
+        },
+        {
+          "role": "worldview",
+          "visible": true
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "scroll": 390,
+      "heroes": [
+        {
+          "id": "hero-a",
+          "overlap": 0,
+          "signatureVisible": true,
+          "primary": "#entry-a",
+          "readingPaths": [
+            "/aesthetics/",
+            "/thought/",
+            "/engineering/"
+          ]
+        },
+        {
+          "id": "hero-b",
+          "overlap": 0,
+          "signatureVisible": true,
+          "primary": "#entry-b",
+          "readingPaths": [
+            "/aesthetics/",
+            "/thought/",
+            "/engineering/"
+          ]
+        },
+        {
+          "id": "hero-c",
+          "overlap": 0,
+          "signatureVisible": true,
+          "primary": "#entry-c",
+          "readingPaths": [
+            "/aesthetics/",
+            "/thought/",
+            "/engineering/"
+          ]
+        }
+      ],
+      "textOverflow": [],
+      "fontC": "\"Songti SC\", STSong, serif",
+      "cSmallVisible": true,
+      "landmarks": [
+        {
+          "role": "aesthetics",
+          "visible": true
+        },
+        {
+          "role": "thought",
+          "visible": true
+        },
+        {
+          "role": "engineering",
+          "visible": true
+        },
+        {
+          "role": "worldview",
+          "visible": true
+        },
+        {
+          "role": "aesthetics",
+          "visible": true
+        },
+        {
+          "role": "thought",
+          "visible": true
+        },
+        {
+          "role": "engineering",
+          "visible": true
+        },
+        {
+          "role": "worldview",
+          "visible": true
+        }
+      ]
+    },
+    {
+      "width": 736,
+      "scroll": 736,
+      "heroes": [
+        {
+          "id": "hero-a",
+          "overlap": 0,
+          "signatureVisible": true,
+          "primary": "#entry-a",
+          "readingPaths": [
+            "/aesthetics/",
+            "/thought/",
+            "/engineering/"
+          ]
+        },
+        {
+          "id": "hero-b",
+          "overlap": 0,
+          "signatureVisible": true,
+          "primary": "#entry-b",
+          "readingPaths": [
+            "/aesthetics/",
+            "/thought/",
+            "/engineering/"
+          ]
+        },
+        {
+          "id": "hero-c",
+          "overlap": 0,
+          "signatureVisible": true,
+          "primary": "#entry-c",
+          "readingPaths": [
+            "/aesthetics/",
+            "/thought/",
+            "/engineering/"
+          ]
+        }
+      ],
+      "textOverflow": [],
+      "fontC": "\"Songti SC\", STSong, serif",
+      "cSmallVisible": true,
+      "landmarks": [
+        {
+          "role": "aesthetics",
+          "visible": true
+        },
+        {
+          "role": "thought",
+          "visible": true
+        },
+        {
+          "role": "engineering",
+          "visible": true
+        },
+        {
+          "role": "worldview",
+          "visible": true
+        },
+        {
+          "role": "aesthetics",
+          "visible": true
+        },
+        {
+          "role": "thought",
+          "visible": true
+        },
+        {
+          "role": "engineering",
+          "visible": true
+        },
+        {
+          "role": "worldview",
+          "visible": true
+        }
+      ]
+    },
+    {
+      "width": 1024,
+      "scroll": 1024,
+      "heroes": [
+        {
+          "id": "hero-a",
+          "overlap": 0,
+          "signatureVisible": true,
+          "primary": "#entry-a",
+          "readingPaths": [
+            "/aesthetics/",
+            "/thought/",
+            "/engineering/"
+          ]
+        },
+        {
+          "id": "hero-b",
+          "overlap": 0,
+          "signatureVisible": true,
+          "primary": "#entry-b",
+          "readingPaths": [
+            "/aesthetics/",
+            "/thought/",
+            "/engineering/"
+          ]
+        },
+        {
+          "id": "hero-c",
+          "overlap": 0,
+          "signatureVisible": true,
+          "primary": "#entry-c",
+          "readingPaths": [
+            "/aesthetics/",
+            "/thought/",
+            "/engineering/"
+          ]
+        }
+      ],
+      "textOverflow": [],
+      "fontC": "\"Songti SC\", STSong, serif",
+      "cSmallVisible": true,
+      "landmarks": [
+        {
+          "role": "aesthetics",
+          "visible": true
+        },
+        {
+          "role": "thought",
+          "visible": true
+        },
+        {
+          "role": "engineering",
+          "visible": true
+        },
+        {
+          "role": "worldview",
+          "visible": true
+        },
+        {
+          "role": "aesthetics",
+          "visible": true
+        },
+        {
+          "role": "thought",
+          "visible": true
+        },
+        {
+          "role": "engineering",
+          "visible": true
+        },
+        {
+          "role": "worldview",
+          "visible": true
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "scroll": 1440,
+      "heroes": [
+        {
+          "id": "hero-a",
+          "overlap": 0,
+          "signatureVisible": true,
+          "primary": "#entry-a",
+          "readingPaths": [
+            "/aesthetics/",
+            "/thought/",
+            "/engineering/"
+          ]
+        },
+        {
+          "id": "hero-b",
+          "overlap": 0,
+          "signatureVisible": true,
+          "primary": "#entry-b",
+          "readingPaths": [
+            "/aesthetics/",
+            "/thought/",
+            "/engineering/"
+          ]
+        },
+        {
+          "id": "hero-c",
+          "overlap": 0,
+          "signatureVisible": true,
+          "primary": "#entry-c",
+          "readingPaths": [
+            "/aesthetics/",
+            "/thought/",
+            "/engineering/"
+          ]
+        }
+      ],
+      "textOverflow": [],
+      "fontC": "\"Songti SC\", STSong, serif",
+      "cSmallVisible": true,
+      "landmarks": [
+        {
+          "role": "aesthetics",
+          "visible": true
+        },
+        {
+          "role": "thought",
+          "visible": true
+        },
+        {
+          "role": "engineering",
+          "visible": true
+        },
+        {
+          "role": "worldview",
+          "visible": true
+        },
+        {
+          "role": "aesthetics",
+          "visible": true
+        },
+        {
+          "role": "thought",
+          "visible": true
+        },
+        {
+          "role": "engineering",
+          "visible": true
+        },
+        {
+          "role": "worldview",
+          "visible": true
+        }
+      ]
+    },
+    {
+      "width": 1920,
+      "scroll": 1920,
+      "heroes": [
+        {
+          "id": "hero-a",
+          "overlap": 0,
+          "signatureVisible": true,
+          "primary": "#entry-a",
+          "readingPaths": [
+            "/aesthetics/",
+            "/thought/",
+            "/engineering/"
+          ]
+        },
+        {
+          "id": "hero-b",
+          "overlap": 0,
+          "signatureVisible": true,
+          "primary": "#entry-b",
+          "readingPaths": [
+            "/aesthetics/",
+            "/thought/",
+            "/engineering/"
+          ]
+        },
+        {
+          "id": "hero-c",
+          "overlap": 0,
+          "signatureVisible": true,
+          "primary": "#entry-c",
+          "readingPaths": [
+            "/aesthetics/",
+            "/thought/",
+            "/engineering/"
+          ]
+        }
+      ],
+      "textOverflow": [],
+      "fontC": "\"Songti SC\", STSong, serif",
+      "cSmallVisible": true,
+      "landmarks": [
+        {
+          "role": "aesthetics",
+          "visible": true
+        },
+        {
+          "role": "thought",
+          "visible": true
+        },
+        {
+          "role": "engineering",
+          "visible": true
+        },
+        {
+          "role": "worldview",
+          "visible": true
+        },
+        {
+          "role": "aesthetics",
+          "visible": true
+        },
+        {
+          "role": "thought",
+          "visible": true
+        },
+        {
+          "role": "engineering",
+          "visible": true
+        },
+        {
+          "role": "worldview",
+          "visible": true
+        }
+      ]
+    }
+  ],
+  "destinations": {
+    "/aesthetics/": 200,
+    "/thought/": 200,
+    "/engineering/": 200,
+    "/worldview/": 200,
+    "/aesthetics/03-applications/brand-vi": 200,
+    "/engineering/change-management/": 200,
+    "/aesthetics/brand-creative-mechanisms": 200,
+    "/aesthetics/00-structures/critique-development": 200
+  },
+  "page_errors": [],
+  "primary_action": "B primary scrolls to actual public problem choices",
+  "audience_test_performed": false,
+  "brand_recognition_test_performed": false,
+  "independent_reviewer": false,
+  "scope": "布局、资源、真实目标与实现检查；不推断受众理解或审美胜出"
+}

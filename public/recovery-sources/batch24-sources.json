@@ -1,0 +1,328 @@
+{
+  "date": "2026-11-11",
+  "batch": 24,
+  "source_url_records": 26,
+  "core_text_records": 5,
+  "other_candidate_text_records": 3,
+  "failed_read_records": 1,
+  "images_viewed": 17,
+  "new_image_views": 17,
+  "contact_sheet_only": 7,
+  "individually_viewed": 10,
+  "previously_viewed_images": 0,
+  "thesis_pages": 0,
+  "videos_or_audio_reviewed": 0,
+  "counts": {
+    "cases": 78,
+    "institutions": 41,
+    "candidate_records": 91,
+    "linked_case_records": 68,
+    "remaining_candidates": 23
+  },
+  "year_archive_counts": {
+    "2022": 9,
+    "2023": 14,
+    "2024": 19,
+    "2025": 22,
+    "2026": 10,
+    "year_unknown": 4
+  },
+  "boundaries": [
+    "京都使用2025学年度归档，不推自然毕业日",
+    "JD三图非同作三阶段，Heart Home只作同档案对照",
+    "环布附图2版本未确证；十一图不当十一状态，七图仅联系表查看",
+    "Borrowed Time三新图补呈现，不替软件运行、数值映射或用户效果验证",
+    "无第三方图片入库，未连续观看影片、试听、触摸、原作现场或受众研究"
+  ],
+  "records": [
+    {
+      "id": "M01",
+      "url": "https://showcase.uwe.ac.uk/2024/multidisciplinary-print-ma/julia-de-wit-2443/",
+      "kind": "official_graduate_profile",
+      "read": true,
+      "scope": "web open全文，共75行，重点10–55与59–66行；随后按图链下载并用view_image逐图查看",
+      "supports": [
+        "显示名JD de Wit；2024 MA Fine Art: Printmaking",
+        "页脚明确graduate profiles",
+        "A GIRL IS A GOD媒介蚀刻、综合媒介拼贴",
+        "Heart Home为蚀刻、拼贴、缝合，21×29.7cm"
+      ],
+      "limitations": [
+        "页面题名与URL名字不同，采用显示名",
+        "同页其他作品不能自动视为获奖系列组成",
+        "没有完整毕业展或制作过程照片"
+      ]
+    },
+    {
+      "id": "M02",
+      "url": "https://www.bookarts.uwe.ac.uk/octnovnews24/",
+      "kind": "official_award_and_attributed_artist_statement",
+      "read": true,
+      "scope": "web open共158行；重点142–146行2024 Agassi段",
+      "supports": [
+        "2024 Agassi奖明确针对A GIRL IS A GOD",
+        "作者称先用一块铜版做初始作，再将版分切用于余下蚀刻",
+        "作者称用旧铜版和珐琅做仿胶带",
+        "亲近感为作者意图而非测得结果"
+      ],
+      "limitations": [
+        "作者自述非独立工序验证",
+        "未证明仿胶带与切分版来自同一块铜版",
+        "未知背后装配与承重",
+        "图被标作detail，不是全展"
+      ]
+    },
+    {
+      "id": "M03",
+      "url": "https://www.bookarts.uwe.ac.uk/meir-agassi/",
+      "kind": "official_award_archive_candidate_check",
+      "read": true,
+      "scope": "web open共253行，重点53、63–70、85–92行",
+      "supports": [
+        "Sadie Pedersen Sharp为2026奖作者，copystates为作品名",
+        "页面只明确MA学生及2026奖，未明确个人毕业届别",
+        "JD 2024奖及过程自述与同期新闻一致"
+      ],
+      "limitations": [
+        "此源主要用于候选核查；不与同期新闻视为两份独立工序证据",
+        "2009设奖时degree show表述不能单独证明2026个人已毕业"
+      ]
+    },
+    {
+      "id": "M04",
+      "url": "https://showcase.uwe.ac.uk/wp-content/uploads/2024/08/string-rotated.jpg",
+      "kind": "官方图像",
+      "read": true,
+      "view": "单独原图查看",
+      "observation": "黑色独立字母由紫色线绳串联，两端安全别针，整体弧形下垂；完整题句可读，浅色空白占据大部分画面",
+      "limitations": "材质、字母制作、实际承重未知；非整展图"
+    },
+    {
+      "id": "M05",
+      "url": "https://showcase.uwe.ac.uk/wp-content/uploads/2024/08/heartfirecollage-rotated.jpg",
+      "kind": "官方图像",
+      "read": true,
+      "view": "单独原图查看",
+      "observation": "Heart Home：红线矩形环绕灰黑图面，中央浅色圆内心脏形象，侧脸般轮廓与火焰样线形；纸缘及层次可见",
+      "limitations": "同页关联比较，不擅认系列成员或制作阶段；无背面与同版配准"
+    },
+    {
+      "id": "M06",
+      "url": "https://www.bookarts.uwe.ac.uk/image/news/octnovnews24/jdagassi24.jpg",
+      "kind": "官方图像",
+      "read": true,
+      "view": "单独原图查看",
+      "observation": "白砖背景前，深色矩形与较小灰色矩形叠层，浅蓝线迹沿内片四周；圆区内两个人物，上缘白色带状物与下方阴影",
+      "limitations": "校方标为作品局部；材质认定来自作者自述，照片不证明固定方式和承重"
+    },
+    {
+      "id": "A01",
+      "url": "https://www.kyoto-art.ac.jp/t/graduationworks/course/9/page:1/fiscal_year:2025/",
+      "kind": "校方原始课程目录",
+      "read": true,
+      "scope": "课程说明及15件作品卡片，重点本作作者、题名、年度、奖项",
+      "supports": [
+        "本作列为2025年度作品",
+        "作者畑中美穂／miho KOSAKA. H.",
+        "本作明确课程奖励奖"
+      ],
+      "limitations": [
+        "学年度不等于自然毕业日期",
+        "不得把同页学科奖与同窗会奖转给本作"
+      ]
+    },
+    {
+      "id": "A02",
+      "url": "https://www.kyoto-art.ac.jp/t/graduationworks/detail/20403/",
+      "kind": "校方承载作者陈述与作品图",
+      "read": true,
+      "scope": "题名、作者、奖项、尺寸材料、完整陈述、作者简介、全部11图；推荐其他作品不作本作证据",
+      "supports": [
+        "尺寸240×135×50厘米；麻；平织、捩织、原创技法",
+        "作者称两块布环形整经并以原始机织成",
+        "作者报告原拟重叠展示，制作中改为脱离关系；人生及保护寓意是其自述"
+      ],
+      "limitations": [
+        "独立制作记录与工具操作未知",
+        "作者心理描述不是疗效证明",
+        "无附图文字说明，不能认定图2就是原拟展示版",
+        "未确认各样片、球体与成品的同物关系；文件名不作正式日期依据"
+      ]
+    },
+    {
+      "id": "A03",
+      "url": "https://www.kyoto-art.ac.jp/t/graduationworks/detail/20808/",
+      "kind": "校方原始作品页，初筛未选",
+      "read": true,
+      "scope": "web click完整65行；未看图",
+      "supports": [
+        "平陽子《帳》；官方学科奖；正文报告四片帷幔与四种人类技术主题。"
+      ],
+      "limitations": [
+        "仅初筛，不作选定案例正文证据；未核图、不计完成案例。"
+      ]
+    },
+    {
+      "id": "A04",
+      "url": "https://www.kyoto-art.ac.jp/t/graduationworks/detail/20786/",
+      "kind": "校方原始作品页，初筛未选",
+      "read": true,
+      "scope": "web click完整69行；未看图",
+      "supports": [
+        "熊田昭子《The Skin of Time》；官方同窗会奖；正文报告染脱色过程中的停止判断。"
+      ],
+      "limitations": [
+        "仅初筛，不作选定案例正文证据；未核图、不计完成案例。"
+      ]
+    },
+    {
+      "id": "A05",
+      "url": "https://www.kyoto-art.ac.jp/_files/GwWork/20403/img_main/32465725______0106.jpg",
+      "kind": "官方图像",
+      "read": true,
+      "view": "单独原图查看",
+      "observation": "灰底整体照：左宽带环链、右不规则网体分开悬挂，下部落地堆积并有环链延伸；右上可见细悬线。",
+      "limitations": "仅静态照片；没有逐点配准、时间顺序确认或实物观看；不由文件名推定日期。",
+      "sha256": "8144288536e98d686562cc7d6c275199d03c247932d30f27ab1bca4860235d90"
+    },
+    {
+      "id": "A06",
+      "url": "https://www.kyoto-art.ac.jp/_files/GwWork/20403/img_1/1%EF%BC%9APXL_20250607_052530814~2.jpg",
+      "kind": "官方图像",
+      "read": true,
+      "view": "400px单元联系表查看",
+      "observation": "浅色单环结构近景，孔隙与较密的织面并存。",
+      "limitations": "仅静态照片；没有逐点配准、时间顺序确认或实物观看；不由文件名推定日期。",
+      "sha256": "ab8c8ddb36544330b174338556d5367b056d01aa182323a4a9220da567085c6f"
+    },
+    {
+      "id": "A07",
+      "url": "https://www.kyoto-art.ac.jp/_files/GwWork/20403/img_2/2%EF%BC%9APXL_20251025_061627543~3.jpg",
+      "kind": "官方图像",
+      "read": true,
+      "view": "联系表查看，另看单图",
+      "observation": "网体在前、宽带环链在后或穿行内部；局部包围关系可见，未确认为旧展示版本。",
+      "limitations": "仅静态照片；没有逐点配准、时间顺序确认或实物观看；不由文件名推定日期。",
+      "sha256": "bd15c4999bf9c1398053a572a47a788ac43d776bfdff6a3a5140a373566173d7"
+    },
+    {
+      "id": "A08",
+      "url": "https://www.kyoto-art.ac.jp/_files/GwWork/20403/img_3/3%EF%BC%9APXL_20260126_010556739.PORTRAIT~3.jpg",
+      "kind": "官方图像",
+      "read": true,
+      "view": "400px单元联系表查看",
+      "observation": "网体与宽带环结构堆叠局部。",
+      "limitations": "仅静态照片；没有逐点配准、时间顺序确认或实物观看；不由文件名推定日期。",
+      "sha256": "f0061c2efa126b07d003dc6c87b33010e24958aa7496e676ef0f1168b991380d"
+    },
+    {
+      "id": "A09",
+      "url": "https://www.kyoto-art.ac.jp/_files/GwWork/20403/img_4/4%EF%BC%9APXL_20251209_010513478~2.jpg",
+      "kind": "官方图像",
+      "read": true,
+      "view": "400px单元联系表查看",
+      "observation": "多个宽带环放在木面，强烈投影。",
+      "limitations": "仅静态照片；没有逐点配准、时间顺序确认或实物观看；不由文件名推定日期。",
+      "sha256": "b123cae80d496a5e3f579b30ea5ccd3595fb4f8ccd7c73f3d7ed1498847372a3"
+    },
+    {
+      "id": "A10",
+      "url": "https://www.kyoto-art.ac.jp/_files/GwWork/20403/img_5/5%EF%BC%9APXL_20251215_065857585~2.jpg",
+      "kind": "官方图像",
+      "read": true,
+      "view": "400px单元联系表查看",
+      "observation": "网状长片摊于木面。",
+      "limitations": "仅静态照片；没有逐点配准、时间顺序确认或实物观看；不由文件名推定日期。",
+      "sha256": "472c9e015c0913b105ab347d9c4df23f5c51869774def08fa986a7d29d1feb2c"
+    },
+    {
+      "id": "A11",
+      "url": "https://www.kyoto-art.ac.jp/_files/GwWork/20403/img_6/6%EF%BC%9APXL_20251222_015431815~4.jpg",
+      "kind": "官方图像",
+      "read": true,
+      "view": "400px单元联系表查看",
+      "observation": "逆光下球状网体悬挂于窗前。",
+      "limitations": "仅静态照片；没有逐点配准、时间顺序确认或实物观看；不由文件名推定日期。",
+      "sha256": "02573beead37bff75952b0498573b1d18feb897c8f1135c32742d9571b905c90"
+    },
+    {
+      "id": "A12",
+      "url": "https://www.kyoto-art.ac.jp/_files/GwWork/20403/img_7/7%EF%BC%9APXL_20260111_065933239~3.jpg",
+      "kind": "官方图像",
+      "read": true,
+      "view": "400px单元联系表查看",
+      "observation": "宽带单环侧立于木面。",
+      "limitations": "仅静态照片；没有逐点配准、时间顺序确认或实物观看；不由文件名推定日期。",
+      "sha256": "4f05c24ed8f5bd0e67b0d55c12864c52c5b641683d4148a5ded814f270aff007"
+    },
+    {
+      "id": "A13",
+      "url": "https://www.kyoto-art.ac.jp/_files/GwWork/20403/img_8/8%EF%BC%9APXL_20251222_014514542.PORTRAIT.ORIGINAL~3.jpg",
+      "kind": "官方图像",
+      "read": true,
+      "view": "400px单元联系表查看",
+      "observation": "球状网体置于木面，孔隙与投影。",
+      "limitations": "仅静态照片；没有逐点配准、时间顺序确认或实物观看；不由文件名推定日期。",
+      "sha256": "8f88e53d7588ac27a77f115837e6b3d6fe5ab90b5b2e9707eab9f658012950b1"
+    },
+    {
+      "id": "A14",
+      "url": "https://www.kyoto-art.ac.jp/_files/GwWork/20403/img_9/9%EF%BC%9APXL_20251016_070201688.PORTRAIT.ORIGINAL~3.jpg",
+      "kind": "官方图像",
+      "read": true,
+      "view": "联系表查看，另看单图",
+      "observation": "矩形织片，密疏与组织有变化，表面毛羽可见；无目的图注。",
+      "limitations": "仅静态照片；没有逐点配准、时间顺序确认或实物观看；不由文件名推定日期。",
+      "sha256": "86cdc085991a3c7a117b5333ace0be86e10148959f73968592f891c336e6dea4"
+    },
+    {
+      "id": "A15",
+      "url": "https://www.kyoto-art.ac.jp/_files/GwWork/20403/img_10/10%EF%BC%9APXL_20250528_073248123~2.jpg",
+      "kind": "官方图像",
+      "read": true,
+      "view": "联系表查看，另看单图",
+      "observation": "浅底分支形织片，上部织纹与下部不同；无目的或阶段图注。",
+      "limitations": "仅静态照片；没有逐点配准、时间顺序确认或实物观看；不由文件名推定日期。",
+      "sha256": "9fdc32f0c3b2723b22f479ca010ac99dd5668b67af063643d4f382cb4edb5362"
+    },
+    {
+      "id": "E01",
+      "url": "https://2022.gsashowcase.net/2022/03/26/emma-defty/",
+      "kind": "官方毕业档案正文及图注",
+      "read": true,
+      "scope": "Borrowed Time完整段落与五项图注；同页其他项目只区分，不纳入本例",
+      "supports": "遮挡、改钟面和新旧纸并置的作者说明；未增加过程日志或效果证据"
+    },
+    {
+      "id": "E02",
+      "url": "https://gsa-multisite.s3.eu-west-2.amazonaws.com/wp-content/uploads/sites/17/2022/05/13045312/DSC08432-5.jpg",
+      "kind": "官方原图",
+      "read": true,
+      "view": "实际检视",
+      "observation": "手机被罩件遮挡，开口露出部分数字与PM，单帧有裁切且侧边露屏；不能判定最终错位"
+    },
+    {
+      "id": "E03",
+      "url": "https://gsa-multisite.s3.eu-west-2.amazonaws.com/wp-content/uploads/sites/17/2022/05/13045310/DSC08450.jpg",
+      "kind": "官方原图",
+      "read": true,
+      "view": "实际检视",
+      "observation": "左侧日程与右侧日期／旧表格／手写重叠，手遮部分；不能由相似日期推导换算"
+    },
+    {
+      "id": "E04",
+      "url": "https://gsa-multisite.s3.eu-west-2.amazonaws.com/wp-content/uploads/sites/17/2022/05/13045307/Screenshot-2022-05-22-at-15.21.34.png",
+      "kind": "官方情境照片",
+      "read": true,
+      "view": "实际检视",
+      "observation": "钟、罩件、纸本、屏幕共处；不等于采用或效果研究"
+    },
+    {
+      "id": "X01",
+      "url": "https://sites.rmit.edu.au/artschoolgraduates/2022/art/bafa/sarah-karnis/",
+      "kind": "旧例补图尝试",
+      "read": false,
+      "scope": "搜索索引可见既有正文，网页和直接请求502，未获得新图，不提升旧证据"
+    }
+  ]
+}

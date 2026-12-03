@@ -1,0 +1,13 @@
+{
+  "references": {
+    "00-structures/content-map.md": {
+      "path": "meta/aesthetics-research/_archive/learning-structure-20261017/aesthetics/00-structures/content-map.md.txt",
+      "sha256": "7e77656a28cc9a692775671e5cee9ff268587345f38cf7b010fc26ed26dce07d"
+    },
+    "content-map.md": {
+      "path": "meta/aesthetics-research/_archive/learning-structure-20261017/aesthetics/00-structures/content-map.md.txt",
+      "sha256": "7e77656a28cc9a692775671e5cee9ff268587345f38cf7b010fc26ed26dce07d"
+    }
+  },
+  "hash_normalization": "utf8_lf"
+}

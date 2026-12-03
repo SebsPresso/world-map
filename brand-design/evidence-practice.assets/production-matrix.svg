@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210mm" height="148mm" viewBox="0 0 2100 1480" role="img" aria-labelledby="title desc">
+<title id="title">开放单元线宽与净开口的名义尺寸校样矩阵</title>
+<desc id="desc">九个试样，路径中心线边长均为四毫米，三档线宽为零点一五、零点三、零点四五毫米，三档净开口为零点四、零点八、一点二毫米。包含五十毫米参照条。本文件尚未实际印刷。</desc>
+<rect width="2100" height="1480" fill="white"/>
+<g font-family="Microsoft YaHei, PingFang SC, sans-serif" fill="#111">
+<text x="55" y="85" font-size="40" font-weight="700">线宽 × 净开口：制作校样试样</text>
+<text x="55" y="142" font-size="25">名义纸面 210 × 148 mm · 源稿几何已定义 · 实际输出与使用结果待填</text>
+<text x="55" y="196" font-size="23">各试样：路径中心线边长 4 mm；平头端点；尖角连接；描边居中；黑色矢量（非印刷分色规格）。</text>
+<text x="55" y="245" font-size="23">按实际尺寸输出，关闭适合页面；先量参照条。网页缩放仅用于查看。</text>
+
+<rect x="55" y="300" width="640" height="275" fill="none" stroke="#bbb" stroke-width="1"/>
+<path d="M 167.0 385 H 185 V 425 H 145 V 385 H 163.0" fill="none" stroke="black" stroke-width="1.5" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="245" y="375" font-size="29" font-weight="700">A1</text>
+<text x="245" y="421" font-size="24">线宽 0.15 mm</text>
+<text x="245" y="466" font-size="24">净开口 0.40 mm</text>
+<text x="90" y="535" font-size="22">输出记录：________________________</text>
+<rect x="725" y="300" width="640" height="275" fill="none" stroke="#bbb" stroke-width="1"/>
+<path d="M 837.0 385 H 855 V 425 H 815 V 385 H 833.0" fill="none" stroke="black" stroke-width="3" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="915" y="375" font-size="29" font-weight="700">A2</text>
+<text x="915" y="421" font-size="24">线宽 0.30 mm</text>
+<text x="915" y="466" font-size="24">净开口 0.40 mm</text>
+<text x="760" y="535" font-size="22">输出记录：________________________</text>
+<rect x="1395" y="300" width="640" height="275" fill="none" stroke="#bbb" stroke-width="1"/>
+<path d="M 1507.0 385 H 1525 V 425 H 1485 V 385 H 1503.0" fill="none" stroke="black" stroke-width="4.5" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="1585" y="375" font-size="29" font-weight="700">A3</text>
+<text x="1585" y="421" font-size="24">线宽 0.45 mm</text>
+<text x="1585" y="466" font-size="24">净开口 0.40 mm</text>
+<text x="1430" y="535" font-size="22">输出记录：________________________</text>
+<rect x="55" y="600" width="640" height="275" fill="none" stroke="#bbb" stroke-width="1"/>
+<path d="M 169.0 685 H 185 V 725 H 145 V 685 H 161.0" fill="none" stroke="black" stroke-width="1.5" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="245" y="675" font-size="29" font-weight="700">B1</text>
+<text x="245" y="721" font-size="24">线宽 0.15 mm</text>
+<text x="245" y="766" font-size="24">净开口 0.80 mm</text>
+<text x="90" y="835" font-size="22">输出记录：________________________</text>
+<rect x="725" y="600" width="640" height="275" fill="none" stroke="#bbb" stroke-width="1"/>
+<path d="M 839.0 685 H 855 V 725 H 815 V 685 H 831.0" fill="none" stroke="black" stroke-width="3" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="915" y="675" font-size="29" font-weight="700">B2</text>
+<text x="915" y="721" font-size="24">线宽 0.30 mm</text>
+<text x="915" y="766" font-size="24">净开口 0.80 mm</text>
+<text x="760" y="835" font-size="22">输出记录：________________________</text>
+<rect x="1395" y="600" width="640" height="275" fill="none" stroke="#bbb" stroke-width="1"/>
+<path d="M 1509.0 685 H 1525 V 725 H 1485 V 685 H 1501.0" fill="none" stroke="black" stroke-width="4.5" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="1585" y="675" font-size="29" font-weight="700">B3</text>
+<text x="1585" y="721" font-size="24">线宽 0.45 mm</text>
+<text x="1585" y="766" font-size="24">净开口 0.80 mm</text>
+<text x="1430" y="835" font-size="22">输出记录：________________________</text>
+<rect x="55" y="900" width="640" height="275" fill="none" stroke="#bbb" stroke-width="1"/>
+<path d="M 171.0 985 H 185 V 1025 H 145 V 985 H 159.0" fill="none" stroke="black" stroke-width="1.5" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="245" y="975" font-size="29" font-weight="700">C1</text>
+<text x="245" y="1021" font-size="24">线宽 0.15 mm</text>
+<text x="245" y="1066" font-size="24">净开口 1.20 mm</text>
+<text x="90" y="1135" font-size="22">输出记录：________________________</text>
+<rect x="725" y="900" width="640" height="275" fill="none" stroke="#bbb" stroke-width="1"/>
+<path d="M 841.0 985 H 855 V 1025 H 815 V 985 H 829.0" fill="none" stroke="black" stroke-width="3" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="915" y="975" font-size="29" font-weight="700">C2</text>
+<text x="915" y="1021" font-size="24">线宽 0.30 mm</text>
+<text x="915" y="1066" font-size="24">净开口 1.20 mm</text>
+<text x="760" y="1135" font-size="22">输出记录：________________________</text>
+<rect x="1395" y="900" width="640" height="275" fill="none" stroke="#bbb" stroke-width="1"/>
+<path d="M 1511.0 985 H 1525 V 1025 H 1485 V 985 H 1499.0" fill="none" stroke="black" stroke-width="4.5" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="1585" y="975" font-size="29" font-weight="700">C3</text>
+<text x="1585" y="1021" font-size="24">线宽 0.45 mm</text>
+<text x="1585" y="1066" font-size="24">净开口 1.20 mm</text>
+<text x="1430" y="1135" font-size="22">输出记录：________________________</text>
+<text x="55" y="1245" font-size="23">样件批次 / 材料 / 工艺 / 观看条件：______________________________________________</text>
+<path d="M55 1330V1360 M55 1345H555 M555 1330V1360" stroke="black" stroke-width="2"/>
+<text x="55" y="1410" font-size="24">参照条两端竖线中心距 50 mm：输出后测量，不据网页显示推定实际长度。</text>
+</g></svg>

@@ -1,0 +1,112 @@
+
+# REPORT-LEFT — 三项遗留定位消歧
+
+## 任务 A · 星巴克 `.375″` 与 Web 50 pixels —— **真值已定位**
+
+### A1. 真值文件与页码
+
+**真值属【手册VI 520】，不是仓库此前引用的【必看152】。**
+
+【手册VI 520】Starbucks-星巴克-Logo-指南.pdf · 12p · MD5 `de60f3806784` · 偏移 **0**（600dpi 目视 p6 右下角印 `6`，物理 p6 = 印刷 6）
+【手册VI 520】星巴克·Logo指南 12p `de60f3806784` 偏移0 ★单页
+
+- 真值页：**物理 p6 ＝ 印刷 p6**，该页版面名 `Technical Requirements`
+- 600dpi 裁切图：`/tmp/vi-left/a/crop_siren_minsize.png`、`/tmp/vi-left/a/crop_wordmark_minsize.png`
+- 页脚 600dpi 转写：`…Starbucks Coffee Company. All rights reserved. Confidential—for internal use only. Last revised 11/26/14. SJB14-34174`
+- 封面 600dpi 转写：`WE PROUDLY SERVE STARBUCKS™ / LOGO GUIDELINES / REVISED 11/26/2014 / © 2014 Starbucks Coffee Company. All rights reserved. Confidential—for internal use only. SJB14-34174`
+
+### A2. `.375″` 的逐字形态 —— **三个形态都不是，原文是第四种**
+
+| 待排查形态 | 是否原文 | 实测 |
+|---|---|---|
+| `.375″`（双prime ″） | ❌ | 原文是**直双引号** `"`，不是双 prime |
+| `9.5mm` | ⚠️ **原文确有，但只作英寸的括注** | `(9.5mm)`，一位小数 |
+| `3/8″` | ❌ | **全书 0 命中**，不存在分数写法 |
+
+**600dpi 逐字转写（原文）：**
+
+```
+MINIMUM SIZE
+Siren minimum widths:
+Print size: .375" (9.5mm)
+Web size: 50 pixels
+```
+
+- 小数点**存在**：`.375"`（前导点、无前导零）
+- 毫米值是 **`9.5mm`**，**不是 `9.525mm`**。`.375in × 25.4 = 9.525mm`，原文写的是**四舍五入后的一位小数 9.5**，两者差 0.025mm。**不可写成 9.525mm。**
+
+### A3. `.375″` 与「50 pixels」是同一条规定的两种介质表述 —— **是，且证据是版面的，不是推断的**
+
+两条是**同一页、同一个 MINIMUM SIZE 块内紧邻的两行**：
+
+| 行 | 值 | 归属 |
+|---|---|---|
+| `Print size:` | `.375" (9.5mm)` | 印刷介质 |
+| `Web size:` | `50 pixels` | 屏幕介质 |
+
+两行**共用一个主语**「Siren minimum widths」。这正是仓库 `situation-entries.md:2244` 用来论证「px 与 mm 绑定、量纲自洽可核」的样本 —— **该论证成立**，但成立的位置是【手册VI 520】p6，不是【必看152】。
+
+### A4. ⚠️ 但这条断言的**归属**是错的：它被当成了「星巴克的最小尺寸」
+
+**同一页 p6 上有第二个 MINIMUM SIZE 块，给出完全不同的值：**
+
+```
+MINIMUM SIZE
+Wordmark minimum widths:
+Print size: .5" (12.7mm)
+Web size: 200 pixels
+```
+
+即**同一页并存两个最小尺寸**：Siren `.375"/50 pixels`，Wordmark `.5"/200 pixels`。
+
+> **「星巴克最小尺寸 = .375″」这个结论只对了一半** —— 它是**美人鱼标志（Siren）**的最小尺寸，不是品牌的最小尺寸；把较小的那一个当成全品牌最小尺寸，就是 PITFALLS 25「合理的数字会填掉难辨的数字」的版面版：**这一页上正确答案和错误答案并排印着，抄错的那一个并不会因为不合理而显眼。**
+
+### A5. ⚠️「50 pixels」与「50×50px」是**两条不同规定**，极易被合并（此即歧义来源）
+
+【必看152】星巴克·识别VI手册1.0版 12p `edd618d549e2` 偏移0 ★单页 —— 物理 p12 ＝ 印刷 12（600dpi 目视右下角印 `12`）
+页脚 600dpi 转写：`© 2011 Starbucks Coffee Company. All rights reserved. SJBQ111OTH-00709. Last revised 5.20.11    www.sucaifu.com`
+
+物理 p12「Internet / Company and Product Name Guidelines」栏 600dpi 逐字转写：
+
+```
+Correct web logo: Starbucks green (HTML 00704A or R0 G112 B74), White
+(HTML FFFFFF or R255 G255 B255), Black (000000 or R0 G0 B0). If you are
+unable to visually match green to HTML 00704A, you must show the WPS logo
+in black and white. Minimum size is 50x50 pixels at 72 dpi (the ™ will have
+to be created separately to read clearly).
+```
+
+裁切图：`/tmp/vi-left/a/crop_152_50x50.png`
+
+**三条规则互不相同：**
+
+| # | 出处 | 逐字值 | 适用对象 | 条件 |
+|---|---|---|---|---|
+| 1 | 【手册VI 520】p6 | `Print size: .375" (9.5mm)` / `Web size: 50 pixels` | **Siren** 美人鱼**宽度** | 无条件，全媒介 |
+| 2 | 【手册VI 520】p6 | `Print size: .5" (12.7mm)` / `Web size: 200 pixels` | **Wordmark** 字标**宽度** | 无条件，全媒介 |
+| 3 | 【必看152】p12 | `Minimum size is 50x50 pixels at 72 dpi` | **WPS 圆标**（`We Proudly Serve`）**方形框** | **仅当**「unable to visually match green to HTML 00704A」的降级情形 |
+
+规则 3 的 `50x50` 是**小写字母 x**，且是**正方形**（两向），与规则 1 的 `50 pixels`（单向宽度）**不是同一个量**。**「50×50px 命中」与「.375″ 归属」此前被当成同一批证据，实际上分属两份文件、两个世代（2011 vs 2014）、两套文档号（SJBQ111OTH-00709 vs SJB14-34174）。**
+
+### A6. 穷举覆盖（三个唯一内容全部目视，非文本层推断）
+
+库内星巴克相关文件 **70 个**，去重后 **3 个唯一 PDF 内容** + 63 个逐页 jpg 副本：
+
+| 唯一内容 | 路径/副本 | 页数 | MD5 | 文本层 | 是否 `.375"` 来源 |
+|---|---|---|---|---|---|
+| A | 【必看074】/【手册VI 946】/`2.…/星巴克 Starbucks.pdf` | 51 | `5532ba35cbc7` | 51B = 纯 `\f`，**页面伪影、无有效文本层** | ❌ 已做 40dpi 联络表 51/51 页通览 |
+| B | 【必看152】/【手册VI 947】 | 12 | `edd618d549e2` | 18,270B / 1,522 字每页 | ❌ 无 `.375`；有 `50x50 pixels` |
+| C | 【手册VI 520】/`2.…/Starbucks-星巴克-Logo-指南-2014.pdf` | 12 | `de60f3806784` | 16,518B / 1,376 字每页 | ✅ **真值在此** |
+
+- A 件文本层为 51 个 `\f`，**按 PITFALLS 55「无文本层只等于检索不到」做了 40dpi 联络表通览**（`/tmp/vi-left/a/sb51_sheet.png`，`PAGES_RENDERED=51`，与 pdfinfo 51 一致）：封面 `BRAND BOOK STARBUCKS BELGIË` © Fabel—Capital 2018–2019，通篇荷兰语，**属 (b) 类比利时市场进入品牌故事册**，含 p17 标志结构分解图但**无最小尺寸/技术要求页**。**目视排除，非检索排除。**
+- 三件文本层首 200 字符已逐一打印检查，**均非替换密码**（B 件首行 `"We Proudly Serve" Identity and Logo Usage Guidelines`；C 件首行 `WE PRO UDLY S E RV E / STARBU CKS ™`）。**A 件为空白伪影，不参与数值判断。**
+
+### A7. 修正建议（可直接订正上游）
+
+| 位置 | 现文 | 应改为 |
+|---|---|---|
+| `situation-entries.md:2271` | 星巴克 p6 最小尺寸「375″」 → `.375″（9.5mm）/ Web 50 pixels` | 星巴克【手册VI 520】p6 **Siren** 最小宽度 `.375" (9.5mm)` / `Web 50 pixels`；**同页 Wordmark 为 `.5" (12.7mm)` / `200 pixels`** |
+| `situation-entries.md:2244` | 星巴克 `.375″(9.5mm)/Web 50px` | 同上，并补注**该例只覆盖 Siren，不覆盖 Wordmark** |
+| `PITFALLS.md:496` | 「300dpi 复核的真值是「.375″（9.5mm）/ Web 50 pixels」」 | 数值与载体无误，但**引号形态应为直双引号 `.375"`**、**文件应标注为【手册VI 520】**；原记录未标文件，是本次歧义的根源 |
+
+> **本次未提任何新变量。** 任务书要求的三种形态（`.375″` / `9.5mm` / `3/8″`）都不是原文，原文是 **`.375" (9.5mm)`** —— 前导点 + 直双引号 + 一位小数括注。**混写成任何一种都是错的。**

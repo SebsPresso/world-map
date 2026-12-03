@@ -1,0 +1,951 @@
+{
+  "schema_version": 1,
+  "date": "2026-10-11",
+  "round": 20,
+  "completion_status": "stage_results_library_in_progress",
+  "method": "Preserves explicit agent/root actual visual scope declarations. Preparation, source extraction, and validation are not visual reading. Contact-sheet and enlarged scopes remain distinct. Publication of these records does not prove full-document reading or independent outcomes.",
+  "reports": [
+    "meta/brand-vi-research/round20-information-breadth.md"
+  ],
+  "local_sources": [
+    {
+      "catalog_id": "VI236",
+      "source_id_from_path": "58ee0cae9a44690e",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 236】Oracle-Academy_guidelines.pdf",
+      "total_pages": 10,
+      "visually_checked_pages": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "inspection_method": "全册逐页文本抽取并检查章节结构；将PDF物理页渲染为联系表缩略图并实际目视；另将单页以约1400像素长边渲染，逐页放大目视。联系表只含本字段列出的已选页，并不表示每页都逐张放大。",
+      "findings": "第3页先定义可使用机构资格，第9页将改色、低对比背景、照片覆盖、重复纹样、拉伸、立体化、投影、变形和倾斜等错误用圆形禁用符号成组对照；规则页眉/页脚固定机构标志、页名与页码。适合保留为资格筛选与误用图例的紧凑样本。",
+      "source_identity": "本地PDF封面为 Oracle Academy Logo Guidelines；PDF元数据标题为 Oracle Brand Guidelines，创建/修改于2018年9月。第3页把标志资格限定为 Oracle Academy 项目成员且获准教授课程的教育机构。",
+      "content_screening": {
+        "status": "full_page_text_structural_screen_completed",
+        "page_text_records": 10,
+        "pages_with_nonempty_extracted_text": 10,
+        "total_extracted_characters": 10077,
+        "pages_with_fewer_than_40_extracted_characters": [
+          1
+        ],
+        "topics_or_outline": [
+          "官方色板",
+          "字型",
+          "最小尺寸",
+          "净空",
+          "颜色与背景",
+          "误用",
+          "官方资源"
+        ],
+        "limits": "本地文件注明2018年更新；官方线上版本现为8页并标注2020更新，版本与篇幅有变。本地页图说明规则，不提供可读性或识别实测。",
+        "source_file_metadata": {
+          "/CreationDate": "D:20180910132308-07'00'",
+          "/Creator": "Adobe InDesign CC 13.0 (Macintosh)",
+          "/Keywords": "; 744420-O-Academy-Logo-Guidelines-bd.indd",
+          "/ModDate": "D:20180912135807-07'00'",
+          "/Producer": "Adobe PDF Library 15.0",
+          "/Title": "Oracle Brand Guidelines",
+          "/Trapped": "/False"
+        }
+      },
+      "contact_sheet_image_path": "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round20\\information\\VI236_58ee0cae9a44690e\\contact-sheet.jpg",
+      "enlarged_pages": [
+        3,
+        9
+      ],
+      "enlarged_page_png_paths": [
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round20\\information\\VI236_58ee0cae9a44690e\\page-003.png",
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round20\\information\\VI236_58ee0cae9a44690e\\page-009.png"
+      ],
+      "printed_page_labels_if_spreads": {},
+      "sha256": null,
+      "byte_size": 598014,
+      "report": "meta/brand-vi-research/round20-information-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "catalog_id": "VI299",
+      "source_id_from_path": "eea9a61daefc8cf0",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 299】bafta英国电影学院奖.pdf",
+      "total_pages": 34,
+      "visually_checked_pages": [
+        1,
+        2,
+        4,
+        8,
+        10,
+        11,
+        14,
+        16,
+        17,
+        18,
+        20,
+        23,
+        26,
+        29,
+        34
+      ],
+      "inspection_method": "全册逐页文本抽取并检查章节结构；将PDF物理页渲染为联系表缩略图并实际目视；另将单页以约1400像素长边渲染，逐页放大目视。联系表只含本字段列出的已选页，并不表示每页都逐张放大。",
+      "findings": "第16页明确写合作双方在营销材料中各约占50%，并以尺寸框展示标志并列/堆叠；第26页以A标题、B副标题、描述和正文示例加规格表呈现文字层级。说明与用例在同页对照，能将合作关系转成版面占比约束。",
+      "source_identity": "本地PDF封面标注 Brand Guidelines October 2022；PDF元数据修改时间为2022年10月，末页提供BAFTA品牌联系邮箱。",
+      "content_screening": {
+        "status": "full_page_text_structural_screen_completed",
+        "page_text_records": 34,
+        "pages_with_nonempty_extracted_text": 34,
+        "total_extracted_characters": 20007,
+        "pages_with_fewer_than_40_extracted_characters": [
+          1,
+          31
+        ],
+        "topics_or_outline": [
+          "品牌架构",
+          "主品牌与marque",
+          "赞助/合作",
+          "品牌板与子品牌",
+          "字体层级",
+          "颜色",
+          "应用范例"
+        ],
+        "limits": "这是2022版本地档案；当前BAFTA网页介绍现行申请许可与样稿审批，不代表逐条沿用本地尺寸条款。",
+        "source_file_metadata": {
+          "/CreationDate": "D:20201014180119+01'00'",
+          "/Creator": "Adobe InDesign 15.1 (Macintosh)",
+          "/ModDate": "D:20221014135928+01'00'",
+          "/Producer": "Adobe PDF Library 15.0",
+          "/Trapped": "/False"
+        }
+      },
+      "contact_sheet_image_path": "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round20\\information\\VI299_eea9a61daefc8cf0\\contact-sheet.jpg",
+      "enlarged_pages": [
+        16,
+        26
+      ],
+      "enlarged_page_png_paths": [
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round20\\information\\VI299_eea9a61daefc8cf0\\page-016.png",
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round20\\information\\VI299_eea9a61daefc8cf0\\page-026.png"
+      ],
+      "printed_page_labels_if_spreads": {},
+      "sha256": null,
+      "byte_size": 8281831,
+      "report": "meta/brand-vi-research/round20-information-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "catalog_id": "VI316",
+      "source_id_from_path": "f423bf9a667ac0b5",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 316】ESPN 品牌标识指南.pdf",
+      "total_pages": 45,
+      "visually_checked_pages": [
+        1,
+        3,
+        8,
+        11,
+        12,
+        17,
+        19,
+        22,
+        23,
+        26,
+        28,
+        31,
+        34,
+        35,
+        36,
+        37,
+        38,
+        42,
+        44,
+        45
+      ],
+      "inspection_method": "全册逐页文本抽取并检查章节结构；将PDF物理页渲染为联系表缩略图并实际目视；另将单页以约1400像素长边渲染，逐页放大目视。联系表只含本字段列出的已选页，并不表示每页都逐张放大。",
+      "findings": "章节从标志、字体、摄影和活动扩展到模板、应用、支持与多类子标志。物理页34针对ESPN规定东部时区和AM/PM写法，页35针对ABC改为ET/PT双时区，且以赛事广告样例说明斜杠分隔；节目开始时间的格式随播出网络变化。",
+      "source_identity": "本地文件封面为 ESPN The Brand Guidelines；PDF元数据创建于2008年4月、修改于2008年10月，末页指向ESPN Marketing Brand Development。",
+      "content_screening": {
+        "status": "full_page_text_structural_screen_completed",
+        "page_text_records": 45,
+        "pages_with_nonempty_extracted_text": 45,
+        "total_extracted_characters": 29931,
+        "pages_with_fewer_than_40_extracted_characters": [
+          3
+        ],
+        "topics_or_outline": [
+          "标志和字体",
+          "摄影",
+          "应用",
+          "节目开播时间",
+          "广告与活动",
+          "模板",
+          "制作支持",
+          "多类网络/项目标志"
+        ],
+        "limits": "本地指南是2008年快照；ESPN新闻室2026年另报新身份系统，因此不把本册视作现行规范。节目图形只作为指南示例，未核查当年真实播出成品。",
+        "source_file_metadata": {
+          "/CreationDate": "D:20080407090241-04'00'",
+          "/Creator": "Adobe InDesign CS3 (5.0.2)",
+          "/Producer": "Adobe PDF Library 8.0",
+          "/ModDate": "D:20081022135445-04'00'",
+          "/Title": "Untitled Document",
+          "/Trapped": "/False"
+        }
+      },
+      "contact_sheet_image_path": "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round20\\information\\VI316_f423bf9a667ac0b5\\contact-sheet.jpg",
+      "enlarged_pages": [
+        34,
+        35
+      ],
+      "enlarged_page_png_paths": [
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round20\\information\\VI316_f423bf9a667ac0b5\\page-034.png",
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round20\\information\\VI316_f423bf9a667ac0b5\\page-035.png"
+      ],
+      "printed_page_labels_if_spreads": {},
+      "sha256": null,
+      "byte_size": 4030845,
+      "report": "meta/brand-vi-research/round20-information-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "catalog_id": "VI444",
+      "source_id_from_path": "07918278d19d1ce8",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 444】National-Geographic-国家地理风格识别.pdf",
+      "total_pages": 113,
+      "visually_checked_pages": [
+        1,
+        2,
+        9,
+        14,
+        16,
+        22,
+        30,
+        42,
+        44,
+        47,
+        61,
+        66,
+        74,
+        111,
+        113
+      ],
+      "inspection_method": "全册逐页文本抽取并检查章节结构；将PDF物理页渲染为联系表缩略图并实际目视；另将单页以约1400像素长边渲染，逐页放大目视。联系表只含本字段列出的已选页，并不表示每页都逐张放大。",
+      "findings": "内容系统将Index分成Metric与Title两种入口：坐标、时间、距离、温度等量化信息为图像补情境；地点、日程、关键词等文字入口增加信息或情绪。第42页把图像、信息、品牌量定义为宏/微尺度的平衡；第111页的Gallery和Trending则分别以主图内容入口和热点卡片组织网页。",
+      "source_identity": "本地PDF封面标为 National Geographic Brand Guide；PDF元数据创建/修改于2016年8月至9月，末页列出进一步询问联系人。",
+      "content_screening": {
+        "status": "full_page_text_structural_screen_completed",
+        "page_text_records": 113,
+        "pages_with_nonempty_extracted_text": 113,
+        "total_extracted_characters": 38533,
+        "pages_with_fewer_than_40_extracted_characters": [
+          3,
+          10,
+          46,
+          65,
+          81,
+          87
+        ],
+        "topics_or_outline": [
+          "Brand behavior",
+          "Index使用",
+          "图像/标题/数据平衡",
+          "内容层级",
+          "电视与节目导航",
+          "印刷",
+          "社交/数字/网页"
+        ],
+        "limits": "文件提供2016年内容指南和网页样张；无可核验的现行作者说明或当前模板状态，网页图只按本地页面观察。",
+        "source_file_metadata": {
+          "/CreationDate": "D:20160829200732-03'00'",
+          "/Creator": "Adobe InDesign CC (Macintosh)",
+          "/ModDate": "D:20160902140627+03'00'",
+          "/Producer": "Adobe PDF Library 10.0.1",
+          "/Trapped": "/False"
+        }
+      },
+      "contact_sheet_image_path": "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round20\\information\\VI444_07918278d19d1ce8\\contact-sheet.jpg",
+      "enlarged_pages": [
+        14,
+        42,
+        111
+      ],
+      "enlarged_page_png_paths": [
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round20\\information\\VI444_07918278d19d1ce8\\page-014.png",
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round20\\information\\VI444_07918278d19d1ce8\\page-042.png",
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round20\\information\\VI444_07918278d19d1ce8\\page-111.png"
+      ],
+      "printed_page_labels_if_spreads": {},
+      "sha256": null,
+      "byte_size": 45766729,
+      "report": "meta/brand-vi-research/round20-information-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "catalog_id": "VI564",
+      "source_id_from_path": "6fc0edab0aaa95d6",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 564】wwfusbb世界自然基金会品牌指南.pdf",
+      "total_pages": 18,
+      "visually_checked_pages": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "inspection_method": "全册逐页文本抽取并检查章节结构；将PDF物理页渲染为联系表缩略图并实际目视；另将单页以约1400像素长边渲染，逐页放大目视。联系表只含本字段列出的已选页，并不表示每页都逐张放大。",
+      "findings": "第11页的透明文字框规则与动物照片、海底跨页、长篇信件并列：文本要留足行距、不超过150词，透明度设在60%—70%，让短标语/长文本各自有版面。第9页将纸张回收成分、装订、印厂、涂层等生产选择并入同一套印刷指南。",
+      "source_identity": "本地PDF封面与页眉均标注 WWF-US Print Brand Guidelines 2012；PDF元数据创建/修改于2012年7月。",
+      "content_screening": {
+        "status": "full_page_text_structural_screen_completed",
+        "page_text_records": 18,
+        "pages_with_nonempty_extracted_text": 18,
+        "total_extracted_characters": 25563,
+        "pages_with_fewer_than_40_extracted_characters": [
+          1
+        ],
+        "topics_or_outline": [
+          "视觉元素",
+          "标志",
+          "颜色与字体",
+          "纸张与印刷",
+          "透明框",
+          "图标",
+          "摄影",
+          "信息图",
+          "承诺内容"
+        ],
+        "limits": "这是WWF-US的2012印刷指南，不等同于当前WWF全球或其他区域的规则。叠字范例并未经过本轮阅读测试。",
+        "source_file_metadata": {
+          "/CreationDate": "D:20120719142953-04'00'",
+          "/Creator": "Adobe InDesign CS5 (7.0)",
+          "/ModDate": "D:20120719143031-04'00'",
+          "/Producer": "Adobe PDF Library 9.9",
+          "/Trapped": "/False"
+        }
+      },
+      "contact_sheet_image_path": "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round20\\information\\VI564_6fc0edab0aaa95d6\\contact-sheet.jpg",
+      "enlarged_pages": [
+        9,
+        11
+      ],
+      "enlarged_page_png_paths": [
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round20\\information\\VI564_6fc0edab0aaa95d6\\page-009.png",
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round20\\information\\VI564_6fc0edab0aaa95d6\\page-011.png"
+      ],
+      "printed_page_labels_if_spreads": {},
+      "sha256": null,
+      "byte_size": 16464764,
+      "report": "meta/brand-vi-research/round20-information-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "catalog_id": "VI699",
+      "source_id_from_path": "46c6c15534d97f1a",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 699】联想中国区品牌视觉识别规范.pdf",
+      "total_pages": 38,
+      "visually_checked_pages": [
+        1,
+        2,
+        6,
+        7,
+        11,
+        12,
+        13,
+        16,
+        22,
+        23,
+        27,
+        28,
+        32,
+        37,
+        38
+      ],
+      "inspection_method": "全册逐页文本抽取并检查章节结构；将PDF物理页渲染为联系表缩略图并实际目视；另将单页以约1400像素长边渲染，逐页放大目视。联系表只含本字段列出的已选页，并不表示每页都逐张放大。",
+      "findings": "第16页将联想与Intel、Microsoft、NFL等伙伴放进统一等高/分隔线结构；第32页把临时与永久建筑方案并排，且文字标明示意及后续更新；第37页用name-POS-color.eps拆解文件名，连起交付查找和应用类型。",
+      "source_identity": "本地PDF封面为联想中国区品牌视觉识别基础规范、v4.0、2015年5月；元数据创建于2015年5月，联系行署中国区品牌管委会。",
+      "content_screening": {
+        "status": "full_page_text_structural_screen_completed",
+        "page_text_records": 38,
+        "pages_with_nonempty_extracted_text": 38,
+        "total_extracted_characters": 8534,
+        "pages_with_fewer_than_40_extracted_characters": [
+          3,
+          5,
+          15,
+          19,
+          21,
+          24,
+          26,
+          35
+        ],
+        "topics_or_outline": [
+          "区域标志与动态图像框",
+          "伙伴组合",
+          "颜色/字体/图案",
+          "邮件与PPT",
+          "建筑和产品应用",
+          "商标",
+          "文件命名格式"
+        ],
+        "limits": "建筑图像明示为参考/临时方案，不能据此声称实际安装。与全局品牌史同读时，它仍是同一Lenovo品牌的地区规范版本，不另计为新品牌。",
+        "source_file_metadata": {
+          "/CreationDate": "D:20150526205014+08'00'",
+          "/Creator": "Adobe Illustrator CC 2014 (Macintosh)",
+          "/ModDate": "D:20150602115119+08'00'",
+          "/Producer": "Adobe PDF library 11.00",
+          "/Title": "len vi0518.26"
+        }
+      },
+      "contact_sheet_image_path": "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round20\\information\\VI699_46c6c15534d97f1a\\contact-sheet.jpg",
+      "enlarged_pages": [
+        16,
+        32,
+        37
+      ],
+      "enlarged_page_png_paths": [
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round20\\information\\VI699_46c6c15534d97f1a\\page-016.png",
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round20\\information\\VI699_46c6c15534d97f1a\\page-032.png",
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round20\\information\\VI699_46c6c15534d97f1a\\page-037.png"
+      ],
+      "printed_page_labels_if_spreads": {},
+      "sha256": null,
+      "byte_size": 26861392,
+      "report": "meta/brand-vi-research/round20-information-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "catalog_id": "VI750",
+      "source_id_from_path": "42182bd679250921",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 750】曼联基金会VI手册.pdf",
+      "total_pages": 31,
+      "visually_checked_pages": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        8,
+        9,
+        10,
+        13,
+        14,
+        15,
+        18,
+        21,
+        23,
+        27,
+        29,
+        30,
+        31
+      ],
+      "inspection_method": "全册逐页文本抽取并检查章节结构；将PDF物理页渲染为联系表缩略图并实际目视；另将单页以约1400像素长边渲染，逐页放大目视。联系表只含本字段列出的已选页，并不表示每页都逐张放大。",
+      "findings": "第15页规定基金会标志在学校、项目和资助者组合中放左侧，合作方居右，且图示安全区与最小尺寸；第29页把字幕、人物姓名字幕分成两种文字系统，第30页另设不可更改的红底片尾slate。",
+      "source_identity": "本地PDF封面标注 Brand Guidelines，文件为2018年9月创建；末页提供 Manchester United Foundation 联系邮箱。官网托管有同名18/19版指南。",
+      "content_screening": {
+        "status": "full_page_text_structural_screen_completed",
+        "page_text_records": 31,
+        "pages_with_nonempty_extracted_text": 30,
+        "total_extracted_characters": 13678,
+        "pages_with_fewer_than_40_extracted_characters": [
+          1,
+          5,
+          17,
+          20,
+          25,
+          26,
+          28
+        ],
+        "topics_or_outline": [
+          "基金会/俱乐部标志",
+          "合作组合",
+          "色彩",
+          "字型",
+          "摄影",
+          "视频字幕",
+          "姓名标注",
+          "片尾板"
+        ],
+        "limits": "字幕、字号和底色是指南提出的无障碍/一致性意图；本轮未做视频播放、遮挡或读者可及性测试。",
+        "source_file_metadata": {
+          "/CreationDate": "D:20180917094646+01'00'",
+          "/Creator": "Adobe InDesign CC 2017 (Macintosh)",
+          "/ModDate": "D:20180917094817+01'00'",
+          "/Producer": "Adobe PDF Library 15.0",
+          "/Trapped": "/False"
+        }
+      },
+      "contact_sheet_image_path": "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round20\\information\\VI750_42182bd679250921\\contact-sheet.jpg",
+      "enlarged_pages": [
+        15,
+        29,
+        30
+      ],
+      "enlarged_page_png_paths": [
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round20\\information\\VI750_42182bd679250921\\page-015.png",
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round20\\information\\VI750_42182bd679250921\\page-029.png",
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round20\\information\\VI750_42182bd679250921\\page-030.png"
+      ],
+      "printed_page_labels_if_spreads": {},
+      "sha256": null,
+      "byte_size": 13207162,
+      "report": "meta/brand-vi-research/round20-information-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "catalog_id": "VI781",
+      "source_id_from_path": "675b7295102c8b91",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 781】广发银行视觉识别系统管理手册（VI手册）.pdf",
+      "total_pages": 61,
+      "visually_checked_pages": [
+        1,
+        2,
+        3,
+        4,
+        8,
+        12,
+        18,
+        20,
+        22,
+        24,
+        27,
+        28,
+        32,
+        37,
+        39,
+        50,
+        52,
+        53,
+        55,
+        61
+      ],
+      "inspection_method": "全册逐页文本抽取并检查章节结构；将PDF物理页渲染为联系表缩略图并实际目视；另将单页以约1400像素长边渲染，逐页放大目视。联系表只含本字段列出的已选页，并不表示每页都逐张放大。",
+      "findings": "物理页27（印刷页52–53）分近、中、远展示户外广告版面；页50（印刷页98–99）并置楼层指示牌与产品手册架，8F层号形成突出索引，目录说明作次级层；页52（印刷页102–103）展示网站布局，页面标示图片仅作示意。",
+      "source_identity": "本地PDF封面标注广发银行视觉识别系统管理手册；PDF元数据创建/修改于2011年8月。",
+      "content_screening": {
+        "status": "full_page_text_structural_screen_completed",
+        "page_text_records": 61,
+        "pages_with_nonempty_extracted_text": 61,
+        "total_extracted_characters": 89085,
+        "pages_with_fewer_than_40_extracted_characters": [],
+        "topics_or_outline": [
+          "品牌平台与标志",
+          "图形/颜色",
+          "海报、手册、年度报告",
+          "近中远户外广告",
+          "楼层指示牌",
+          "办公与建筑",
+          "门户网站",
+          "电视尾板"
+        ],
+        "limits": "户外章节讨论广告版面，不是现场导视视距实测；站牌、网页和图像案例含方案/示意性质，不能一概视作已部署。",
+        "source_file_metadata": {
+          "/CreationDate": "D:20110826101446+08'00'",
+          "/Creator": "Adobe InDesign CS4 (6.0.5)",
+          "/ModDate": "D:20110826125016+08'00'",
+          "/Producer": "Adobe PDF Library 9.0",
+          "/Trapped": "/False"
+        }
+      },
+      "contact_sheet_image_path": "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round20\\information\\VI781_675b7295102c8b91\\contact-sheet.jpg",
+      "enlarged_pages": [
+        27,
+        50,
+        52
+      ],
+      "enlarged_page_png_paths": [
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round20\\information\\VI781_675b7295102c8b91\\page-027.png",
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round20\\information\\VI781_675b7295102c8b91\\page-050.png",
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round20\\information\\VI781_675b7295102c8b91\\page-052.png"
+      ],
+      "printed_page_labels_if_spreads": {
+        "27": "52–53",
+        "50": "98–99",
+        "52": "102–103"
+      },
+      "sha256": null,
+      "byte_size": 8214998,
+      "report": "meta/brand-vi-research/round20-information-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "catalog_id": "VI799",
+      "source_id_from_path": "d93ae87e14b5d1a2",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 799】渣打银行webguideline-PDF-VIS手册.pdf",
+      "total_pages": 121,
+      "visually_checked_pages": [
+        1,
+        2,
+        3,
+        10,
+        16,
+        24,
+        32,
+        40,
+        48,
+        56,
+        64,
+        72,
+        80,
+        88,
+        96,
+        104,
+        112,
+        121
+      ],
+      "inspection_method": "全册逐页文本抽取并检查章节结构；将PDF物理页渲染为联系表缩略图并实际目视；另将单页以约1400像素长边渲染，逐页放大目视。联系表只含本字段列出的已选页，并不表示每页都逐张放大。",
+      "findings": "物理页56以尺寸与链接数标注国家首页：品牌栏、搜索、业务导航、亮点、市场更新和工具分区；页80说明二级页面区块头跨业务单元保持，并将产品/内部页与职能页用不同颜色处理。",
+      "source_identity": "PDF物理页56页脚写 Standard Chartered Corporate Identity Web Guidelines；元数据创建于2005年9月、修改于2005年10月，作者字段为DD - Daisy - G5，Creator为FreeHand。",
+      "content_screening": {
+        "status": "full_page_text_structural_screen_completed",
+        "page_text_records": 121,
+        "pages_with_nonempty_extracted_text": 121,
+        "total_extracted_characters": 411875,
+        "pages_with_fewer_than_40_extracted_characters": [],
+        "topics_or_outline": [
+          "视觉身份导引",
+          "首页模板",
+          "页面组件",
+          "图像/横幅",
+          "cookies",
+          "浏览器与网页技术需求",
+          "文件与资源"
+        ],
+        "limits": "PDF文字层返回大量/MT字形编号，无法可靠逐页逐字筛读；本轮通读页文本记录、分布式联系表抽样18页并人工看目录/两张完整页面渲染。第80页可见alt-text及动效限制，但未把不可读文本当成证据或评价原字体。该样本为2005旧网页指南。",
+        "source_file_metadata": {
+          "/CreationDate": "D:20050929191856+08'00'",
+          "/Author": "DD - Daisy - G5",
+          "/Creator": "FreeHand: pictwpstops filter 1.0",
+          "/Producer": "Acrobat Distiller 7.0 for Macintosh",
+          "/ModDate": "D:20051003124111+08'00'",
+          "/Title": "STCC15138S~Intro (°]§w¬‡¥´°^)-5"
+        }
+      },
+      "contact_sheet_image_path": "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round20\\information\\VI799_d93ae87e14b5d1a2\\contact-sheet.jpg",
+      "enlarged_pages": [
+        56,
+        80
+      ],
+      "enlarged_page_png_paths": [
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round20\\information\\VI799_d93ae87e14b5d1a2\\page-056.png",
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round20\\information\\VI799_d93ae87e14b5d1a2\\page-080.png"
+      ],
+      "printed_page_labels_if_spreads": {},
+      "sha256": null,
+      "byte_size": 4021099,
+      "report": "meta/brand-vi-research/round20-information-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "catalog_id": "VI820",
+      "source_id_from_path": "ce7fed2f84af66b2",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 820】英国巴斯大学管理学院识别手册.pdf",
+      "total_pages": 36,
+      "visually_checked_pages": [
+        1,
+        2,
+        3,
+        5,
+        8,
+        9,
+        10,
+        12,
+        14,
+        15,
+        16,
+        17,
+        20,
+        21,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        34,
+        36
+      ],
+      "inspection_method": "全册逐页文本抽取并检查章节结构；将PDF物理页渲染为联系表缩略图并实际目视；另将单页以约1400像素长边渲染，逐页放大目视。联系表只含本字段列出的已选页，并不表示每页都逐张放大。",
+      "findings": "物理页24–25（印刷页44–47）展示A4八栏网格、10pt基线和可延展的跨页；案例页、全幅图、标题/正文层级与图片密集版都被要求在同一网格内组织。",
+      "source_identity": "本地PDF封面和末页标注University of Bath School of Management；元数据创建于2008年11月，末页联系大学营销人员。",
+      "content_screening": {
+        "status": "full_page_text_structural_screen_completed",
+        "page_text_records": 36,
+        "pages_with_nonempty_extracted_text": 36,
+        "total_extracted_characters": 64137,
+        "pages_with_fewer_than_40_extracted_characters": [
+          1
+        ],
+        "topics_or_outline": [
+          "叙事与语调",
+          "标志/颜色",
+          "A4与其他格式网格",
+          "字型和基线",
+          "案例研究出版物",
+          "展板与旗帜",
+          "摄影"
+        ],
+        "limits": "手册是学院编辑与传播的版式识别说明，不是校园路径/房间导视文件；纸面网格没有可读性测试结果。",
+        "source_file_metadata": {
+          "/CreationDate": "D:20081107105132Z",
+          "/Creator": "Adobe InDesign CS3 (5.0)",
+          "/Producer": "Adobe PDF Library 8.0",
+          "/ModDate": "D:20081114111043Z",
+          "/Trapped": "/False"
+        }
+      },
+      "contact_sheet_image_path": "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round20\\information\\VI820_ce7fed2f84af66b2\\contact-sheet.jpg",
+      "enlarged_pages": [
+        24,
+        25
+      ],
+      "enlarged_page_png_paths": [
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round20\\information\\VI820_ce7fed2f84af66b2\\page-024.png",
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round20\\information\\VI820_ce7fed2f84af66b2\\page-025.png"
+      ],
+      "printed_page_labels_if_spreads": {
+        "24": "44–45",
+        "25": "46–47"
+      },
+      "sha256": "067c753976ea901fed4f64b6464ebb6ab1bc235a354afa80153afb094731fca2",
+      "byte_size": 6783275,
+      "report": "meta/brand-vi-research/round20-information-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "catalog_id": "VI827",
+      "source_id_from_path": "3250a86af4a8daef",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 827】Turkey-土耳其国家旅游VI手册.pdf",
+      "total_pages": 76,
+      "visually_checked_pages": [
+        1,
+        2,
+        4,
+        6,
+        10,
+        13,
+        14,
+        23,
+        26,
+        29,
+        34,
+        37,
+        43,
+        45,
+        46,
+        52,
+        55,
+        68,
+        72,
+        74,
+        75,
+        76
+      ],
+      "inspection_method": "全册逐页文本抽取并检查章节结构；将PDF物理页渲染为联系表缩略图并实际目视；另将单页以约1400像素长边渲染，逐页放大目视。联系表只含本字段列出的已选页，并不表示每页都逐张放大。",
+      "findings": "第26页呈现英语正文环境中的Türkiye字标变体，但说明句为西班牙语；第45页以多色平行线派生圆形/方形纹样，再与风电场照片和宣传文字组合；第74页展示品牌网站截图。结尾免责声明说明图像和照片示例仅供概念及设计参考。",
+      "source_identity": "本地PDF第1页标注Basic Elements Guidelines、Version 2.0、February 2015，页眉称Turkey DTP Guidelines。",
+      "content_screening": {
+        "status": "full_page_text_structural_screen_completed",
+        "page_text_records": 76,
+        "pages_with_nonempty_extracted_text": 76,
+        "total_extracted_characters": 35140,
+        "pages_with_fewer_than_40_extracted_characters": [
+          3,
+          47
+        ],
+        "topics_or_outline": [
+          "品牌策略",
+          "标志与8组纹样",
+          "联署",
+          "照片",
+          "企业/推广插画",
+          "文具",
+          "广告",
+          "网站和社交账号"
+        ],
+        "limits": "按封面记录为2015国家推广项目的历史指南，不当作现行土耳其国家品牌标准；2021年官方通讯已说明Türkiye作为伞品牌。西班牙语说明和英语主体之间的语言断层仅按页面所见记录，不推断出版流程。",
+        "source_file_metadata": {
+          "/CreationDate": "D:20150302210525+02'00'",
+          "/Creator": "Adobe InDesign CS6 (Macintosh)",
+          "/ModDate": "D:20180405193508+03'00'",
+          "/Producer": "Adobe PDF Library 10.0.1",
+          "/Trapped": "/False"
+        }
+      },
+      "contact_sheet_image_path": "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round20\\information\\VI827_3250a86af4a8daef\\contact-sheet.jpg",
+      "enlarged_pages": [
+        26,
+        45,
+        74
+      ],
+      "enlarged_page_png_paths": [
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round20\\information\\VI827_3250a86af4a8daef\\page-026.png",
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round20\\information\\VI827_3250a86af4a8daef\\page-045.png",
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round20\\information\\VI827_3250a86af4a8daef\\page-074.png"
+      ],
+      "printed_page_labels_if_spreads": {},
+      "sha256": null,
+      "byte_size": 4635884,
+      "report": "meta/brand-vi-research/round20-information-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "catalog_id": "VI852",
+      "source_id_from_path": "a6d6f2377aacd1f9",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 852】雅加达建市 494 周年.pdf",
+      "total_pages": 39,
+      "visually_checked_pages": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        8,
+        10,
+        11,
+        13,
+        15,
+        19,
+        20,
+        25,
+        31,
+        34,
+        35,
+        36,
+        37,
+        39
+      ],
+      "inspection_method": "全册逐页文本抽取并检查章节结构；将PDF物理页渲染为联系表缩略图并实际目视；另将单页以约1400像素长边渲染，逐页放大目视。联系表只含本字段列出的已选页，并不表示每页都逐张放大。",
+      "findings": "物理页20以5×1米横幅拆解主标、协作方标志尺寸和留白；物理页35展示两种1:1社交模板，一张以实景照片为底，一张以纪念日插画为主，合作者与周年信息各自有固定位置，照片型模板仍保留Lorem Ipsum占位。",
+      "source_identity": "本地PDF元数据标题为FA Panduan Visual Logo HUT Ke-494 Kota Jakarta，创建于2021年5月；封面写Kota Jakarta与494周年视觉指南。",
+      "content_screening": {
+        "status": "full_page_text_structural_screen_completed",
+        "page_text_records": 39,
+        "pages_with_nonempty_extracted_text": 39,
+        "total_extracted_characters": 15168,
+        "pages_with_fewer_than_40_extracted_characters": [
+          2,
+          4,
+          18,
+          39
+        ],
+        "topics_or_outline": [
+          "年度主题",
+          "标志哲学和安全区",
+          "颜色与字型",
+          "横幅/户外广告",
+          "海报",
+          "社交媒体",
+          "商品"
+        ],
+        "limits": "地方政府报道确认Jakarta Bangkit及Plus Jakarta用于494周年主题，但手册展示的每个版型仍是指南/样张；占位文字不是发布文案。",
+        "source_file_metadata": {
+          "/CreationDate": "D:20210506143833+07'00'",
+          "/Creator": "Adobe Illustrator CC 2017 (Macintosh)",
+          "/CreatorVersion": "21.0.0",
+          "/ModDate": "D:20210506143833+07'00'",
+          "/Producer": "Adobe PDF library 15.00",
+          "/Title": "FA Panduan Visual Logo HUT Ke-494 Kota Jakarta"
+        }
+      },
+      "contact_sheet_image_path": "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round20\\information\\VI852_a6d6f2377aacd1f9\\contact-sheet.jpg",
+      "enlarged_pages": [
+        20,
+        35
+      ],
+      "enlarged_page_png_paths": [
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round20\\information\\VI852_a6d6f2377aacd1f9\\page-020.png",
+        "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round20\\information\\VI852_a6d6f2377aacd1f9\\page-035.png"
+      ],
+      "printed_page_labels_if_spreads": {},
+      "sha256": null,
+      "byte_size": 8908422,
+      "report": "meta/brand-vi-research/round20-information-breadth.md",
+      "round_role": "new_source_sample"
+    }
+  ],
+  "web_sources": [
+    {
+      "url": "https://academy.oracle.com/pages/academy_guidelines.pdf",
+      "source_role": "Oracle Academy官方现行托管指南；核对机构资格规则、页数/版本与本地2018档案差异。",
+      "images_checked": [],
+      "access_limits": "已读取网页PDF文本抽取；线上八页文档的示例图未通过网页工具逐像素检查，本地十页2018版已独立渲染目视。"
+    },
+    {
+      "url": "https://www.bafta.org/media-centre/logo-branding/",
+      "source_role": "BAFTA官方当前标志、品牌资产与许可申请说明；用于限定当前审批范围。",
+      "images_checked": [],
+      "access_limits": "搜索结果返回页面文字，网页打开报内部错误；没有查看网页图片或下载当前指南。当前要求不等同于本地2022版每条规格。"
+    },
+    {
+      "url": "https://espnpressroom.com/feature/espns-new-brand-identity-built-for-how-fans-live-sports/",
+      "source_role": "ESPN官方2026年身份更新说明；用于将本地2008指南界定为历史快照。",
+      "images_checked": [],
+      "access_limits": "只读取新闻稿正文；未查看链接的图片、影片或新身份页面。"
+    },
+    {
+      "url": "https://investor.lenovo.com/en/publications/reports/ar_1415.pdf",
+      "source_role": "联想官方2014/15年报；确认当时推出动态图像/色彩标识以及计划应用的渠道。",
+      "images_checked": [],
+      "access_limits": "只搜索并打开年报中的文本段落；未目视该年报页面，也不据 rollout 计划推断单项建筑方案已经施工。"
+    },
+    {
+      "url": "https://assets.manutd.com/AssetPicker/images/0/0/12/130/819725/Manchester_United_Foundation_Brand_Guidelines_18_19_%282%291570614413859.pdf",
+      "source_role": "Manchester United Foundation官方网站托管的18/19指南；与本地稿中字幕、组合标志和基金会署名相互印证。",
+      "images_checked": [],
+      "access_limits": "搜索引擎返回官方PDF文本片段，直接打开失败；未在线检查PDF图像或逐字节比较。版面观察依据本地PDF渲染。"
+    },
+    {
+      "url": "https://www.cgbchina.com.cn/Info/26984375",
+      "source_role": "广发银行官网的品牌建设介绍；只用于确认机构当前品牌传播背景，不用于证明2011手册模板仍在使用。",
+      "images_checked": [],
+      "access_limits": "已读取HTML正文文字，页面图片和当前网点/楼层牌未作视觉核验。"
+    },
+    {
+      "url": "https://www.iletisim.gov.tr/english/haberler/detay/president-erdogan-signs-circular-on-use-of-turkiye-as-brand",
+      "source_role": "土耳其共和国通讯局2021年官方公告；核对“Türkiye”成为后续国家伞品牌的时间与范围。",
+      "images_checked": [],
+      "access_limits": "已读取HTML正文和公告日期；没有查看网页图像。该公告不证明2015版指南中各宣传样张的实际投放。"
+    },
+    {
+      "url": "https://www.beritajakarta.id/read/89452/usung-optimisme-tahun-kedua-lawan-pandemi-jakarta-bangkit-jadi-tema-perayaan-hut-ke-494-kota-jakarta",
+      "source_role": "雅加达官方新闻门户对494周年主题与Plus Jakarta协作身份的报道。",
+      "images_checked": [],
+      "access_limits": "已读取HTML正文确认事件、日期和主题；未查看网页图像，不用于证明指南里每种横幅/社交版式都已发布。"
+    }
+  ],
+  "topic_evidence": {
+    "information-breadth": {
+      "round": 20,
+      "theme": "信息密度、机构内容层级、公共触点与可读性意图",
+      "scope_limits": [
+        "PDF规则、广告布局、网站截屏、概念图、建筑渲染和模板分别标明，不由指南推断实际部署。",
+        "任何最小尺寸、对比度、时区格式、图文比例或字幕要求均按作者/机构提出的规则记录；未进行公众可读性、记忆、寻路、跨语理解或无障碍实测。",
+        "网站文本通过网页工具文字层阅读；外网图片的实际像素检查范围为零。可视版面判断来自本地原PDF已渲染页。",
+        "VI799的PDF文字提取为不可读字形映射，因此目录/组件结构仅做部分人工图像核验，未将字形编号或自动提取内容作为逐字证据。"
+      ]
+    }
+  },
+  "totals": {
+    "local_source_files": 12,
+    "new_source_files": 12,
+    "recovered_and_rechecked_files": 0,
+    "unique_cited_web_urls": 8
+  }
+}

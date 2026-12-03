@@ -1,0 +1,671 @@
+{
+  "schema_version": 1,
+  "date": "2026-10-11",
+  "round": 11,
+  "completion_status": "stage_results_library_in_progress",
+  "method": "Preserves explicit agent/root actual visual scope declarations. Preparation, source extraction, and validation are not visual reading. Contact-sheet and enlarged scopes remain distinct. Publication of these records does not prove full-document reading or independent outcomes.",
+  "reports": [
+    "meta/brand-vi-research/round11-typography-breadth.md"
+  ],
+  "local_sources": [
+    {
+      "catalog_id": "VI 1076",
+      "source_id_from_path": "61abe55233594aab",
+      "title_screening": "【手册VI 1076】假日酒店 Holiday inn 品牌VI手册（版）.pdf",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1076】假日酒店 Holiday inn 品牌VI手册（版）.pdf",
+      "total_pages": 203,
+      "file_metadata": {
+        "title": null,
+        "author": null,
+        "creator": "Adobe InDesign CC 2017 (Macintosh)",
+        "creation_date": "2021-02-11T13:56:46Z",
+        "modification_date": "2021-02-11T13:56:46Z"
+      },
+      "visually_checked_pages": {
+        "thumbnail_contact_sheet": [
+          1,
+          26,
+          77,
+          102,
+          203
+        ],
+        "enlarged_full_page": [
+          77,
+          97,
+          105,
+          197
+        ],
+        "contact_sheet_file": ".tmp/commercial-art-round11/typography/sources/61abe55233594aab/scan/contact-sheet.jpg",
+        "enlarged_files": [
+          ".tmp/commercial-art-round11/typography/sources/61abe55233594aab/scan/zoom-page-077.png",
+          ".tmp/commercial-art-round11/typography/sources/61abe55233594aab/scan/zoom-page-097.png",
+          ".tmp/commercial-art-round11/typography/sources/61abe55233594aab/scan/zoom-page-105.png",
+          ".tmp/commercial-art-round11/typography/sources/61abe55233594aab/scan/zoom-page-197.png"
+        ]
+      },
+      "inspection_method": "已实际打开并目视5页缩略联系表；列出的物理PDF页另以Poppler -scale-to 1600 输出单页PNG并逐张打开核查。缩略页用于定位，只有本对象明列的页计视觉检查；不是全本阅读。",
+      "findings": [
+        "p77将FS Lola不同字重/斜体样字与Ease & Assurance语气相连，页面定位在功能信息、导视、信息图、地图、正文与小字等触点；是指南对字体任务的安排。",
+        "p97展示阿拉伯文、孟加拉文、日文、简体中文、韩文等多种脚本的Noto Sans样字，并将其作为FS Lola难以覆盖时的替代方案；未测试字符覆盖或实际可读性。",
+        "p105用Intent / Traits / Tonal layer三栏和开口弧、半圆和闭合圆环三种图标并列Functional / Ease & Assurance、Engaging / Happiness、Bold / Wonder，呈现语气分层的编辑图式。",
+        "p197以Previous / New对照旧Myriad Pro、Arial与新FS Lola字族及补充字族；该比较只说明手册的系统更新叙述，不证明当下部署。"
+      ],
+      "source_identity": "203页Holiday Inn品牌指南类文件；抽查页有Holiday Inn页眉，p197并列旧/新字体系统。PDF metadata creator为Adobe InDesign CC 2017 (Macintosh)，创建/修改时间2021-02-11T13:56:46Z，无个人author字段；元数据时间不等同版本发布日期。",
+      "content_screening": {
+        "coverage_status_before_review": "awaiting_content_and_visual_review",
+        "scout_status": "text_scout_preparation_only",
+        "scout_status_interpretation": "机器文字侦察仅用于筛选、章节与页码定位；不算阅读或视觉核对。",
+        "identity_structure_and_retention_reason": "目录和侦察文本定位到品牌演进、语调、字体和应用示例；为观察酒店旅程信息、语气层和替代字族的关系而保留。scout只用于定位。",
+        "hashes_interpretation": "源库路径记录/不同字节哈希不等于不同品牌、不同版本或独立内容；本轮未重算哈希，也未据文件字节差异推断来源关系。"
+      },
+      "root_followup_visual_checks": [
+        {
+          "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1076】假日酒店 Holiday inn 品牌VI手册（版）.pdf",
+          "total_pages": 203,
+          "visually_checked_pages": [
+            105
+          ],
+          "rendered_files": [
+            ".tmp/commercial-art-round11/typography/sources/61abe55233594aab/scan/zoom-page-105.png"
+          ],
+          "inspection_method": "Actually opened enlarged PNGs and compared visible page to draft report.",
+          "findings": "The three symbols are an open arc, a semicircle and a closed ring; not three arcs. Intent/Traits/Tonal layer are visible guide categories, not measured response."
+        }
+      ],
+      "report": "meta/brand-vi-research/round11-typography-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "catalog_id": "VI 561",
+      "source_id_from_path": "549a2b8963b9fad5",
+      "title_screening": "【手册VI 561】FIAT_菲亚特品牌手册.pdf",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 561】FIAT_菲亚特品牌手册.pdf",
+      "total_pages": 20,
+      "file_metadata": {
+        "title": null,
+        "author": null,
+        "creator": "Adobe InDesign CS3 (5.0.4)",
+        "creation_date": "2011-07-27T01:50:28+08:00",
+        "modification_date": "2011-07-27T01:50:48+08:00"
+      },
+      "visually_checked_pages": {
+        "thumbnail_contact_sheet": [
+          1,
+          12,
+          13,
+          14,
+          20
+        ],
+        "enlarged_full_page": [
+          11,
+          13,
+          15
+        ],
+        "contact_sheet_file": ".tmp/commercial-art-round11/typography/sources/549a2b8963b9fad5/scan/contact-sheet.jpg",
+        "enlarged_files": [
+          ".tmp/commercial-art-round11/typography/sources/549a2b8963b9fad5/scan/zoom-page-011.png",
+          ".tmp/commercial-art-round11/typography/sources/549a2b8963b9fad5/scan/zoom-page-013.png",
+          ".tmp/commercial-art-round11/typography/sources/549a2b8963b9fad5/scan/zoom-page-015.png"
+        ]
+      },
+      "inspection_method": "已实际打开并目视5页缩略联系表；列出的物理PDF页另以Poppler -scale-to 1600 输出单页PNG并逐张打开核查。缩略页用于定位，只有本对象明列的页计视觉检查；不是全本阅读。",
+      "findings": [
+        "p11把FIAT图形标志和正文里的品牌名称分开：出现文字FIAT时写为全大写字母，不把标志插进句子，也限制复数、所有格等写法。例句以红叉/正确示例对照。",
+        "p13并列Gill Sans、Bodoni Seventy Two ITC TT与Helvetica字样：正文把Gill Sans列为主字族，将Bodoni限于大尺寸展示，Helvetica用于电子邮件签名、传真和实时数字文字。样张展现字重/斜体，不单凭样张推定实际安装或授权。",
+        "p15的色样为深灰色，但同格可见HEX #FFFF00（黄色）文字，存在图色不一致；保留为源页数据异常，不据此替手册改值。"
+      ],
+      "source_identity": "20页《FIAT Brand Mark Key Visual Elements and Usage Guidelines》，所见页脚标July 2011；PDF由Adobe InDesign CS3制作，metadata创建于2011-07-27，无个人author字段。",
+      "content_screening": {
+        "coverage_status_before_review": "awaiting_content_and_visual_review",
+        "scout_status": "text_scout_preparation_only",
+        "scout_status_interpretation": "机器文字侦察仅用于筛选、章节与页码定位；不算阅读或视觉核对。",
+        "identity_structure_and_retention_reason": "scout定位品牌标志与独立Typography页；保留以观察品牌字标名称、正文用字和企业/广告用途如何区分。",
+        "hashes_interpretation": "源库路径记录/不同字节哈希不等于不同品牌、不同版本或独立内容；本轮未重算哈希，也未据文件字节差异推断来源关系。"
+      },
+      "root_followup_visual_checks": [
+        {
+          "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 561】FIAT_菲亚特品牌手册.pdf",
+          "total_pages": 20,
+          "visually_checked_pages": [
+            15
+          ],
+          "rendered_files": [
+            ".tmp/commercial-art-round11/typography/sources/549a2b8963b9fad5/scan/zoom-page-015.png"
+          ],
+          "inspection_method": "Actually opened enlarged PNGs and compared visible page to draft report.",
+          "findings": "The dark-gray sample carries HEX #FFFF00, a yellow value. Preserve this source inconsistency without silently correcting its value."
+        }
+      ],
+      "report": "meta/brand-vi-research/round11-typography-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "catalog_id": "VI 716",
+      "source_id_from_path": "2bd8d397c166965e",
+      "title_screening": "【手册VI 716】Wentworth.pdf",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 716】Wentworth.pdf",
+      "total_pages": 24,
+      "file_metadata": {
+        "title": null,
+        "author": null,
+        "creator": "Adobe InDesign 18.0 (Macintosh)",
+        "creation_date": "2022-12-09T22:32:39+08:00",
+        "modification_date": "2022-12-09T22:35:03+08:00"
+      },
+      "visually_checked_pages": {
+        "thumbnail_contact_sheet": [
+          1,
+          3,
+          10,
+          18,
+          24
+        ],
+        "enlarged_full_page": [
+          3,
+          10,
+          18
+        ],
+        "contact_sheet_file": ".tmp/commercial-art-round11/typography/sources/2bd8d397c166965e/scan/contact-sheet.jpg",
+        "enlarged_files": [
+          ".tmp/commercial-art-round11/typography/sources/2bd8d397c166965e/scan/zoom-page-003.png",
+          ".tmp/commercial-art-round11/typography/sources/2bd8d397c166965e/scan/zoom-page-010.png",
+          ".tmp/commercial-art-round11/typography/sources/2bd8d397c166965e/scan/zoom-page-018.png"
+        ]
+      },
+      "inspection_method": "已实际打开并目视5页缩略联系表；列出的物理PDF页另以Poppler -scale-to 1600 输出单页PNG并逐张打开核查。缩略页用于定位，只有本对象明列的页计视觉检查；不是全本阅读。",
+      "findings": [
+        "p3称其wordmark使用为Wentworth定制的Wentworth IBM/Lab Display，并并置面向外部受众的全称与面向熟悉内部受众的短版。",
+        "p10以School sub-brand示例说明School of在不同情境可以保留或省略，变化被放在品牌架构上下文，而非孤立字体修饰。",
+        "p18把IBM Plex Sans分配给印刷标题/正文、IBM Plex Mono用于说明文字、Sans Condensed用于署名/细字、Serif用于引文/正式文本；可从Google Fonts取得等为指南陈述，本轮未核下载或嵌入情况。"
+      ],
+      "source_identity": "24页Wentworth Institute of Technology品牌指南，封面标Version 2.0 (2023)；PDF InDesign 18.0 metadata于2022-12-09制作，无个人author字段。",
+      "content_screening": {
+        "coverage_status_before_review": "awaiting_content_and_visual_review",
+        "scout_status": "text_scout_preparation_only",
+        "scout_status_interpretation": "机器文字侦察仅用于筛选、章节与页码定位；不算阅读或视觉核对。",
+        "identity_structure_and_retention_reason": "scout显示身份架构、wordmark和四类IBM Plex字体章节；保留以追踪高等教育品牌如何按受众与内容功能切分专属字标和通用字族。",
+        "hashes_interpretation": "源库路径记录/不同字节哈希不等于不同品牌、不同版本或独立内容；本轮未重算哈希，也未据文件字节差异推断来源关系。"
+      },
+      "root_followup_visual_checks": [
+        {
+          "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 716】Wentworth.pdf",
+          "total_pages": 24,
+          "visually_checked_pages": [
+            18
+          ],
+          "rendered_files": [
+            ".tmp/commercial-art-round11/typography/sources/2bd8d397c166965e/scan/zoom-page-018.png"
+          ],
+          "inspection_method": "Actually opened enlarged PNGs and compared visible page to draft report.",
+          "findings": "IBM Plex Sans title/header/body; Mono caption; Sans Condensed credits/fine print; Serif pull quote/formal text. Guide role allocations only."
+        }
+      ],
+      "report": "meta/brand-vi-research/round11-typography-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "catalog_id": "VI 597",
+      "source_id_from_path": "f69f1461309bfb61",
+      "title_screening": "【手册VI 597】vcc.pdf",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 597】vcc.pdf",
+      "total_pages": 72,
+      "file_metadata": {
+        "title": null,
+        "author": null,
+        "creator": "Adobe InDesign 19.0 (Macintosh)",
+        "creation_date": "2024-02-09T02:19:10Z",
+        "modification_date": "2024-02-09T02:19:10Z"
+      },
+      "visually_checked_pages": {
+        "thumbnail_contact_sheet": [
+          1,
+          10,
+          28,
+          36,
+          54
+        ],
+        "enlarged_full_page": [
+          10,
+          11,
+          36,
+          54
+        ],
+        "contact_sheet_file": ".tmp/commercial-art-round11/typography/sources/f69f1461309bfb61/scan/contact-sheet.jpg",
+        "enlarged_files": [
+          ".tmp/commercial-art-round11/typography/sources/f69f1461309bfb61/scan/zoom-page-010.png",
+          ".tmp/commercial-art-round11/typography/sources/f69f1461309bfb61/scan/zoom-page-011.png",
+          ".tmp/commercial-art-round11/typography/sources/f69f1461309bfb61/scan/zoom-page-036.png",
+          ".tmp/commercial-art-round11/typography/sources/f69f1461309bfb61/scan/zoom-page-054.png"
+        ]
+      },
+      "inspection_method": "已实际打开并目视5页缩略联系表；列出的物理PDF页另以Poppler -scale-to 1600 输出单页PNG并逐张打开核查。缩略页用于定位，只有本对象明列的页计视觉检查；不是全本阅读。",
+      "findings": [
+        "p10黑白长屋/海岸图像与绿色底色并置；指南自述标志从Coast Salish Longhouse取形，并经Indigenous community/advisory board咨询发展，同时列出三方本地原住民族。此处记录指南自述，不独立确认协作过程。",
+        "p11以主标向部门及Indigenous Education单位展开组织架构，并限制未列出的新增实体/变体，呈现单一机构身份与获准分支并存。",
+        "p36将Prompt指定给网页标题，Noto或BC Sans用于数字平台副标题/正文，并展示多文字系统样张；这是字族和字符覆盖要求，不是屏幕识读/无障碍测试。",
+        "p54用Welcoming / Positive and uplifting / Clear / Real及反例定义语气，配We/our示例；是编辑规范而非对实际沟通效果的测量。"
+      ],
+      "source_identity": "72页Vancouver Community College品牌指南；封面/页眉信息标V1.3、February 2024；PDF InDesign 19.0 metadata创建于2024-02-09，无个人author字段。",
+      "content_screening": {
+        "coverage_status_before_review": "awaiting_content_and_visual_review",
+        "scout_status": "text_scout_preparation_only",
+        "scout_status_interpretation": "机器文字侦察仅用于筛选、章节与页码定位；不算阅读或视觉核对。",
+        "identity_structure_and_retention_reason": "章节覆盖Logo、架构、颜色、字体、网络语言和语气；保留以看教育机构如何把自述的原住民合作背景、组织单位和语言规范放在同一系统。",
+        "hashes_interpretation": "源库路径记录/不同字节哈希不等于不同品牌、不同版本或独立内容；本轮未重算哈希，也未据文件字节差异推断来源关系。"
+      },
+      "root_followup_visual_checks": [
+        {
+          "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 597】vcc.pdf",
+          "total_pages": 72,
+          "visually_checked_pages": [
+            10
+          ],
+          "rendered_files": [
+            ".tmp/commercial-art-round11/typography/sources/f69f1461309bfb61/scan/zoom-page-010.png"
+          ],
+          "inspection_method": "Actually opened enlarged PNGs and compared visible page to draft report.",
+          "findings": "Longhouse historical photograph and guide own design/consultation narrative visible. No independent confirmation of consultation or participants."
+        }
+      ],
+      "report": "meta/brand-vi-research/round11-typography-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "catalog_id": "VI 911",
+      "source_id_from_path": "4bd88fd66ea77dd8",
+      "title_screening": "【手册VI 911】Ubuntu品牌使用规范.pdf",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 911】Ubuntu品牌使用规范.pdf",
+      "total_pages": 132,
+      "file_metadata": {
+        "title": "ubuntu_interim_guides_Nov2010.pdf",
+        "author": "tom_mac",
+        "creator": "Adobe Illustrator CS4",
+        "creation_date": "2010-12-16T11:09:00Z",
+        "modification_date": "2010-12-16T11:14:23Z"
+      },
+      "visually_checked_pages": {
+        "thumbnail_contact_sheet": [
+          1,
+          17,
+          34,
+          50,
+          132
+        ],
+        "enlarged_full_page": [
+          17,
+          34,
+          54,
+          55,
+          58
+        ],
+        "contact_sheet_file": ".tmp/commercial-art-round11/typography/sources/4bd88fd66ea77dd8/scan/contact-sheet.jpg",
+        "enlarged_files": [
+          ".tmp/commercial-art-round11/typography/sources/4bd88fd66ea77dd8/scan/zoom-page-017.png",
+          ".tmp/commercial-art-round11/typography/sources/4bd88fd66ea77dd8/scan/zoom-page-034.png",
+          ".tmp/commercial-art-round11/typography/sources/4bd88fd66ea77dd8/scan/zoom-page-054.png",
+          ".tmp/commercial-art-round11/typography/sources/4bd88fd66ea77dd8/scan/zoom-page-055.png",
+          ".tmp/commercial-art-round11/typography/sources/4bd88fd66ea77dd8/scan/zoom-page-058.png"
+        ]
+      },
+      "inspection_method": "已实际打开并目视5页缩略联系表；列出的物理PDF页另以Poppler -scale-to 1600 输出单页PNG并逐张打开核查。缩略页用于定位，只有本对象明列的页计视觉检查；不是全本阅读。",
+      "findings": [
+        "p17列演示文稿检查项：不要过度拥挤、限定图表样式、使用正确字体和调色板、模板/标志版本及一致的图表语气等。是清单要求，不是对现场演示合规率的调查。",
+        "p34以大幅ubuntu字标和分解图说明定制字体、字距、圆环与Circle of Friends关系。",
+        "p58把正文字重、字号、段间距、标题前后空间、项目符号与脚注行距写成可排版的样式规则。",
+        "p54–55实际为拉丁字母、数字、字重及斜体样张；Monospace、Hebrew和Arabic只有拉丁文字标签与说明，未展示对应字形。p55保留Copy...等未完成文字，不能认定为定稿，也不能据此证明实际字库覆盖。"
+      ],
+      "source_identity": "132页Ubuntu Brand Guidelines；文件内未从封面/抽查页确认版次日期。PDF metadata创建于2010-12-16，Creator Adobe Illustrator CS4；metadata没有个人author字段。历史样本，不推作当前规范。 p55有未填完的Copy...等说明和Typography00页眉，文件定稿/审批状态未确认。",
+      "content_screening": {
+        "coverage_status_before_review": "awaiting_content_and_visual_review",
+        "scout_status": "text_scout_preparation_only",
+        "scout_status_interpretation": "机器文字侦察仅用于筛选、章节与页码定位；不算阅读或视觉核对。",
+        "identity_structure_and_retention_reason": "scout定位自制字标、Ubuntu字体样张和演示检查表；保留以观察软件组织如何把字族、图表与对外演示质量检查连在一起。",
+        "hashes_interpretation": "源库路径记录/不同字节哈希不等于不同品牌、不同版本或独立内容；本轮未重算哈希，也未据文件字节差异推断来源关系。"
+      },
+      "root_followup_visual_checks": [
+        {
+          "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 911】Ubuntu品牌使用规范.pdf",
+          "total_pages": 132,
+          "visually_checked_pages": [
+            54,
+            55
+          ],
+          "rendered_files": [
+            ".tmp/commercial-art-round11/typography/sources/4bd88fd66ea77dd8/scan/zoom-page-054.png",
+            ".tmp/commercial-art-round11/typography/sources/4bd88fd66ea77dd8/scan/zoom-page-055.png"
+          ],
+          "inspection_method": "Actually opened enlarged PNGs and compared visible page to draft report.",
+          "findings": "Latin Ubuntu Sans heading, weights and italic samples visible. Monospace, Hebrew and Arabic only have Latin labels/descriptions, no actual respective script/type specimens. Copy... and The advantage of which is... remain unfinished; Typography00 suggests a working specimen, not confirmed final approved guide."
+        }
+      ],
+      "report": "meta/brand-vi-research/round11-typography-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "catalog_id": "VI 755",
+      "source_id_from_path": "0cbbcde7bd26ebad",
+      "title_screening": "【手册VI 755】摩拜单车vi3.0－7.23－2.pdf",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 755】摩拜单车vi3.0－7.23－2.pdf",
+      "total_pages": 54,
+      "file_metadata": {
+        "title": "摩拜单车vi3.0－7.23－2",
+        "author": null,
+        "creator": "Adobe Illustrator CC (Macintosh)",
+        "creation_date": "2017-07-23T19:02:36+08:00",
+        "modification_date": "2017-07-23T19:02:36+08:00"
+      },
+      "visually_checked_pages": {
+        "thumbnail_contact_sheet": [
+          1,
+          8,
+          28,
+          53,
+          54
+        ],
+        "enlarged_full_page": [
+          7,
+          26,
+          27
+        ],
+        "contact_sheet_file": ".tmp/commercial-art-round11/typography/sources/0cbbcde7bd26ebad/scan/contact-sheet.jpg",
+        "enlarged_files": [
+          ".tmp/commercial-art-round11/typography/sources/0cbbcde7bd26ebad/scan/zoom-page-007.png",
+          ".tmp/commercial-art-round11/typography/sources/0cbbcde7bd26ebad/scan/zoom-page-026.png",
+          ".tmp/commercial-art-round11/typography/sources/0cbbcde7bd26ebad/scan/zoom-page-027.png"
+        ]
+      },
+      "inspection_method": "已实际打开并目视5页缩略联系表；列出的物理PDF页另以Poppler -scale-to 1600 输出单页PNG并逐张打开核查。缩略页用于定位，只有本对象明列的页计视觉检查；不是全本阅读。",
+      "findings": [
+        "p7把橙红色英文mobike与中文摩拜单车字标居中放大，灰色边栏解释品牌含义；布局用高留白和暗色/浅灰/橙红章节框架维持目录定位。",
+        "p26以两栏排中文常规字与线上标题/正文搭配，示例从绿色骑行延伸到副题及较大促销信息；橙色注释标出字族/字重组合与线上用途。",
+        "p27把英文DIN-Medium标为日常使用、DIN-Bold和DIN-Light组合用于标题、DIN用于正文，另设Logo字+DIN-Light的特殊用法；页面将字体用途分配可视化，并非实际跨渠道使用统计。"
+      ],
+      "source_identity": "54页Mobike VI 3.0；封面标识VI 3.0，PDF metadata title含vi3.0并创建/修改于2017-07-23；由Adobe Illustrator CC (Macintosh)制作，无个人author字段。文件/metadata日期不是外部确认的部署周期。",
+      "content_screening": {
+        "coverage_status_before_review": "awaiting_content_and_visual_review",
+        "scout_status": "text_scout_preparation_only",
+        "scout_status_interpretation": "机器文字侦察仅用于筛选、章节与页码定位；不算阅读或视觉核对。",
+        "identity_structure_and_retention_reason": "scout定位中英文Logo、中文字体调整与字体锁定章节；保留为中文共享出行身份系统样本。",
+        "hashes_interpretation": "源库路径记录/不同字节哈希不等于不同品牌、不同版本或独立内容；本轮未重算哈希，也未据文件字节差异推断来源关系。"
+      },
+      "root_followup_visual_checks": [
+        {
+          "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 755】摩拜单车vi3.0－7.23－2.pdf",
+          "total_pages": 54,
+          "visually_checked_pages": [
+            27
+          ],
+          "rendered_files": [
+            ".tmp/commercial-art-round11/typography/sources/0cbbcde7bd26ebad/scan/zoom-page-027.png"
+          ],
+          "inspection_method": "Actually opened enlarged PNGs and compared visible page to draft report.",
+          "findings": "DIN-Medium everyday; DIN-Bold/Light headline; DIN body; Logo/Light special uses. Physical27 printed26."
+        }
+      ],
+      "report": "meta/brand-vi-research/round11-typography-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "catalog_id": "VI 539",
+      "source_id_from_path": "e3ea4c269f75d3b6",
+      "title_screening": "【手册VI 539】SONY索尼品牌标识指南.pdf",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 539】SONY索尼品牌标识指南.pdf",
+      "total_pages": 100,
+      "file_metadata": {
+        "title": "SONY_GUIDELINES_RGB_04JUNE07.indd",
+        "author": null,
+        "creator": "Adobe InDesign CS (3.0.1)",
+        "creation_date": "2007-03-23T10:47:25Z",
+        "modification_date": "2007-06-05T18:32:07+08:00"
+      },
+      "visually_checked_pages": {
+        "thumbnail_contact_sheet": [
+          1,
+          13,
+          26,
+          38,
+          50
+        ],
+        "enlarged_full_page": [
+          21,
+          22,
+          24
+        ],
+        "contact_sheet_file": ".tmp/commercial-art-round11/typography/sources/e3ea4c269f75d3b6/scan/contact-sheet.jpg",
+        "enlarged_files": [
+          ".tmp/commercial-art-round11/typography/sources/e3ea4c269f75d3b6/scan/zoom-page-021.png",
+          ".tmp/commercial-art-round11/typography/sources/e3ea4c269f75d3b6/scan/zoom-page-022.png",
+          ".tmp/commercial-art-round11/typography/sources/e3ea4c269f75d3b6/scan/zoom-page-024.png"
+        ]
+      },
+      "inspection_method": "已实际打开并目视5页缩略联系表；列出的物理PDF页另以Poppler -scale-to 1600 输出单页PNG并逐张打开核查。缩略页用于定位，只有本对象明列的页计视觉检查；不是全本阅读。",
+      "findings": [
+        "p21并列ITC Avant Garde Book、Medium、Demi与Book Condensed字符样张，注释区分反白安全用法、不可反白及仅网页用途。字形本身以圆润、几何的字腔和宽阔大写样张构成。",
+        "p22将标题规定为句首字母大写、不用全大写、不加阴影或描边，样例在Sony黑底上反白；旁列字族、1.3倍行距、optical字距、80%词距和左齐右不齐等规则。",
+        "p24把同一标题以20/36/52pt和相应1.1倍行距递进排成三栏，直接比较小/中/大字号的换行与黑底占比；样张不构成可读性实验。"
+      ],
+      "source_identity": "100页Sony Electronics USA品牌识别指南类文件；标题页/导航标building tools，文件名与metadata title为SONY_GUIDELINES_RGB_04JUNE07，metadata创建于2007-03-23、修改于2007-06-05，无个人author字段；页面内容显示2007版系统，不推作Sony全球/现行规范。",
+      "content_screening": {
+        "coverage_status_before_review": "awaiting_content_and_visual_review",
+        "scout_status": "text_scout_preparation_only",
+        "scout_status_interpretation": "机器文字侦察仅用于筛选、章节与页码定位；不算阅读或视觉核对。",
+        "identity_structure_and_retention_reason": "scout定位字体大小与文案排版规则；保留以观察字体样张如何转为黑底反白标题的度量/版面约束。",
+        "hashes_interpretation": "源库路径记录/不同字节哈希不等于不同品牌、不同版本或独立内容；本轮未重算哈希，也未据文件字节差异推断来源关系。"
+      },
+      "root_followup_visual_checks": [
+        {
+          "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 539】SONY索尼品牌标识指南.pdf",
+          "total_pages": 100,
+          "visually_checked_pages": [
+            21
+          ],
+          "rendered_files": [
+            ".tmp/commercial-art-round11/typography/sources/e3ea4c269f75d3b6/scan/zoom-page-021.png"
+          ],
+          "inspection_method": "Actually opened enlarged PNGs and compared visible page to draft report.",
+          "findings": "Medium/Demi reverse-safe, Book not for reversed titles; Book Condensed for electronic/web. Historical2007 guide."
+        }
+      ],
+      "report": "meta/brand-vi-research/round11-typography-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "catalog_id": "VI 1236",
+      "source_id_from_path": "b4c43061d5803bad",
+      "title_screening": "【手册VI 1236】AceHardware品牌视觉识别手册.pdf",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1236】AceHardware品牌视觉识别手册.pdf",
+      "total_pages": 159,
+      "file_metadata": {
+        "title": null,
+        "author": null,
+        "creator": "Adobe InDesign 19.2 (Macintosh)",
+        "creation_date": "2024-04-10T06:00:27+08:00",
+        "modification_date": "2024-04-17T03:49:54+08:00"
+      },
+      "visually_checked_pages": {
+        "thumbnail_contact_sheet": [
+          1,
+          2,
+          11,
+          60,
+          159
+        ],
+        "enlarged_full_page": [
+          50,
+          60,
+          66,
+          67
+        ],
+        "contact_sheet_file": ".tmp/commercial-art-round11/typography/sources/b4c43061d5803bad/scan/contact-sheet.jpg",
+        "enlarged_files": [
+          ".tmp/commercial-art-round11/typography/sources/b4c43061d5803bad/scan/zoom-page-050.png",
+          ".tmp/commercial-art-round11/typography/sources/b4c43061d5803bad/scan/zoom-page-060.png",
+          ".tmp/commercial-art-round11/typography/sources/b4c43061d5803bad/scan/zoom-page-066.png",
+          ".tmp/commercial-art-round11/typography/sources/b4c43061d5803bad/scan/zoom-page-067.png"
+        ]
+      },
+      "inspection_method": "已实际打开并目视5页缩略联系表；列出的物理PDF页另以Poppler -scale-to 1600 输出单页PNG并逐张打开核查。缩略页用于定位，只有本对象明列的页计视觉检查；不是全本阅读。",
+      "findings": [
+        "p50把Ace定制字形与Hardware的Helvetica Neue Black Italic来源分别说明，图中以虚线网格和倍数标注字标构造，并列垂直优先与横向可用的组合。",
+        "p60示范门店名称在ACE字标左侧/上方的三种排布及测量线，并指定Helvetica Neue LT Std 96 Black Italic；页面写明门店名称的推荐位置。",
+        "p66把Roboto Black、Bold、Medium、Regular、Light并列为主字族；Sailors Rough只用于BBQ类别且限全大写，要求数字场景替换Roboto以满足ADA要求，并注明Roboto Slab不再属于字族。均为指南条款，不代表法律合规审计。",
+        "p67以打印和数字广告各一例示范标题/副题/正文次序，并分列标点、大小写和相对字号规则；注意力引导是页面主张，本轮未作受众测试。"
+      ],
+      "source_identity": "159页Ace Hardware品牌指南。PDF InDesign 19.2 metadata创建于2024-04-10、修改于2024-04-17，无个人author字段；抽查页未据此确认发布版日期。",
+      "content_screening": {
+        "coverage_status_before_review": "awaiting_content_and_visual_review",
+        "scout_status": "text_scout_preparation_only",
+        "scout_status_interpretation": "机器文字侦察仅用于筛选、章节与页码定位；不算阅读或视觉核对。",
+        "identity_structure_and_retention_reason": "scout定位品牌框架、门店标牌和字体规范；保留以追踪核心字标、店主/地点签名及零售沟通层级的规则衔接。",
+        "hashes_interpretation": "源库路径记录/不同字节哈希不等于不同品牌、不同版本或独立内容；本轮未重算哈希，也未据文件字节差异推断来源关系。"
+      },
+      "root_followup_visual_checks": [
+        {
+          "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1236】AceHardware品牌视觉识别手册.pdf",
+          "total_pages": 159,
+          "visually_checked_pages": [
+            66
+          ],
+          "rendered_files": [
+            ".tmp/commercial-art-round11/typography/sources/b4c43061d5803bad/scan/zoom-page-066.png"
+          ],
+          "inspection_method": "Actually opened enlarged PNGs and compared visible page to draft report.",
+          "findings": "Five Roboto weights; Sailors Rough for BBQ in capitals, digital substitute Roboto; Roboto Slab retired per guide. No ADA compliance audit."
+        }
+      ],
+      "report": "meta/brand-vi-research/round11-typography-breadth.md",
+      "round_role": "new_source_sample"
+    }
+  ],
+  "web_sources": [],
+  "topic_evidence": {
+    "typography": {
+      "schema_version": 1,
+      "round": 11,
+      "group": "typography-breadth",
+      "date": "2026-10-11",
+      "method": "八份此前无登记视觉检查的本地PDF；每份5个物理页缩略图在联系表中实际目视，另实际打开3–5张1600px单页放大渲染。合计40页缩略页、29次单页放大、58个不同物理页；属选页抽读，不代表通读。",
+      "selection_method": "Selected only coverage records awaiting_content_and_visual_review whose exact_duplicate_canonical_path equals their own path and whose registered visual_checks are empty. Compared absolute paths with existing temporary round selection/evidence files and permanent source manifests; excluded 198 distinct previously selected paths. All selected PDFs have machine text scout preparation records. Scout excerpts below are candidate-screening evidence only, not reading, visual review, proof of document identity or a decision that other sources are redundant. No statement here treats byte-distinct files as distinct brands; hashes are retained only if previously present in coverage.",
+      "sha256_note": "文件字节差异不能证明品牌或内容彼此独立；未重算SHA-256。"
+    }
+  },
+  "independent_audits": [
+    {
+      "report": "meta/brand-vi-research/round11-root-audit.md",
+      "evidence": {
+        "schema_version": 1,
+        "date": "2026-10-11",
+        "round": 11,
+        "reviewer": "root independent visual follow-up",
+        "new_source_files": 0,
+        "scope": "Nine actually opened enlarged original-PDF renders across eight already sampled originals; not whole-book reading, external author/approval claims not independently confirmed.",
+        "local_sources": [
+          {
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1076】假日酒店 Holiday inn 品牌VI手册（版）.pdf",
+            "total_pages": 203,
+            "visually_checked_pages": [
+              105
+            ],
+            "rendered_files": [
+              ".tmp/commercial-art-round11/typography/sources/61abe55233594aab/scan/zoom-page-105.png"
+            ],
+            "inspection_method": "Actually opened enlarged PNGs and compared visible page to draft report.",
+            "findings": "The three symbols are an open arc, a semicircle and a closed ring; not three arcs. Intent/Traits/Tonal layer are visible guide categories, not measured response."
+          },
+          {
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 561】FIAT_菲亚特品牌手册.pdf",
+            "total_pages": 20,
+            "visually_checked_pages": [
+              15
+            ],
+            "rendered_files": [
+              ".tmp/commercial-art-round11/typography/sources/549a2b8963b9fad5/scan/zoom-page-015.png"
+            ],
+            "inspection_method": "Actually opened enlarged PNGs and compared visible page to draft report.",
+            "findings": "The dark-gray sample carries HEX #FFFF00, a yellow value. Preserve this source inconsistency without silently correcting its value."
+          },
+          {
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 716】Wentworth.pdf",
+            "total_pages": 24,
+            "visually_checked_pages": [
+              18
+            ],
+            "rendered_files": [
+              ".tmp/commercial-art-round11/typography/sources/2bd8d397c166965e/scan/zoom-page-018.png"
+            ],
+            "inspection_method": "Actually opened enlarged PNGs and compared visible page to draft report.",
+            "findings": "IBM Plex Sans title/header/body; Mono caption; Sans Condensed credits/fine print; Serif pull quote/formal text. Guide role allocations only."
+          },
+          {
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 597】vcc.pdf",
+            "total_pages": 72,
+            "visually_checked_pages": [
+              10
+            ],
+            "rendered_files": [
+              ".tmp/commercial-art-round11/typography/sources/f69f1461309bfb61/scan/zoom-page-010.png"
+            ],
+            "inspection_method": "Actually opened enlarged PNGs and compared visible page to draft report.",
+            "findings": "Longhouse historical photograph and guide own design/consultation narrative visible. No independent confirmation of consultation or participants."
+          },
+          {
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 911】Ubuntu品牌使用规范.pdf",
+            "total_pages": 132,
+            "visually_checked_pages": [
+              54,
+              55
+            ],
+            "rendered_files": [
+              ".tmp/commercial-art-round11/typography/sources/4bd88fd66ea77dd8/scan/zoom-page-054.png",
+              ".tmp/commercial-art-round11/typography/sources/4bd88fd66ea77dd8/scan/zoom-page-055.png"
+            ],
+            "inspection_method": "Actually opened enlarged PNGs and compared visible page to draft report.",
+            "findings": "Latin Ubuntu Sans heading, weights and italic samples visible. Monospace, Hebrew and Arabic only have Latin labels/descriptions, no actual respective script/type specimens. Copy... and The advantage of which is... remain unfinished; Typography00 suggests a working specimen, not confirmed final approved guide."
+          },
+          {
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 755】摩拜单车vi3.0－7.23－2.pdf",
+            "total_pages": 54,
+            "visually_checked_pages": [
+              27
+            ],
+            "rendered_files": [
+              ".tmp/commercial-art-round11/typography/sources/0cbbcde7bd26ebad/scan/zoom-page-027.png"
+            ],
+            "inspection_method": "Actually opened enlarged PNGs and compared visible page to draft report.",
+            "findings": "DIN-Medium everyday; DIN-Bold/Light headline; DIN body; Logo/Light special uses. Physical27 printed26."
+          },
+          {
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 539】SONY索尼品牌标识指南.pdf",
+            "total_pages": 100,
+            "visually_checked_pages": [
+              21
+            ],
+            "rendered_files": [
+              ".tmp/commercial-art-round11/typography/sources/e3ea4c269f75d3b6/scan/zoom-page-021.png"
+            ],
+            "inspection_method": "Actually opened enlarged PNGs and compared visible page to draft report.",
+            "findings": "Medium/Demi reverse-safe, Book not for reversed titles; Book Condensed for electronic/web. Historical2007 guide."
+          },
+          {
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1236】AceHardware品牌视觉识别手册.pdf",
+            "total_pages": 159,
+            "visually_checked_pages": [
+              66
+            ],
+            "rendered_files": [
+              ".tmp/commercial-art-round11/typography/sources/b4c43061d5803bad/scan/zoom-page-066.png"
+            ],
+            "inspection_method": "Actually opened enlarged PNGs and compared visible page to draft report.",
+            "findings": "Five Roboto weights; Sailors Rough for BBQ in capitals, digital substitute Roboto; Roboto Slab retired per guide. No ADA compliance audit."
+          }
+        ]
+      }
+    }
+  ],
+  "totals": {
+    "local_source_files": 8,
+    "new_source_files": 8,
+    "recovered_and_rechecked_files": 0,
+    "unique_cited_web_urls": 0
+  }
+}

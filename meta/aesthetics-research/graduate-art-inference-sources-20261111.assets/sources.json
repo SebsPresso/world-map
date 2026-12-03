@@ -1,0 +1,626 @@
+{
+  "scope": "第十八批两篇新增；Wonder旧例补两幅图，芳的蜡烛届别冲突校正；失败复查另记。",
+  "sources": [
+    {
+      "id": "F01",
+      "case": "fangs-candle-candidate",
+      "url": "https://www.firstfilm.org.cn/movies/film-library/芳的蜡烛/",
+      "read": "official_festival_body",
+      "supports": [
+        "2021作品、7分钟、2021本科毕业；导演与两名同学共同毕设，署名职责分列"
+      ],
+      "limits": [
+        "片库路径含2022影片不代毕业年；未看影片"
+      ],
+      "quote": "",
+      "quote_words": 0,
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "F02",
+      "case": "fangs-candle-candidate",
+      "url": "https://www.caa.edu.cn/info/1234/1812.htm",
+      "read": "official_body_paragraph_at_line_153",
+      "supports": [
+        "2022届本科、林风眠创作金奖"
+      ],
+      "limits": [
+        "与FIRST2021毕业冲突；校方报道不是更正说明"
+      ],
+      "quote": "",
+      "quote_words": 0,
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "F03",
+      "case": "fangs-candle-candidate",
+      "url": "https://caam.caa.edu.cn/info/1044/1346.htm",
+      "read": "official_museum_body_film_entry_lines_608_623",
+      "supports": [
+        "2025展映页写07m57s，作者为刘宇飞"
+      ],
+      "limits": [
+        "不能由时长差推定重剪版；不能用获奖年份解毕业冲突"
+      ],
+      "quote": "",
+      "quote_words": 0,
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "W01",
+      "case": "wonder-wet-cloth",
+      "url": "https://auartsgrad.ca/profile/25_smitchell/",
+      "read": "official_body_reread_and_image_srcset",
+      "supports": [
+        "同作全幅图与过程/局部的标题对应；Wonder 2另列缝接材料、转角意图"
+      ],
+      "limits": [
+        "作者的一般纤维实践不能分配到每一单作"
+      ],
+      "image_viewed": false,
+      "quote": "",
+      "quote_words": 0,
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "W02",
+      "case": "wonder-wet-cloth",
+      "url": "https://auartsgrad.ca/wp-content/uploads/2025/05/IMG_0706-1333x1000.jpeg",
+      "read": "image_visually_reviewed",
+      "supports": [
+        "Wonder 1完整竖向悬挂面、下缘与色域安排；URL来自官网srcset"
+      ],
+      "limits": [
+        "JPEG储存1333×1000，EXIF方向后为竖幅；未核背面支撑/同角落配准"
+      ],
+      "image_viewed": true,
+      "quote": "",
+      "quote_words": 0,
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "W03",
+      "case": "wonder-wet-cloth",
+      "url": "https://s3.us-east-2.amazonaws.com/assets.auartsgrad.ca/app/uploads/2025/05/20232053/IMG_0685-1333x1000.jpeg",
+      "read": "image_visually_reviewed",
+      "supports": [
+        "Wonder 2跨转角的横幅与表面纹理；URL来自官网srcset"
+      ],
+      "limits": [
+        "1333×1000；不同作品、非控制组，不把缝接材料移给Wonder 1"
+      ],
+      "image_viewed": true,
+      "quote": "",
+      "quote_words": 0,
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "R01",
+      "case": "language-of-resonance",
+      "url": "https://dean-ansell.com/Language-of-Resonance-1",
+      "read": "open_failed_and_http_503",
+      "supports": [
+        "本批复查仍未取得作者正文或原图"
+      ],
+      "limits": [
+        "不增加看图/试听/制作证据"
+      ],
+      "image_viewed": false,
+      "quote": "",
+      "quote_words": 0,
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "L01",
+      "case": "lanfang-reality",
+      "url": "https://wansenman.com/%E8%98%AD%E8%8A%B3%E5%AF%A6%E7%8F%BElanfang_reality",
+      "read": "author_body",
+      "supports": [
+        "页面自标06-2023，系列问题及人类分件陈述"
+      ],
+      "limits": [
+        "不是历史快照；原页图未读，本机HTML另取429"
+      ],
+      "quote": "",
+      "quote_words": 0,
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "L02",
+      "case": "lanfang-reality",
+      "url": "https://intermediart.caa.edu.cn/blog/small-image/page/13/",
+      "read": "official_archive_complete_article",
+      "supports": [
+        "2023春季博士毕业、合题、毕业创作金奖及媒介"
+      ],
+      "limits": [
+        "非博士论文金奖，不扩大至全部兰芳系列"
+      ],
+      "quote": "",
+      "quote_words": 0,
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "L03",
+      "case": "lanfang-reality",
+      "url": "https://www.trueart.com/news/642819.html",
+      "read": "gallery_original_platform_body",
+      "supports": [
+        "2023.6.24—8.26展期、署作者摘要、Stable Diffusion与全景数据陈述"
+      ],
+      "limits": [
+        "画廊版不代毕业现场；非训练日志或独立技术核验"
+      ],
+      "quote": "",
+      "quote_words": 0,
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "L04",
+      "case": "lanfang-reality",
+      "url": "https://trueart-content.oss-cn-shanghai.aliyuncs.com/20230716/191226066_640.jpg",
+      "read": "image_visually_reviewed",
+      "supports": [
+        "实现黑白人物／机器人并置，灰度与纹理"
+      ],
+      "limits": [
+        "不识别真实身份，不作历史合影"
+      ],
+      "quote": "",
+      "quote_words": 0,
+      "checked_date": "2026-11-11",
+      "image_viewed": true
+    },
+    {
+      "id": "L05",
+      "case": "lanfang-reality",
+      "url": "https://trueart-content.oss-cn-shanghai.aliyuncs.com/20230716/191230894_640.png",
+      "read": "image_visually_reviewed",
+      "supports": [
+        "实现影像截图含Step3374、textual_inversion等字段"
+      ],
+      "limits": [
+        "单帧字段不作总训练步数、完整流程或最终日期"
+      ],
+      "quote": "",
+      "quote_words": 0,
+      "checked_date": "2026-11-11",
+      "image_viewed": true
+    },
+    {
+      "id": "L06",
+      "case": "lanfang-reality",
+      "url": "https://trueart-content.oss-cn-shanghai.aliyuncs.com/20230716/191235300_640.jpg",
+      "read": "image_visually_reviewed",
+      "supports": [
+        "吟造球面样图与四条实景定位全景并列"
+      ],
+      "limits": [
+        "示意不代实际VR、自由行走或完整三维模型"
+      ],
+      "quote": "",
+      "quote_words": 0,
+      "checked_date": "2026-11-11",
+      "image_viewed": true
+    },
+    {
+      "id": "L07",
+      "case": "lanfang-reality",
+      "url": "https://intermediart.caa.edu.cn/blog/2023/07/30/%E6%9C%AA%E6%9D%A5%E5%8F%AF%E6%9C%9F%EF%BD%9C%E8%B7%A8%E5%AA%92%E4%BD%93%E8%89%BA%E6%9C%AF%E5%AD%A6%E9%99%A22023%E5%B1%8A%E6%AF%95%E4%B8%9A%E5%85%B8%E7%A4%BC/",
+      "read": "timeout",
+      "supports": [
+        "原始入口可定位"
+      ],
+      "limits": [
+        "改读同站全文归档，不当原页已读"
+      ],
+      "quote": "",
+      "quote_words": 0,
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "L08",
+      "case": "lanfang-reality",
+      "url": "https://trueart-content.oss-cn-shanghai.aliyuncs.com/20230716/191235722_640.gif",
+      "read": "unsupported_content_type_not_viewed",
+      "supports": [
+        "仅定位动态文件"
+      ],
+      "limits": [
+        "不计实际看图或动态观看"
+      ],
+      "quote": "",
+      "quote_words": 0,
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "T01",
+      "case": "time-beings",
+      "url": "https://journal.falmouth.ac.uk/mafineartonlineshowcaseseptember23/project/claudia-goodgoll/",
+      "read": "official_body_html_and_image_captions",
+      "supports": [
+        "2023 MA展、7月30日一日装置；作者列Yupo、石墨、擦除、悬挂、投影及田野录音"
+      ],
+      "limits": [
+        "普通毕业展；网页抓取502后curl成功，未听声音/看连续视频"
+      ],
+      "quote": "",
+      "quote_words": 0,
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "T02",
+      "case": "time-beings",
+      "url": "https://journal.falmouth.ac.uk/mafineartonlineshowcaseseptember23/files/2023/09/Claudia_timebeings5.001-1080x780.jpeg",
+      "read": "image_contact_sheet_reviewed",
+      "supports": [
+        "官网第1幅静图；装置或影像静帧"
+      ],
+      "limits": [
+        "联系表观察以构成/位置为限；不从文件名推时长、制作技法或连续运动"
+      ],
+      "quote": "",
+      "quote_words": 0,
+      "checked_date": "2026-11-11",
+      "image_viewed": true,
+      "individually_viewed": false
+    },
+    {
+      "id": "T03",
+      "case": "time-beings",
+      "url": "https://journal.falmouth.ac.uk/mafineartonlineshowcaseseptember23/files/2023/09/wprojection-1-1024x845.jpeg",
+      "read": "image_contact_sheet_and_individual_view",
+      "supports": [
+        "官网第2幅静图；装置或影像静帧"
+      ],
+      "limits": [
+        "联系表观察以构成/位置为限；不从文件名推时长、制作技法或连续运动"
+      ],
+      "quote": "",
+      "quote_words": 0,
+      "checked_date": "2026-11-11",
+      "image_viewed": true,
+      "individually_viewed": true
+    },
+    {
+      "id": "T04",
+      "case": "time-beings",
+      "url": "https://journal.falmouth.ac.uk/mafineartonlineshowcaseseptember23/files/2023/09/untitled.001-2-1024x576.jpeg",
+      "read": "image_contact_sheet_reviewed",
+      "supports": [
+        "官网第3幅静图；装置或影像静帧"
+      ],
+      "limits": [
+        "联系表观察以构成/位置为限；不从文件名推时长、制作技法或连续运动"
+      ],
+      "quote": "",
+      "quote_words": 0,
+      "checked_date": "2026-11-11",
+      "image_viewed": true,
+      "individually_viewed": false
+    },
+    {
+      "id": "T05",
+      "case": "time-beings",
+      "url": "https://journal.falmouth.ac.uk/mafineartonlineshowcaseseptember23/files/2023/09/IMAGE.001-1024x727.jpeg",
+      "read": "image_contact_sheet_reviewed",
+      "supports": [
+        "官网第4幅静图；装置或影像静帧"
+      ],
+      "limits": [
+        "联系表观察以构成/位置为限；不从文件名推时长、制作技法或连续运动"
+      ],
+      "quote": "",
+      "quote_words": 0,
+      "checked_date": "2026-11-11",
+      "image_viewed": true,
+      "individually_viewed": false
+    },
+    {
+      "id": "T06",
+      "case": "time-beings",
+      "url": "https://journal.falmouth.ac.uk/mafineartonlineshowcaseseptember23/files/2023/09/17secondsatsea.001-7-1024x469.jpeg",
+      "read": "image_contact_sheet_reviewed",
+      "supports": [
+        "官网第5幅静图；装置或影像静帧"
+      ],
+      "limits": [
+        "联系表观察以构成/位置为限；不从文件名推时长、制作技法或连续运动"
+      ],
+      "quote": "",
+      "quote_words": 0,
+      "checked_date": "2026-11-11",
+      "image_viewed": true,
+      "individually_viewed": false
+    },
+    {
+      "id": "T07",
+      "case": "time-beings",
+      "url": "https://journal.falmouth.ac.uk/mafineartonlineshowcaseseptember23/files/2023/09/hands2-7-1024x698.jpg",
+      "read": "image_contact_sheet_reviewed",
+      "supports": [
+        "官网第6幅静图；装置或影像静帧"
+      ],
+      "limits": [
+        "联系表观察以构成/位置为限；不从文件名推时长、制作技法或连续运动"
+      ],
+      "quote": "",
+      "quote_words": 0,
+      "checked_date": "2026-11-11",
+      "image_viewed": true,
+      "individually_viewed": false
+    },
+    {
+      "id": "T08",
+      "case": "time-beings",
+      "url": "https://journal.falmouth.ac.uk/mafineartonlineshowcaseseptember23/files/2023/09/IMG_20230730_172302-6-1024x580.jpg",
+      "read": "image_contact_sheet_and_individual_view",
+      "supports": [
+        "官网第7幅静图；装置或影像静帧"
+      ],
+      "limits": [
+        "联系表观察以构成/位置为限；不从文件名推时长、制作技法或连续运动"
+      ],
+      "quote": "",
+      "quote_words": 0,
+      "checked_date": "2026-11-11",
+      "image_viewed": true,
+      "individually_viewed": true
+    },
+    {
+      "id": "T09",
+      "case": "time-beings",
+      "url": "https://journal.falmouth.ac.uk/mafineartonlineshowcaseseptember23/files/2023/09/view9-5-1024x576.jpg",
+      "read": "image_contact_sheet_and_individual_view",
+      "supports": [
+        "官网第8幅静图；装置或影像静帧"
+      ],
+      "limits": [
+        "联系表观察以构成/位置为限；不从文件名推时长、制作技法或连续运动"
+      ],
+      "quote": "",
+      "quote_words": 0,
+      "checked_date": "2026-11-11",
+      "image_viewed": true,
+      "individually_viewed": true
+    },
+    {
+      "id": "T10",
+      "case": "time-beings",
+      "url": "https://journal.falmouth.ac.uk/mafineartonlineshowcaseseptember23/files/2023/09/beings1-5.jpg",
+      "read": "image_contact_sheet_reviewed",
+      "supports": [
+        "官网第9幅静图；装置或影像静帧"
+      ],
+      "limits": [
+        "联系表观察以构成/位置为限；不从文件名推时长、制作技法或连续运动"
+      ],
+      "quote": "",
+      "quote_words": 0,
+      "checked_date": "2026-11-11",
+      "image_viewed": true,
+      "individually_viewed": false
+    },
+    {
+      "id": "T11",
+      "case": "time-beings",
+      "url": "https://journal.falmouth.ac.uk/mafineartonlineshowcaseseptember23/files/2023/09/beings2-2.jpg",
+      "read": "image_contact_sheet_reviewed",
+      "supports": [
+        "官网第10幅静图；装置或影像静帧"
+      ],
+      "limits": [
+        "联系表观察以构成/位置为限；不从文件名推时长、制作技法或连续运动"
+      ],
+      "quote": "",
+      "quote_words": 0,
+      "checked_date": "2026-11-11",
+      "image_viewed": true,
+      "individually_viewed": false
+    },
+    {
+      "id": "T12",
+      "case": "time-beings",
+      "url": "https://journal.falmouth.ac.uk/mafineartonlineshowcaseseptember23/files/2023/09/snails1-4.jpg",
+      "read": "image_contact_sheet_reviewed",
+      "supports": [
+        "官网第11幅静图；装置或影像静帧"
+      ],
+      "limits": [
+        "联系表观察以构成/位置为限；不从文件名推时长、制作技法或连续运动"
+      ],
+      "quote": "",
+      "quote_words": 0,
+      "checked_date": "2026-11-11",
+      "image_viewed": true,
+      "individually_viewed": false
+    },
+    {
+      "id": "T13",
+      "case": "time-beings",
+      "url": "https://journal.falmouth.ac.uk/mafineartonlineshowcaseseptember23/files/2023/09/snails2.jpg",
+      "read": "image_contact_sheet_reviewed",
+      "supports": [
+        "官网第12幅静图；装置或影像静帧"
+      ],
+      "limits": [
+        "联系表观察以构成/位置为限；不从文件名推时长、制作技法或连续运动"
+      ],
+      "quote": "",
+      "quote_words": 0,
+      "checked_date": "2026-11-11",
+      "image_viewed": true,
+      "individually_viewed": false
+    },
+    {
+      "id": "T14",
+      "case": "time-beings",
+      "url": "https://journal.falmouth.ac.uk/mafineartonlineshowcaseseptember23/files/2023/09/beings12-3.jpg",
+      "read": "image_contact_sheet_reviewed",
+      "supports": [
+        "官网第13幅静图；装置或影像静帧"
+      ],
+      "limits": [
+        "联系表观察以构成/位置为限；不从文件名推时长、制作技法或连续运动"
+      ],
+      "quote": "",
+      "quote_words": 0,
+      "checked_date": "2026-11-11",
+      "image_viewed": true,
+      "individually_viewed": false
+    },
+    {
+      "id": "T15",
+      "case": "time-beings",
+      "url": "https://journal.falmouth.ac.uk/mafineartonlineshowcaseseptember23/files/2023/09/beings13-1.jpg",
+      "read": "image_contact_sheet_reviewed",
+      "supports": [
+        "官网第14幅静图；装置或影像静帧"
+      ],
+      "limits": [
+        "联系表观察以构成/位置为限；不从文件名推时长、制作技法或连续运动"
+      ],
+      "quote": "",
+      "quote_words": 0,
+      "checked_date": "2026-11-11",
+      "image_viewed": true,
+      "individually_viewed": false
+    },
+    {
+      "id": "T16",
+      "case": "time-beings",
+      "url": "https://journal.falmouth.ac.uk/mafineartonlineshowcaseseptember23/files/2023/09/beings17.jpg",
+      "read": "image_contact_sheet_reviewed",
+      "supports": [
+        "官网第15幅静图；装置或影像静帧"
+      ],
+      "limits": [
+        "联系表观察以构成/位置为限；不从文件名推时长、制作技法或连续运动"
+      ],
+      "quote": "",
+      "quote_words": 0,
+      "checked_date": "2026-11-11",
+      "image_viewed": true,
+      "individually_viewed": false
+    },
+    {
+      "id": "T17",
+      "case": "time-beings",
+      "url": "https://journal.falmouth.ac.uk/mafineartonlineshowcaseseptember23/files/2023/09/beings18.jpg",
+      "read": "image_contact_sheet_reviewed",
+      "supports": [
+        "官网第16幅静图；装置或影像静帧"
+      ],
+      "limits": [
+        "联系表观察以构成/位置为限；不从文件名推时长、制作技法或连续运动"
+      ],
+      "quote": "",
+      "quote_words": 0,
+      "checked_date": "2026-11-11",
+      "image_viewed": true,
+      "individually_viewed": false
+    },
+    {
+      "id": "T18",
+      "case": "time-beings",
+      "url": "https://journal.falmouth.ac.uk/mafineartonlineshowcaseseptember23/files/2023/09/Untitled-2-1024x401.jpg",
+      "read": "image_contact_sheet_reviewed",
+      "supports": [
+        "官网第17幅静图；装置或影像静帧"
+      ],
+      "limits": [
+        "联系表观察以构成/位置为限；不从文件名推时长、制作技法或连续运动"
+      ],
+      "quote": "",
+      "quote_words": 0,
+      "checked_date": "2026-11-11",
+      "image_viewed": true,
+      "individually_viewed": false
+    },
+    {
+      "id": "T19",
+      "case": "time-beings",
+      "url": "https://journal.falmouth.ac.uk/mafineartonlineshowcaseseptember23/files/2023/09/Untitled-3-3-1024x374.jpg",
+      "read": "image_contact_sheet_reviewed",
+      "supports": [
+        "官网第18幅静图；装置或影像静帧"
+      ],
+      "limits": [
+        "联系表观察以构成/位置为限；不从文件名推时长、制作技法或连续运动"
+      ],
+      "quote": "",
+      "quote_words": 0,
+      "checked_date": "2026-11-11",
+      "image_viewed": true,
+      "individually_viewed": false
+    },
+    {
+      "id": "T20",
+      "case": "time-beings",
+      "url": "https://journal.falmouth.ac.uk/mafineartonlineshowcaseseptember23/files/2023/09/handone-1024x374.jpg",
+      "read": "image_contact_sheet_reviewed",
+      "supports": [
+        "官网第19幅静图；装置或影像静帧"
+      ],
+      "limits": [
+        "联系表观察以构成/位置为限；不从文件名推时长、制作技法或连续运动"
+      ],
+      "quote": "",
+      "quote_words": 0,
+      "checked_date": "2026-11-11",
+      "image_viewed": true,
+      "individually_viewed": false
+    },
+    {
+      "id": "T21",
+      "case": "time-beings",
+      "url": "https://journal.falmouth.ac.uk/mafineartonlineshowcaseseptember23/files/2023/09/handthree-1024x374.jpg",
+      "read": "image_contact_sheet_reviewed",
+      "supports": [
+        "官网第20幅静图；装置或影像静帧"
+      ],
+      "limits": [
+        "联系表观察以构成/位置为限；不从文件名推时长、制作技法或连续运动"
+      ],
+      "quote": "",
+      "quote_words": 0,
+      "checked_date": "2026-11-11",
+      "image_viewed": true,
+      "individually_viewed": false
+    },
+    {
+      "id": "T22",
+      "case": "time-beings",
+      "url": "https://journal.falmouth.ac.uk/mafineartonlineshowcaseseptember23/files/2023/09/handtwo-1024x374.jpg",
+      "read": "image_contact_sheet_reviewed",
+      "supports": [
+        "官网第21幅静图；装置或影像静帧"
+      ],
+      "limits": [
+        "联系表观察以构成/位置为限；不从文件名推时长、制作技法或连续运动"
+      ],
+      "quote": "",
+      "quote_words": 0,
+      "checked_date": "2026-11-11",
+      "image_viewed": true,
+      "individually_viewed": false
+    }
+  ],
+  "new_cases": 2,
+  "cumulative_cases": 63,
+  "cumulative_institutions": 36,
+  "source_count": 37,
+  "images_visually_reviewed_this_batch": 26,
+  "visual_scope": "兰芳三图，Time Beings二十一网页静图以联系表为主且三幅独立看，Wonder两图；不重复计独立查看。",
+  "video_sampled_frames": 0,
+  "audio_listened": false,
+  "archive_year_distribution": {
+    "2022": 9,
+    "2023": 12,
+    "2024": 17,
+    "2025": 15,
+    "2026": 6
+  },
+  "unknown_graduation_years": 4,
+  "process_depth": "两新例D3限作者方法说明与局部图像核验，未有可比迭代D4。"
+}

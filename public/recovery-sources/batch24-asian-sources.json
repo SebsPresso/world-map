@@ -1,0 +1,175 @@
+{
+  "historical_read_date": "2026-11-11",
+  "recovered_on": "2026-11-12",
+  "web_reaccessed": false,
+  "records": [
+    {
+      "id": "A01",
+      "url": "https://www.kyoto-art.ac.jp/t/graduationworks/course/9/page:1/fiscal_year:2025/",
+      "kind": "校方原始课程目录",
+      "read": true,
+      "scope": "全部46行及等价默认page1目录HTML；15件作品卡片，重点本作作者、题名、年度、奖项",
+      "supports": "本作2025学年度；畑中美穂／miho KOSAKA. H.；课程奖励奖",
+      "limitations": "学年度不等于自然毕业日期；同页其他奖不得转移"
+    },
+    {
+      "id": "A02",
+      "url": "https://www.kyoto-art.ac.jp/t/graduationworks/detail/20403/",
+      "kind": "校方承载作者陈述与作品图",
+      "read": true,
+      "scope": "完整71行和HTML；题名、作者、奖项、尺寸材料、完整陈述、作者简介、11图",
+      "supports": "240×135×50厘米，麻，平织、捩织、原创技法；作者称两块布环形整经、以原始机织成；原拟重叠展示，制作中改为脱离关系",
+      "limitations": "人生及保护寓意属于作者自述；独立制作记录与工具操作未知；心理描述不证疗效；附图2不能确认为原拟展示版；样片与成品同物关系未核"
+    },
+    {
+      "id": "A03",
+      "url": "https://www.kyoto-art.ac.jp/t/graduationworks/detail/20808/",
+      "kind": "校方原始作品页，初筛未选",
+      "read": true,
+      "scope": "完整65行，未看图",
+      "supports": "平陽子《帳》、学科奖、作者报告四片帷幔与四种人类技术主题",
+      "limitations": "仅初筛，不作选定案例正文证据，不计完成案例"
+    },
+    {
+      "id": "A04",
+      "url": "https://www.kyoto-art.ac.jp/t/graduationworks/detail/20786/",
+      "kind": "校方原始作品页，初筛未选",
+      "read": true,
+      "scope": "完整69行，未看图",
+      "supports": "熊田昭子《The Skin of Time》、同窗会奖、染脱色过程中的停止判断",
+      "limitations": "仅初筛，不作选定案例正文证据，不计完成案例"
+    },
+    {
+      "id": "A05",
+      "url": "https://www.kyoto-art.ac.jp/_files/GwWork/20403/img_main/32465725______0106.jpg",
+      "kind": "官方图像",
+      "read": true,
+      "viewed": true,
+      "viewing_mode": "单独原图",
+      "observation": "灰底整体照，左宽带环链、右不规则网体分开悬挂，下部落地堆积并有环链延伸，右上可见细悬线。",
+      "limitations": "无文字图注；仅静照，无逐点配准、顺序确认或实物观看；不由文件名推定日期",
+      "sha256": null,
+      "recovery_note": "原图SHA256不在当前可见历史，未恢复；URL与观察由原研究者历史工具文字恢复"
+    },
+    {
+      "id": "A06",
+      "url": "https://www.kyoto-art.ac.jp/_files/GwWork/20403/img_1/1%EF%BC%9APXL_20250607_052530814~2.jpg",
+      "kind": "官方图像",
+      "read": true,
+      "viewed": true,
+      "viewing_mode": "仅400px单元联系表",
+      "observation": "浅色单环结构近景，孔隙与较密织面并存。",
+      "limitations": "无文字图注；仅静照，无逐点配准、顺序确认或实物观看；不由文件名推定日期",
+      "sha256": null,
+      "recovery_note": "原图SHA256不在当前可见历史，未恢复；URL与观察由原研究者历史工具文字恢复"
+    },
+    {
+      "id": "A07",
+      "url": "https://www.kyoto-art.ac.jp/_files/GwWork/20403/img_2/2%EF%BC%9APXL_20251025_061627543~3.jpg",
+      "kind": "官方图像",
+      "read": true,
+      "viewed": true,
+      "viewing_mode": "联系表及另看单图",
+      "observation": "网体在前、宽带环链在后或穿行内部，局部包围关系可见，未确认为旧展示版本。",
+      "limitations": "无文字图注；仅静照，无逐点配准、顺序确认或实物观看；不由文件名推定日期",
+      "sha256": null,
+      "recovery_note": "原图SHA256不在当前可见历史，未恢复；URL与观察由原研究者历史工具文字恢复"
+    },
+    {
+      "id": "A08",
+      "url": "https://www.kyoto-art.ac.jp/_files/GwWork/20403/img_3/3%EF%BC%9APXL_20260126_010556739.PORTRAIT~3.jpg",
+      "kind": "官方图像",
+      "read": true,
+      "viewed": true,
+      "viewing_mode": "仅400px单元联系表",
+      "observation": "网体与宽带环结构堆叠局部。",
+      "limitations": "无文字图注；仅静照，无逐点配准、顺序确认或实物观看；不由文件名推定日期",
+      "sha256": null,
+      "recovery_note": "原图SHA256不在当前可见历史，未恢复；URL与观察由原研究者历史工具文字恢复"
+    },
+    {
+      "id": "A09",
+      "url": "https://www.kyoto-art.ac.jp/_files/GwWork/20403/img_4/4%EF%BC%9APXL_20251209_010513478~2.jpg",
+      "kind": "官方图像",
+      "read": true,
+      "viewed": true,
+      "viewing_mode": "仅400px单元联系表",
+      "observation": "多个宽带环放在木面，强烈投影。",
+      "limitations": "无文字图注；仅静照，无逐点配准、顺序确认或实物观看；不由文件名推定日期",
+      "sha256": null,
+      "recovery_note": "原图SHA256不在当前可见历史，未恢复；URL与观察由原研究者历史工具文字恢复"
+    },
+    {
+      "id": "A10",
+      "url": "https://www.kyoto-art.ac.jp/_files/GwWork/20403/img_5/5%EF%BC%9APXL_20251215_065857585~2.jpg",
+      "kind": "官方图像",
+      "read": true,
+      "viewed": true,
+      "viewing_mode": "仅400px单元联系表",
+      "observation": "网状长片摊于木面。",
+      "limitations": "无文字图注；仅静照，无逐点配准、顺序确认或实物观看；不由文件名推定日期",
+      "sha256": null,
+      "recovery_note": "原图SHA256不在当前可见历史，未恢复；URL与观察由原研究者历史工具文字恢复"
+    },
+    {
+      "id": "A11",
+      "url": "https://www.kyoto-art.ac.jp/_files/GwWork/20403/img_6/6%EF%BC%9APXL_20251222_015431815~4.jpg",
+      "kind": "官方图像",
+      "read": true,
+      "viewed": true,
+      "viewing_mode": "仅400px单元联系表",
+      "observation": "逆光下球状网体悬挂于窗前。",
+      "limitations": "无文字图注；仅静照，无逐点配准、顺序确认或实物观看；不由文件名推定日期",
+      "sha256": null,
+      "recovery_note": "原图SHA256不在当前可见历史，未恢复；URL与观察由原研究者历史工具文字恢复"
+    },
+    {
+      "id": "A12",
+      "url": "https://www.kyoto-art.ac.jp/_files/GwWork/20403/img_7/7%EF%BC%9APXL_20260111_065933239~3.jpg",
+      "kind": "官方图像",
+      "read": true,
+      "viewed": true,
+      "viewing_mode": "仅400px单元联系表",
+      "observation": "宽带单环侧立于木面。",
+      "limitations": "无文字图注；仅静照，无逐点配准、顺序确认或实物观看；不由文件名推定日期",
+      "sha256": null,
+      "recovery_note": "原图SHA256不在当前可见历史，未恢复；URL与观察由原研究者历史工具文字恢复"
+    },
+    {
+      "id": "A13",
+      "url": "https://www.kyoto-art.ac.jp/_files/GwWork/20403/img_8/8%EF%BC%9APXL_20251222_014514542.PORTRAIT.ORIGINAL~3.jpg",
+      "kind": "官方图像",
+      "read": true,
+      "viewed": true,
+      "viewing_mode": "仅400px单元联系表",
+      "observation": "球状网体置于木面，孔隙与投影。",
+      "limitations": "无文字图注；仅静照，无逐点配准、顺序确认或实物观看；不由文件名推定日期",
+      "sha256": null,
+      "recovery_note": "原图SHA256不在当前可见历史，未恢复；URL与观察由原研究者历史工具文字恢复"
+    },
+    {
+      "id": "A14",
+      "url": "https://www.kyoto-art.ac.jp/_files/GwWork/20403/img_9/9%EF%BC%9APXL_20251016_070201688.PORTRAIT.ORIGINAL~3.jpg",
+      "kind": "官方图像",
+      "read": true,
+      "viewed": true,
+      "viewing_mode": "联系表及另看单图",
+      "observation": "矩形织片，密疏与组织有变化，表面毛羽可见，无目的图注。",
+      "limitations": "无文字图注；仅静照，无逐点配准、顺序确认或实物观看；不由文件名推定日期",
+      "sha256": null,
+      "recovery_note": "原图SHA256不在当前可见历史，未恢复；URL与观察由原研究者历史工具文字恢复"
+    },
+    {
+      "id": "A15",
+      "url": "https://www.kyoto-art.ac.jp/_files/GwWork/20403/img_10/10%EF%BC%9APXL_20250528_073248123~2.jpg",
+      "kind": "官方图像",
+      "read": true,
+      "viewed": true,
+      "viewing_mode": "联系表及另看单图",
+      "observation": "浅底分支形织片，上部织纹与下部不同，无目的或阶段图注。",
+      "limitations": "无文字图注；仅静照，无逐点配准、顺序确认或实物观看；不由文件名推定日期",
+      "sha256": null,
+      "recovery_note": "原图SHA256不在当前可见历史，未恢复；URL与观察由原研究者历史工具文字恢复"
+    }
+  ]
+}

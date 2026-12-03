@@ -1,0 +1,87 @@
+{
+  "date": "2026-10-10",
+  "status": "user-approved-design-baseline",
+  "feedback_scope": [
+    "paper association at first glance",
+    "coherence across three applications",
+    "overall aesthetic response"
+  ],
+  "next_work": "Preserve this baseline; test changes in a separately named copy. New materials need new visual signals and form choices.",
+  "files": [
+    {
+      "path": "/Users/lisonghao/.codex/visualizations/2026/10/10/01a12383-77f1-7d02-b54f-fa64f25d5c5a/paper-graphic-language.html",
+      "bytes": 18680,
+      "sha256": "be0f856c86f8e42d47c3465f107654a2c0a669a095ecd13c387e268e396fabee"
+    },
+    {
+      "path": "fibre-weave.svg",
+      "bytes": 113333,
+      "sha256": "c447edc20ce7720b068f65b22c48fcff189f5438963c8c0c455264a3217c7896"
+    },
+    {
+      "path": "paper-composite.svg",
+      "bytes": 594512,
+      "sha256": "7047b3caebbd22214e0712e70da5024e1674eaa5ba6d6ad9cde7eb0b2a987524"
+    },
+    {
+      "path": "pore-field.svg",
+      "bytes": 110974,
+      "sha256": "6bd9a68887fa392d23ad237781d816a1361007024fe3eb943e0b937d3c5e695b"
+    },
+    {
+      "path": "torn-edge.svg",
+      "bytes": 133631,
+      "sha256": "5965ee4ed5512580df5433f4481ec185d0a7b690f81fccc1f657d47d0a165ea8"
+    },
+    {
+      "path": "translucent-overlap.svg",
+      "bytes": 127861,
+      "sha256": "4fba5ac6b9f639581e189388bfd317c5ee279c2e55d6dc3e3284325299f11ebc"
+    },
+    {
+      "path": "info-320-light.png",
+      "bytes": 112857,
+      "sha256": "a4f9ad4582e5d3ca7df738a9efdd422bd8ba1960264539e11f7795a29c158d6e"
+    },
+    {
+      "path": "info-736-light.png",
+      "bytes": 124824,
+      "sha256": "657c0ac041b1f3ef1c30ae832bae513a4b6cc0974ca707fec917d0956d1e2086"
+    },
+    {
+      "path": "language-320-light.png",
+      "bytes": 147941,
+      "sha256": "0dad8b039d83fa179f1d6af28c525d3ceb726fb88741cbd5f5969c50638ffcde"
+    },
+    {
+      "path": "language-736-dark.png",
+      "bytes": 343271,
+      "sha256": "2835c71ca283ab6b5cdb15fd68762cd2f9ac038e462b101e74101e6f585f792d"
+    },
+    {
+      "path": "language-736-light.png",
+      "bytes": 332829,
+      "sha256": "c57ff5998567fc1ff29dc450b8ca2b277f323dacd6bc030d6c74ceb79fb9cd99"
+    },
+    {
+      "path": "poster-320-light.png",
+      "bytes": 98752,
+      "sha256": "2b288228b6083033a3a52545825e5e5d1c6fc061bca77872c1dda7c63c8fc957"
+    },
+    {
+      "path": "poster-736-light.png",
+      "bytes": 239679,
+      "sha256": "8bcf3b146ed30f60b75d6a63c946edd075a0beabaf4a496dd7f1799fd8bde94b"
+    },
+    {
+      "path": "sample-320-light.png",
+      "bytes": 69966,
+      "sha256": "a8e2ac16fa6751c432d84d0077cb903af7c7851bf4375abce9c35a8172fae3fb"
+    },
+    {
+      "path": "sample-736-light.png",
+      "bytes": 112352,
+      "sha256": "9dcdd849c0548a62ffcf25486415bdc90910dee7942a9c80bfb351e5abab9c56"
+    }
+  ]
+}

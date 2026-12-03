@@ -1,0 +1,2094 @@
+{
+  "schema_version": 1,
+  "date": "2026-10-11",
+  "round": 6,
+  "completion_status": "stage_results_library_in_progress",
+  "method": "Preserves explicit agent/root actual visual scope declarations. Preparation, source extraction, and validation are not visual reading. Contact-sheet and enlarged scopes remain distinct. Publication of these records does not prove full-document reading or independent outcomes.",
+  "reports": [
+    "meta/brand-vi-research/round6-sensorial-breadth.md",
+    "meta/brand-vi-research/round6-presentations-breadth.md",
+    "meta/brand-vi-research/round6-typography-breadth.md"
+  ],
+  "local_sources": [
+    {
+      "source_id_from_path": "a60ebf8dda07e438",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【必看050】阿那亚品牌手册.pdf",
+      "total_pages": 27,
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          8,
+          11,
+          14,
+          20
+        ],
+        "individually_opened_pages": [
+          11,
+          14
+        ],
+        "rendered_files": [
+          ".tmp/commercial-art-round6/sensorial/aranya/page-008.png",
+          ".tmp/commercial-art-round6/sensorial/aranya/page-011.png",
+          ".tmp/commercial-art-round6/sensorial/aranya/page-014.png",
+          ".tmp/commercial-art-round6/sensorial/aranya/page-020.png"
+        ],
+        "contact_sheet": ".tmp/commercial-art-round6/sensorial/aranya/contact-sheet.jpg",
+        "render_max_edge_px": 1400
+      },
+      "inspection_method": "pdf_scan.py + Poppler；联系表页图以每页缩略图实际目视；物理页11、14的独立PNG在渲染原分辨率下单页查看。原始PDF未扫描，未现场核验项目或触摸材质。",
+      "findings": [
+        "p.11左幅为海岸/场地俯视，白色建筑体量相对沙滩和海水很小；右幅室内环形灰色阶梯把一位人物置于中心，人的尺度与建筑空场形成对照。",
+        "p.14分别出现树下草坪与白帐篷、日间玻璃店面、海边暮色餐饮场景。暮色图将屋顶压成暗色轮廓，室内暖光只从顶棚下部透出，远处海面仍可分辨；手册用不同景别建立目的地/社区语境，而不是产品表面细节。"
+      ],
+      "source_identity": "封面标注 Brand Manual 2021；PDF元数据显示InDesign 15.1创建于2021-12，之后由iLovePDF于2024-07保存。未见个人作者、设计团队、审批状态或官方发布链接；因此仅称所存品牌手册，不独立认证其当前官方性。",
+      "content_screening": {
+        "method": "pdf_scan.py/pypdf全页文字抽取并人工查看目录、首页及相关页面；共27页，26页抽到文字，合计约6676字符，逐页保存上限6500字符。",
+        "summary": "p.2目录将Approaching、文旅/地产、全维运营、文化艺术、商业、酒店、物业与内容策划分项；p.3解释秦皇岛海边社区定位，p.8讲多地度假物业，p.14商业运营，p.17物业服务，p.20—24活动与资源。该结构将目的地、社区服务、空间和活动并列。",
+        "limitations": "文字中的生活方式价值主张是来源自述；本轮只核看指定图页，无法验证地产经营状态、运营数据或场地现状。"
+      },
+      "report": "meta/brand-vi-research/round6-sensorial-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "source_id_from_path": "e547faba55464687",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 954】全季4.0标准手册-优化版.pdf",
+      "total_pages": 143,
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          19,
+          36,
+          90,
+          108,
+          125
+        ],
+        "individually_opened_pages": [
+          90,
+          125
+        ],
+        "rendered_files": [
+          ".tmp/commercial-art-round6/sensorial/ji-hotel/page-019.png",
+          ".tmp/commercial-art-round6/sensorial/ji-hotel/page-036.png",
+          ".tmp/commercial-art-round6/sensorial/ji-hotel/page-090.png",
+          ".tmp/commercial-art-round6/sensorial/ji-hotel/page-108.png",
+          ".tmp/commercial-art-round6/sensorial/ji-hotel/page-125.png"
+        ],
+        "contact_sheet": ".tmp/commercial-art-round6/sensorial/ji-hotel/contact-sheet.jpg",
+        "render_max_edge_px": 1400
+      },
+      "inspection_method": "pdf_scan.py + Poppler；联系表中5个指定物理页实际目视，p.90、125的独立PNG在渲染原分辨率下打开。效果图及色样仅按文件画面辨读，不等同于实地或实体样品核验。",
+      "findings": [
+        "p.19的酒店门脸图以玻璃入口、金色招牌横带和街道界面呈现外部识别；p.36的休闲区用连续顶面和书柜/座椅组织内部空间，均为手册中的效果图式室内呈现。",
+        "p.90左侧洗衣健身房效果图呈现浅灰墙布、直纹木饰面、深色设备与地面；右侧列墙布、木饰面、乳胶漆、仿石材、地胶及深咖拉丝金属膜小样。p.125将双床房效果图与挂画、圆几、窗帘、抱枕的独立示意放在同页；p.108文本另列走廊3000K灯具参数。空间整体、局部样片与照明数值承担不同说明功能。"
+      ],
+      "source_identity": "《全季酒店设计标准手册 V4.0》，封面/目录自标版本；PDF元数据显示InDesign创建时间2020-01-03。未见单独署名的设计作者或批准记录；按酒店设计标准文件读取，不据此确认其后续门店执行。",
+      "content_screening": {
+        "method": "pdf_scan.py/pypdf全页抽取；143页均有文字，累计约45059字符，逐页保存上限6500字符；核查目录和相关灯光、材料、软装页。",
+        "summary": "目录覆盖店面、公共空间、大堂、餐厅、电梯厅、洗衣健身房、会议区、标准层公共区域和客房；p.36、54、72、90、108、125分别暴露休闲区软装、餐区、廊区、材料、灯光及睡眠区软装章节。",
+        "limitations": "效果图和材料小样以数字页面展示；未检查实体材料、实际施工、入住灯光或酒店现状。"
+      },
+      "report": "meta/brand-vi-research/round6-sensorial-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "source_id_from_path": "f3de1a09450a480c",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1265】局气.pdf",
+      "total_pages": 54,
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          8,
+          14,
+          21,
+          28,
+          34
+        ],
+        "individually_opened_pages": [
+          8,
+          34
+        ],
+        "rendered_files": [
+          ".tmp/commercial-art-round6/sensorial/juqi/page-008.png",
+          ".tmp/commercial-art-round6/sensorial/juqi/page-014.png",
+          ".tmp/commercial-art-round6/sensorial/juqi/page-021.png",
+          ".tmp/commercial-art-round6/sensorial/juqi/page-028.png",
+          ".tmp/commercial-art-round6/sensorial/juqi/page-034.png"
+        ],
+        "contact_sheet": ".tmp/commercial-art-round6/sensorial/juqi/contact-sheet.jpg",
+        "render_max_edge_px": 1400
+      },
+      "inspection_method": "pdf_scan.py + Poppler；图文联系表中5个物理页逐页目视，p.8、34独立渲染图单页打开。部分页为图片主导；对不可读文字不凭版面猜读。",
+      "findings": [
+        "p.8两张室内照片都保留黑色开放顶面和暗部，木桌、砖墙、竹编/鼓面陈列格被局部暖光照亮；亮格与桌面形成深浅层次，顶部管线与设备仍留在画面中。",
+        "p.34将藤椅和蒲扇装置悬挂在黑色顶面前，偏暖的局部光勾亮编织结构，红色装饰小件在下方形成色点。相较空间页，p.21的礼盒/餐桌内容转成俯拍和平面产品组合。"
+      ],
+      "source_identity": "PDF题名为局气案例文章《从胡同小店到商场人气王，我们从局气身上学到了什么？》；元数据带有“更多方案关注公众号：高端品牌方案库”，创建于2024-10并于2025-01保存；未见品牌方或个人作者署名，不按正式品牌手册处理。",
+      "content_screening": {
+        "method": "pdf_scan.py/pypdf抽取全54页，43页有文字，累计约5809字符；图片页依赖图注，人工筛查标题、目录信息、可读段落与图注。",
+        "summary": "文字/图注集中于北京胡同、四合院与老北京生活符号；p.8陈列屏风、p.14菜牌/文化解释、p.21主题内容、p.28秋季主题装置、p.34夏季主题店装置，串起空间与场景案例。",
+        "limitations": "案例中对民艺资产和集体记忆的解释属于作者叙述；无法从本文件独立验证空间作者、品牌授权、实际开店/运营和观众反应。"
+      },
+      "report": "meta/brand-vi-research/round6-sensorial-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "source_id_from_path": "2b6560b8f7e75f91",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1264】徽六瓜片.pdf",
+      "total_pages": 68,
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          26,
+          34,
+          43,
+          60,
+          68
+        ],
+        "individually_opened_pages": [
+          43,
+          60
+        ],
+        "rendered_files": [
+          ".tmp/commercial-art-round6/sensorial/huiliu/page-026.png",
+          ".tmp/commercial-art-round6/sensorial/huiliu/page-034.png",
+          ".tmp/commercial-art-round6/sensorial/huiliu/page-043.png",
+          ".tmp/commercial-art-round6/sensorial/huiliu/page-060.png",
+          ".tmp/commercial-art-round6/sensorial/huiliu/page-068.png"
+        ],
+        "contact_sheet": ".tmp/commercial-art-round6/sensorial/huiliu/contact-sheet.jpg",
+        "render_max_edge_px": 1400
+      },
+      "inspection_method": "pdf_scan.py + Poppler；5个联系表页实际目视，p.43、60的独立PNG单页打开核查。图片文字以可辨部分记录，未将故事文字当作工艺验证。",
+      "findings": [
+        "p.26以六边形徽章呈现茶工/器具的线描图，文字把“拉老火”与徽章建立联系；本页图像能看到符号构成，不能验证生产现场。",
+        "p.43金属罐和开窗纸盒置于高饱和浅蓝台面，盒体斜放，透明窗、侧影与下方反射清楚可见；p.60近拍粗细交错的竹篓表面，将深色徽章置于纹理中央，下方接暖光店面图，完成由材料符号到陈列空间的切换。"
+      ],
+      "source_identity": "《徽六瓜片》品牌升级案例文章。p.1自列品牌总监、设计师、插画、空间设计、摄影、文案及编辑人员；文件元数据关键词指向方案库，创建于2024-10并于2025-01保存。所列人员为文件自述，未独立核实其合同/最终批准身份。",
+      "content_screening": {
+        "method": "pdf_scan.py/pypdf全页抽取；68页中36页抽到文字，累计约6622字符；其他页图像主导，结合抽取文字与图注查结构。",
+        "summary": "p.1有团队与案例背景；p.18、26讨论品类和工艺符号；p.34将产品纳入策略；p.43礼盒；p.60店面陈列；p.68发布会照片和案例总结。正文把工艺、包装、广告和室内作为同一套品牌叙述。",
+        "limitations": "文件中的产地/老字号/工艺主张属于案例叙述，照片仅支持可见包装与空间观察；未核验原料、茶叶品质、实际工艺或商业结果。"
+      },
+      "report": "meta/brand-vi-research/round6-sensorial-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "source_id_from_path": "c76f88b7094680fa",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1269】勤劳毛巾厂.pdf",
+      "total_pages": 18,
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          2,
+          3,
+          5,
+          9,
+          14
+        ],
+        "individually_opened_pages": [
+          5,
+          9
+        ],
+        "rendered_files": [
+          ".tmp/commercial-art-round6/sensorial/qinlao/page-002.png",
+          ".tmp/commercial-art-round6/sensorial/qinlao/page-003.png",
+          ".tmp/commercial-art-round6/sensorial/qinlao/page-005.png",
+          ".tmp/commercial-art-round6/sensorial/qinlao/page-009.png",
+          ".tmp/commercial-art-round6/sensorial/qinlao/page-014.png"
+        ],
+        "contact_sheet": ".tmp/commercial-art-round6/sensorial/qinlao/contact-sheet.jpg",
+        "render_max_edge_px": 1400
+      },
+      "inspection_method": "pdf_scan.py + Poppler；指定5个物理页的联系表已实际目视；p.5、9独立PNG已打开。该案例页包含展示图，图像只证明图中可见物与构图。",
+      "findings": [
+        "p.2—3以单色棕金线描表现工人和织机，人物背影被直接用于标志识别；留白页面让图形先于产品说明出现。",
+        "p.5将12块毛巾色面规整为四列，绒圈纹理与色阶同时可见；p.9将三组折叠毛巾置于浅色背景，近处纤维有清晰阴影，后方包装盒提供标记对应。下方另叠入铜绿历史器物图，形成产品照与文化联想图的对照。"
+      ],
+      "source_identity": "封面自称“容品牌：勤劳毛巾厂—中式美学毛巾第一品牌全案＆包装”；未见个人作者、产品批准版、生产批次或量产记录。按案例/方案资料描述，不断言毛巾和包装已按图完成生产。",
+      "content_screening": {
+        "method": "pdf_scan.py/pypdf全18页抽取；5页有文字，累计约1499字符，页面以视觉演示和案例图为主，人工查读可读页和图注。",
+        "summary": "p.1讲案例与民艺/IP主张；p.2列命名、产品开发、中国色、包装与推广；p.3说明工人背影标志；p.5出现棉花口号与色阶/产品；p.9为毛巾、包装和文化联想画面。",
+        "limitations": "“纯棉”“中国色”和历史传承属案例文字；图像不能证明纤维成分、吸水、厚度、手感或当前商品状态。"
+      },
+      "report": "meta/brand-vi-research/round6-sensorial-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "source_id_from_path": "70c0f78af9bcd970",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【必看079】宝格丽BVLGARI线下门店.pdf",
+      "total_pages": 14,
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          3,
+          4,
+          8,
+          9,
+          12
+        ],
+        "individually_opened_pages": [
+          3,
+          9
+        ],
+        "rendered_files": [
+          ".tmp/commercial-art-round6/sensorial/bulgari-spa/page-003.png",
+          ".tmp/commercial-art-round6/sensorial/bulgari-spa/page-004.png",
+          ".tmp/commercial-art-round6/sensorial/bulgari-spa/page-008.png",
+          ".tmp/commercial-art-round6/sensorial/bulgari-spa/page-009.png",
+          ".tmp/commercial-art-round6/sensorial/bulgari-spa/page-012.png"
+        ],
+        "contact_sheet": ".tmp/commercial-art-round6/sensorial/bulgari-spa/contact-sheet.jpg",
+        "render_max_edge_px": 1400
+      },
+      "inspection_method": "pdf_scan.py + Poppler；联系表5个指定物理页实际目视，p.3、9的渲染页在单页原分辨率查看。来源是数字PDF/X文件；未访问酒店或体验护理。",
+      "findings": [
+        "p.3左侧入口图用红棕竖格栅、木门和浅灰石面组成对称前后景；绿植与细长桌处在门洞中心，右侧留白放中英介绍文字。",
+        "p.9的La Mer护理页将白色罐体、手和取用棒置于左侧暖逆光中，手指保留为暗部剪影，文字与价格独立排在右侧。画面传递的是护理产品被呈现/取用的场景，不是功效实证。"
+      ],
+      "source_identity": "14页双语宝格丽酒店上海 SPA 服务册；p.3称其介绍上海宝格丽 SPA，内容含身体护理、面部护理、价格和SPA礼仪，并出现La Mer品牌项目。PDF/X-1a，metadata以Illustrator CS6生成、无署名作者和可确认版本日期；未按VI手册处理。",
+      "content_screening": {
+        "method": "pdf_scan.py/pypdf全14页抽取；12页有文字，累计约11842字符；核查目录、介绍和服务项目页。",
+        "summary": "p.2目录区分SPA介绍、身心之旅、身体护理与La Mer面护；p.3品牌/场所介绍，p.4讲护理旅程，p.6、8、9介绍项目与价格，p.12提示到店时间及礼仪。属于服务册而非产品成分或空间施工规范。",
+        "limitations": "护理描述及效果词是服务册自述；无法从图像或文案验证护理体验、服务质量、身体感受或产品功效。"
+      },
+      "report": "meta/brand-vi-research/round6-sensorial-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "source_id_from_path": "86e1752007c66c57",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1244】迪士尼50周年 品牌VI手册.pdf",
+      "total_pages": 60,
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          2,
+          30,
+          38,
+          45,
+          53
+        ],
+        "individually_opened_pages": [
+          2,
+          38
+        ],
+        "rendered_files": [
+          ".tmp/commercial-art-round6/sensorial/disney50/page-002.png",
+          ".tmp/commercial-art-round6/sensorial/disney50/page-030.png",
+          ".tmp/commercial-art-round6/sensorial/disney50/page-038.png",
+          ".tmp/commercial-art-round6/sensorial/disney50/page-045.png",
+          ".tmp/commercial-art-round6/sensorial/disney50/page-053.png"
+        ],
+        "contact_sheet": ".tmp/commercial-art-round6/sensorial/disney50/contact-sheet.jpg",
+        "render_max_edge_px": 1400
+      },
+      "inspection_method": "pdf_scan.py + Poppler；5个物理页联系表实际目视，p.2、38独立渲染图单页打开。PDF显示的虹彩/颜色效果不作为实体印刷或反射观察。",
+      "findings": [
+        "p.2文字将虹彩描述为周年主视觉，并用帽子、两款上衣、气球、杯装甜点等小幅应用图说明其跨商品/食物/装饰用途；其中亮面高光与彩色渐变来自屏幕图。",
+        "p.38以四种纹理局部配叉号说明不要放大、只裁取单色、加渐变或重复铺贴；页面还指出素材不是可任意放大的矢量图。p.30白标放在虹彩底上，p.45则单独展示金色横标，说明场景背景、主标和金色变体分工。"
+      ],
+      "source_identity": "封面标注 Walt Disney World 50th Celebration Guidelines / April 2021，无个人作者署名；PDF元数据创建于2021-04，后经iText保存。迪士尼官方员工站同期文章把周年名牌描述为带虹彩与金色细节，见web_sources；该交叉核验用于身份而非图像证据。",
+      "content_screening": {
+        "method": "pdf_scan.py/pypdf全页抽取；60页均有文字，累计约34654字符；人工核对目录、主视觉说明、标志和底图限制。",
+        "summary": "p.2定义EARIDESCENT视觉；p.3列一般营销、设计概览和标志章节；后续包含美国/国际版本、度假区版本、标志使用和背景规则。p.38列背景误用及素材限制，p.45示金色横标，p.53列专色标记。",
+        "limitations": "手册文字写明特殊表面/印刷限制，但本轮只有数字页面，没有实体样张或角度变化检查，无法判断实际表面、光泽及常规印刷能否复现。"
+      },
+      "report": "meta/brand-vi-research/round6-sensorial-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "source_id_from_path": "2d4173c729fbb1af",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 528】SMN香水品牌手册.pdf",
+      "total_pages": 98,
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          25,
+          50,
+          62,
+          86,
+          98
+        ],
+        "individually_opened_pages": [
+          25,
+          86
+        ],
+        "rendered_files": [
+          ".tmp/commercial-art-round6/sensorial/smn/page-025.png",
+          ".tmp/commercial-art-round6/sensorial/smn/page-050.png",
+          ".tmp/commercial-art-round6/sensorial/smn/page-062.png",
+          ".tmp/commercial-art-round6/sensorial/smn/page-086.png",
+          ".tmp/commercial-art-round6/sensorial/smn/page-098.png"
+        ],
+        "contact_sheet": ".tmp/commercial-art-round6/sensorial/smn/contact-sheet.jpg",
+        "render_max_edge_px": 1400
+      },
+      "inspection_method": "pdf_scan.py + Poppler；5个物理页联系表实际目视，p.25、86独立PNG在渲染分辨率下查看。图中香氛物品未实际闻嗅或接触。",
+      "findings": [
+        "p.25大幅乳液瓶置于左侧植物/木质背景，右侧白底再列一张较小产品图、名称、容量、价格和文案；两种比例把氛围照与信息型商品照并置。",
+        "p.50红色香水瓶与玫瑰花材同框；p.62果实、植物插画和小瓶对应香调文字；p.86三组香薰蜡片将植物碎片嵌在浅色蜡体表面，分别放入绿、暖白、粉色竖向背景，并用缎带及小幅产品图补出悬挂形态。图像呈现花材与表面，不能证明气味。"
+      ],
+      "source_identity": "中文Santa Maria Novella品牌/产品介绍，98页；PDF元数据创建于2022-04，2023-07保存，无作者或品牌批准版信息。p.3历史说法及“英国女王/好莱坞”出处注明来源为媒体，p.13图片标注电影/剧集截帧；因此视为产品介绍资料，不作为官方品牌史或功效资料。",
+      "content_screening": {
+        "method": "pdf_scan.py/pypdf全页抽取；98页均有文字，累计约19149字符；查读产品分类、图注和来源注明。",
+        "summary": "p.1—3品牌介绍/历史，p.13流行文化影像，p.25身体乳，p.50沐浴露，p.62香水，p.86香薰蜡片，p.98家居扩香配件，涵盖商品说明、价格与图像场景。",
+        "limitations": "品牌沿革、价格、香调和护肤效果在此按资料自述；未核验当下商品规格、配方、授权、价格或实际气味体验。"
+      },
+      "report": "meta/brand-vi-research/round6-sensorial-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "catalog_id": "必看017",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【必看017】MLB品牌手册.pptx",
+      "total_pages": 72,
+      "unit": "slide",
+      "source_id_from_path": "196b335ebc1dc46e",
+      "sha256": "d7c1441a94db7cc3f9b7dc22661361577dc353b0519454beee41d2ce41bd4188",
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          1,
+          3,
+          15,
+          31,
+          46,
+          68
+        ],
+        "individually_opened_pages": [
+          15,
+          31
+        ],
+        "contact_sheet": ".tmp/commercial-art-round6/presentations/017/contact-sheet.jpg",
+        "rendered_files": [
+          ".tmp/commercial-art-round6/presentations/017/slide-001.png",
+          ".tmp/commercial-art-round6/presentations/017/slide-003.png",
+          ".tmp/commercial-art-round6/presentations/017/slide-015.png",
+          ".tmp/commercial-art-round6/presentations/017/slide-031.png",
+          ".tmp/commercial-art-round6/presentations/017/slide-046.png",
+          ".tmp/commercial-art-round6/presentations/017/slide-068.png"
+        ]
+      },
+      "inspection_method": "Read original PPTX ZIP/XML for slide structure and properties; import original files with artifact-tool 2.8.91, confirm physical slide counts, render selected full slides to PNG at scale 1.5, actually view every declared contact sheet plus two individual full-slide images per source. This is another renderer, not Microsoft PowerPoint: font/layout differences are possible; no animations, audio or physical materials were inspected. XML/embedded-image extraction alone is preparation, not visual reading.",
+      "source_identity": "MLB品牌介绍与产品/门店展示；72张存储幻灯片，创建属性2023-11-10不视为所有内容制作日期。未核到整体设计作者。",
+      "content_screening": {
+        "method": "Original ZIP/XML structure and properties examined; rendered distributed slides inspected for document role; limited structure/text screening, not full-slide close reading.",
+        "summary": "页内串联品牌背景、产品系列、店面、人物及推广自述；本轮检查分布页的实际照片构图，营销数量与打卡主张仍为原件自述。",
+        "limitations": "Only declared slides visually checked. Another renderer may alter native type/layout. Metadata dates and usernames do not establish creative authorship or release. No physical/clinical/performance/market tests."
+      },
+      "findings": [
+        "s15左侧广角门店与右侧两张局部照片并排；宝蓝色陈列壁龛与铜色棒球手套形座椅形成空间焦点。",
+        "s31五幅人物/服饰照片将黑白字母重复图案放入暖木与乳白色环境；服装纹样与环境色块承担不同识别角色。"
+      ],
+      "report": "meta/brand-vi-research/round6-presentations-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "catalog_id": "必看073",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【必看073】奈雪の茶 品牌手册.pptx",
+      "total_pages": 31,
+      "unit": "slide",
+      "source_id_from_path": "0c09093dcfa62df7",
+      "sha256": "8617bdc57bba8ab66049fee543d9f08a1c58b109d7fb626ec668746408b03544",
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          1,
+          3,
+          8,
+          14,
+          20,
+          26,
+          31
+        ],
+        "individually_opened_pages": [
+          8,
+          26
+        ],
+        "contact_sheet": ".tmp/commercial-art-round6/presentations/073/contact-sheet.jpg",
+        "rendered_files": [
+          ".tmp/commercial-art-round6/presentations/073/slide-001.png",
+          ".tmp/commercial-art-round6/presentations/073/slide-003.png",
+          ".tmp/commercial-art-round6/presentations/073/slide-008.png",
+          ".tmp/commercial-art-round6/presentations/073/slide-014.png",
+          ".tmp/commercial-art-round6/presentations/073/slide-020.png",
+          ".tmp/commercial-art-round6/presentations/073/slide-026.png",
+          ".tmp/commercial-art-round6/presentations/073/slide-031.png"
+        ],
+        "additional_individually_opened_pages": [
+          1
+        ]
+      },
+      "inspection_method": "Read original PPTX ZIP/XML for slide structure and properties; import original files with artifact-tool 2.8.91, confirm physical slide counts, render selected full slides to PNG at scale 1.5, actually view every declared contact sheet plus two individual full-slide images per source. This is another renderer, not Microsoft PowerPoint: font/layout differences are possible; no animations, audio or physical materials were inspected. XML/embedded-image extraction alone is preparation, not visual reading.",
+      "source_identity": "31张旧版奈雪の茶/NESNO品牌介绍；文件创建2017、修改2022只作属性线索，不能据此确认品牌发布版次。元数据用户名不等于设计署名。",
+      "content_screening": {
+        "method": "Original ZIP/XML structure and properties examined; rendered distributed slides inspected for document role; limited structure/text screening, not full-slide close reading.",
+        "summary": "单张整页嵌入图片占主导；文字层几乎空白并不表示内容空白。所看页覆盖定位、店面、产品组合与联络尾页。",
+        "limitations": "Only declared slides visually checked. Another renderer may alter native type/layout. Metadata dates and usernames do not establish creative authorship or release. No physical/clinical/performance/market tests."
+      },
+      "findings": [
+        "s8左侧浅褐说明区域与右侧两张室内/桌面图形成图文分工，浅色座椅与木地板保留材质对比。",
+        "s26三个等幅茶饮与面包组合在浅底上并列，产品配对替代复杂环境；金色方框与小方块在多页重复。"
+      ],
+      "report": "meta/brand-vi-research/round6-presentations-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "catalog_id": "必看089",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【必看089】玛莎拉蒂品牌介绍.pptx",
+      "total_pages": 31,
+      "unit": "slide",
+      "source_id_from_path": "f7eac06d4f5803d6",
+      "sha256": "2273d2c89f0342ece0475d33d13e68d49e7e6fcb599e946b7ad7c972a2da704c",
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          1,
+          6,
+          9,
+          19,
+          22,
+          27,
+          31
+        ],
+        "individually_opened_pages": [
+          19,
+          22
+        ],
+        "contact_sheet": ".tmp/commercial-art-round6/presentations/089/contact-sheet.jpg",
+        "rendered_files": [
+          ".tmp/commercial-art-round6/presentations/089/slide-001.png",
+          ".tmp/commercial-art-round6/presentations/089/slide-006.png",
+          ".tmp/commercial-art-round6/presentations/089/slide-009.png",
+          ".tmp/commercial-art-round6/presentations/089/slide-019.png",
+          ".tmp/commercial-art-round6/presentations/089/slide-022.png",
+          ".tmp/commercial-art-round6/presentations/089/slide-027.png",
+          ".tmp/commercial-art-round6/presentations/089/slide-031.png"
+        ]
+      },
+      "inspection_method": "Read original PPTX ZIP/XML for slide structure and properties; import original files with artifact-tool 2.8.91, confirm physical slide counts, render selected full slides to PNG at scale 1.5, actually view every declared contact sheet plus two individual full-slide images per source. This is another renderer, not Microsoft PowerPoint: font/layout differences are possible; no animations, audio or physical materials were inspected. XML/embedded-image extraction alone is preparation, not visual reading.",
+      "source_identity": "31张玛莎拉蒂商业介绍，与Stellantis官方档案中2018-06-01 FCA投资者日Maserati演示的文本/结构相符；未证明文件字节相同。s31的2022数字是当时愿景目标。",
+      "content_screening": {
+        "method": "Original ZIP/XML structure and properties examined; rendered distributed slides inspected for document role; limited structure/text screening, not full-slide close reading.",
+        "summary": "可抽取原生文字并有产品图、地图和经营图表；核看19/22图像及官方档案全文返回文本。另一渲染器造成局部字母换行，不据此评价原件排字。",
+        "limitations": "Only declared slides visually checked. Another renderer may alter native type/layout. Metadata dates and usernames do not establish creative authorship or release. No physical/clinical/performance/market tests."
+      },
+      "findings": [
+        "s19四区将皮革近景、红色车身、格栅与发动机分别接到品牌属性词，局部表面与完整产品的景别不同。",
+        "s22黑场中的Alfieri车形只露出白色车顶/引擎盖边缘与蓝色下部，隐去多数轮部和体积细节；页底CENTROSTILE Maserati为产品设计归属线索，非演示排版作者。"
+      ],
+      "report": "meta/brand-vi-research/round6-presentations-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "catalog_id": "必看137",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【必看137】泸州老窖品牌手册.pptx",
+      "total_pages": 43,
+      "unit": "slide",
+      "source_id_from_path": "53aea68bbf04226e",
+      "sha256": "29d0cf8e0daa6d472999459f54bc163de5e885b53e37df38b93291a075d6e75c",
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          1,
+          7,
+          14,
+          22,
+          30,
+          39,
+          43
+        ],
+        "individually_opened_pages": [
+          14,
+          30
+        ],
+        "contact_sheet": ".tmp/commercial-art-round6/presentations/137/contact-sheet.jpg",
+        "rendered_files": [
+          ".tmp/commercial-art-round6/presentations/137/slide-001.png",
+          ".tmp/commercial-art-round6/presentations/137/slide-007.png",
+          ".tmp/commercial-art-round6/presentations/137/slide-014.png",
+          ".tmp/commercial-art-round6/presentations/137/slide-022.png",
+          ".tmp/commercial-art-round6/presentations/137/slide-030.png",
+          ".tmp/commercial-art-round6/presentations/137/slide-039.png",
+          ".tmp/commercial-art-round6/presentations/137/slide-043.png"
+        ]
+      },
+      "inspection_method": "Read original PPTX ZIP/XML for slide structure and properties; import original files with artifact-tool 2.8.91, confirm physical slide counts, render selected full slides to PNG at scale 1.5, actually view every declared contact sheet plus two individual full-slide images per source. This is another renderer, not Microsoft PowerPoint: font/layout differences are possible; no animations, audio or physical materials were inspected. XML/embedded-image extraction alone is preparation, not visual reading.",
+      "source_identity": "文件名泸州老窖，实际43张主要为国窖1573册页/跨页影像；创建修改2024-10-24不能证明原创制作日期。未核完整署名与版本。",
+      "content_screening": {
+        "method": "Original ZIP/XML structure and properties examined; rendered distributed slides inspected for document role; limited structure/text screening, not full-slide close reading.",
+        "summary": "提取对象与文字不足以代表册页内容，实际查看分布图页，内容覆盖产地叙述、产品/规格与品牌图像。",
+        "limitations": "Only declared slides visually checked. Another renderer may alter native type/layout. Metadata dates and usernames do not establish creative authorship or release. No physical/clinical/performance/market tests."
+      },
+      "findings": [
+        "s14深蓝底、竖排金白字与金色地字圆章并置，白色水花弧形上带位置标签；不把这条水花当作精确河流地图。",
+        "s30左边白底的瓶/红盒/规格信息与右边深蓝大幅斜裁瓶图形成产品目录和形象图两种角色；透明边缘高光、红字和金色装饰连接两边。"
+      ],
+      "report": "meta/brand-vi-research/round6-presentations-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "catalog_id": "手册VI 1007",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1007】霸王茶姬品牌手册PPT.pptx",
+      "total_pages": 14,
+      "unit": "slide",
+      "source_id_from_path": "621830bac3d567ed",
+      "sha256": "02c4a93d4323c06566178c10a591fc174d419eb4fe967061d0b4330702f221c0",
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          1,
+          3,
+          5,
+          8,
+          11,
+          14
+        ],
+        "individually_opened_pages": [
+          8,
+          14
+        ],
+        "contact_sheet": ".tmp/commercial-art-round6/presentations/1007/contact-sheet.jpg",
+        "rendered_files": [
+          ".tmp/commercial-art-round6/presentations/1007/slide-001.png",
+          ".tmp/commercial-art-round6/presentations/1007/slide-003.png",
+          ".tmp/commercial-art-round6/presentations/1007/slide-005.png",
+          ".tmp/commercial-art-round6/presentations/1007/slide-008.png",
+          ".tmp/commercial-art-round6/presentations/1007/slide-011.png",
+          ".tmp/commercial-art-round6/presentations/1007/slide-014.png"
+        ]
+      },
+      "inspection_method": "Read original PPTX ZIP/XML for slide structure and properties; import original files with artifact-tool 2.8.91, confirm physical slide counts, render selected full slides to PNG at scale 1.5, actually view every declared contact sheet plus two individual full-slide images per source. This is another renderer, not Microsoft PowerPoint: font/layout differences are possible; no animations, audio or physical materials were inspected. XML/embedded-image extraction alone is preparation, not visual reading.",
+      "source_identity": "14张霸王茶姬品牌介绍，属性创建2023-08-30且作者字段PING HE；该字段不足以证明摄影/包装/服饰设计署名。未核制作/使用状态。",
+      "content_screening": {
+        "method": "Original ZIP/XML structure and properties examined; rendered distributed slides inspected for document role; limited structure/text screening, not full-slide close reading.",
+        "summary": "内容以系列产品与周边呈现为主，分布检查封面、产品与衍生物；系列名称与数量只按原件语境读取。",
+        "limitations": "Only declared slides visually checked. Another renderer may alter native type/layout. Metadata dates and usernames do not establish creative authorship or release. No physical/clinical/performance/market tests."
+      },
+      "findings": [
+        "s8灰绿底上的人物持葡萄色杯，右边另放大杯体与紫色曲面，脸部和服饰提供人物尺度，复制杯图提供商品尺度。",
+        "s14四格排列包/丝巾、绿色杯、袋和折扇等周边；白底细黑线纹、绿与深蓝跨物件延伸，图像不证明量产数量或实体材质。"
+      ],
+      "report": "meta/brand-vi-research/round6-presentations-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "catalog_id": "手册VI 1010",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1010】BABYCARE母婴品牌手册.pptx",
+      "total_pages": 18,
+      "unit": "slide",
+      "source_id_from_path": "5ed6202842dc3bec",
+      "sha256": "d9441858e4163579b4aab7937625dffc155f08b8b941cfb21acaba08cf338a0f",
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          1,
+          4,
+          6,
+          9,
+          10,
+          12,
+          16
+        ],
+        "individually_opened_pages": [
+          9,
+          12
+        ],
+        "contact_sheet": ".tmp/commercial-art-round6/presentations/1010/contact-sheet.jpg",
+        "rendered_files": [
+          ".tmp/commercial-art-round6/presentations/1010/slide-001.png",
+          ".tmp/commercial-art-round6/presentations/1010/slide-004.png",
+          ".tmp/commercial-art-round6/presentations/1010/slide-006.png",
+          ".tmp/commercial-art-round6/presentations/1010/slide-009.png",
+          ".tmp/commercial-art-round6/presentations/1010/slide-010.png",
+          ".tmp/commercial-art-round6/presentations/1010/slide-012.png",
+          ".tmp/commercial-art-round6/presentations/1010/slide-016.png"
+        ]
+      },
+      "inspection_method": "Read original PPTX ZIP/XML for slide structure and properties; import original files with artifact-tool 2.8.91, confirm physical slide counts, render selected full slides to PNG at scale 1.5, actually view every declared contact sheet plus two individual full-slide images per source. This is another renderer, not Microsoft PowerPoint: font/layout differences are possible; no animations, audio or physical materials were inspected. XML/embedded-image extraction alone is preparation, not visual reading.",
+      "source_identity": "18张BABYCARE品牌宣传/招商资料，属性创建2023-11-10；经营排名与成绩未经独立核验。与另存26页PDF存在内容重合和补充，作为内容关系保留。",
+      "content_screening": {
+        "method": "Original ZIP/XML structure and properties examined; rendered distributed slides inspected for document role; limited structure/text screening, not full-slide close reading.",
+        "summary": "分布页含产品、品牌介绍与上海门店拼图；同品牌不同格式不自动合并。第八轮另核PDF联系页8/13/16/20/23与放大8/23，并实际查看本PPTX整页s6/s12，未查看s11整页。",
+        "limitations": "Only declared slides visually checked. Another renderer may alter native type/layout. Metadata dates and usernames do not establish creative authorship or release. No physical/clinical/performance/market tests."
+      },
+      "findings": [
+        "s9白底品牌标题与多组低饱和婴幼儿用品/人物拼图并列，中央绿色用品与粉色杯组保持对象分组。",
+        "s12上海店面拼图用宝蓝色栏杆和大面积带孔弧形悬挂面连接浅色空间，浅灰多色颗粒地面与深蓝睡眠陈列形成不同尺度的纹理。"
+      ],
+      "report": "meta/brand-vi-research/round6-presentations-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "catalog_id": "手册VI 216",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 216】MeSmooth品牌手册.pptx",
+      "total_pages": 47,
+      "unit": "slide",
+      "source_id_from_path": "b44048c4d2987248",
+      "sha256": "dba4a7e1cc898310ba828a6672763480d166e59fe2f97efdc8175e718ca818f6",
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          1,
+          5,
+          12,
+          20,
+          28,
+          36,
+          47
+        ],
+        "individually_opened_pages": [
+          28,
+          47
+        ],
+        "contact_sheet": ".tmp/commercial-art-round6/presentations/216/contact-sheet.jpg",
+        "rendered_files": [
+          ".tmp/commercial-art-round6/presentations/216/slide-001.png",
+          ".tmp/commercial-art-round6/presentations/216/slide-005.png",
+          ".tmp/commercial-art-round6/presentations/216/slide-012.png",
+          ".tmp/commercial-art-round6/presentations/216/slide-020.png",
+          ".tmp/commercial-art-round6/presentations/216/slide-028.png",
+          ".tmp/commercial-art-round6/presentations/216/slide-036.png",
+          ".tmp/commercial-art-round6/presentations/216/slide-047.png"
+        ]
+      },
+      "inspection_method": "Read original PPTX ZIP/XML for slide structure and properties; import original files with artifact-tool 2.8.91, confirm physical slide counts, render selected full slides to PNG at scale 1.5, actually view every declared contact sheet plus two individual full-slide images per source. This is another renderer, not Microsoft PowerPoint: font/layout differences are possible; no animations, audio or physical materials were inspected. XML/embedded-image extraction alone is preparation, not visual reading.",
+      "source_identity": "47张MeSmooth产品营销资料，多页由幻灯片背景图片构成，不能以零文本/零普通图片对象判为空页。文件创建2019、修改2022；内容时间线含2021。",
+      "content_screening": {
+        "method": "Original ZIP/XML structure and properties examined; rendered distributed slides inspected for document role; limited structure/text screening, not full-slide close reading.",
+        "summary": "检查封面、品牌/产品段落与包装尾页；所有功效、医学和推荐语只作来源宣传，未独立核验。背景图可实际整页渲染。",
+        "limitations": "Only declared slides visually checked. Another renderer may alter native type/layout. Metadata dates and usernames do not establish creative authorship or release. No physical/clinical/performance/market tests."
+      },
+      "findings": [
+        "s28橙底中嵌蓝色模糊区域，人物拿绿色设备，发部蝴蝶装饰与右侧编号文案形成颜色/形状关联。",
+        "s47双手在蓝底上持长方包装，橙色中央蝴蝶与外围蓝橙叶片/蝴蝶图案延伸母题；印刷影像不证明实际生产或使用体验。"
+      ],
+      "report": "meta/brand-vi-research/round6-presentations-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "catalog_id": "手册VI 253",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 253】包小姐与鞋先生品牌手册.pptx",
+      "total_pages": 45,
+      "unit": "slide",
+      "source_id_from_path": "44143b1b1f63f37a",
+      "sha256": "d1280c43cc97e39187366445ef9848d358ec4042c3ab5bc38f2b745fc3cc6971",
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          1,
+          13,
+          19,
+          25,
+          27,
+          31,
+          37
+        ],
+        "individually_opened_pages": [
+          19,
+          25
+        ],
+        "contact_sheet": ".tmp/commercial-art-round6/presentations/253/contact-sheet.jpg",
+        "rendered_files": [
+          ".tmp/commercial-art-round6/presentations/253/slide-001.png",
+          ".tmp/commercial-art-round6/presentations/253/slide-013.png",
+          ".tmp/commercial-art-round6/presentations/253/slide-019.png",
+          ".tmp/commercial-art-round6/presentations/253/slide-025.png",
+          ".tmp/commercial-art-round6/presentations/253/slide-027.png",
+          ".tmp/commercial-art-round6/presentations/253/slide-031.png",
+          ".tmp/commercial-art-round6/presentations/253/slide-037.png"
+        ]
+      },
+      "inspection_method": "Read original PPTX ZIP/XML for slide structure and properties; import original files with artifact-tool 2.8.91, confirm physical slide counts, render selected full slides to PNG at scale 1.5, actually view every declared contact sheet plus two individual full-slide images per source. This is another renderer, not Microsoft PowerPoint: font/layout differences are possible; no animations, audio or physical materials were inspected. XML/embedded-image extraction alone is preparation, not visual reading.",
+      "source_identity": "45张包小姐与鞋先生介绍，属性创建2023-11-10不等于所列系列发行时间。Matisse灵感为资料自述，未核到具体原作和采用关系。",
+      "content_screening": {
+        "method": "Original ZIP/XML structure and properties examined; rendered distributed slides inspected for document role; limited structure/text screening, not full-slide close reading.",
+        "summary": "内容涉及品牌理念、系列和陈列；实际检查分布照片与应用页。有关系列数量和文化来源不当作独立调查结论。",
+        "limitations": "Only declared slides visually checked. Another renderer may alter native type/layout. Metadata dates and usernames do not establish creative authorship or release. No physical/clinical/performance/market tests."
+      },
+      "findings": [
+        "s19白底四图把蓝拱、镜面圆/方装置、黑袋细节和蓝椅/鞋并列；人物裁切、黑蓝白配色和陈列几何把物件与环境接在一起。",
+        "s25橄榄与白色系列图通过植物、浮雕台座、褶皱和曲线呼应包带/包面形态；只说画面可见关系，不补写未证艺术原作。"
+      ],
+      "report": "meta/brand-vi-research/round6-presentations-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "catalog_id": "VI 256",
+      "source_id_from_path": "3135a2b0ef53bc40",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 256】3m_visual_guidelines.pdf",
+      "total_pages": 84,
+      "visually_checked_pages": {
+        "thumbnail_contact_sheet": [
+          1,
+          11,
+          22,
+          32,
+          42
+        ],
+        "enlarged_full_page": [
+          22,
+          42
+        ],
+        "contact_sheet_file": ".tmp/commercial-art-round6/typography/256/contact-sheet.png",
+        "thumbnail_files": [
+          ".tmp/commercial-art-round6/typography/256/thumb-page-001.png",
+          ".tmp/commercial-art-round6/typography/256/thumb-page-011.png",
+          ".tmp/commercial-art-round6/typography/256/thumb-page-022.png",
+          ".tmp/commercial-art-round6/typography/256/thumb-page-032.png",
+          ".tmp/commercial-art-round6/typography/256/thumb-page-042.png"
+        ],
+        "enlarged_files": [
+          ".tmp/commercial-art-round6/typography/256/zoom-page-022.png",
+          ".tmp/commercial-art-round6/typography/256/zoom-page-042.png"
+        ]
+      },
+      "inspection_method": "实际打开并目视五页缩略联系表；p22与p42再打开约165dpi整页渲染。仅记录这些PDF物理页。",
+      "findings": [
+        "p22把3M Circular Bold、Book及斜体字样并列展示；正文称其为与Lineto合作的定制品牌字族。",
+        "p42以标志高度等于边距建立常规数字版式关系，同时说明极端长宽比的小尺寸格式可另定比例。",
+        "p32规定通用产品图采用白底、均匀照明、清晰正向呈现，并避免投影和反光；这是拍摄规则而非实物照片质量测量。"
+      ],
+      "source_identity": "84页《3M Visual Identity Guidelines》；所见页标March 12, 2015。p22提及3M Circular by Lineto。",
+      "content_screening": {
+        "coverage_status_before_review": "awaiting_content_and_visual_review",
+        "scout_status": "text_scout_preparation_only；只用于找章节、版本与关键页，不计阅读。",
+        "identity_structure_and_retention_reason": "工业企业视觉识别指南，含定制字族、数字锁定比例与摄影方向；保留以查验专属字体如何进入跨媒介规则。",
+        "text_screening_summary": "侦察定位p22 typography、p32 photography和p42 digital lockup；实际视觉只按 evidence 所列页记录。",
+        "limits": "未核字库文件、商业授权合同、当前网站或实际投放。"
+      },
+      "root_followup_visual_checks": [
+        {
+          "absolute_path": "D:/BaiduNetdiskDownload/【刘sir】1000+品牌手册阅览室/1.【总包】1000+品牌手册合集/【手册VI 256】3m_visual_guidelines.pdf",
+          "total_pages": 84,
+          "visually_checked_pages": [
+            22
+          ],
+          "rendered_file": ".tmp/commercial-art-round6/typography/256/zoom-page-022.png",
+          "inspection_method": "Root actually opened single enlarged PNG from original PDF, read visible page and compared to manuscript. Viewer resized original render to fit.",
+          "findings": "Four large 3M Circular Bold/Book upright/italic specimens; left text attributes typeface to Lineto and describes custom-version plan. Footer March 12, 2015; no independent license/installation check."
+        }
+      ],
+      "report": "meta/brand-vi-research/round6-typography-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "catalog_id": "VI 742",
+      "source_id_from_path": "8844d2f4894a275b",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 742】美国斑马技术zebra 品牌VI手册（版）.pdf",
+      "total_pages": 167,
+      "visually_checked_pages": {
+        "thumbnail_contact_sheet": [
+          1,
+          22,
+          94,
+          96,
+          155
+        ],
+        "enlarged_full_page": [
+          94,
+          155
+        ],
+        "contact_sheet_file": ".tmp/commercial-art-round6/typography/742/contact-sheet.png",
+        "thumbnail_files": [
+          ".tmp/commercial-art-round6/typography/742/thumb-page-001.png",
+          ".tmp/commercial-art-round6/typography/742/thumb-page-022.png",
+          ".tmp/commercial-art-round6/typography/742/thumb-page-094.png",
+          ".tmp/commercial-art-round6/typography/742/thumb-page-096.png",
+          ".tmp/commercial-art-round6/typography/742/thumb-page-155.png"
+        ],
+        "enlarged_files": [
+          ".tmp/commercial-art-round6/typography/742/zoom-page-094.png",
+          ".tmp/commercial-art-round6/typography/742/zoom-page-155.png"
+        ]
+      },
+      "inspection_method": "实际目视五页缩略联系表；p94与p155以约165dpi整页PNG放大查看。",
+      "findings": [
+        "p94分开标示企业内部/非营销材料使用的Arial与营销用途的Proxima Nova；p22对内部项目名称另有Proxima Nova字重规范。",
+        "p96以黑色侧栏作固定章节导航，以斑马蓝标签标记主题，并用大小层次展示网页文字样式。",
+        "p155列出最终视频需提供三种尺寸，并要求工作文件、素材、字体和插件等配套交付；这是手册要求，不是实际交付记录。"
+      ],
+      "source_identity": "167页Zebra Brand Guidelines / Delivering the Zebra Brand；封面标February 2022。",
+      "content_screening": {
+        "coverage_status_before_review": "awaiting_content_and_visual_review",
+        "scout_status": "text_scout_preparation_only；只用于找章节、版本与关键页，不计阅读。",
+        "identity_structure_and_retention_reason": "B2B企业品牌资料，章节横跨语调、字体、摄影、视频、数字与社交内容；保留以研究内容规则怎样连接传播制作和交付。",
+        "text_screening_summary": "侦察用于定位字体章节、网页样例和视频交付章节；未据此称整本已读。",
+        "limits": "未检查后续版本、实际品牌页面或供应商交付包。"
+      },
+      "root_followup_visual_checks": [
+        {
+          "absolute_path": "D:/BaiduNetdiskDownload/【刘sir】1000+品牌手册阅览室/1.【总包】1000+品牌手册合集/【手册VI 742】美国斑马技术zebra 品牌VI手册（版）.pdf",
+          "total_pages": 167,
+          "visually_checked_pages": [
+            155
+          ],
+          "rendered_file": ".tmp/commercial-art-round6/typography/742/zoom-page-155.png",
+          "inspection_method": "Root actually opened single enlarged PNG from original PDF, read visible page and compared to manuscript. Viewer resized original render to fit.",
+          "findings": "Video delivery specifies Pro Res full-resolution MOV, HD1080 MP4 and HD720 MP4; source projects/assets/fonts/plugins listed. Naming link is source material, not followed as instruction."
+        }
+      ],
+      "report": "meta/brand-vi-research/round6-typography-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "catalog_id": "VI 384",
+      "source_id_from_path": "aaa557bb4649b490",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 384】Digital_Agency_Visual_Identity_Guideline.pdf",
+      "total_pages": 24,
+      "visually_checked_pages": {
+        "thumbnail_contact_sheet": [
+          1,
+          2,
+          4,
+          15,
+          21
+        ],
+        "enlarged_full_page": [
+          4,
+          21
+        ],
+        "contact_sheet_file": ".tmp/commercial-art-round6/typography/384/contact-sheet.png",
+        "thumbnail_files": [
+          ".tmp/commercial-art-round6/typography/384/thumb-page-001.png",
+          ".tmp/commercial-art-round6/typography/384/thumb-page-002.png",
+          ".tmp/commercial-art-round6/typography/384/thumb-page-004.png",
+          ".tmp/commercial-art-round6/typography/384/thumb-page-015.png",
+          ".tmp/commercial-art-round6/typography/384/thumb-page-021.png"
+        ],
+        "enlarged_files": [
+          ".tmp/commercial-art-round6/typography/384/zoom-page-004.png",
+          ".tmp/commercial-art-round6/typography/384/zoom-page-021.png"
+        ]
+      },
+      "inspection_method": "实际目视五页缩略联系表；p4与p21以约165dpi整页PNG放大查看。",
+      "findings": [
+        "p4以日文文字列作为字标，不另设图形符号；文字说明称字形以开源Noto Sans为基础并调整字距与粗细。",
+        "p21将主色横条与约一成强调色并置，页面说明配色考虑无障碍与视觉舒适；未实测可读性或舒适感。",
+        "样页以简洁文字和色条表达数字政府机构识别，具体形状观察以p4、p21放大页为依据。"
+      ],
+      "source_identity": "24页《Digital Agency Visual Identity Guideline》，封面/页脚标Updated 2021/09/06；版权行标2021。",
+      "content_screening": {
+        "coverage_status_before_review": "awaiting_content_and_visual_review",
+        "scout_status": "text_scout_preparation_only；只用于找章节、版本与关键页，不计阅读。",
+        "identity_structure_and_retention_reason": "日本数字厅机构品牌指南，把组织定位、开源字体基础字标和颜色系统放在同一本资料；保留以比较数字公共机构的命名与版面。",
+        "text_screening_summary": "侦察定位日文标志说明和颜色规则；正文主张未被解释为使用效果测量。",
+        "limits": "未检查后续在线版本、字体二次分发条件或公众识别效果。"
+      },
+      "root_followup_visual_checks": [
+        {
+          "absolute_path": "D:/BaiduNetdiskDownload/【刘sir】1000+品牌手册阅览室/1.【总包】1000+品牌手册合集/【手册VI 384】Digital_Agency_Visual_Identity_Guideline.pdf",
+          "total_pages": 24,
+          "visually_checked_pages": [
+            4
+          ],
+          "rendered_file": ".tmp/commercial-art-round6/typography/384/zoom-page-004.png",
+          "inspection_method": "Root actually opened single enlarged PNG from original PDF, read visible page and compared to manuscript. Viewer resized original render to fit.",
+          "findings": "Large Japanese wordmark at right; left explanation identifies Noto Sans, adjusted spacing/thickness, absence of separate symbol. Source design intent, no usability measurement."
+        }
+      ],
+      "report": "meta/brand-vi-research/round6-typography-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "catalog_id": "VI 673",
+      "source_id_from_path": "5313523c996b4705",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 673】汇丰银行.pdf",
+      "total_pages": 20,
+      "visually_checked_pages": {
+        "thumbnail_contact_sheet": [
+          1,
+          8,
+          13,
+          17,
+          18
+        ],
+        "enlarged_full_page": [
+          13,
+          17
+        ],
+        "contact_sheet_file": ".tmp/commercial-art-round6/typography/673/contact-sheet.png",
+        "thumbnail_files": [
+          ".tmp/commercial-art-round6/typography/673/thumb-page-001.png",
+          ".tmp/commercial-art-round6/typography/673/thumb-page-008.png",
+          ".tmp/commercial-art-round6/typography/673/thumb-page-013.png",
+          ".tmp/commercial-art-round6/typography/673/thumb-page-017.png",
+          ".tmp/commercial-art-round6/typography/673/thumb-page-018.png"
+        ],
+        "enlarged_files": [
+          ".tmp/commercial-art-round6/typography/673/zoom-page-013.png",
+          ".tmp/commercial-art-round6/typography/673/zoom-page-017.png"
+        ]
+      },
+      "inspection_method": "实际目视五页缩略联系表；p13与p17以约165dpi整页PNG放大查看。",
+      "findings": [
+        "p13把Univers不同字重及HSBC专用Semibold，与Monotype Times New Roman Reference 1046的字体样张并置；页面采用粉红/红色章节侧栏和规整字样区。",
+        "p8规定共同品牌机会逐案审核；p17位于审批/复制章节，展示印刷出稿的文件及标记检查流程。",
+        "版面样张支持规范描述，不构成字体合同或每次审批均执行的独立证据。"
+      ],
+      "source_identity": "20页《Brand Basic Elements》，Group Marketing；封面及PDF资料标June 2006，发布主体为HSBC Holdings plc。",
+      "content_screening": {
+        "coverage_status_before_review": "awaiting_content_and_visual_review",
+        "scout_status": "text_scout_preparation_only；只用于找章节、版本与关键页，不计阅读。",
+        "identity_structure_and_retention_reason": "短篇基本元素手册并列品牌管理、品牌方案、设计元素和审批；保留以观察字体规则怎样进入联署与印刷治理。",
+        "text_screening_summary": "侦察定位字体、联署与审批章节；所见字体授权相关事项未通过合同核验。",
+        "limits": "旧版文档；不推为当前规则，也不对使用许可作法律结论。"
+      },
+      "root_followup_visual_checks": [
+        {
+          "absolute_path": "D:/BaiduNetdiskDownload/【刘sir】1000+品牌手册阅览室/1.【总包】1000+品牌手册合集/【手册VI 673】汇丰银行.pdf",
+          "total_pages": 20,
+          "visually_checked_pages": [
+            13
+          ],
+          "rendered_file": ".tmp/commercial-art-round6/typography/673/zoom-page-013.png",
+          "inspection_method": "Root actually opened single enlarged PNG from original PDF, read visible page and compared to manuscript. Viewer resized original render to fit.",
+          "findings": "Pink navigation rail, Univers semibold heading specimen plus multiple Univers weights/italics and Times New Roman upright/italic/bold specimens; GHQ GMO availability/approval text. No font contract inspected."
+        }
+      ],
+      "report": "meta/brand-vi-research/round6-typography-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "catalog_id": "VI 846",
+      "source_id_from_path": "81241027ce08efbb",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 846】挪威航空Finnair_Graphics_Guidelines_EN.pdf",
+      "total_pages": 19,
+      "visually_checked_pages": {
+        "thumbnail_contact_sheet": [
+          1,
+          10,
+          12,
+          15,
+          19
+        ],
+        "enlarged_full_page": [
+          12,
+          15
+        ],
+        "contact_sheet_file": ".tmp/commercial-art-round6/typography/846/contact-sheet.png",
+        "thumbnail_files": [
+          ".tmp/commercial-art-round6/typography/846/thumb-page-001.png",
+          ".tmp/commercial-art-round6/typography/846/thumb-page-010.png",
+          ".tmp/commercial-art-round6/typography/846/thumb-page-012.png",
+          ".tmp/commercial-art-round6/typography/846/thumb-page-015.png",
+          ".tmp/commercial-art-round6/typography/846/thumb-page-019.png"
+        ],
+        "enlarged_files": [
+          ".tmp/commercial-art-round6/typography/846/zoom-page-012.png",
+          ".tmp/commercial-art-round6/typography/846/zoom-page-015.png"
+        ]
+      },
+      "inspection_method": "实际目视五页缩略联系表；p12与p15以约165dpi整页PNG放大查看。",
+      "findings": [
+        "p12展示Finnair与oneworld标志的三种联署方式，并按通讯和标牌语境分别列出尺寸比例与优选组合。",
+        "p15并列Amplitude字宽/字重和ITC Caslon样字，并给出特定软件/平台下的替代字体路径。",
+        "整页以浅底、留白和大块字形样本呈现操作规则；不据此推断当前品牌使用状态。"
+      ],
+      "source_identity": "19页Finnair《Graphics Guidelines》英文版；页脚重复标注UPDATED 09.11.2012。路径文件名含“挪威航空”，本文以手册所示Finnair名称识别品牌。",
+      "content_screening": {
+        "coverage_status_before_review": "awaiting_content_and_visual_review",
+        "scout_status": "text_scout_preparation_only；只用于找章节、版本与关键页，不计阅读。",
+        "identity_structure_and_retention_reason": "航空公司图形指南同时包含主标层级、oneworld联署、色彩和字体；保留以查验品牌对外组合和字体替代如何并列规定。",
+        "text_screening_summary": "侦察定位p12联署、p15字族与p19印刷样张；实际视觉页仅按本记录。",
+        "limits": "未独立核查2012年后的更新或当前航空标牌。"
+      },
+      "root_followup_visual_checks": [
+        {
+          "absolute_path": "D:/BaiduNetdiskDownload/【刘sir】1000+品牌手册阅览室/1.【总包】1000+品牌手册合集/【手册VI 846】挪威航空Finnair_Graphics_Guidelines_EN.pdf",
+          "total_pages": 19,
+          "visually_checked_pages": [
+            15
+          ],
+          "rendered_file": ".tmp/commercial-art-round6/typography/846/zoom-page-015.png",
+          "inspection_method": "Root actually opened single enlarged PNG from original PDF, read visible page and compared to manuscript. Viewer resized original render to fit.",
+          "findings": "Amplitude condensed/normal/wide weights and ITC Caslon224; bottom substitutes Helvetica for web, Verdana for Office, Georgia for Caslon. Printed page21 is physical PDF page15; footer updated09.11.2012."
+        }
+      ],
+      "report": "meta/brand-vi-research/round6-typography-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "catalog_id": "VI 1238",
+      "source_id_from_path": "dfc240e07cec57e5",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1238】adidas-runtastic-identity-guidance.pdf",
+      "total_pages": 41,
+      "visually_checked_pages": {
+        "thumbnail_contact_sheet": [
+          1,
+          7,
+          13,
+          18,
+          26
+        ],
+        "enlarged_full_page": [
+          13,
+          18
+        ],
+        "contact_sheet_file": ".tmp/commercial-art-round6/typography/1238/contact-sheet.png",
+        "thumbnail_files": [
+          ".tmp/commercial-art-round6/typography/1238/thumb-page-001.png",
+          ".tmp/commercial-art-round6/typography/1238/thumb-page-007.png",
+          ".tmp/commercial-art-round6/typography/1238/thumb-page-013.png",
+          ".tmp/commercial-art-round6/typography/1238/thumb-page-018.png",
+          ".tmp/commercial-art-round6/typography/1238/thumb-page-026.png"
+        ],
+        "enlarged_files": [
+          ".tmp/commercial-art-round6/typography/1238/zoom-page-013.png",
+          ".tmp/commercial-art-round6/typography/1238/zoom-page-018.png"
+        ]
+      },
+      "inspection_method": "实际目视五页缩略联系表；p13与p18以约165dpi整页PNG放大查看。",
+      "findings": [
+        "p13展示ADINEUE PRO Black与Light两套大写字母和数字样张；对网页厚重标题另有节制规则。",
+        "p18将运动场景图、竞赛标题和标志/徽章样张拼成传播应用页；这是指南中的组合示范，不是上线广告记录。",
+        "封面目录按雇主标志、营销组合、性能徽章、App和产品标识分章；文字称雇主语境用Runtastic、营销内容用adidas Runtastic。"
+      ],
+      "source_identity": "41页《ADIDAS RUNTASTIC Brand Manual》，封面标June 2022。",
+      "content_screening": {
+        "coverage_status_before_review": "awaiting_content_and_visual_review",
+        "scout_status": "text_scout_preparation_only；只用于找章节、版本与关键页，不计阅读。",
+        "identity_structure_and_retention_reason": "运动数字产品品牌手册覆盖雇主身份、徽章、App、产品标志、字号边距及应用；保留以比较企业身份与营销内容的切分。",
+        "text_screening_summary": "侦察定位字族、数字版式及身份用途规则；不将规则描述为跨渠道已采用。",
+        "limits": "未核验资产库、产品界面版本或真实投放内容。"
+      },
+      "root_followup_visual_checks": [
+        {
+          "absolute_path": "D:/BaiduNetdiskDownload/【刘sir】1000+品牌手册阅览室/1.【总包】1000+品牌手册合集/【手册VI 1238】adidas-runtastic-identity-guidance.pdf",
+          "total_pages": 41,
+          "visually_checked_pages": [
+            13
+          ],
+          "rendered_file": ".tmp/commercial-art-round6/typography/1238/zoom-page-013.png",
+          "inspection_method": "Root actually opened single enlarged PNG from original PDF, read visible page and compared to manuscript. Viewer resized original render to fit.",
+          "findings": "Only ADINEUE PRO Black and Light specimens on this physical page, uppercase/digits; no adihausDIN specimen visible. Do-not-use-as-body/lowercase notes and restrained Black use on website. Correction requested to original report/evidence."
+        }
+      ],
+      "report": "meta/brand-vi-research/round6-typography-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "catalog_id": "VI 612",
+      "source_id_from_path": "17350a1b54835058",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 612】Givergy-Brand-Guidlines-November.pdf",
+      "total_pages": 21,
+      "visually_checked_pages": {
+        "thumbnail_contact_sheet": [
+          1,
+          11,
+          16,
+          17,
+          18
+        ],
+        "enlarged_full_page": [
+          11,
+          17
+        ],
+        "contact_sheet_file": ".tmp/commercial-art-round6/typography/612/contact-sheet.png",
+        "thumbnail_files": [
+          ".tmp/commercial-art-round6/typography/612/thumb-page-001.png",
+          ".tmp/commercial-art-round6/typography/612/thumb-page-011.png",
+          ".tmp/commercial-art-round6/typography/612/thumb-page-016.png",
+          ".tmp/commercial-art-round6/typography/612/thumb-page-017.png",
+          ".tmp/commercial-art-round6/typography/612/thumb-page-018.png"
+        ],
+        "enlarged_files": [
+          ".tmp/commercial-art-round6/typography/612/zoom-page-011.png",
+          ".tmp/commercial-art-round6/typography/612/zoom-page-017.png"
+        ]
+      },
+      "inspection_method": "实际目视五页缩略联系表；p11与p17以约165dpi整页PNG放大查看。",
+      "findings": [
+        "p11以蓝色大号Aa圆样和粉色标题分区，规定FS Elliot为主要字体、Open Sans为次级字体、Arial供Microsoft Office使用。",
+        "p17用3×4照片拼板作图像气氛参考，旁文明确说明图片仅作视觉指南、并未购买。",
+        "对FS Elliot与Open Sans易读性的陈述来自手册，未进行本轮用户或屏幕测试。"
+      ],
+      "source_identity": "21页Givergy Brand Guidelines；p2列目录，内页页脚标©2016 GIVERGY LTD.，封面和文件名指向November 2016。",
+      "content_screening": {
+        "coverage_status_before_review": "awaiting_content_and_visual_review",
+        "scout_status": "text_scout_preparation_only；只用于找章节、版本与关键页，不计阅读。",
+        "identity_structure_and_retention_reason": "服务型筹款平台品牌指南把印刷、屏幕和办公环境字体分开，也含图像使用、图标与语调；保留以研究跨渠道字体分工。",
+        "text_screening_summary": "侦察用于定位字体、图库和语调章节；图像页注明未购买。",
+        "limits": "未取得摄影源文件或独立核验各图片授权；不把易读性主张写成实测结果。"
+      },
+      "root_followup_visual_checks": [
+        {
+          "absolute_path": "D:/BaiduNetdiskDownload/【刘sir】1000+品牌手册阅览室/1.【总包】1000+品牌手册合集/【手册VI 612】Givergy-Brand-Guidlines-November.pdf",
+          "total_pages": 21,
+          "visually_checked_pages": [
+            17
+          ],
+          "rendered_file": ".tmp/commercial-art-round6/typography/612/zoom-page-017.png",
+          "inspection_method": "Root actually opened single enlarged PNG from original PDF, read visible page and compared to manuscript. Viewer resized original render to fit.",
+          "findings": "Three rows/four columns of colorful human/action photos; lower note explicitly says images not purchased, visual guide only. Reference board, no actual paid asset library verified."
+        }
+      ],
+      "report": "meta/brand-vi-research/round6-typography-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "catalog_id": "VI 914",
+      "source_id_from_path": "1bc0a8a35192c27d",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 914】OntarioTechUniversityBrandGuidelines.pdf",
+      "total_pages": 79,
+      "visually_checked_pages": {
+        "thumbnail_contact_sheet": [
+          1,
+          19,
+          22,
+          23,
+          33
+        ],
+        "enlarged_full_page": [
+          19,
+          33
+        ],
+        "contact_sheet_file": ".tmp/commercial-art-round6/typography/914/contact-sheet.png",
+        "thumbnail_files": [
+          ".tmp/commercial-art-round6/typography/914/thumb-page-001.png",
+          ".tmp/commercial-art-round6/typography/914/thumb-page-019.png",
+          ".tmp/commercial-art-round6/typography/914/thumb-page-022.png",
+          ".tmp/commercial-art-round6/typography/914/thumb-page-023.png",
+          ".tmp/commercial-art-round6/typography/914/thumb-page-033.png"
+        ],
+        "enlarged_files": [
+          ".tmp/commercial-art-round6/typography/914/zoom-page-019.png",
+          ".tmp/commercial-art-round6/typography/914/zoom-page-033.png"
+        ]
+      },
+      "inspection_method": "实际目视五页缩略联系表；p19与p33以约165dpi整页PNG放大查看。",
+      "findings": [
+        "p19以Ubuntu粗细与斜体样字、数字和标点搭配Brand Evolution标题与宣言样句，另展示ITC Franklin Gothic作次级字体。",
+        "p33以四个环形图构成两排样例：上排填充深蓝纹样/条纹，下排用纯色，并以橙、灰类别区分数据项。",
+        "缩略联系表含字体使用对/错样例页，但本轮只放大p19和p33；不据缩略图推断小字可读性。"
+      ],
+      "source_identity": "79页Ontario Tech University Brand Guidelines；抽看的p1、p19、p33未见明确版本日期，日期留待进一步检查。",
+      "content_screening": {
+        "coverage_status_before_review": "awaiting_content_and_visual_review",
+        "scout_status": "text_scout_preparation_only；只用于找章节、版本与关键页，不计阅读。",
+        "identity_structure_and_retention_reason": "大学品牌指南含字体、图表、品牌纹理与色块章节；保留以核查机构文本层级和数据图表如何共享同一套视觉组件。",
+        "text_screening_summary": "侦察定位fonts与graphs/charts章节；实看字体页和图表页。",
+        "limits": "抽看页面未能确立版本日期；未测试图表解读或正文阅读表现。"
+      },
+      "root_followup_visual_checks": [
+        {
+          "absolute_path": "D:/BaiduNetdiskDownload/【刘sir】1000+品牌手册阅览室/1.【总包】1000+品牌手册合集/【手册VI 914】OntarioTechUniversityBrandGuidelines.pdf",
+          "total_pages": 79,
+          "visually_checked_pages": [
+            33
+          ],
+          "rendered_file": ".tmp/commercial-art-round6/typography/914/zoom-page-033.png",
+          "inspection_method": "Root actually opened single enlarged PNG from original PDF, read visible page and compared to manuscript. Viewer resized original render to fit.",
+          "findings": "Four ring/donut charts: top row dark blue branded pattern and striped category; bottom row flat blues/orange/gray. Text allows stripes for differentiation and subtle pattern in large container absent text overlap. Labels and82% are sample/source information, not independent statistics."
+        }
+      ],
+      "report": "meta/brand-vi-research/round6-typography-breadth.md",
+      "round_role": "new_source_sample"
+    }
+  ],
+  "web_sources": [
+    {
+      "url": "https://sites.disney.com/lifeatdisney/culture-and-values/2021/10/13/waltdisneyworld50thcelebration/",
+      "source_role": "迪士尼官方员工站的周年活动身份交叉核对；文章说明员工名牌用于Walt Disney World 50周年，并描述虹彩与金色细节；未用作本轮画面观察来源。",
+      "images_checked": false,
+      "access_limits": "搜索索引返回官方文章正文摘录；直接打开网页时工具报内部错误，因此没有查看网页图片。"
+    },
+    {
+      "url": "https://www.stellantis.com/content/dam/stellantis-corporate/archives/fca/analyst-presentations/2018/FCA_June_1_2018_CMD_Maserati_Brand.pdf",
+      "scope": "Official archive PDF returned text across 31 pages matched to local headings and target structure. Screenshot calls did not expose image payload to root, so official pixels were not visually inspected. Text/structure correspondence only, not byte identity.",
+      "pixels_checked": false
+    }
+  ],
+  "topic_evidence": {
+    "sensorial": {
+      "schema_version": 1,
+      "round": "round6-sensorial-breadth",
+      "date": "2026-10-11",
+      "method": "Coverage status and scout text were screened before selection; eight PDF paths were cross-checked against prior round evidence and active selection files. Each original PDF was text-extracted page by page with pdf_scan.py/pypdf (6500-character saved cap per page), then rendered from the original with Poppler at maximum edge 1400 px. Three to five physical pages per PDF were actually viewed in a contact sheet; two selected page PNGs per PDF were individually opened at their rendered resolution. Contact sheet thumbnails are reduced to 450x590 px; individual renders are not source pixel scans and do not establish print/material properties. Text screening, source identity/status and visual observations are recorded separately. No physical products were handled, no fragrance/food was smelled or tasted, and no spaces were visited."
+    },
+    "presentations": {
+      "schema_version": 1,
+      "date": "2026-10-11",
+      "round": "round6-presentations-breadth",
+      "method": "Read original PPTX ZIP/XML for slide structure and properties; import original files with artifact-tool 2.8.91, confirm physical slide counts, render selected full slides to PNG at scale 1.5, actually view every declared contact sheet plus two individual full-slide images per source. This is another renderer, not Microsoft PowerPoint: font/layout differences are possible; no animations, audio or physical materials were inspected. XML/embedded-image extraction alone is preparation, not visual reading."
+    },
+    "typography": {
+      "schema_version": 1,
+      "round": "round6-typography-breadth",
+      "date": "2026-10-11",
+      "method": "先从覆盖台账和text_scout_preparation_only抽取选择关键页，再以Poppler将每份PDF的5个物理页渲成约72dpi缩略图并组成contact sheet，逐份实际目视；从中2页以约165dpi输出单页PNG另行放大目视。缩略页和放大页均保留物理PDF页索引。共8份、40个不同物理页、16个放大视图；属于选页抽读，不是全本通读。机器文字不计视觉阅读。",
+      "sha256_note": "八份来源的完整SHA-256两两不同仅说明文件字节流不同，不证明文本或内容完全不同。"
+    }
+  },
+  "independent_audits": [
+    {
+      "report": "meta/brand-vi-research/round6-investigation.md",
+      "evidence": {
+        "schema_version": 1,
+        "round": 6,
+        "date": "2026-10-11",
+        "reviewer": "root independently rechecking agent-written typography report",
+        "new_source_files": 0,
+        "scope": "Eight existing sources, one actual enlarged original-PDF PNG per source; viewer resized to fit. No full-document independent reading.",
+        "local_sources": [
+          {
+            "absolute_path": "D:/BaiduNetdiskDownload/【刘sir】1000+品牌手册阅览室/1.【总包】1000+品牌手册合集/【手册VI 256】3m_visual_guidelines.pdf",
+            "total_pages": 84,
+            "visually_checked_pages": [
+              22
+            ],
+            "rendered_file": ".tmp/commercial-art-round6/typography/256/zoom-page-022.png",
+            "inspection_method": "Root actually opened single enlarged PNG from original PDF, read visible page and compared to manuscript. Viewer resized original render to fit.",
+            "findings": "Four large 3M Circular Bold/Book upright/italic specimens; left text attributes typeface to Lineto and describes custom-version plan. Footer March 12, 2015; no independent license/installation check."
+          },
+          {
+            "absolute_path": "D:/BaiduNetdiskDownload/【刘sir】1000+品牌手册阅览室/1.【总包】1000+品牌手册合集/【手册VI 742】美国斑马技术zebra 品牌VI手册（版）.pdf",
+            "total_pages": 167,
+            "visually_checked_pages": [
+              155
+            ],
+            "rendered_file": ".tmp/commercial-art-round6/typography/742/zoom-page-155.png",
+            "inspection_method": "Root actually opened single enlarged PNG from original PDF, read visible page and compared to manuscript. Viewer resized original render to fit.",
+            "findings": "Video delivery specifies Pro Res full-resolution MOV, HD1080 MP4 and HD720 MP4; source projects/assets/fonts/plugins listed. Naming link is source material, not followed as instruction."
+          },
+          {
+            "absolute_path": "D:/BaiduNetdiskDownload/【刘sir】1000+品牌手册阅览室/1.【总包】1000+品牌手册合集/【手册VI 384】Digital_Agency_Visual_Identity_Guideline.pdf",
+            "total_pages": 24,
+            "visually_checked_pages": [
+              4
+            ],
+            "rendered_file": ".tmp/commercial-art-round6/typography/384/zoom-page-004.png",
+            "inspection_method": "Root actually opened single enlarged PNG from original PDF, read visible page and compared to manuscript. Viewer resized original render to fit.",
+            "findings": "Large Japanese wordmark at right; left explanation identifies Noto Sans, adjusted spacing/thickness, absence of separate symbol. Source design intent, no usability measurement."
+          },
+          {
+            "absolute_path": "D:/BaiduNetdiskDownload/【刘sir】1000+品牌手册阅览室/1.【总包】1000+品牌手册合集/【手册VI 673】汇丰银行.pdf",
+            "total_pages": 20,
+            "visually_checked_pages": [
+              13
+            ],
+            "rendered_file": ".tmp/commercial-art-round6/typography/673/zoom-page-013.png",
+            "inspection_method": "Root actually opened single enlarged PNG from original PDF, read visible page and compared to manuscript. Viewer resized original render to fit.",
+            "findings": "Pink navigation rail, Univers semibold heading specimen plus multiple Univers weights/italics and Times New Roman upright/italic/bold specimens; GHQ GMO availability/approval text. No font contract inspected."
+          },
+          {
+            "absolute_path": "D:/BaiduNetdiskDownload/【刘sir】1000+品牌手册阅览室/1.【总包】1000+品牌手册合集/【手册VI 846】挪威航空Finnair_Graphics_Guidelines_EN.pdf",
+            "total_pages": 19,
+            "visually_checked_pages": [
+              15
+            ],
+            "rendered_file": ".tmp/commercial-art-round6/typography/846/zoom-page-015.png",
+            "inspection_method": "Root actually opened single enlarged PNG from original PDF, read visible page and compared to manuscript. Viewer resized original render to fit.",
+            "findings": "Amplitude condensed/normal/wide weights and ITC Caslon224; bottom substitutes Helvetica for web, Verdana for Office, Georgia for Caslon. Printed page21 is physical PDF page15; footer updated09.11.2012."
+          },
+          {
+            "absolute_path": "D:/BaiduNetdiskDownload/【刘sir】1000+品牌手册阅览室/1.【总包】1000+品牌手册合集/【手册VI 1238】adidas-runtastic-identity-guidance.pdf",
+            "total_pages": 41,
+            "visually_checked_pages": [
+              13
+            ],
+            "rendered_file": ".tmp/commercial-art-round6/typography/1238/zoom-page-013.png",
+            "inspection_method": "Root actually opened single enlarged PNG from original PDF, read visible page and compared to manuscript. Viewer resized original render to fit.",
+            "findings": "Only ADINEUE PRO Black and Light specimens on this physical page, uppercase/digits; no adihausDIN specimen visible. Do-not-use-as-body/lowercase notes and restrained Black use on website. Correction requested to original report/evidence."
+          },
+          {
+            "absolute_path": "D:/BaiduNetdiskDownload/【刘sir】1000+品牌手册阅览室/1.【总包】1000+品牌手册合集/【手册VI 612】Givergy-Brand-Guidlines-November.pdf",
+            "total_pages": 21,
+            "visually_checked_pages": [
+              17
+            ],
+            "rendered_file": ".tmp/commercial-art-round6/typography/612/zoom-page-017.png",
+            "inspection_method": "Root actually opened single enlarged PNG from original PDF, read visible page and compared to manuscript. Viewer resized original render to fit.",
+            "findings": "Three rows/four columns of colorful human/action photos; lower note explicitly says images not purchased, visual guide only. Reference board, no actual paid asset library verified."
+          },
+          {
+            "absolute_path": "D:/BaiduNetdiskDownload/【刘sir】1000+品牌手册阅览室/1.【总包】1000+品牌手册合集/【手册VI 914】OntarioTechUniversityBrandGuidelines.pdf",
+            "total_pages": 79,
+            "visually_checked_pages": [
+              33
+            ],
+            "rendered_file": ".tmp/commercial-art-round6/typography/914/zoom-page-033.png",
+            "inspection_method": "Root actually opened single enlarged PNG from original PDF, read visible page and compared to manuscript. Viewer resized original render to fit.",
+            "findings": "Four ring/donut charts: top row dark blue branded pattern and striped category; bottom row flat blues/orange/gray. Text allows stripes for differentiation and subtle pattern in large container absent text overlap. Labels and82% are sample/source information, not independent statistics."
+          }
+        ]
+      }
+    },
+    {
+      "report": "meta/brand-vi-research/round6-8-audit.md",
+      "evidence": {
+        "schema_version": 1,
+        "date": "2026-10-11",
+        "round": "round6-8-independent-audit",
+        "audit_scope": "One independently reopened single-page rendered image for each source in round6 sensorial (8), round6 presentations (8), round7 sensorial (8), and round8 sensorial (12 main samples plus one supplementary same-brand BABYCARE PDF), 37 sources total. Round6 typography is excluded and was independently checked by root.",
+        "method": "Selected the first page already declared as an individually opened full-page render in each source evidence file, then reopened that exact PNG for this independent visual audit. Original absolute paths, physical PDF pages/slide indices, source identity, and the exact rendered image path are preserved. Contact-sheet viewing and text scouting are not counted as this audit page.",
+        "limitations": [
+          "PPTX slides were rendered with artifact-tool rather than Microsoft PowerPoint; visual audit concerns images, content zones, and spatial relationships only. Maserati slide 19 exhibits character wrapping/spacing artifacts, so original typography is not assessed.",
+          "Manual content and authorship claims remain source statements unless the reviewed page itself provides direct, limited evidence; metadata and page visuals do not establish authorship, production, deployment, performance, or sensory effects.",
+          "Round8 BABYCARE PDF is a supplementary same-brand comparison file and is not counted as one of the twelve main samples."
+        ],
+        "review_count": 37,
+        "reviews": [
+          {
+            "group": "round6-sensorial",
+            "report": "meta/brand-vi-research/round6-sensorial-breadth.md",
+            "catalog_id": null,
+            "name": null,
+            "role": null,
+            "source_id_from_path": "a60ebf8dda07e438",
+            "source_id": null,
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【必看050】阿那亚品牌手册.pdf",
+            "total_pages_or_slides": 27,
+            "independently_rechecked_index": 11,
+            "index_unit": "PDF physical page",
+            "actual_rendered_page": ".tmp/commercial-art-round6/sensorial/aranya/page-011.png",
+            "recheck_method": "Independent single-page PNG opened and visually checked. Scope is only the listed physical page; no extra whole-document coverage is claimed.",
+            "source_identity": "封面标注 Brand Manual 2021；PDF元数据显示InDesign 15.1创建于2021-12，之后由iLovePDF于2024-07保存。未见个人作者、设计团队、审批状态或官方发布链接；因此仅称所存品牌手册，不独立认证其当前官方性。",
+            "visual_observation": "p11并排放UCCA沙丘美术馆海岸航拍与圆形下沉艺术空间：左侧浅沙/海水占大面积，右侧灰阶阶梯向中心人物收拢；页脚分别标沙丘美术馆与艺术中心。",
+            "review_result": "与稿中景别和人物比例描述相符；只证页面呈现，不证场地实施或体验。"
+          },
+          {
+            "group": "round6-sensorial",
+            "report": "meta/brand-vi-research/round6-sensorial-breadth.md",
+            "catalog_id": null,
+            "name": null,
+            "role": null,
+            "source_id_from_path": "e547faba55464687",
+            "source_id": null,
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 954】全季4.0标准手册-优化版.pdf",
+            "total_pages_or_slides": 143,
+            "independently_rechecked_index": 90,
+            "index_unit": "PDF physical page",
+            "actual_rendered_page": ".tmp/commercial-art-round6/sensorial/ji-hotel/page-090.png",
+            "recheck_method": "Independent single-page PNG opened and visually checked. Scope is only the listed physical page; no extra whole-document coverage is claimed.",
+            "source_identity": "《全季酒店设计标准手册 V4.0》，封面/目录自标版本；PDF元数据显示InDesign创建时间2020-01-03。未见单独署名的设计作者或批准记录；按酒店设计标准文件读取，不据此确认其后续门店执行。",
+            "visual_observation": "p90左半是带字母标注的健身/洗衣空间效果图，右半将A至G墙布、木饰面、乳胶漆、石材、地面和金属膜拆为小样。",
+            "review_result": "与稿中效果图/材料目录对照相符；不能替代实体色板或施工记录。"
+          },
+          {
+            "group": "round6-sensorial",
+            "report": "meta/brand-vi-research/round6-sensorial-breadth.md",
+            "catalog_id": null,
+            "name": null,
+            "role": null,
+            "source_id_from_path": "f3de1a09450a480c",
+            "source_id": null,
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1265】局气.pdf",
+            "total_pages_or_slides": 54,
+            "independently_rechecked_index": 8,
+            "index_unit": "PDF physical page",
+            "actual_rendered_page": ".tmp/commercial-art-round6/sensorial/juqi/page-008.png",
+            "recheck_method": "Independent single-page PNG opened and visually checked. Scope is only the listed physical page; no extra whole-document coverage is claimed.",
+            "source_identity": "PDF题名为局气案例文章《从胡同小店到商场人气王，我们从局气身上学到了什么？》；元数据带有“更多方案关注公众号：高端品牌方案库”，创建于2024-10并于2025-01保存；未见品牌方或个人作者署名，不按正式品牌手册处理。",
+            "visual_observation": "p8两张暗调餐厅照片保留开放顶面、砖墙、木桌和暖黄灯箱；右侧竹编/鼓面格架内部透光，后景仍可读。",
+            "review_result": "支持场景光线与陈列描述；来源身份仍是未见作者署名的案例文章。"
+          },
+          {
+            "group": "round6-sensorial",
+            "report": "meta/brand-vi-research/round6-sensorial-breadth.md",
+            "catalog_id": null,
+            "name": null,
+            "role": null,
+            "source_id_from_path": "2b6560b8f7e75f91",
+            "source_id": null,
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1264】徽六瓜片.pdf",
+            "total_pages_or_slides": 68,
+            "independently_rechecked_index": 43,
+            "index_unit": "PDF physical page",
+            "actual_rendered_page": ".tmp/commercial-art-round6/sensorial/huiliu/page-043.png",
+            "recheck_method": "Independent single-page PNG opened and visually checked. Scope is only the listed physical page; no extra whole-document coverage is claimed.",
+            "source_identity": "《徽六瓜片》品牌升级案例文章。p.1自列品牌总监、设计师、插画、空间设计、摄影、文案及编辑人员；文件元数据关键词指向方案库，创建于2024-10并于2025-01保存。所列人员为文件自述，未独立核实其合同/最终批准身份。",
+            "visual_observation": "p43蓝色台面上斜置开窗礼盒，三只金属罐和单罐样品重复出现，纸盒与台面都有反射；页内自述“潜香5000”系列及购买力主张。",
+            "review_result": "图像形式与稿中包装样图相符；页内市场/产品主张不能由渲染页验证。"
+          },
+          {
+            "group": "round6-sensorial",
+            "report": "meta/brand-vi-research/round6-sensorial-breadth.md",
+            "catalog_id": null,
+            "name": null,
+            "role": null,
+            "source_id_from_path": "c76f88b7094680fa",
+            "source_id": null,
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1269】勤劳毛巾厂.pdf",
+            "total_pages_or_slides": 18,
+            "independently_rechecked_index": 5,
+            "index_unit": "PDF physical page",
+            "actual_rendered_page": ".tmp/commercial-art-round6/sensorial/qinlao/page-005.png",
+            "recheck_method": "Independent single-page PNG opened and visually checked. Scope is only the listed physical page; no extra whole-document coverage is claimed.",
+            "source_identity": "封面自称“容品牌：勤劳毛巾厂—中式美学毛巾第一品牌全案＆包装”；未见个人作者、产品批准版、生产批次或量产记录。按案例/方案资料描述，不断言毛巾和包装已按图完成生产。",
+            "visual_observation": "p5上半为4列×3行的毛巾色面，下半按色系排列包装盒和毛巾样品，绒圈纹理可见，背景留白。",
+            "review_result": "支持色阶、纹理和包装并置的观察；“100条棉花1条毛巾”等文案为来源主张。"
+          },
+          {
+            "group": "round6-sensorial",
+            "report": "meta/brand-vi-research/round6-sensorial-breadth.md",
+            "catalog_id": null,
+            "name": null,
+            "role": null,
+            "source_id_from_path": "70c0f78af9bcd970",
+            "source_id": null,
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【必看079】宝格丽BVLGARI线下门店.pdf",
+            "total_pages_or_slides": 14,
+            "independently_rechecked_index": 3,
+            "index_unit": "PDF physical page",
+            "actual_rendered_page": ".tmp/commercial-art-round6/sensorial/bulgari-spa/page-003.png",
+            "recheck_method": "Independent single-page PNG opened and visually checked. Scope is only the listed physical page; no extra whole-document coverage is claimed.",
+            "source_identity": "14页双语宝格丽酒店上海 SPA 服务册；p.3称其介绍上海宝格丽 SPA，内容含身体护理、面部护理、价格和SPA礼仪，并出现La Mer品牌项目。PDF/X-1a，metadata以Illustrator CS6生成、无署名作者和可确认版本日期；未按VI手册处理。",
+            "visual_observation": "p3左侧对称入口以红棕竖木格栅和两扇木门框住浅石材背景，细长桌与绿植位于中央；右侧留白排中英文介绍。",
+            "review_result": "与稿中入口/说明分栏相符；文案所称服务质量并非本页视觉证据。"
+          },
+          {
+            "group": "round6-sensorial",
+            "report": "meta/brand-vi-research/round6-sensorial-breadth.md",
+            "catalog_id": null,
+            "name": null,
+            "role": null,
+            "source_id_from_path": "86e1752007c66c57",
+            "source_id": null,
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1244】迪士尼50周年 品牌VI手册.pdf",
+            "total_pages_or_slides": 60,
+            "independently_rechecked_index": 2,
+            "index_unit": "PDF physical page",
+            "actual_rendered_page": ".tmp/commercial-art-round6/sensorial/disney50/page-002.png",
+            "recheck_method": "Independent single-page PNG opened and visually checked. Scope is only the listed physical page; no extra whole-document coverage is claimed.",
+            "source_identity": "封面标注 Walt Disney World 50th Celebration Guidelines / April 2021，无个人作者署名；PDF元数据创建于2021-04，后经iText保存。迪士尼官方员工站同期文章把周年名牌描述为带虹彩与金色细节，见web_sources；该交叉核验用于身份而非图像证据。",
+            "visual_observation": "p2六幅商品/食品应用图并列：帽子、衣服、气球、甜点等都带彩虹虹彩层；左侧规则文字写明印刷技术无法实现该效果。",
+            "review_result": "身份与虹彩应用范围相符；印刷效果只能视为手册陈述，未看实体样片。"
+          },
+          {
+            "group": "round6-sensorial",
+            "report": "meta/brand-vi-research/round6-sensorial-breadth.md",
+            "catalog_id": null,
+            "name": null,
+            "role": null,
+            "source_id_from_path": "2d4173c729fbb1af",
+            "source_id": null,
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 528】SMN香水品牌手册.pdf",
+            "total_pages_or_slides": 98,
+            "independently_rechecked_index": 25,
+            "index_unit": "PDF physical page",
+            "actual_rendered_page": ".tmp/commercial-art-round6/sensorial/smn/page-025.png",
+            "recheck_method": "Independent single-page PNG opened and visually checked. Scope is only the listed physical page; no extra whole-document coverage is claimed.",
+            "source_identity": "中文Santa Maria Novella品牌/产品介绍，98页；PDF元数据创建于2022-04，2023-07保存，无作者或品牌批准版信息。p.3历史说法及“英国女王/好莱坞”出处注明来源为媒体，p.13图片标注电影/剧集截帧；因此视为产品介绍资料，不作为官方品牌史或功效资料。",
+            "visual_observation": "p25左侧植物木质背景中的大瓶生活照，右侧白底缩小瓶图、产品名/容量/价格和功效文案；标示250ml/595 RMB。",
+            "review_result": "与稿中氛围照/信息型商品照分工一致；功效文字和香味不可由图像证明。"
+          },
+          {
+            "group": "round6-presentations-breadth",
+            "report": "meta/brand-vi-research/round6-presentations-breadth.md",
+            "catalog_id": "必看017",
+            "name": null,
+            "role": null,
+            "source_id_from_path": "196b335ebc1dc46e",
+            "source_id": null,
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【必看017】MLB品牌手册.pptx",
+            "total_pages_or_slides": 72,
+            "independently_rechecked_index": 15,
+            "index_unit": "slide",
+            "actual_rendered_page": ".tmp/commercial-art-round6/presentations/017/slide-015.png",
+            "recheck_method": "Independent single-slide PNG opened and visually checked; renderer is artifact-tool, not Microsoft PowerPoint. No conclusion on original font metrics/layout from renderer substitutions.",
+            "source_identity": "MLB品牌介绍与产品/门店展示；72张存储幻灯片，创建属性2023-11-10不视为所有内容制作日期。未核到整体设计作者。",
+            "visual_observation": "s15一张大广角店内照配右侧两张局部照；宝蓝展示壁龛夹住入口视线，中央有铜色手套形座椅，服饰和展示区沿通道展开。",
+            "review_result": "与稿中门店分区与蓝色/铜色视觉焦点相符。"
+          },
+          {
+            "group": "round6-presentations-breadth",
+            "report": "meta/brand-vi-research/round6-presentations-breadth.md",
+            "catalog_id": "必看073",
+            "name": null,
+            "role": null,
+            "source_id_from_path": "0c09093dcfa62df7",
+            "source_id": null,
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【必看073】奈雪の茶 品牌手册.pptx",
+            "total_pages_or_slides": 31,
+            "independently_rechecked_index": 8,
+            "index_unit": "slide",
+            "actual_rendered_page": ".tmp/commercial-art-round6/presentations/073/slide-008.png",
+            "recheck_method": "Independent single-slide PNG opened and visually checked; renderer is artifact-tool, not Microsoft PowerPoint. No conclusion on original font metrics/layout from renderer substitutions.",
+            "source_identity": "31张旧版奈雪の茶/NESNO品牌介绍；文件创建2017、修改2022只作属性线索，不能据此确认品牌发布版次。元数据用户名不等于设计署名。",
+            "visual_observation": "s8金色方框承载“奈雪倡导/记忆”的品牌信息，右侧并置明亮茶饮空间和甜点/花艺桌面照，下方写“时尚、品质生活 / Lifestyle Space + High-quality Tea & Bread”。",
+            "review_result": "与稿对生活方式空间及茶/面包内容并置的描述相符；文件版次仍按元数据有限线索处理。"
+          },
+          {
+            "group": "round6-presentations-breadth",
+            "report": "meta/brand-vi-research/round6-presentations-breadth.md",
+            "catalog_id": "必看089",
+            "name": null,
+            "role": null,
+            "source_id_from_path": "f7eac06d4f5803d6",
+            "source_id": null,
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【必看089】玛莎拉蒂品牌介绍.pptx",
+            "total_pages_or_slides": 31,
+            "independently_rechecked_index": 19,
+            "index_unit": "slide",
+            "actual_rendered_page": ".tmp/commercial-art-round6/presentations/089/slide-019.png",
+            "recheck_method": "Independent single-slide PNG opened and visually checked; renderer is artifact-tool, not Microsoft PowerPoint. No conclusion on original font metrics/layout from renderer substitutions.",
+            "source_identity": "31张玛莎拉蒂商业介绍，与Stellantis官方档案中2018-06-01 FCA投资者日Maserati演示的文本/结构相符；未证明文件字节相同。s31的2022数字是当时愿景目标。",
+            "visual_observation": "s19四格图分别呈现皮革座椅、红色整车、格栅和发动机细节，配Premium Materials、Customization、Italian Craftsmanship、Incredible Performance标签；该PNG英语字母有明显错位/断行。",
+            "review_result": "图像景别与标签可核；仅核页面图像和分区，不据此评价原PPTX字体、字距或排版。"
+          },
+          {
+            "group": "round6-presentations-breadth",
+            "report": "meta/brand-vi-research/round6-presentations-breadth.md",
+            "catalog_id": "必看137",
+            "name": null,
+            "role": null,
+            "source_id_from_path": "53aea68bbf04226e",
+            "source_id": null,
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【必看137】泸州老窖品牌手册.pptx",
+            "total_pages_or_slides": 43,
+            "independently_rechecked_index": 14,
+            "index_unit": "slide",
+            "actual_rendered_page": ".tmp/commercial-art-round6/presentations/137/slide-014.png",
+            "recheck_method": "Independent single-slide PNG opened and visually checked; renderer is artifact-tool, not Microsoft PowerPoint. No conclusion on original font metrics/layout from renderer substitutions.",
+            "source_identity": "文件名泸州老窖，实际43张主要为国窖1573册页/跨页影像；创建修改2024-10-24不能证明原创制作日期。未核完整署名与版本。",
+            "visual_observation": "s14左侧深蓝块含竖排金白字与圆形“地”字章，右侧白底以水形曲线连接泸州、钱塘江大桥、玛雅文明等地名图钉，底部中英双栏说明。",
+            "review_result": "与稿中“抽象水形联想，不是精确地图”一致。"
+          },
+          {
+            "group": "round6-presentations-breadth",
+            "report": "meta/brand-vi-research/round6-presentations-breadth.md",
+            "catalog_id": "手册VI 1007",
+            "name": null,
+            "role": null,
+            "source_id_from_path": "621830bac3d567ed",
+            "source_id": null,
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1007】霸王茶姬品牌手册PPT.pptx",
+            "total_pages_or_slides": 14,
+            "independently_rechecked_index": 8,
+            "index_unit": "slide",
+            "actual_rendered_page": ".tmp/commercial-art-round6/presentations/1007/slide-008.png",
+            "recheck_method": "Independent single-slide PNG opened and visually checked; renderer is artifact-tool, not Microsoft PowerPoint. No conclusion on original font metrics/layout from renderer substitutions.",
+            "source_identity": "14张霸王茶姬品牌介绍，属性创建2023-08-30且作者字段PING HE；该字段不足以证明摄影/包装/服饰设计署名。未核制作/使用状态。",
+            "visual_observation": "s8右侧人像拿紫红饮品，另在右缘放大同类杯体；浅灰绿背景、红色品牌头像和标题构成品牌产品页。",
+            "review_result": "与稿中人物尺度与商品尺度并置相符；口感/功效只作来源文案。"
+          },
+          {
+            "group": "round6-presentations-breadth",
+            "report": "meta/brand-vi-research/round6-presentations-breadth.md",
+            "catalog_id": "手册VI 1010",
+            "name": null,
+            "role": null,
+            "source_id_from_path": "5ed6202842dc3bec",
+            "source_id": null,
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1010】BABYCARE母婴品牌手册.pptx",
+            "total_pages_or_slides": 18,
+            "independently_rechecked_index": 9,
+            "index_unit": "slide",
+            "actual_rendered_page": ".tmp/commercial-art-round6/presentations/1010/slide-009.png",
+            "recheck_method": "Independent single-slide PNG opened and visually checked; renderer is artifact-tool, not Microsoft PowerPoint. No conclusion on original font metrics/layout from renderer substitutions.",
+            "source_identity": "18张BABYCARE品牌宣传/招商资料，属性创建2023-11-10；经营排名与成绩未经独立核验。与另存26页PDF存在内容重合和补充，作为内容关系保留。",
+            "visual_observation": "s9“Brand Power”页用多栏拼图展示婴儿、摇椅、喂养用品和浅色卧室/浴室产品，整体以低饱和绿、粉和暖灰分区。",
+            "review_result": "与稿中的BABYCARE产品拼图观察相符；页面不验证经营排名或销量。"
+          },
+          {
+            "group": "round6-presentations-breadth",
+            "report": "meta/brand-vi-research/round6-presentations-breadth.md",
+            "catalog_id": "手册VI 216",
+            "name": null,
+            "role": null,
+            "source_id_from_path": "b44048c4d2987248",
+            "source_id": null,
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 216】MeSmooth品牌手册.pptx",
+            "total_pages_or_slides": 47,
+            "independently_rechecked_index": 28,
+            "index_unit": "slide",
+            "actual_rendered_page": ".tmp/commercial-art-round6/presentations/216/slide-028.png",
+            "recheck_method": "Independent single-slide PNG opened and visually checked; renderer is artifact-tool, not Microsoft PowerPoint. No conclusion on original font metrics/layout from renderer substitutions.",
+            "source_identity": "47张MeSmooth产品营销资料，多页由幻灯片背景图片构成，不能以零文本/零普通图片对象判为空页。文件创建2019、修改2022；内容时间线含2021。",
+            "visual_observation": "s28将美容设备、持设备女性和五条编号卖点放在橙色/黄色背景上，蓝色产品标牌与发饰呼应；标题栏写“核心爆款”。",
+            "review_result": "图像关系与稿相符；功效卖点为来源宣传主张，不是验证结果。"
+          },
+          {
+            "group": "round6-presentations-breadth",
+            "report": "meta/brand-vi-research/round6-presentations-breadth.md",
+            "catalog_id": "手册VI 253",
+            "name": null,
+            "role": null,
+            "source_id_from_path": "44143b1b1f63f37a",
+            "source_id": null,
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 253】包小姐与鞋先生品牌手册.pptx",
+            "total_pages_or_slides": 45,
+            "independently_rechecked_index": 19,
+            "index_unit": "slide",
+            "actual_rendered_page": ".tmp/commercial-art-round6/presentations/253/slide-019.png",
+            "recheck_method": "Independent single-slide PNG opened and visually checked; renderer is artifact-tool, not Microsoft PowerPoint. No conclusion on original font metrics/layout from renderer substitutions.",
+            "source_identity": "45张包小姐与鞋先生介绍，属性创建2023-11-10不等于所列系列发行时间。Matisse灵感为资料自述，未核到具体原作和采用关系。",
+            "visual_observation": "s19横向四栏反复使用亮蓝服装/鞋包和白蓝摄影背景，模特部分出框；下方将蓝色航程与太空意象写成系列叙述。",
+            "review_result": "与稿中的蓝色服饰系列/太空联想相符；Matisse来源与采用关系仍按稿件未核边界。"
+          },
+          {
+            "group": "round7-sensorial",
+            "report": "meta/brand-vi-research/round7-sensorial-breadth.md",
+            "catalog_id": null,
+            "name": null,
+            "role": null,
+            "source_id_from_path": "55dc691a93a34157",
+            "source_id": null,
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【必看190】摩托罗拉Motorola-品牌VI手册.pdf",
+            "total_pages_or_slides": 288,
+            "independently_rechecked_index": 73,
+            "index_unit": "PDF physical page",
+            "actual_rendered_page": ".tmp/commercial-art-round7/sensorial/motorola/page-073.png",
+            "recheck_method": "Independent single-page PNG opened and visually checked. Scope is only the listed physical page; no extra whole-document coverage is claimed.",
+            "source_identity": "封面标注 Version 2.0 / July 2021；末页称 Motorola Company ©2021-06，并写明仅限 Motorola 团队和认证合作方查阅。PDF元数据为 InDesign 16.1、2021-07 创建，未见个人作者或设计机构署名；身份依据是文件内部版本和版权行，未另行核对当前官方版本。",
+            "visual_observation": "p73深海军蓝底上以珊瑚红WATCHOUTS标题、左侧拍摄条件目录和三幅红叉照片组成反例页；说明分别针对烈日、偏绿夜景和灰混凝土环境。",
+            "review_result": "与稿中拍摄禁例和光线/地点条件相符；只是指南规则，不是品牌现行采用效果。"
+          },
+          {
+            "group": "round7-sensorial",
+            "report": "meta/brand-vi-research/round7-sensorial-breadth.md",
+            "catalog_id": null,
+            "name": null,
+            "role": null,
+            "source_id_from_path": "4f0fd57ec705722e",
+            "source_id": null,
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【必看095】飞利浦Philips品牌指导手册.pdf",
+            "total_pages_or_slides": 174,
+            "independently_rechecked_index": 65,
+            "index_unit": "PDF physical page",
+            "actual_rendered_page": ".tmp/commercial-art-round7/sensorial/philips/page-065.png",
+            "recheck_method": "Independent single-page PNG opened and visually checked. Scope is only the listed physical page; no extra whole-document coverage is claimed.",
+            "source_identity": "封面标注 Philips brand guidelines / April 2015；PDF元数据为 InDesign CS6、2015-04 创建，2022-12 经 PDF Security Shell 修改。p.89标注该摄影故事的图片署名 Dario Mitidieri；未见整册个人编写者、审批签章或当前使用说明。",
+            "visual_observation": "p65标题“The photography levels”，七个编号方图从使用体验、互动、产品在场、情感结果、独立产品、产品细节到肖像，左文说明混合层级可形成编辑感。",
+            "review_result": "稿对七类摄影内容组织的概括得到单页支持；文字目标未转述为测试结果。"
+          },
+          {
+            "group": "round7-sensorial",
+            "report": "meta/brand-vi-research/round7-sensorial-breadth.md",
+            "catalog_id": null,
+            "name": null,
+            "role": null,
+            "source_id_from_path": "4f333c9b8314f8c8",
+            "source_id": null,
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【必看030】理想汽车8周年品牌书 .pdf",
+            "total_pages_or_slides": 146,
+            "independently_rechecked_index": 74,
+            "index_unit": "PDF physical page",
+            "actual_rendered_page": ".tmp/commercial-art-round7/sensorial/ideal-auto/page-074.png",
+            "recheck_method": "Independent single-page PNG opened and visually checked. Scope is only the listed physical page; no extra whole-document coverage is claimed.",
+            "source_identity": "文件名与p.2目录称《理想汽车8周年品牌书》；p.1仅有页码，检查页未见个人作者、设计公司或版次。PDF元数据显示 InDesign 18.3 于2023-06创建，2024-08由 iLovePDF 保存。按品牌/技术叙述书记录，不认证其发行渠道、性能陈述或当前产品状态。",
+            "visual_observation": "p74上方宽幅是乘客在车内看向全景窗外山景的照片，下方标题称给用户真实风景和柔润光线，正文以产品/研发人员引语解释天窗方案。",
+            "review_result": "稿对场景与产品说明的描述相符；技术/用户体验仍为书内引语，未独立核验。"
+          },
+          {
+            "group": "round7-sensorial",
+            "report": "meta/brand-vi-research/round7-sensorial-breadth.md",
+            "catalog_id": null,
+            "name": null,
+            "role": null,
+            "source_id_from_path": "cdbe73b17b1b9aef",
+            "source_id": null,
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【必看140】pidan品牌手册规范旧版.pdf",
+            "total_pages_or_slides": 63,
+            "independently_rechecked_index": 9,
+            "index_unit": "PDF physical page",
+            "actual_rendered_page": ".tmp/commercial-art-round7/sensorial/pidan/page-009.png",
+            "recheck_method": "Independent single-page PNG opened and visually checked. Scope is only the listed physical page; no extra whole-document coverage is claimed.",
+            "source_identity": "首页为多语种 Products Manual / 产品手册并列“Live with pet better”；未见版本号、日期或设计者。PDF元数据为 InDesign CC 13.0、2018-08创建。文件名称“旧版”，但这个状态来自文件收录标题，未得到品牌方确认。",
+            "visual_observation": "p9以白底列出猫砂垫全貌、突点近图、卷起状态和表面微距，旁列尺寸49.5×34.7cm及材料/产品说明。",
+            "review_result": "与稿中用整体、结构近景和卷收图讲产品的观察相符；清洁、耐用等仍为厂商文案。"
+          },
+          {
+            "group": "round7-sensorial",
+            "report": "meta/brand-vi-research/round7-sensorial-breadth.md",
+            "catalog_id": null,
+            "name": null,
+            "role": null,
+            "source_id_from_path": "0607fa23ccf01127",
+            "source_id": null,
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【必看013】lululemon品牌手册.pdf",
+            "total_pages_or_slides": 219,
+            "independently_rechecked_index": 105,
+            "index_unit": "PDF physical page",
+            "actual_rendered_page": ".tmp/commercial-art-round7/sensorial/lululemon/page-105.png",
+            "recheck_method": "Independent single-page PNG opened and visually checked. Scope is only the listed physical page; no extra whole-document coverage is claimed.",
+            "source_identity": "p.1标注 lululemon Brand Identity Guidelines，August 31, 2020，Document Version 1.0；PDF元数据同日以 InDesign 15.1 创建，未见作者署名。版本信息是文档内标记，不代表当前仍使用此版本。",
+            "visual_observation": "p105顶部大图是运动者前屈拉伸，底部将CORE与SWEAT分栏，分别配Dynamic Perspective、Close Proximity、Movement、Location、Activity等小图标签。",
+            "review_result": "与稿中把摄影变量组合成活动/地点框架的说法相符；人物照片不证明穿着性能。"
+          },
+          {
+            "group": "round7-sensorial",
+            "report": "meta/brand-vi-research/round7-sensorial-breadth.md",
+            "catalog_id": null,
+            "name": null,
+            "role": null,
+            "source_id_from_path": "3ab1666b93d36308",
+            "source_id": null,
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【必看042】麦当劳_McDonalds-全球推广手册.pdf",
+            "total_pages_or_slides": 10,
+            "independently_rechecked_index": 7,
+            "index_unit": "PDF physical page",
+            "actual_rendered_page": ".tmp/commercial-art-round7/sensorial/mcdonalds/page-007.png",
+            "recheck_method": "Independent single-page PNG opened and visually checked. Scope is only the listed physical page; no extra whole-document coverage is claimed.",
+            "source_identity": "p.1标注 Feel-Good Design Cheatsheets，September 2019，ver.1.2、©2019 McDonald’s；p.2称该设计系统取代Golden Arches Code此前一部分指导，同时声明政策标准另行更新。PDF首页指向 design.mcdonalds.com；元数据为 InDesign 14.0、2019-09创建。无个人作者署名。",
+            "visual_observation": "p7食物摄影页把大幅汉堡、薯条/冰淇淋/沙拉小图、道具材料和“不使用”道具样本分栏；文字强调食品置于包装纸上及自然光。",
+            "review_result": "与稿中食品摄影布景/道具规则相符；是规范页而非厨房实拍流程。"
+          },
+          {
+            "group": "round7-sensorial",
+            "report": "meta/brand-vi-research/round7-sensorial-breadth.md",
+            "catalog_id": null,
+            "name": null,
+            "role": null,
+            "source_id_from_path": "dc164788eeae5733",
+            "source_id": null,
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【必看094】芝华士威士忌CHIVAS REGAL 18 品牌VI手册.pdf",
+            "total_pages_or_slides": 16,
+            "independently_rechecked_index": 10,
+            "index_unit": "PDF physical page",
+            "actual_rendered_page": ".tmp/commercial-art-round7/sensorial/chivas/page-010.png",
+            "recheck_method": "Independent single-page PNG opened and visually checked. Scope is only the listed physical page; no extra whole-document coverage is claimed.",
+            "source_identity": "p.2页眉写Updated April 2005；PDF元数据标题Chivas18_brand_manual，InDesign CS 3.0.1于2005-04创建、2012-03修改。文件文字建议去ScotchNet核对 edition date 和最新 artwork；未见个人作者/设计机构名。仅记录所存历史版指南。",
+            "visual_observation": "p10用暗红黑底展示Chivas 18酒瓶、巨大的18和填有木纹质感的CHIVAS字母；右侧说明branding device沿用Chivas 12基础但需数字18，并限制轮廓版工艺。",
+            "review_result": "支持稿对字母填充和数字设备的描述；烫金/压纹等为页面规则，不是实体工艺样本。"
+          },
+          {
+            "group": "round7-sensorial",
+            "report": "meta/brand-vi-research/round7-sensorial-breadth.md",
+            "catalog_id": null,
+            "name": null,
+            "role": null,
+            "source_id_from_path": "ce719c54060f79f7",
+            "source_id": null,
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【必看213】施华洛世奇Swarovski 品牌手册 Swarovski.pdf",
+            "total_pages_or_slides": 129,
+            "independently_rechecked_index": 17,
+            "index_unit": "PDF physical page",
+            "actual_rendered_page": ".tmp/commercial-art-round7/sensorial/swarovski/page-017.png",
+            "recheck_method": "Independent single-page PNG opened and visually checked. Scope is only the listed physical page; no extra whole-document coverage is claimed.",
+            "source_identity": "封面标题为 Innovations and Inspirations / Fall Winter 2022/23；末页写Valid from September 2021、©2021 D. Swarovski Distribution GmbH，并提示内容可能变更及图片色彩/效果偏差。未见个人作者署名；按带有效期说明的品牌产品目录/趋势手册记录。",
+            "visual_observation": "p17并列一块含琥珀晶石、编织线和暗色布面的竖向样片与重复几何图形样片，正文分Hotfix/Gluing及Hotfix/Sewing两类应用。",
+            "review_result": "与稿中材料/服装应用拼样相符；不能从截图确认真实触感或最终成品。"
+          },
+          {
+            "group": "round8-sensorial",
+            "report": "meta/brand-vi-research/round8-sensorial-breadth.md",
+            "catalog_id": null,
+            "name": "【手册VI 738】美的集团电商VIS系统修订版（定稿）",
+            "role": "main_sample",
+            "source_id_from_path": null,
+            "source_id": "fe87cdf19404ae5b",
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 738】美的集团电商VIS系统修订版（定稿）.pdf",
+            "total_pages_or_slides": 53,
+            "independently_rechecked_index": 25,
+            "index_unit": "PDF physical page",
+            "actual_rendered_page": ".tmp/commercial-art-round8/sensorial/sources/fe87cdf19404ae5b/scan/page-025.png",
+            "recheck_method": "Independent single-page PNG opened and visually checked. Scope is only the listed physical page; no extra whole-document coverage is claimed.",
+            "source_identity": {
+              "file_title": "未命名 -1",
+              "metadata_creation_date": "2014-02-14",
+              "metadata_modified_date": "2014-02-14",
+              "metadata_author": "Administrator",
+              "creator": "CorelDRAW X6",
+              "document_type": "电商视觉规范/页面结构规范",
+              "identity_note": "文件名自称修订版（定稿）；物理页25展示店招尺寸和固定/可变区，物理页33展示详情页结构模板。"
+            },
+            "visual_observation": "p25“店招”页把主标、店名、广告位、促销角标、产品图和导航区编号标尺寸，左右同时给旗舰店与专卖店示例，并画出固定/可变区域。",
+            "review_result": "与稿中店招模块化和店名/促销可变范围相符；来源名自称定稿，日期为元数据，未验证现行平台使用。"
+          },
+          {
+            "group": "round8-sensorial",
+            "report": "meta/brand-vi-research/round8-sensorial-breadth.md",
+            "catalog_id": null,
+            "name": "【手册VI 1078】盒马鲜生品牌手册（pdf 29p）",
+            "role": "main_sample",
+            "source_id_from_path": null,
+            "source_id": "d94742947e5155fa",
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1078】盒马鲜生品牌手册（pdf 29p）.pdf",
+            "total_pages_or_slides": 29,
+            "independently_rechecked_index": 15,
+            "index_unit": "PDF physical page",
+            "actual_rendered_page": ".tmp/commercial-art-round8/sensorial/sources/d94742947e5155fa/scan/page-015.png",
+            "recheck_method": "Independent single-page PNG opened and visually checked. Scope is only the listed physical page; no extra whole-document coverage is claimed.",
+            "source_identity": {
+              "file_title": "20220721_盒马鲜生手册",
+              "metadata_creation_date": "2022-07-21",
+              "metadata_modified_date": "2024-08-23",
+              "metadata_author": "未列",
+              "creator": "Adobe Illustrator 26.3 (Macintosh)",
+              "document_type": "品牌介绍与零售叙述",
+              "identity_note": "自有品牌、花园门店、居民消费场景和内容营销被放在同一本品牌手册内；未见单独施工规范。"
+            },
+            "visual_observation": "p15深蓝侧栏列出坚果、饮用水、五谷杂粮等类别图标；亮蓝半圆背景上并置盒马乳品、饮品、零食和洗护包装。",
+            "review_result": "与稿中产品系列及类别归纳相符；不是门店陈列施工页。"
+          },
+          {
+            "group": "round8-sensorial",
+            "report": "meta/brand-vi-research/round8-sensorial-breadth.md",
+            "catalog_id": null,
+            "name": "【手册VI 566】wow colour新版品牌手册",
+            "role": "main_sample",
+            "source_id_from_path": null,
+            "source_id": "7a5a4a7d8be38271",
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 566】wow colour新版品牌手册.pdf",
+            "total_pages_or_slides": 51,
+            "independently_rechecked_index": 14,
+            "index_unit": "PDF physical page",
+            "actual_rendered_page": ".tmp/commercial-art-round8/sensorial/sources/7a5a4a7d8be38271/scan/page-014.png",
+            "recheck_method": "Independent single-page PNG opened and visually checked. Scope is only the listed physical page; no extra whole-document coverage is claimed.",
+            "source_identity": {
+              "file_title": "wow colour新版品牌手册_0415-印刷版_预览",
+              "metadata_creation_date": "2022-04-15",
+              "metadata_modified_date": "2022-08-19",
+              "metadata_author": "未列",
+              "creator": "Adobe Illustrator 25.0 (Windows)",
+              "document_type": "品牌手册、零售空间与购物体验图像案例",
+              "identity_note": "包含门店视觉渲染、陈列和顾客购物照片，并有品牌发展时间线。"
+            },
+            "visual_observation": "p14“陈列”页以柜台长幅照片展示醒目女性广告、彩妆产品排面、品牌陈列台和店内环境；页上称以新陈列凸显品牌调性。",
+            "review_result": "与稿中人像广告和货架共同构成视觉墙的判断相符；页内“突出调性”为品牌/案例自述。"
+          },
+          {
+            "group": "round8-sensorial",
+            "report": "meta/brand-vi-research/round8-sensorial-breadth.md",
+            "catalog_id": null,
+            "name": "【手册VI 1025】品牌手册丨MARSMART火星宠物超市品牌介绍",
+            "role": "main_sample",
+            "source_id_from_path": null,
+            "source_id": "122196a9c50518dd",
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1025】品牌手册丨MARSMART火星宠物超市品牌介绍.pdf",
+            "total_pages_or_slides": 19,
+            "independently_rechecked_index": 6,
+            "index_unit": "PDF physical page",
+            "actual_rendered_page": ".tmp/commercial-art-round8/sensorial/sources/122196a9c50518dd/scan/page-006.png",
+            "recheck_method": "Independent single-page PNG opened and visually checked. Scope is only the listed physical page; no extra whole-document coverage is claimed.",
+            "source_identity": {
+              "file_title": "MARSMART-0504",
+              "metadata_creation_date": "2023-05-05",
+              "metadata_modified_date": "2023-05-05",
+              "metadata_author": "未列",
+              "creator": "Adobe Illustrator 25.0 (Macintosh)",
+              "document_type": "品牌介绍、沉浸式零售概念与发展计划",
+              "identity_note": "门店构想与未来发展规划和有日期的上海快闪案例同册呈现；门店图有概念渲染与实景案例两种身份。"
+            },
+            "visual_observation": "p6“火星超级模式/沉浸式零售”将圆形中岛与橙色货架通道的概念效果图嵌在网页浏览器式卡片中，另列狭长货架视角和大幅悬挂装置。",
+            "review_result": "与稿中概念空间与浏览器框样式相符；不能据此称为已建成门店。"
+          },
+          {
+            "group": "round8-sensorial",
+            "report": "meta/brand-vi-research/round8-sensorial-breadth.md",
+            "catalog_id": null,
+            "name": "【手册VI 1005】佰兹果品牌手册内容提报",
+            "role": "main_sample",
+            "source_id_from_path": null,
+            "source_id": "d115a88c7150aa33",
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1005】佰兹果品牌手册内容提报【水果生鲜】【品牌手册】【品牌定位】 8161 3.pdf",
+            "total_pages_or_slides": 32,
+            "independently_rechecked_index": 20,
+            "index_unit": "PDF physical page",
+            "actual_rendered_page": ".tmp/commercial-art-round8/sensorial/sources/d115a88c7150aa33/scan/page-020.png",
+            "recheck_method": "Independent single-page PNG opened and visually checked. Scope is only the listed physical page; no extra whole-document coverage is claimed.",
+            "source_identity": {
+              "file_title": "元数据题名为空",
+              "metadata_creation_date": "2021-08-03",
+              "metadata_modified_date": "2022-03-08",
+              "metadata_author": "空白",
+              "creator": "PScript5.dll Version 5.2.2",
+              "document_type": "内容提报/品牌提案",
+              "identity_note": "多个页面标有需要补充资料/数据，文件身份是品牌内容提报，不是最终包装规范。"
+            },
+            "visual_observation": "p20称“Prize在中国”并引《2019生鲜年货消费报告》，右侧两个圆形数字分别称春节销量暴涨32倍及出口商领先地位；左文介绍车厘子节礼市场。",
+            "review_result": "与稿中数据作为提报页自述的边界相符；32倍及排名未独立验证，文件身份仍是内容提报。"
+          },
+          {
+            "group": "round8-sensorial",
+            "report": "meta/brand-vi-research/round8-sensorial-breadth.md",
+            "catalog_id": null,
+            "name": "【手册VI 1233】好望水品牌手册",
+            "role": "main_sample",
+            "source_id_from_path": null,
+            "source_id": "bcdd212c2ca2176f",
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1233】好望水品牌手册.pdf",
+            "total_pages_or_slides": 31,
+            "independently_rechecked_index": 8,
+            "index_unit": "PDF physical page",
+            "actual_rendered_page": ".tmp/commercial-art-round8/sensorial/sources/bcdd212c2ca2176f/scan/page-008.png",
+            "recheck_method": "Independent single-page PNG opened and visually checked. Scope is only the listed physical page; no extra whole-document coverage is claimed.",
+            "source_identity": {
+              "file_title": "240628_好望水品牌手册（竖版）",
+              "metadata_creation_date": "2024-06-28",
+              "metadata_modified_date": "2024-06-28",
+              "metadata_author": "未列",
+              "creator": "Adobe Illustrator 27.6 (Windows)",
+              "document_type": "品牌手册、植物饮料产品页与活动案例",
+              "identity_note": "产品包装系列、生活方式图像及快闪/艺术活动案例并列。"
+            },
+            "visual_observation": "p8以望杏福和望桃花两款瓶装气泡果汁作上下对照，各配同色水果气泡大圆图、手写品名和淡墨山形；文字含果汁含量≥70%等产品主张。",
+            "review_result": "与稿中圆形果物、字标与山形共同构图的观察相符；成分与口感只作来源声明。"
+          },
+          {
+            "group": "round8-sensorial",
+            "report": "meta/brand-vi-research/round8-sensorial-breadth.md",
+            "catalog_id": null,
+            "name": "【手册VI 1239】蔡澜点心品牌手册",
+            "role": "main_sample",
+            "source_id_from_path": null,
+            "source_id": "d6838370c7daac6a",
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1239】蔡澜点心品牌手册.pdf",
+            "total_pages_or_slides": 42,
+            "independently_rechecked_index": 16,
+            "index_unit": "PDF physical page",
+            "actual_rendered_page": ".tmp/commercial-art-round8/sensorial/sources/d6838370c7daac6a/scan/page-016.png",
+            "recheck_method": "Independent single-page PNG opened and visually checked. Scope is only the listed physical page; no extra whole-document coverage is claimed.",
+            "source_identity": {
+              "file_title": "2024年0708蔡澜点心品牌手册",
+              "metadata_creation_date": "2024-07-08",
+              "metadata_modified_date": "2024-07-08",
+              "metadata_author": "未列",
+              "creator": "Adobe Illustrator 28.0 (Macintosh)",
+              "document_type": "品牌手册与营销案例汇编",
+              "identity_note": "有研发负责人/研发合作、食材精选、招牌产品与具体营销案例页；含文件内自报曝光量。"
+            },
+            "visual_observation": "p16题为蔡澜与米其林总厨共创产品，左侧照片为厨师近距离修饰点心，右侧标产品研发总监张日诚并列职业履历文字。",
+            "review_result": "与稿中手工近照和研发负责人身份相符；履历及合作叙述为文件声明。"
+          },
+          {
+            "group": "round8-sensorial",
+            "report": "meta/brand-vi-research/round8-sensorial-breadth.md",
+            "catalog_id": null,
+            "name": "【手册VI 1110】B&C法式轻奢烘焙品牌手册",
+            "role": "main_sample",
+            "source_id_from_path": null,
+            "source_id": "13cac252ca65a0bc",
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1110】B&C法式轻奢烘培品牌手册.pdf",
+            "total_pages_or_slides": 75,
+            "independently_rechecked_index": 19,
+            "index_unit": "PDF physical page",
+            "actual_rendered_page": ".tmp/commercial-art-round8/sensorial/sources/13cac252ca65a0bc/scan/page-019.png",
+            "recheck_method": "Independent single-page PNG opened and visually checked. Scope is only the listed physical page; no extra whole-document coverage is claimed.",
+            "source_identity": {
+              "file_title": "品牌介绍",
+              "metadata_creation_date": "2024-01-24",
+              "metadata_modified_date": "2024-01-24",
+              "metadata_author": "未列",
+              "creator": "Adobe Illustrator 26.2 (Macintosh)",
+              "document_type": "品牌/集团介绍与合作案例汇编",
+              "identity_note": "同册涉及多个烘焙餐饮概念、合作商品、门店场景和五感主张。"
+            },
+            "visual_observation": "p19左侧黑底说明Butterful & Creamorous与野兽派合作，右侧粗纹灰背景放两只橙色联名杯和甜品顶饰，底部重复双方名称/标志。",
+            "review_result": "与稿中联名包装图的描述相符；传播曝光/销售数字仍是来源自述。"
+          },
+          {
+            "group": "round8-sensorial",
+            "report": "meta/brand-vi-research/round8-sensorial-breadth.md",
+            "catalog_id": null,
+            "name": "【手册VI 1032】品牌手册丨新锐床垫品牌栖作品牌手册",
+            "role": "main_sample",
+            "source_id_from_path": null,
+            "source_id": "7e25c656bd4ad2a5",
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1032】品牌手册丨新锐床垫品牌栖作品牌手册.pdf",
+            "total_pages_or_slides": 30,
+            "independently_rechecked_index": 5,
+            "index_unit": "PDF physical page",
+            "actual_rendered_page": ".tmp/commercial-art-round8/sensorial/sources/7e25c656bd4ad2a5/scan/page-005.png",
+            "recheck_method": "Independent single-page PNG opened and visually checked. Scope is only the listed physical page; no extra whole-document coverage is claimed.",
+            "source_identity": {
+              "file_title": "品牌手册2023 - 4",
+              "metadata_creation_date": "2023-04-21",
+              "metadata_modified_date": "2023-04-24",
+              "metadata_author": "未列",
+              "creator": "Adobe Illustrator 24.0 (Windows)",
+              "document_type": "耐用品品牌手册与产品解释页",
+              "identity_note": "围绕可拆卸床垫、材料/工艺与睡眠场景的品牌说明，不是材料测试或完整产品规格报告。"
+            },
+            "visual_observation": "p5将床垫罩层、不同颜色填充层和底层悬空拆开呈现；右栏三个圆角框分别把可拆卸连到用料安全、价格和售后主张。",
+            "review_result": "与稿中爆炸结构图和透明化话术相符；安全、价格优势和售后效果未独立验证。"
+          },
+          {
+            "group": "round8-sensorial",
+            "report": "meta/brand-vi-research/round8-sensorial-breadth.md",
+            "catalog_id": null,
+            "name": "【必看081】暴龙眼镜品牌手册",
+            "role": "main_sample",
+            "source_id_from_path": null,
+            "source_id": "5dee616f2c5eaaa7",
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【必看081】暴龙眼镜品牌手册.pdf",
+            "total_pages_or_slides": 34,
+            "independently_rechecked_index": 18,
+            "index_unit": "PDF physical page",
+            "actual_rendered_page": ".tmp/commercial-art-round8/sensorial/sources/5dee616f2c5eaaa7/scan/page-018.png",
+            "recheck_method": "Independent single-page PNG opened and visually checked. Scope is only the listed physical page; no extra whole-document coverage is claimed.",
+            "source_identity": {
+              "file_title": "元数据题名为空",
+              "metadata_creation_date": "2021-01-26",
+              "metadata_modified_date": "2024-10-23",
+              "metadata_author": "未列",
+              "creator": "Adobe InDesign 15.0 (Macintosh)",
+              "document_type": "品牌手册、零售形象页与产品介绍",
+              "identity_note": "p.16/18门店形象含空间渲染，p.23经销门店以照片/地址形式出现，p.31是产品工艺说明。"
+            },
+            "visual_observation": "p18两张白色发光门楣和细竖纹店面设计渲染图，均有白色展台、眼镜墙和大幅模特广告，视角从正面与斜侧切换。",
+            "review_result": "与稿中门楣、陈列和效果图身份相符；不等同于已开门店的现场记录。"
+          },
+          {
+            "group": "round8-sensorial",
+            "report": "meta/brand-vi-research/round8-sensorial-breadth.md",
+            "catalog_id": null,
+            "name": "【手册VI 709】Storymix美妆品牌手册",
+            "role": "main_sample",
+            "source_id_from_path": null,
+            "source_id": "676c342e66029415",
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 709】Storymix美妆品牌手册【美妆个护】【品牌定位】【品牌手册】.pdf",
+            "total_pages_or_slides": 29,
+            "independently_rechecked_index": 6,
+            "index_unit": "PDF physical page",
+            "actual_rendered_page": ".tmp/commercial-art-round8/sensorial/sources/676c342e66029415/scan/page-006.png",
+            "recheck_method": "Independent single-page PNG opened and visually checked. Scope is only the listed physical page; no extra whole-document coverage is claimed.",
+            "source_identity": {
+              "file_title": "storymix品牌PPT(最终)20211019",
+              "metadata_creation_date": "2021-10-19",
+              "metadata_modified_date": "2022-12-13",
+              "metadata_author": "未列",
+              "creator": "Adobe Illustrator 24.0 (Windows)",
+              "document_type": "身体护理品牌主张与产品介绍/系列页",
+              "identity_note": "浴室、身体护理和香氛生活方式作为品牌主题；产品页面有成组泵瓶与短文案。"
+            },
+            "visual_observation": "p6左侧黑白背影照片中人物腰背插入数枝花朵，右侧写“UPDATE YOUR LIFE / BRAND PROPOSITION”并排出品牌文字说明。",
+            "review_result": "与稿中身体护理和“Update Your Life”主张对应；主张不是功效证据。"
+          },
+          {
+            "group": "round8-sensorial",
+            "report": "meta/brand-vi-research/round8-sensorial-breadth.md",
+            "catalog_id": null,
+            "name": "【手册VI 469】POP MART（泡泡玛特）潮流玩具品牌介绍",
+            "role": "main_sample",
+            "source_id_from_path": null,
+            "source_id": "5776306169d4ccd7",
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 469】POP MART（泡泡玛特）潮流玩具品牌介绍【潮玩盲盒】【IP营销】【线下活动】.pdf",
+            "total_pages_or_slides": 65,
+            "independently_rechecked_index": 40,
+            "index_unit": "PDF physical page",
+            "actual_rendered_page": ".tmp/commercial-art-round8/sensorial/sources/5776306169d4ccd7/scan/page-040.png",
+            "recheck_method": "Independent single-page PNG opened and visually checked. Scope is only the listed physical page; no extra whole-document coverage is claimed.",
+            "source_identity": {
+              "file_title": "PowerPoint 演示文稿",
+              "metadata_creation_date": "2021-02-24",
+              "metadata_modified_date": "2021-11-17",
+              "metadata_author": "Microsoft Office 用户（泛化字段）",
+              "creator": "Microsoft PowerPoint 2016",
+              "document_type": "公司/零售介绍与城市门店案例展示",
+              "identity_note": "逐店以城市/商场命名的页组并置零售、角色展陈和可拍照场景；不是标准施工图册。"
+            },
+            "visual_observation": "p40标题写北京望京浦项中心，文字明列零售、展品、文化三种空间功能；七幅照片呈现角色、展柜、展墙与店内环境。",
+            "review_result": "与稿中望京门店三功能和多图组陈述相符；单页不证明后续运营或当前店面状态。"
+          },
+          {
+            "group": "round8-sensorial",
+            "report": "meta/brand-vi-research/round8-sensorial-breadth.md",
+            "catalog_id": null,
+            "name": "【手册VI 300】BABYCARE母婴用品品牌手册",
+            "role": "supplementary_same_brand_comparison",
+            "source_id_from_path": null,
+            "source_id": "8e2cdb2133bc39bd",
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 300】BABYCARE母婴用品品牌手册.pdf",
+            "total_pages_or_slides": 26,
+            "independently_rechecked_index": 8,
+            "index_unit": "PDF physical page",
+            "actual_rendered_page": ".tmp/commercial-art-round8/sensorial/sources/8e2cdb2133bc39bd/scan/page-008.png",
+            "recheck_method": "Independent single-page PNG opened and visually checked. Scope is only the listed physical page; no extra whole-document coverage is claimed.",
+            "source_identity": {
+              "file_title": "元数据标题为空",
+              "metadata_creation_date": "2020-11-02",
+              "metadata_modified_date": "2022-11-23",
+              "metadata_author": "未列",
+              "creator": "Keynote 讲演",
+              "document_type": "BABYCARE品牌/产品力、渠道与活动介绍",
+              "identity_note": "PDF中出现产品销量宣称、设计团队、渠道门店与活动案例，不是产品检验资料。"
+            },
+            "visual_observation": "补充PDF p8并列婴儿棉柔巾、学饮杯、辅食碗的TOP1/2/3图像，下方分别标店铺累计销量；顶部自称“Product Power / The Top Of Tmall”。",
+            "review_result": "与稿中补充来源定位相符；销量数字为文档声明，不能当作销量核验或新增独立主样本。"
+          }
+        ]
+      }
+    }
+  ],
+  "totals": {
+    "local_source_files": 24,
+    "new_source_files": 24,
+    "recovered_and_rechecked_files": 0,
+    "unique_cited_web_urls": 2
+  }
+}

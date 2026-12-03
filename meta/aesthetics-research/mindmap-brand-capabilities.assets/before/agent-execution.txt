@@ -1,0 +1,38 @@
+---
+title: AI agent的品牌创作执行接口
+type: stub
+layer: aesthetics
+group: aesthetics
+status: stub
+source: 本项目品牌推导能力盘点与用户确认的待补计划
+last_updated: 2026-10-15
+related:
+  - /aesthetics/brand-capabilities/
+  - /aesthetics/03-applications/brand-vi
+  - /aesthetics/brand-vi-exploration-process
+---
+
+# AI agent的品牌创作执行接口
+
+**待补充。**后续完善本项能力的知识、操作与实际验证。补充安排：优先补充。
+
+## 已有基础
+
+已有六模块、工作台、路由与操作卡；从阅读知识到自主选择、调用工具和持续推进的完整执行接口待补充。
+
+## 待补内容
+
+- 任务输入、必需依据、当前状态和中间产物之间的接口。
+- 方法选择、工具调用、文件格式、可编辑源稿与预览的实际衔接。
+- 候选版本、选中基准、依赖与反馈的保存和更新。
+- 继续、回退、请求缺失信息与结束本轮的条件及工作预算。
+
+## 补充完成条件
+
+让新的agent依据接口和已有产物接续一个未展示输入的任务，记录临场猜测、缺项和失败，再修订接口。
+
+## 相关链接
+
+- [品牌推导能力补充计划](./)
+- [VI设计工作台](/aesthetics/03-applications/brand-vi)
+- [探索与迭代流程](/aesthetics/brand-vi-exploration-process)

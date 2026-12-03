@@ -1,0 +1,51 @@
+---
+title: 品牌设计
+type: overview
+layer: brand-design
+group: brand-learning
+status: draft
+confidence: ★★★☆☆
+last_updated: 2026-10-17
+related:
+  - /brand-design/learning-path
+  - /brand-design/principles
+  - /aesthetics/
+---
+
+# 品牌设计
+
+从品牌要解决的问题出发，学习怎样取得依据、发展表达、比较作品，并将有效关系落实到使用与交付。
+
+## 先确定这次要弄清什么
+
+写下一句话：**为谁，在什么场景，希望发生什么改变。**再列出手中材料与当前未知。还不清楚对象与困难时，先观察和研究；已有任务时，可以从参照、材料、故事或规则发展候选；已有作品时，进入比较、修订和实现。
+
+进入[阅读路径](/brand-design/learning-path)，按当前状态选择第一项工作。每次带回可检查的产物，再决定下一项。若想先理解这些分支怎样连接，读[构思怎样展开与选择方法](/brand-design/process-and-methods)。
+
+## 把原理 方法 演练与依据分别打开
+
+| 你需要什么 | 入口 |
+|---|---|
+| 区分项目活动、生成操作与教学路线 | [构思怎样展开](/brand-design/process-and-methods) |
+| 理解商业任务怎样约束视觉选择 | [品牌设计推导原理](/brand-design/principles) |
+| 掌握选择、解释与修订的能力 | [品牌构思的推导能力](/brand-design/capabilities/) |
+| 知道当前先做什么 | [从当前未知选择路径](/brand-design/learning-path) |
+| 取得可执行的观察与生成动作 | [设计武器库](/brand-design/toolkit) |
+| 跟做一次参考转译 | [邻修教学演练](/brand-design/walkthrough) |
+| 查看真实项目及原页依据 | [研究与实践档案](/meta/brand-vi-research/) |
+
+原理与方法可独立阅读；演练提供一份具体答卷，研究档案保存来源与判断边界。需要深入当前缺口时，再打开相应专题。
+
+## 想从参照学习时
+
+已有暂定任务、自己的品牌素材和值得分析的参照，可以练习“定调 → 解构 → 替换 → 重组”。这条路线训练方向取舍、关系分析、素材转译和联合配置；它的输入要求与其他入口在[阅读路径](/brand-design/learning-path#参考转译练习)中说明。
+
+## 艺术基础怎样参与
+
+[艺术基础](/aesthetics/)帮助理解形式、感知、媒介、经验和语境，也支持自主提出艺术课题。品牌设计在具体商业任务中调用这些认识，同时承担受众、承诺、身份、内容与实现条件。两者共享部分能力，各自保留评价条件。遇到感知或表达解释不清时，返回基础；取得新的认识后再检验它怎样服务当前任务。
+
+## 相关链接
+
+- [从当前未知选择工作](/brand-design/learning-path)
+- [查看生成与分析工具](/brand-design/toolkit)
+- [学习艺术与形式基础](/aesthetics/)

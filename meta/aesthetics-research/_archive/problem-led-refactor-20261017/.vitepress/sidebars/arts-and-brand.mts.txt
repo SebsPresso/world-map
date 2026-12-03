@@ -1,0 +1,96 @@
+import curriculum from '../brand-learning.json' with { type: 'json' }
+
+export const aestheticsSidebar = [
+  { text: '艺术基础', collapsed: false, items: [
+    { text: '入口与学习顺序', link: '/aesthetics/' },
+    { text: '先读关系原理', link: '/aesthetics/foundations' },
+    { text: '逐步学习与创作', link: '/aesthetics/00-structures/learning-path' },
+  ] },
+  { text: '一 形式与感知', collapsed: false, items: [
+    { text: '明暗与空间', link: '/aesthetics/value-tonal-structure' },
+    { text: '色彩与关系', link: '/aesthetics/color-relations-perception' },
+    { text: '肌理与材料', link: '/aesthetics/texture-material-perception' },
+    { text: '形式组织与表现', link: '/aesthetics/form-organization-expression' },
+  ] },
+  { text: '二 经验与解释', collapsed: true, items: [
+    { text: '审美经验', link: '/aesthetics/aesthetic-experience' },
+    { text: '感知与身体', link: '/aesthetics/perception-body-mediation' },
+    { text: '形式与意味', link: '/aesthetics/form-meaning' },
+    { text: '境界与意境', link: '/aesthetics/realm-conception' },
+    { text: '审美判断', link: '/aesthetics/aesthetic-judgment' },
+    { text: '维护与劳动', link: '/aesthetics/maintenance-labor' },
+    { text: '生命与环境', link: '/aesthetics/life-environment' },
+  ] },
+  { text: '三 方法与艺术实践', collapsed: true, items: [
+    { text: '方法调用', link: '/aesthetics/02-methods/' },
+    { text: '观察与比较', link: '/aesthetics/02-methods/observation-comparison' },
+    { text: '转译与生成', link: '/aesthetics/02-methods/translation-generation' },
+    { text: '物件关系', link: '/aesthetics/02-methods/object-relations' },
+    { text: '批评与迁移', link: '/aesthetics/02-methods/critique-transfer' },
+    { text: '艺术创作工作台', link: '/aesthetics/03-applications/art-practice' },
+    { text: '观察与改变练习', link: '/aesthetics/01-learning/relations-to-expression' },
+    { text: '从物件发展课题', link: '/aesthetics/01-learning/objects-to-inquiry' },
+    { text: '自主课题', link: '/aesthetics/01-learning/independent-project' },
+  ] },
+  { text: '地图与来源', collapsed: true, items: [
+    { text: '六类认知工作', link: '/aesthetics/00-structures/' },
+    { text: '研究领域', link: '/aesthetics/00-structures/research-fields' },
+    { text: '艺术内容地图', link: '/aesthetics/00-structures/content-map' },
+    { text: '艺术研究档案', link: '/meta/aesthetics-research/' },
+  ] },
+  { text: '进入商业应用', items: [{ text: '品牌设计', link: '/brand-design/' }] },
+]
+
+export const brandSidebar = [
+  { text: '品牌设计', collapsed: false, items: [
+    { text: '入口与阅读方式', link: '/brand-design/' },
+    { text: '构思怎样展开', link: '/brand-design/process-and-methods' },
+    { text: '先读推导原理', link: '/brand-design/principles' },
+    { text: '下钻推导能力', link: '/brand-design/capabilities/' },
+    { text: '按当前未知选择路径', link: '/brand-design/learning-path' },
+  ] },
+  { text: curriculum.route.title, collapsed: false, items: curriculum.steps.map((step, index) => ({
+    text: `${index + 1} ${step.title}`, link: `/brand-design/${step.id}`,
+  })) },
+  { text: '操作与检验', collapsed: false, items: [
+    { text: '按问题查武器库', link: '/brand-design/toolkit' },
+    { text: '验证与回返', link: '/brand-design/validate' },
+  ] },
+  { text: '演练与实际案例', collapsed: true, items: [
+    { text: '参考转译演练', link: '/brand-design/walkthrough' },
+    { text: 'World Map公共品牌', link: '/meta/brand-vi-research/world-map-brand-round1' },
+    { text: 'C方向站点应用', link: '/meta/brand-vi-research/world-map-c-live' },
+    { text: '纸材料图形实践', link: '/meta/brand-vi-research/paper-graphic-language' },
+    { text: '从新内容长出规则', link: '/aesthetics/01-learning/rules-to-practice' },
+  ] },
+  { text: '按需深入专题', collapsed: true, items: [
+    { text: '品牌研究与战略', link: '/aesthetics/brand-capabilities/research-strategy' },
+    { text: '策略到创意概念', link: '/aesthetics/brand-capabilities/strategy-to-concept' },
+    { text: '调性与感知方向', link: '/aesthetics/brand-tone-strategy' },
+    { text: '资产推导与协调', link: '/aesthetics/brand-vi-asset-derivation' },
+    { text: '标志与字标精修', link: '/aesthetics/brand-capabilities/logo-wordmark-craft' },
+    { text: '字体与排版', link: '/aesthetics/brand-vi-typography-system' },
+    { text: '组合与变化', link: '/aesthetics/brand-vi-composition-rules' },
+    { text: '评价与选优', link: '/aesthetics/brand-capabilities/evaluation-selection' },
+    { text: '语言与信息主张', link: '/aesthetics/brand-verbal-identity' },
+    { text: '名称与品牌关系', link: '/aesthetics/brand-architecture' },
+    { text: '体验与维护', link: '/aesthetics/brand-experience-maintenance' },
+    { text: '规则与交接', link: '/aesthetics/03-applications/vi-rules-handoff' },
+    { text: '生产与资产交付', link: '/aesthetics/brand-capabilities/production-handoff' },
+    { text: '六模块范围检查', link: '/aesthetics/brand-vi-framework' },
+  ] },
+  { text: '方法与证据参考', collapsed: true, items: [
+    { text: '原策略与操作卡', link: '/aesthetics/brand-vi-operation-library' },
+    { text: '启发式路由', link: '/aesthetics/brand-vi-thinking-routes' },
+    { text: '专项方法候选', link: '/aesthetics/brand-vi-design-reasoning' },
+    { text: '案例品读方法', link: '/aesthetics/brand-vi-appreciating-method' },
+    { text: '研究与实践档案', link: '/meta/brand-vi-research/' },
+    { text: '商业艺术赏析', link: '/aesthetics/commercial-art-development' },
+    { text: '完整能力地图', link: '/aesthetics/brand-capabilities/' },
+  ] },
+  { text: '回访艺术基础', items: [{ text: '艺术基础', link: '/aesthetics/' }] },
+]
+
+export const brandLegacySidebars = Object.fromEntries(
+  curriculum.legacyPrefixes.map(prefix => [prefix, brandSidebar]),
+)

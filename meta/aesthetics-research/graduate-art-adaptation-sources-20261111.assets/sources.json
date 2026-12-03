@@ -1,0 +1,182 @@
+{
+  "scope": "第十批四篇：16条来源记录（图像作为条目或页面子证据）；两个验证页未读；中英文同源不作独立证言",
+  "completed_new_cases": 4,
+  "cumulative_cases": 43,
+  "cumulative_institutions": 24,
+  "images_visually_reviewed": 8,
+  "source_count": 16,
+  "readable_records": 14,
+  "failed_or_unread_records": 2,
+  "archive_year_distribution": {
+    "2022": 9,
+    "2023": 8,
+    "2024": 11,
+    "2025": 10,
+    "2026": 3
+  },
+  "year_limits": "41篇按毕业或官方目录归档；Michaelis2022/2023冲突保留，另两篇西美2025赛事关联样本届别未知。",
+  "sources": [
+    {
+      "id": "T01",
+      "case": "orange-sound",
+      "url": "https://www.uniarts.fi/en/articles/features/kuvan-kevat-2024-opens-to-the-public-on-4-may/",
+      "kind": "official exhibition announcement",
+      "read_scope": "HTML body and participant list, lines 145–169",
+      "supports": "author listed in 2024 MFA show",
+      "limits": "not a single-work award or process source",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "T02",
+      "case": "orange-sound",
+      "url": "https://taju.uniarts.fi/items/3e709850-e371-4142-bd5b-0274846d6a0f",
+      "kind": "official thesis repository record and author abstract",
+      "read_scope": "returned full metadata and abstract",
+      "supports": "2024 thesis identity; Orange distinct from Actuality",
+      "limits": "author abstract is not independent effect evidence",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "T03",
+      "case": "orange-sound",
+      "url": "https://taju.uniarts.fi/server/api/core/bitstreams/ff9f80d5-9fea-4ced-a617-26da2666e341/content",
+      "kind": "author thesis PDF",
+      "read_scope": "52-page PDF retrieved; metadata/list of works; Orange section selectively read printed pp12–26, chiefly pp18 and20; local renders of pp17,18,21 inspected (1 sketch, 2 technical photos, 1 installation photo)",
+      "supports": "author-reported change from vibration to sound; sensor-position testing; limited visual comparison",
+      "limits": "no full-thesis study, medical claims not adopted, no full video/audio/software or runtime verification; screenshots from web tool returned text markers only, not counted as viewed; actual inspection used local view_image",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "T04",
+      "case": "scratch-copper; but-today-myself",
+      "url": "https://www.hkbu.edu.hk/zh_hk/whats-new/discover-hkbu/2024/jun-2024/visual-arts-graduands-turn-flavours-of-life-into-creative-art-at-exhibition.html",
+      "kind": "official editorial interview",
+      "read_scope": "full HTML; paragraphs 105 and108",
+      "supports": "names,2024 BA work identity,brief author-reported operations",
+      "limits": "not a process log; no individual award confirmation",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "T05",
+      "case": "scratch-copper; but-today-myself",
+      "url": "https://www.hkbu.edu.hk/en/whats-new/discover-hkbu/2024/jun-2024/visual-arts-graduands-turn-flavours-of-life-into-creative-art-at-exhibition.html",
+      "kind": "same-source English version",
+      "read_scope": "full HTML, matching artist names and titles",
+      "supports": "English title and name correspondence",
+      "limits": "translation is not independent evidence",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "T06",
+      "case": "scratch-copper; but-today-myself",
+      "url": "https://ava.hkbu.edu.hk/en/events/hkbu-ava-ba-graduation-show-2024",
+      "kind": "official exhibition page",
+      "read_scope": "full 42 lines",
+      "supports": "2024 BA exhibition identity",
+      "limits": "general prize announcement does not identify either artist",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "T07",
+      "case": "scratch-copper",
+      "url": "https://www.hkbu.edu.hk/content/dam/hongkongbaptistuniversity/hkbu-assets/whats-new/discover-hkbu/2024/0626-visual-arts-graduands-turn-flavours-of-life-into-creative-art-at-exhibition/DSC01479r.jpg",
+      "kind": "official photo",
+      "read_scope": "downloaded and actual pixels inspected via view_image",
+      "supports": "five visible plates and surface/spacing",
+      "limits": "partial view; no pigment/oxidation separation or time sequence",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "T08",
+      "case": "but-today-myself",
+      "url": "https://www.hkbu.edu.hk/content/dam/hongkongbaptistuniversity/hkbu-assets/whats-new/discover-hkbu/2024/0626-visual-arts-graduands-turn-flavours-of-life-into-creative-art-at-exhibition/DSC01511r.jpg",
+      "kind": "official photo",
+      "read_scope": "downloaded and actual pixels inspected via view_image",
+      "supports": "linear form and varying density",
+      "limits": "cropped upper edge; connections, support and motion unknown",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "T09",
+      "case": "lonely-hour",
+      "url": "https://www.ruthprowse.co.za/pages/graduate-show-2023",
+      "kind": "official graduation exhibition",
+      "read_scope": "body and participant list",
+      "supports": "2023 diploma graduate exhibition identity",
+      "limits": "not an award",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "T10",
+      "case": "lonely-hour",
+      "url": "https://www.ruthprowse.co.za/collections/edinah-chagwedera",
+      "kind": "official host of author statement",
+      "read_scope": "full author statement",
+      "supports": "series title and author-reported invitation to write on canvas",
+      "limits": "no independent proof of authorship, permissions or effects",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "T11",
+      "case": "lonely-hour",
+      "url": "https://www.ruthprowse.co.za/collections/edinah-chagwedera/products/copy-of-fine-art-15",
+      "kind": "official artwork page and photo",
+      "read_scope": "metadata and actual image pixels",
+      "supports": "oil painting; text visible but not transcribed",
+      "limits": "no complete reading, provenance of handwriting or process sequence",
+      "checked_date": "2026-11-11",
+      "image_url": "https://www.ruthprowse.co.za/cdn/shop/files/2023ChagwederaEdinahFA3SamukelisiweOilonCanvas.jpg?v=1702123174"
+    },
+    {
+      "id": "T12",
+      "case": "lonely-hour",
+      "url": "https://www.ruthprowse.co.za/collections/edinah-chagwedera/products/copy-of-fine-art-24",
+      "kind": "official artwork page and photo",
+      "read_scope": "metadata and actual image pixels",
+      "supports": "air-drying clay/paint and two-figure photograph",
+      "limits": "not installation photo; filename does not establish material recipe",
+      "checked_date": "2026-11-11",
+      "image_url": "https://www.ruthprowse.co.za/cdn/shop/files/2023ChagwederaEdinahFA3Theblackbody_BehindthestrongpersonaIputonAir-dryingclayandcleverclay.jpg?v=1702123633"
+    },
+    {
+      "id": "T13",
+      "case": "candidate: earth-ox",
+      "url": "https://www.taiwanclayart.org.tw/site/7_61_83A68312-8502-444C-88DA-1C3783A6A8A7/index.htm",
+      "kind": "specialist art platform",
+      "read_scope": "full article",
+      "supports": "detailed process candidate and cited2024 thesis",
+      "limits": "official graduation identity not retrieved; literal2003 start date conflict retained; not counted as completed",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "T14",
+      "case": "candidate: mbutho-untitled",
+      "url": "https://www.ruthprowse.co.za/collections/mbutho-dlambulo",
+      "kind": "official author statement",
+      "read_scope": "full statement; associated material metadata",
+      "supports": "2023 candidate for painting/blanket comparison",
+      "limits": "no completed case; no auditable pixel review",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "T15",
+      "case": "discovery only",
+      "url": "https://newworkwits.co.za/newwork-23/",
+      "kind": "official exhibition entry",
+      "read_scope": "verification interstitial only",
+      "supports": "no substantive claims",
+      "limits": "not read; access not bypassed",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "T16",
+      "case": "discovery only",
+      "url": "https://newworkwits.co.za/wp-content/uploads/2024/11/NEWWORK24Publication.pdf",
+      "kind": "catalogue candidate",
+      "read_scope": "verification interstitial only; no PDF retrieved",
+      "supports": "no substantive claims",
+      "limits": "not read; access not bypassed",
+      "checked_date": "2026-11-11"
+    }
+  ]
+}

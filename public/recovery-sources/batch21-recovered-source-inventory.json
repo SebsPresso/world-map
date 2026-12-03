@@ -1,0 +1,71 @@
+{
+  "recovery_status": "partial_summary_based_content_reconstruction",
+  "recovery_date": "2026-11-12",
+  "historical_research_date": "2026-11-11",
+  "new_source_visits": 0,
+  "original_url_record_count": 29,
+  "recoverable_exact_url_count": 12,
+  "missing_urls_not_invented": true,
+  "sources": [
+    {
+      "id": "ncad-sian",
+      "url": "https://2025.ncad.works/graduates/sian-williams",
+      "historical_boundary": "主来源；历史已读正文及 11 图。当前未复读。"
+    },
+    {
+      "id": "konstfack-muse",
+      "url": "https://konstfack2026.se/en/master-en/ma-cg/mu-se-kuo/",
+      "historical_boundary": "主来源；历史已读及回看三图。"
+    },
+    {
+      "id": "muse-author",
+      "url": "https://www.musekuo.com/i-build-a-museum-for-my-grandmother",
+      "historical_boundary": "历史访问返回作者概览；标题等同关系未证。"
+    },
+    {
+      "id": "muse-cv",
+      "url": "https://www.musekuo.com/cv",
+      "historical_boundary": "历史已读；不补写摘要中缺失字段。"
+    },
+    {
+      "id": "muse-thesis",
+      "url": "https://urn.kb.se/resolve?urn=urn%3Anbn%3Ase%3Akonstfack%3Adiva-10779",
+      "historical_boundary": "历史 Anubis 验证阻挡；0 页，未绕过。"
+    },
+    {
+      "id": "muse-image-01",
+      "url": "https://konstfack2026.se/wp-content/uploads/ma_cg_mu-se_kuo_01.jpg",
+      "historical_boundary": "历史图像回看；本次无原图。"
+    },
+    {
+      "id": "muse-image-02",
+      "url": "https://konstfack2026.se/wp-content/uploads/ma_cg_mu-se_kuo_02.jpg",
+      "historical_boundary": "历史图像回看；本次无原图。"
+    },
+    {
+      "id": "muse-image-03",
+      "url": "https://konstfack2026.se/wp-content/uploads/ma_cg_mu-se_kuo_03.jpg",
+      "historical_boundary": "历史图像回看；本次无原图。"
+    },
+    {
+      "id": "hifa-time",
+      "url": "https://dsx.hifa.edu.cn/info/1033/2690.htm",
+      "historical_boundary": "2025-06-09 官方文章；历史已读正文及七图。"
+    },
+    {
+      "id": "eca-abeyance",
+      "url": "https://www.2022.graduateshow.eca.ed.ac.uk/portfolio/rhiannon-ferguson",
+      "historical_boundary": "历史 502/503，只读索引文字与图注，没有图像像素检视。"
+    },
+    {
+      "id": "hifa-candidate-negative",
+      "url": "https://schx.hifa.edu.cn/cxxy/info/1003/1502.htm",
+      "historical_boundary": "历史检查 2026 创新学院第一部分，未含城更日异；非三案主来源。"
+    },
+    {
+      "id": "ncad-clare-lead",
+      "url": "https://2025.ncad.works/graduates/clare-twomey",
+      "historical_boundary": "后续线索：Drum Loch。历史只读文字，10 图未读；未注册进 85 候选。"
+    }
+  ]
+}

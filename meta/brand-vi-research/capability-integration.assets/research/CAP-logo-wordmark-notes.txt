@@ -1,0 +1,487 @@
+# 标志与字标精修 · 逐份目视取证记录
+
+> 纪律：文本层只用于**定位**；一切内容判断基于 `pdftoppm` 渲染并目视。
+> 排版元素（字号／最小尺寸／留白／字距／笔画）一律 600dpi；中文条文 200dpi。
+> 每张渲染报零字节产出数；每次文本层统计先打印前 200 字符。
+
+---
+
+## 案例 1 ·【手册VI 520】Starbucks-星巴克-Logo-指南
+
+| 项 | 值 |
+|---|---|
+| 库内编号 | 【手册VI 520】 |
+| 品牌·短名 | Starbucks·WPS Logo 指南 |
+| 物理页数 | 12p |
+| MD5 | 见台账 `de60f3806784`（本文件与【必看152】【手册VI 947】**非同文件**，已 md5 核对） |
+| 页码偏移 | 物 p6 印 `6`（页脚右下）⇒ 偏移 0（本份实测，非跨段套用） |
+
+### fontcheck（渲染前必跑）
+
+`/tmp/vi-agents/fontcheck.sh` → `FONT_ROWS: 15` / `NON_EMBEDDED_ROWS: 0` /
+`VERDICT: OK 可用于目视取证`，**退出码 0**。据此信渲染。
+
+### 文本层（仅定位）
+
+前 200 字符打印：
+`WE PRO UDLY S E RV E / STARBU CKS ™ / LOGO / GUIDELINES / R E V I S E D 11/2 6 /2 0 14 …`
+
+⚠️ 文本层因字距被拆成 `WE PRO UDLY S E RV E`、`STARBU CKS` —— **这是字距排版在文本层的投影，
+不是原件的写法**。这本身即是「字距属排版元素、必须目视」的一条现场证据。
+
+### 目视取证
+
+| 步骤 | 结果 |
+|---|---|
+| p6 @120dpi 整页 | 1 次渲染，**零字节 0**。三栏版式：左栏=PRIMARY WPS LOGO CLEAR SPACE＋Siren 最小尺寸；中栏=WORDMARK CLEAR SPACE＋Wordmark 最小尺寸；右栏=公司名/产品名规则 |
+| `-bbox` 定位 | 左栏 `MINIMUM SIZE` x=72.0–111.4 y=361.3–370.2；中栏 `MINIMUM SIZE` x=346.6–386.0 y=307.2–316.1（PDF 点） |
+| p6 @600dpi 裁切条 A（左栏） | **零字节 0**。逐字读出（下见） |
+| p6 @600dpi 裁切条 B（中栏） | **零字节 0**。逐字读出（下见） |
+
+**600dpi 逐字（裁切条 A，左栏）**：
+
+> `MINIMUM SIZE`
+> `Siren minimum widths:`
+> `Print size: .375" (9.5mm)`
+> `Web size: 50 pixels`
+
+**600dpi 逐字（裁切条 B，中栏）**：
+
+> `MINIMUM SIZE`
+> `Wordmark minimum wid[ths]:`
+> `Print size: .5" (12.7mm)`
+> `Web size: 200 pixels`
+
+小数点在两条里**都在**（`.375"`、`.5"`），排除 `PITFALLS 30`／74 的「小数点丢失」形态。
+
+### 这一份给出的可执行量
+
+| 量 | 值 | 给法 | 主语归属 |
+|---|---|---|---|
+| 图形标留白 | `25% of the Siren logo diameter` | **相对**：以标志自身直径为基准的百分比 | 主标志（非字标） |
+| 字标留白 | `150% of the height of the "B" letterform` | **相对**：以一个字腔笔形高度为基准的倍数 | 字标 |
+| 图形标最小宽 | Print `.375"` (9.5mm)；Web `50 pixels` | **数值＋单位**，印刷与屏幕两套 | Siren 美人鱼标 |
+| 字标最小宽 | Print `.5"` (12.7mm)；Web `200 pixels` | 同上 | Wordmark |
+| ®/™ 最小高 | `4 pt Avenir Medium`；Print `.04"` (1mm)；Web `10 pixels`（Siren）／`15 pixels`（字标） | 三套并给，且**两主语不同** | 各自所属资产 |
+
+### 内部矛盾／易误用点（本案最重要的一条）
+
+**同一页并列两个 `MINIMUM SIZE` 块**，左 `.375"`(9.5mm)、右 `.5"`(12.7mm)，
+格式一致、位置对称、字号相同。600dpi 确认**小的那个是 Siren 的**。
+⇒ 与 `PITFALLS 73` 完全同型，独立复现。**「星巴克最小尺寸」这一说法本身无主语，是错的问法。**
+
+另一条同页并列：®/™ 最小 Web 值 **10 pixels（Siren）／15 pixels（字标）**——
+同页四块最小尺寸、四个主语，只数块不数主语必然出错。
+
+### 同页另有的版本规则（目视＋文本层一致）
+
+- `The ® or ™ scales independently of the Siren when enlarged or reduced dramatically.`
+- `The ™ scales independently of the wordmark when enlarged or reduced dramatically.`
+
+⇒ **商标符号有独立缩放律**：放大/缩小时 TM 符号不随主体等比，单独规定。
+这是「版本矩阵」里容易被漏掉的一列。
+
+---
+
+## 案例 2 ·【手册VI 548】Dropbox-Logo-品牌指南
+
+| 项 | 值 |
+|---|---|
+| 库内编号 | 【手册VI 548】 |
+| 品牌·短名 | Dropbox·Brand Guidelines |
+| 物理页数 | 23p（页面 720×405 pt，16:9 横版） |
+| 封面日期 | August 26, 2017 |
+| 页码偏移 | **本件页面无可见页码**（联络表全览确认）⇒ 偏移 未测，不套用他件常数 |
+
+### fontcheck（渲染前必跑）
+
+`FONT_ROWS: 4` / `NON_EMBEDDED_ROWS: 0` / `VERDICT: OK`，**退出码 0**。
+`pdfinfo` 另报 `Internal Error: xref num 3 not found but needed, try to reconstruct`
+——**结构告警但不影响渲染**（本页视觉完整）。**这不是损坏结论，只是记录。**
+
+### 文本层（仅定位）
+
+全文仅 **4,539 字节 / 23 页**。前 200 字符：
+`August 26, 2017 / Dropbox Brand / Guidelines / Overview / Logo/Glyph Guidelines & Don'ts / 2 Color Don'ts …`
+
+⚠️ **非空但几乎全是目录与页面标签**——按 `PITFALLS 28`，`pdftotext` 非空 **≠** 内容有效。
+工艺知识（角度、禁例样张）**绝大部分在图上，不在文本层**。
+
+### 目视取证
+
+| 步骤 | 结果 |
+|---|---|
+| 23 页 @45dpi 联络表 | `RENDERED pages = 23   ZERO_BYTE = 0` |
+| p5 GLYPH @150dpi | 零字节 0。目视见菱形构件上两个角度标注 |
+| p5 GLYPH @600dpi 裁切条 | 零字节 0（115,816 B）。逐字见下 |
+| p6 LOGO PLACEMENT @150dpi | 零字节 0 |
+| p7 DONT'S @150dpi | 零字节 0（268,104 B） |
+| p14 TYPOGRAPHY @150dpi | 零字节 0（302,300 B） |
+
+### ⚠️ 一条当场复现的低 dpi 误读（600dpi 前的对照）
+
+| dpi | 读到的角度值 |
+|---|---|
+| **45dpi 联络表** | `60°` ／ `90°`　← **错** |
+| **150dpi** | `115°` ／ `65°` |
+| **600dpi（裁切条，取证值）** | **`115°` ／ `65°`** ✅ |
+
+⇒ 同一对标注在 45dpi 下被读错，在 150/600dpi 下读对。
+**这两个标注在文本层完全不可见**（`pdftotext -bbox` 该页只返回标题 `GLYPH` 一个词，
+两个角度是**轮廓化矢量**，不是文字）。⇒ **纯关键词／纯文本检索对「构造几何」结构性失明。**
+
+**600dpi 逐字**：`115°`（菱形顶角）与 `65°`（右端角）。
+两角**互补，115 + 65 = 180**，内部自洽。
+
+### 这一份给出的可执行量
+
+| 量 | 值 | 给法 | 备注 |
+|---|---|---|---|
+| 图形标构造几何 | 顶角 `115°`、端角 `65°` | **角度常量**（非长度） | 只给角，不给边长／半径 |
+| 留白／最小尺寸 | **本页及全件未见数值** | — | 见下「给不出」一节 |
+| 段落排版 | flush left / ragged right / `Paragraphs are never centered` | **关系式** | 无数值 |
+| 字号层级 | headline `large and bold`；`A large difference between the headline and text copy` | **相对关系** | **无绝对磅值** |
+| 版位 | `upper left corner` / `lower left corner` of the composition | **位置关系** | 无栅格数值 |
+| 连字／断词 | `Headlines should never be hyphenated` | 禁止式 | |
+| 大小写 | body copy `sentence case`，`Never set body copy in all caps or all lowercase` | 二选一 | |
+
+### 禁例栏（`PITFALLS 84` 的典型形态）
+
+p7 一页九格，每格＝**红色对角线 ＋ 反例样张 ＋ 一句标签**：
+
+| # | 标签（目视逐字） |
+|---|---|
+| 1 | `Do not rotate glyph` |
+| 2 | `Do not deconstruct glyph` |
+| 3 | `Do not stretch glyph` |
+| 4 | `Do not fill in glyph` |
+| 5 | `Do not color logotype` |
+| 6 | `Do not use wrong colors` |
+| 7 | `Do not use gradients` |
+| 8 | `Do not center lockup` |
+| 9 | `Do not outline glyph or wordmark` |
+
+- **穷尽性标注：未声明。** 文本层 `not necessarily|all cases|examples only|do not represent` **0 命中**，
+  且本页 150dpi 目视未见此类声明。⇒ 按 `PITFALLS 85` 判为**第三档「未声明」**——
+  这一档**没有依据可查**，因此最需要被显式标出。
+- ⚠️ **术语不自洽**：第 5 条用 `logotype`，第 9 条用 `wordmark`。
+  同一页把两个词当作可互换使用，而**没有任何一页定义二者关系**。
+  ⇒ 这正是 `PITFALLS 36`（零命中可能是术语换了）的**反向形态**：
+  不是搜不到，是**同一概念有两个词**，检索任一词都只能命中一半禁例。
+
+### ★ 内部矛盾（既有记录，独立目视复现）
+
+- p7 第 5 条：`Do not color logotype`（禁止给字标着色）
+- p14 TYPOGRAPHY：右栏三张海报样张，**每张左下角都有 Dropbox 组合标**，
+  其中**中张的字标为粉／洋红色**、图形标为橙红色。
+
+⇒ **同件内，条款层禁一项，应用稿件层做了它。**
+该件**未**给出范围或版本差别说明。与 `PITFALLS 86` 同型（条款层 vs 应用稿件层），
+但**本处是应用稿件层，不是禁例层**——按 `PITFALLS 86` 的附带说明，
+「同页正文与图版给出不同值，危害更高但引用次数最低」；
+本例更进一步：**跨章**（p7 条款 → p14 稿件），**无外部物证可裁决**。
+
+> ⚠️ 保留的反向解释：p14 的三张海报属**应用示例**，可能不主张它们是「logo 使用规则」的适用范围。
+> 本轮**无法判定**哪一方是本意，**不下「Dropbox 手册自相矛盾」的定论**，
+> 只登记「p7 与 p14 并存且未解释」。
+
+---
+
+## 案例 3 ·【手册VI 417】Honda-本田汽车品牌手册
+
+| 项 | 值 |
+|---|---|
+| 库内编号 | 【手册VI 417】 |
+| 品牌·短名 | Honda Brand Guidelines（Automotive Advertising, U.S. Market，2021 UPDATE） |
+| 物理页数 | 82p（页面 1224×792 pt） |
+| 页码偏移 | 页脚右下印 `5`（物 p5）、`18`（物 p18）⇒ 本件抽查段**偏移 0**（分两段实测，非套用他件） |
+
+### fontcheck
+
+`FONT_ROWS: 53` / `NON_EMBEDDED_ROWS: 0` / `VERDICT: OK`，**退出码 0**。
+
+### 文本层（仅定位）
+
+77,394 字节。前 200 字符：
+`Honda Brand Guidelines / AUTOMOTIVE ADVERTISING, U.S. MARKET / 2021 UPDATE / Table of Contents / Honda Logo Guidelines / Iconic Elements of the Honda Brand / Logo Isolation and Color …`
+
+定位到 8 个相关页（逐页 `pdftotext -f/-l` 实测，非全文行号）：
+p2 / p5（clear space H）/ p10（标题字距）/ p18（Tracking −25 与 −60）/ p32（CTA 隔离区）/ p37（Model Badge Isolation）。
+
+### 目视取证
+
+| 步骤 | 结果 |
+|---|---|
+| p5 @120dpi | 零字节 0（172,883 B）。目视见两种组合式与蓝色圆形指示的隔离量 |
+| p5 @600dpi 裁切条×2 | 零字节 0。逐字见下 |
+| p18 @120dpi | 零字节 0（160,371 B）。两张并列卡片 |
+| p18 @600dpi 裁切条×3 | 零字节 0。逐字见下 |
+
+**p5 @600dpi 逐字（跨两行）**：
+
+> 行1：`…must be greater than or equal to the height of…`
+> 行2：`letter “H” in Honda.`
+
+**p18 @600dpi 逐字**：
+
+> 左卡：`Model Name:` ／ `Avenir Next Rounded Demi - 76pt` ／ `Tracking -25`
+> 右卡：`Hashtag/URL:` ／ `Avenir Next Rounded Medium - 10pt` ／ `Tracking -60`
+
+### 这一份给出的可执行量
+
+| 量 | 值 | 给法 | 备注 |
+|---|---|---|---|
+| 组合标识隔离区 | 四边留白 **≥ 字标中字母「H」的高度** | **相对**，锚在一个具体笔形上 | 图上用四个蓝圈示意，文字只给关系 |
+| 组合式矩阵 | `Primary Stacked Logo`（图上／字下）／`Secondary Horizontal Logo`（图左／字右） | **按版式命名两式** | p5 |
+| 卡片画布 | `612 x 387px`（两卡相同） | **数值＋单位 px** | |
+| 标志版位 | `Horizontally centered \| 370px from top` | **相对＋绝对混合**：居中给关系、纵向给绝对 px | |
+| 型号名字号 | `Avenir Next Rounded Demi - 76pt` | 字体＋字重＋字号，带单位 | |
+| 话题词字号 | `Avenir Next Rounded Medium - 10pt` | 同上，**字重不同** | |
+| **字距** | **`Tracking -25`（型号名）／`Tracking -60`（话题词）** | **裸数值，无单位** | 见下 |
+| CTA 隔离区 | `double the height of X in all directions` | 相对 | p32 |
+| CTA 最小字号 | `Minimum font size: 12px` | 数值＋单位 | p32 |
+| 媒介排除 | `Video and broadcast do not use the rounded-corner brand element.` | 媒介级否定 | p18 |
+
+### ★ 最可迁移的一条：**字距给的是没有单位的裸数值，且同页两值不同**
+
+| 观察 | 依据 |
+|---|---|
+| 同一张规格条里，**字号带单位**（`76pt`／`10pt`），**字距不带任何单位**（`-25`／`-60`） | p18 @600dpi 目视，两条并列 |
+| 两个字距**符号相同（均为负）、绝对值不同**，且**随字号变化**：10pt→−60，76pt→−25 | 同上 |
+| 全件**未找到**任何一处声明该数值的单位或基准（`em`、`1/1000 em`、`‰` 均未出现） | 文本层 77,394 字节内检索未见 |
+
+⚠️ **风险与 A-1 同型但方向相反**：
+A-1 怕的是「小数点丢失后剩下荒谬数字」，**这里相反——数字本身合理，却因为缺单位而不可执行**。
+常见行业约定（Illustrator／InDesign 的 1/1000 em）**本件没有写**，
+**因此不能替它补**；引用时必须写「手册未声明单位」。
+
+⚠️ 同页两组值的**关系可读、基准不可读**：
+「负号＝收紧」这一定性关系由两个负号自证；
+但「−25 是多少 em／多少 pt」在本件内**无依据可查**。
+
+### 与 `PITFALLS 86` 的对接
+
+- p5 同页给出**豁免条款**：`Deviation from the standards is permissible only with written approval from the AHM Brand Dept.`，
+  并**就地给出实例**（`Honda Red PMS 186 … like the Honda NHL co-branded assets`）。
+  ⇒ 满足 `PITFALLS 86` 新规的两条兜底机制中的**第②条「就地写明例外条件」**。
+- 该件因此**不属于**「无回指无例外」的真冲突形态。本轮**未复现** Honda 的真冲突，
+  也**未推翻**既有记录——既有记录所述 p44／p45 冲突**不在本轮取证范围**，此处只作对接说明。
+
+---
+
+## 案例 4 ·【手册VI 732】泸州老窖品牌手册 ★真跨页 · 纯图件
+
+| 项 | 值 |
+|---|---|
+| 库内编号 | 【手册VI 732】 |
+| 品牌·短名 | 泸州老窖·品牌手册 |
+| 物理页数 | 43p，页面 **1417.32 × 566.93 pt（比例 2.5000）** |
+| MD5前12 | `7220ce0715c8` |
+| 页码偏移 | **A = −9**，本轮新增第四个实测点（见下） |
+
+### fontcheck（先跑，再信渲染）
+
+`FONT_ROWS: 0` / `VERDICT: NO_FONT_INFO`，**退出码 3**。
+⇒ 按 `PITFALLS 78`：**这是纯图件，不得据此判「损坏」**；
+按 `PITFALLS 26`：**必须做一次目视通览**。
+
+p12 文本层实测 **1 字符**（近乎空）⇒ 该件对**一切文本检索结构性失明**。
+
+### 目视取证
+
+| 步骤 | 结果 |
+|---|---|
+| 43 页 @55dpi 联络表 | `RENDERED pages = 43   ZERO_BYTE = 0` |
+| p8 @100dpi 整页 | 零字节 0（1,157,983 B）。确认为跨页版式 |
+| p8 页码 @600dpi 裁切条 | 零字节 0（21,867 B）。逐字见下 |
+
+**p8 页码 @600dpi 逐字**：`07/08`
+
+- **分隔符是斜线 `/`，不是竖线 `｜`**；左侧两位补零。
+- ⇒ 偏移复核：`7 − 2×8 = −9`，**与本项目既有 A=−9 一致**。
+  本项目原有点为 p12/p14/p20 三点，**本轮独立增加第 4 点（p8）**，
+  **跨到不同的页段仍恒定**。D1／D1b／P3 对该形态均失明（单个 token，不成对）。
+
+### ★ 真跨页版式对「标志与字标精修」这一项的贡献
+
+本件的贡献**不在于它写了多少规则，而在于跨页版式本身是一种标志使用条件**：
+
+| 观察（p8 及联络表全览） | 对标志精修的意义 |
+|---|---|
+| 每个跨页＝**左半整幅照片 ＋ 右半深蓝文字块**，照片横贯中线无接缝 | 标志**永远落在深蓝块上**，因此「反白／单色」不是可选项，而是**全书的默认态** |
+| 章节页的组合标志**位置固定、方向固定**（照片右下或左下角） | 跨页把「标志版位」变成**两页合看的一个坐标**——单页裁切看不到这个约束 |
+| 组合标志为**竖排双语**：中文竖排自上而下，英文 `Gujiaojiao / Lake Concept / Original Source of` **整体旋转 90° 与中文共边** | ★ **竖排锁定**是本项待补内容里「字距／重心」在横排语境下覆盖不到的一种形态 |
+| 印章内为「国窖」+ 数字 `1573` 的**上下组合** | 图形与数字的**竖向层级关系**；与星巴克/Honda 的左右组合式不同构 |
+
+⚠️ **本件的边界（必须写清）**：
+它**没有**给出任何最小尺寸、留白数值、字距数值或源稿交付要求。
+它贡献的是**一种版式条件与一种组合方向**，**不是可执行量**。
+⇒ 按 `A-3` 的三档表述：这是**「有组合规则、无量」**，**不是「没有规则」**。
+
+---
+
+## 案例 5 ·【必看203】拜耳VBB_BrandGuidelines ★真跨页
+
+| 项 | 值 |
+|---|---|
+| 库内编号 | 【必看203】 |
+| 同内容另一份 | 【手册VI 651】，**md5 逐字节相同**（`50d0f539de4dc`）⇒ **同一份，只计一次**（`PITFALLS` 陷阱 1） |
+| 品牌·短名 | Bayer VBB（Vegetables by Bayer）Brand Guidelines |
+| 物理页数 | 33p；发布 `Published July 2021`；页眉 `APPROVED FOR EXTERNAL USE` |
+| 页码偏移 | 物 p20 左印 `38`、右印 `39` ⇒ **两个页码并排，跨页成立**；A：38−2×20=−2、39−2×20=−1（本件口径） |
+
+### fontcheck
+
+`FONT_ROWS: 39` / `NON_EMBEDDED_ROWS: 0` / `VERDICT: OK`，**退出码 0**。
+
+### 目视取证
+
+| 步骤 | 结果 |
+|---|---|
+| p20 @120dpi 整页 | 零字节 0（1,958,141 B）。左半满幅菜田照片，右半规则页 |
+| p20 `51 mm` 标签 @600dpi | 零字节 0。逐字 `51 mm (2 inches)` |
+| p20 尺寸阶梯整句 @600dpi | 零字节 0（123,781 B）。逐字见下 |
+| p22 光学权重句 @600dpi | 零字节 0。逐字见下 |
+
+**p20 @600dpi 逐字（尺寸阶梯整句）**：
+
+> `The minimum size the Seminis logo can appear with the tagline is 51mm (2 inches).
+> The minimum size the logo can appear without the tagline is 32mm (1.26 inches),
+> and in this case it must be in all black to align with corporate brand guidelines.
+> If the Bayer Cross is 10mm (0.394 inches) or smaller it must be black,
+> and it cannot be used at all when 5mm (0.197 inches) or smaller.`
+
+**p22 @600dpi 逐字**：`logos should appear in the same optical “weighting”.`
+
+### 这一份给出的可执行量
+
+| 量 | 值 | 给法 |
+|---|---|---|
+| **留白的度量单位** | `use the Bayer Cross from the logo to determine the minimum clear space required. Measure from the tallest and widest point of the logo.` | **以品牌图形（十字标）本身为单位**，起量点是标志的**最高与最外点** |
+| 图示标注 | 十字标 `100%`，外框 `25%` | 图上相对标注 |
+| 水印例外 | `Always allow a space of at least 25% of the Bayer Cross diameter all around the rectangle on which the logo sits.` | 相对＋绝对下限并存 |
+| 最小尺寸阶梯 | 带标语 **51mm (2 in)** ／ 去标语 **32mm (1.26 in)** ／ 十字标 ≤**10mm (0.394 in)** 必须黑 ／ ≤**5mm (0.197 in)** 禁用 | 四档，**毫米与英寸双单位** |
+| 光学权重 | `logos should appear in the same optical “weighting”` | 关系式，**无方法、无数值** |
+
+**单位自洽性核对（4/4 通过）**：
+`0.394 in × 25.4 = 10.01 mm` ✓；`0.197 in × 25.4 = 5.00 mm` ✓；
+`1.26 in × 25.4 = 32.00 mm` ✓；`2 in × 25.4 = 50.8 mm ≈ 51mm` ✓（进位）。
+⇒ 未见 `PITFALLS 30` 的小数点丢失形态。
+
+### ★ 本案例最可迁移的一条：**「用品牌图形当尺子」**
+
+四份样本里，本件是**唯一**明确回答「留白从哪里量起」的：
+
+| 样本 | 留白的基准 | 起点 |
+|---|---|---|
+| 星巴克 520 | `25% of the Siren logo diameter` / `150% of the height of the "B" letterform` | 图形直径 ／ 单字笔形高 |
+| Honda 417 | `≥ height of the letter “H”` | **字标内一个字的高度** |
+| Dropbox 548 | **无数值**，只给对位框 | — |
+| **拜耳 203** | **`Bayer Cross` 本身**，`Measure from the tallest and widest point of the logo` | **标志的最外缘** |
+
+⇒ **可迁移的不是某一个数值，而是「基准物必须与标志同源，且必须写明从哪条边起量」**。
+本田基准物是**字标里的一个字**，星巴克基准物是**图形／字腔**，
+拜耳基准物是**企业图形**——三者都取自标志自身，没有一个取自页面或画布。
+
+### ⚠️ 内部张力（一处**未闭合**，不下「自相矛盾」的定论）
+
+同一句里**测量的主语中途换了**：
+
+| 档 | 被测量的对象 | 动作 |
+|---|---|---|
+| 51mm / 32mm | **the Seminis logo** | 去标语；32mm 时全黑 |
+| 10mm / 5mm | **the Bayer Cross** | 必须黑 ／ 禁用 |
+
+⚠️ **本轮未找到**任何一处给出「标志尺寸 ↔ 十字标尺寸」的换算比。
+因此这两组阈值**在文本层无法互相校验**。
+按 `A-3` 三档：这是**「有规定、不可由文本自行闭合」**，**不是「无规定」**。
+⚠️ 保留的可能解释：图示（`51 mm` / `32 mm` 两枚样张）可能在视觉上隐含了换算，
+但**本轮没有从图上量出该比值**，故**不写数字、不做推断**。
+
+### 同族复用（本件的版本矩阵形态）
+
+p27 完整重复同一套规则，主语换成 **De Ruiter**（另一业务单元的叶片图标）；
+p20／p27 的措辞逐字同构，**只有图标与品牌名不同**。
+⇒ **规则模板按业务单元复制**；引用时**必须带业务单元名**，
+否则会得到「拜耳最小尺寸 51mm」这种无主语的说法——与星巴克 `.375"` 是**同一种错**。
+
+### 跨页版式的贡献
+
+p20 的左半是**满幅照片**，右半是规则页。
+留白规则里写明 `Measure from the tallest and widest point of the logo`——
+**这句话在右半页，而被测量的标志在左半页的照片上**。
+⇒ **跨页把「规则」与「被规则的量」分置两页**：
+单页裁切会得到「有规定、无参照物」的残缺证据。
+
+---
+
+## 反向检索（PITFALLS 103）· 字距到底有没有单位
+
+**宣布「Honda 未声明单位」之前必须跑的反向检索。**
+检索式（分母：**1044 份有真实文本层的文件**）：
+`1/1000 em`、`1000th em`、`tracking…(em|‰|per 1000)`、`字距…(mm|pt|em|像素|px)`、`letter spacing…(em|1/1000|‰)`。
+
+| 检索式 | 命中 |
+|---|---|
+| `1/1000 em` | **0** |
+| `1000th em` | 1（内容为「一根头发宽度的千分之一」，**非排版规定**，剔除） |
+| `tracking…em/‰/per 1000` | 5（**3 条为假阳性**：`geo-tracking`、`tracking problem`；**2 条为真命中**） |
+| `字距…(mm\|pt\|em\|像素\|px)` | **7**（集中在 1 份中文件） |
+| `letter spacing…em` | **6**（集中在 2 份，同源） |
+
+### ★ 结论：字距的单位口径**全库不统一**，至少三种
+
+| 口径 | 文件 | 原文 | 目视复核 |
+|---|---|---|---|
+| **em（千分）** | 【手册VI 1224】凯迪拉克Cadillac 214p 物 p162 | `letterspacing: 100 em` ／ `500 em` | ✅ **600dpi 已目视**（见下） |
+| **pt** | 小鹏品牌视觉规范 2023专业版 | `字体字距：100pt`、`字距 ： 50 ～ 100pt`、`字体行距：25pt` | ⚠️ **仅文本层，未目视** |
+| **em（另一件）** | 【手册VI 655】东盟印度尼西亚 VI 手系统册 | `Tracking : 75em` | ⚠️ **仅文本层，未目视** |
+| **无单位（裸数值）** | 【手册VI 417】Honda 82p 物 p18 | `Tracking -25` ／ `-60` | ✅ **600dpi 已目视** |
+
+**Cadillac p162 @600dpi 逐字**：`letterspacing: 100 em`
+
+⚠️ **`100 em`／`500 em` 本身不是可执行值**：若按字面执行，
+字距将是字号的 100 倍与 500 倍。它只在「排版软件以 1/1000 em 为单位」这一**软件约定**下才讲得通，
+而**该约定本件没有写**（`1/1000 em` 检索 0 命中）。
+⇒ 与 Honda 同病：**数值合理、口径缺失**，但**病得更隐蔽**——
+Honda 只是没写单位，凯迪拉克**写了一个会在字面执行下爆掉的口径**。
+
+> ⚠️ **本轮已目视复核的只有 2 份**（Cadillac、Honda）。
+> 小鹏与东盟两份**仅文本层**，按 `A-2`／`67` 记为**低置信（读法不合规）**，
+> **不得**与前两份同等引用。
+
+### 补证 · 星巴克 ®/™ 最小高度（原为文本层，本轮升为 600dpi）
+
+初稿曾把 `10 pixels` / `15 pixels` 写入报告，但**当时只有文本层**。
+按「标志尺寸属排版元素须 400–600dpi」，本轮补做两条 600dpi 裁切条（零字节 0/2）：
+
+**左栏（美人鱼标侧）@600dpi 逐字**：
+> `4 pt Avenir Medium`
+> `Print size: .04" (1mm)`
+> `Web size: 10 pixels`
+
+**右栏（字标侧）@600dpi 逐字**：
+> `4 pt Avenir Medium`
+> `Print size: .04" (1mm)`
+> `Web size: 15 pixels`
+
+**两处新增发现**：
+
+1. **同一资产对（®/™）在印刷尺寸上完全相同（`.04"` / `1mm`），只在屏幕上分档（10 vs 15 px）。**
+   ⇒ **最小值随输出媒介分叉**：同一个符号，印刷一档、屏幕另一档。
+   抄「最小尺寸」时**必须带媒介**。
+
+2. ⚠️ **三个数里有一组对不上**：
+   `.04" × 72 = 2.88 pt`，`1 mm = 2.83 pt` —— **后两个互相一致**，
+   但与 `4 pt` **相差约 39%**。
+   两种读法：
+   - 读法甲：`4 pt` 就是 ®/™ 的最小高度 → **与 `.04"`(1mm) 矛盾**；
+   - 读法乙：`4 pt Avenir Medium` 描述的是**印这行规格文字的字体**（对照 Honda p18
+     `Avenir Next Rounded Demi - 76pt` 的同款写法） → **三者不矛盾，但 `4 pt` 与规则无关**。
+
+   ⚠️ **本轮不下「矛盾」的定论**：手册未定义该短语的指代。
+   按 `A-3` 三档记为 **「指代不明」**。
+   **这是本项最容易被下游抄错的一处**——抄的人几乎一定会把 `4 pt` 当成最小高度。
+
+**⇒ L-1 判据的补充**：凡「字体＋字号」短语的旁边**还站着另一个尺寸数字**，
+必须先确定短语描述的是**被规范的资产**还是**规格文字本身**。

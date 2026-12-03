@@ -1,0 +1,270 @@
+{
+  "date": "2026-10-16",
+  "status": "passed",
+  "samples": [
+    {
+      "width": 320,
+      "path": "/",
+      "scroll": 320,
+      "text": [],
+      "background": "#f4eee5"
+    },
+    {
+      "width": 320,
+      "path": "/aesthetics/",
+      "scroll": 320,
+      "text": [],
+      "background": "#f4eee5"
+    },
+    {
+      "width": 320,
+      "path": "/thought/",
+      "scroll": 320,
+      "text": [],
+      "background": "#f4eee5"
+    },
+    {
+      "width": 320,
+      "path": "/engineering/",
+      "scroll": 320,
+      "text": [],
+      "background": "#f4eee5"
+    },
+    {
+      "width": 320,
+      "path": "/aesthetics/brand-creative-mechanisms",
+      "scroll": 320,
+      "text": [],
+      "background": "#f4eee5"
+    },
+    {
+      "width": 320,
+      "path": "/engineering/change-management",
+      "scroll": 320,
+      "text": [],
+      "background": "#f4eee5"
+    },
+    {
+      "width": 390,
+      "path": "/",
+      "scroll": 390,
+      "text": [],
+      "background": "#f4eee5"
+    },
+    {
+      "width": 390,
+      "path": "/aesthetics/",
+      "scroll": 390,
+      "text": [],
+      "background": "#f4eee5"
+    },
+    {
+      "width": 390,
+      "path": "/thought/",
+      "scroll": 390,
+      "text": [],
+      "background": "#f4eee5"
+    },
+    {
+      "width": 390,
+      "path": "/engineering/",
+      "scroll": 390,
+      "text": [],
+      "background": "#f4eee5"
+    },
+    {
+      "width": 390,
+      "path": "/aesthetics/brand-creative-mechanisms",
+      "scroll": 390,
+      "text": [],
+      "background": "#f4eee5"
+    },
+    {
+      "width": 390,
+      "path": "/engineering/change-management",
+      "scroll": 390,
+      "text": [],
+      "background": "#f4eee5"
+    },
+    {
+      "width": 768,
+      "path": "/",
+      "scroll": 768,
+      "text": [],
+      "background": "#f4eee5"
+    },
+    {
+      "width": 768,
+      "path": "/aesthetics/",
+      "scroll": 768,
+      "text": [],
+      "background": "#f4eee5"
+    },
+    {
+      "width": 768,
+      "path": "/thought/",
+      "scroll": 768,
+      "text": [],
+      "background": "#f4eee5"
+    },
+    {
+      "width": 768,
+      "path": "/engineering/",
+      "scroll": 768,
+      "text": [],
+      "background": "#f4eee5"
+    },
+    {
+      "width": 768,
+      "path": "/aesthetics/brand-creative-mechanisms",
+      "scroll": 768,
+      "text": [],
+      "background": "#f4eee5"
+    },
+    {
+      "width": 768,
+      "path": "/engineering/change-management",
+      "scroll": 768,
+      "text": [],
+      "background": "#f4eee5"
+    },
+    {
+      "width": 1024,
+      "path": "/",
+      "scroll": 1024,
+      "text": [],
+      "background": "#f4eee5"
+    },
+    {
+      "width": 1024,
+      "path": "/aesthetics/",
+      "scroll": 1024,
+      "text": [],
+      "background": "#f4eee5"
+    },
+    {
+      "width": 1024,
+      "path": "/thought/",
+      "scroll": 1024,
+      "text": [],
+      "background": "#f4eee5"
+    },
+    {
+      "width": 1024,
+      "path": "/engineering/",
+      "scroll": 1024,
+      "text": [],
+      "background": "#f4eee5"
+    },
+    {
+      "width": 1024,
+      "path": "/aesthetics/brand-creative-mechanisms",
+      "scroll": 1024,
+      "text": [],
+      "background": "#f4eee5"
+    },
+    {
+      "width": 1024,
+      "path": "/engineering/change-management",
+      "scroll": 1024,
+      "text": [],
+      "background": "#f4eee5"
+    },
+    {
+      "width": 1440,
+      "path": "/",
+      "scroll": 1440,
+      "text": [],
+      "background": "#f4eee5"
+    },
+    {
+      "width": 1440,
+      "path": "/aesthetics/",
+      "scroll": 1440,
+      "text": [],
+      "background": "#f4eee5"
+    },
+    {
+      "width": 1440,
+      "path": "/thought/",
+      "scroll": 1440,
+      "text": [],
+      "background": "#f4eee5"
+    },
+    {
+      "width": 1440,
+      "path": "/engineering/",
+      "scroll": 1440,
+      "text": [],
+      "background": "#f4eee5"
+    },
+    {
+      "width": 1440,
+      "path": "/aesthetics/brand-creative-mechanisms",
+      "scroll": 1440,
+      "text": [],
+      "background": "#f4eee5"
+    },
+    {
+      "width": 1440,
+      "path": "/engineering/change-management",
+      "scroll": 1440,
+      "text": [],
+      "background": "#f4eee5"
+    },
+    {
+      "width": 1920,
+      "path": "/",
+      "scroll": 1920,
+      "text": [],
+      "background": "#f4eee5"
+    },
+    {
+      "width": 1920,
+      "path": "/aesthetics/",
+      "scroll": 1920,
+      "text": [],
+      "background": "#f4eee5"
+    },
+    {
+      "width": 1920,
+      "path": "/thought/",
+      "scroll": 1920,
+      "text": [],
+      "background": "#f4eee5"
+    },
+    {
+      "width": 1920,
+      "path": "/engineering/",
+      "scroll": 1920,
+      "text": [],
+      "background": "#f4eee5"
+    },
+    {
+      "width": 1920,
+      "path": "/aesthetics/brand-creative-mechanisms",
+      "scroll": 1920,
+      "text": [],
+      "background": "#f4eee5"
+    },
+    {
+      "width": 1920,
+      "path": "/engineering/change-management",
+      "scroll": 1920,
+      "text": [],
+      "background": "#f4eee5"
+    }
+  ],
+  "page_errors": [],
+  "public_path": "home → question → existing brand VI article; domain → topic → reading; browser Back",
+  "previous_round": "all files unchanged",
+  "scope": "browser implementation checks; no independent reader study",
+  "native_controls": [
+    "mobile navigation",
+    "mobile outline anchor",
+    "provenance disclosure",
+    "appearance switch and cross-page persistence"
+  ],
+  "test_source": "scripts/check-revision-site.py",
+  "test_source_sha256": "baf7962aa9468ae159722f884e800170d7249e55f4e61bf7d027d301b081700f"
+}

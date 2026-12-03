@@ -1,0 +1,254 @@
+{
+  "schema_version": 1,
+  "date": "2026-10-11",
+  "research_status": "paused_at_user_request",
+  "library_completed": false,
+  "coverage_totals": {
+    "source_files": 1273,
+    "by_extension": {
+      ".pdf": 1238,
+      ".pptx": 28,
+      ".ppt": 7
+    },
+    "exact_duplicate_groups": 162,
+    "exact_duplicate_alias_files": 168,
+    "independent_byte_distinct_files": 1105,
+    "by_review_status": {
+      "representative_visual_sample_registered": 306,
+      "awaiting_content_and_visual_review": 799,
+      "exact_duplicate_of_visually_sampled_source": 64,
+      "exact_duplicate_waiting_for_canonical_review": 104
+    },
+    "known_total_pdf_pages": 71510,
+    "metadata_errors": 0
+  },
+  "latest_completed_stage": "meta/brand-vi-research/round19-21-investigation.md",
+  "main_synthesis": "aesthetics/commercial-art-development.md",
+  "conclusions": [
+    "字形辨认、中西文配对、信息角色和媒介替代共同决定字体组合；装饰字形与正文分工。",
+    "节目时间、字幕、图像索引、长文网格、网页模块和合作标志各服务具体信息任务。",
+    "商品图像在身体尺度、渠道矩阵、材料细节、空间与服务路径之间分工。",
+    "模板、命名、制作规格、授权和组织训练连接作品与多人持续使用。",
+    "旧稿和新稿包含并行能力；版本、制作角色、采用与效果各需单独证据，保存年份不充当发展阶段。"
+  ],
+  "latest_audits": [
+    "meta/brand-vi-research/round18-audit.md",
+    "meta/brand-vi-research/round19-root-audit.md"
+  ],
+  "pending_reserved_batches": [
+    {
+      "round": 22,
+      "topic": "sensorial",
+      "status": "paused_before_completed_report_and_visual_evidence",
+      "sources": [
+        {
+          "catalog_id": "1001",
+          "source_id_from_path": "d390273816e19fab",
+          "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1001】成都COSMO项目手册_20220929(1).pdf",
+          "total_pages": 103,
+          "provisional_title": "【手册VI 1001】成都COSMO项目手册_20220929(1).pdf",
+          "status": "reserved_preparation_only_not_registered_as_visual_review"
+        },
+        {
+          "catalog_id": "1022",
+          "source_id_from_path": "e4394d3d213da7df",
+          "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1022】成都麓湖CPI BRANDBOOK.pdf",
+          "total_pages": 61,
+          "provisional_title": "【手册VI 1022】成都麓湖CPI BRANDBOOK.pdf",
+          "status": "reserved_preparation_only_not_registered_as_visual_review"
+        },
+        {
+          "catalog_id": "1039",
+          "source_id_from_path": "751b3ef89a5b95a0",
+          "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1039】沃尔玛WALMART设计规范（内部资料）.pdf",
+          "total_pages": 53,
+          "provisional_title": "【手册VI 1039】沃尔玛WALMART设计规范（内部资料）.pdf",
+          "status": "reserved_preparation_only_not_registered_as_visual_review"
+        },
+        {
+          "catalog_id": "1060",
+          "source_id_from_path": "86caaed8f18f1030",
+          "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1060】吨吨桶BOTTLED JOY品牌联名手册【水杯】【跨界营销】.pdf",
+          "total_pages": 40,
+          "provisional_title": "【手册VI 1060】吨吨桶BOTTLED JOY品牌联名手册【水杯】【跨界营销】.pdf",
+          "status": "reserved_preparation_only_not_registered_as_visual_review"
+        },
+        {
+          "catalog_id": "1087",
+          "source_id_from_path": "7c79adc2d08e2a0b",
+          "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1087】emoji品牌手册【服装品牌】.pdf",
+          "total_pages": 22,
+          "provisional_title": "【手册VI 1087】emoji品牌手册【服装品牌】.pdf",
+          "status": "reserved_preparation_only_not_registered_as_visual_review"
+        },
+        {
+          "catalog_id": "1120",
+          "source_id_from_path": "31ad454a177200cc",
+          "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1120】nb-新百伦品牌圣经_4.pdf",
+          "total_pages": 46,
+          "provisional_title": "【手册VI 1120】nb-新百伦品牌圣经_4.pdf",
+          "status": "reserved_preparation_only_not_registered_as_visual_review"
+        },
+        {
+          "catalog_id": "1124",
+          "source_id_from_path": "75e5c9314440a59b",
+          "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1124】LG_品牌识别系统指南.pdf",
+          "total_pages": 119,
+          "provisional_title": "【手册VI 1124】LG_品牌识别系统指南.pdf",
+          "status": "reserved_preparation_only_not_registered_as_visual_review"
+        },
+        {
+          "catalog_id": "1155",
+          "source_id_from_path": "cf20744092a85868",
+          "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1155】消失的街头闹市：“城市止痒计划”-止痒市集品牌手册【线下市集活动】【品牌定位】【品牌手册】.pdf",
+          "total_pages": 42,
+          "provisional_title": "【手册VI 1155】消失的街头闹市：“城市止痒计划”-止痒市集品牌手册【线下市集活动】【品牌定位】【品牌手册】.pdf",
+          "status": "reserved_preparation_only_not_registered_as_visual_review"
+        },
+        {
+          "catalog_id": "1165",
+          "source_id_from_path": "c77ceb7ab1dd25db",
+          "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1165】潮服品牌上森派系sēnpop_品牌手册.pdf",
+          "total_pages": 25,
+          "provisional_title": "【手册VI 1165】潮服品牌上森派系sēnpop_品牌手册.pdf",
+          "status": "reserved_preparation_only_not_registered_as_visual_review"
+        },
+        {
+          "catalog_id": "1177",
+          "source_id_from_path": "521c9f4605364822",
+          "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1177】暇步士品牌介绍.pdf",
+          "total_pages": 201,
+          "provisional_title": "【手册VI 1177】暇步士品牌介绍.pdf",
+          "status": "reserved_preparation_only_not_registered_as_visual_review"
+        },
+        {
+          "catalog_id": "1234",
+          "source_id_from_path": "1919f79d1a87c05d",
+          "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1234】荣威品牌视觉识别指南-简易版.pdf",
+          "total_pages": 20,
+          "provisional_title": "【手册VI 1234】荣威品牌视觉识别指南-简易版.pdf",
+          "status": "reserved_preparation_only_not_registered_as_visual_review"
+        },
+        {
+          "catalog_id": "1247",
+          "source_id_from_path": "0968c909878b4af9",
+          "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1247】Jellycat Brand Book品牌手册.pdf",
+          "total_pages": 40,
+          "provisional_title": "【手册VI 1247】Jellycat Brand Book品牌手册.pdf",
+          "status": "reserved_preparation_only_not_registered_as_visual_review"
+        }
+      ]
+    },
+    {
+      "round": 23,
+      "topic": "information",
+      "status": "paused_before_completed_report_and_visual_evidence",
+      "sources": [
+        {
+          "catalog_id": "手册VI 918",
+          "source_id_from_path": "fad2ff2e7591b36e",
+          "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 918】Paris-Press_Kit_Celebration_sites_04.pdf",
+          "total_pages": 34,
+          "provisional_title": "Paris 2024 Celebration Sites press kit, July 2023",
+          "status": "reserved_preparation_only_not_registered_as_visual_review"
+        },
+        {
+          "catalog_id": "手册VI 923",
+          "source_id_from_path": "7eac8ceaf0ed3fc5",
+          "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 923】Paris-Press_Kit_For_more_sport_in_everyday_life_07.pdf",
+          "total_pages": 31,
+          "provisional_title": "Paris 2024 press kit: For more sport in everyday life, July 2024",
+          "status": "reserved_preparation_only_not_registered_as_visual_review"
+        },
+        {
+          "catalog_id": "手册VI 937",
+          "source_id_from_path": "ccc1b83e41965703",
+          "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 937】Paris-Press_Kit_Paris-Sustainability_and_Legacy_pre-Games_report.pdf",
+          "total_pages": 21,
+          "provisional_title": "Paris 2024 Sustainability & Legacy pre-Games report summary, May 2024",
+          "status": "reserved_preparation_only_not_registered_as_visual_review"
+        },
+        {
+          "catalog_id": "手册VI 467",
+          "source_id_from_path": "54eb6282969b0bed",
+          "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 467】Paris Olympic.pdf",
+          "total_pages": 28,
+          "provisional_title": "Paris 2024 public guide to emblems / Olympic intellectual property",
+          "status": "reserved_preparation_only_not_registered_as_visual_review"
+        },
+        {
+          "catalog_id": "手册VI 1114",
+          "source_id_from_path": "eb7c093e21f1446f",
+          "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1114】UCB-Brand-Guidelines_FINAL_small.pdf",
+          "total_pages": 132,
+          "provisional_title": "University of California, Berkeley brand guidelines, January 2013",
+          "status": "reserved_preparation_only_not_registered_as_visual_review"
+        },
+        {
+          "catalog_id": "手册VI 559",
+          "source_id_from_path": "d9193cadce88c8c1",
+          "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 559】Creighton_BrandGuidelines_V10.pdf",
+          "total_pages": 44,
+          "provisional_title": "Creighton University brand guidelines, version 10",
+          "status": "reserved_preparation_only_not_registered_as_visual_review"
+        },
+        {
+          "catalog_id": "手册VI 463",
+          "source_id_from_path": "8cff6b2549fe93c0",
+          "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 463】Mustangs_StyleGuide_FNL_REV_June.pdf",
+          "total_pages": 24,
+          "provisional_title": "Western Mustangs Graphic Standards Manual",
+          "status": "reserved_preparation_only_not_registered_as_visual_review"
+        },
+        {
+          "catalog_id": "手册VI 555",
+          "source_id_from_path": "808f6ddb1a6940ec",
+          "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 555】ljmu-guidelines.pdf",
+          "total_pages": 12,
+          "provisional_title": "Liverpool John Moores University Brand Guidelines for Partner Institutions, October 2020",
+          "status": "reserved_preparation_only_not_registered_as_visual_review"
+        },
+        {
+          "catalog_id": "手册VI 546",
+          "source_id_from_path": "a8c7b92b04cb0a42",
+          "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 546】G20 印度尼西亚Indonesia_VI手册.pdf",
+          "total_pages": 173,
+          "provisional_title": "G20 Indonesia 2022 Visual Identity / Graphic Standard Manual",
+          "status": "reserved_preparation_only_not_registered_as_visual_review"
+        },
+        {
+          "catalog_id": "手册VI 685",
+          "source_id_from_path": "b39166459a4886e2",
+          "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 685】卡塔尔航空Qatar AIRWAYS品牌VI手册.pdf",
+          "total_pages": 45,
+          "provisional_title": "Qatar Airways Visual Style Guide, updated June 2016",
+          "status": "reserved_preparation_only_not_registered_as_visual_review"
+        },
+        {
+          "catalog_id": "手册VI 713",
+          "source_id_from_path": "46a836a66d1a314f",
+          "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 713】Volvo-Dealer_Edition-CN.pdf",
+          "total_pages": 95,
+          "provisional_title": "Volvo Experience and Identity Guideline, Dealer Edition, September 2021",
+          "status": "reserved_preparation_only_not_registered_as_visual_review"
+        },
+        {
+          "catalog_id": "手册VI 1113",
+          "source_id_from_path": "a2e835ef1e7d7d5c",
+          "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1113】品牌手册丨大唐不夜城.pdf",
+          "total_pages": 119,
+          "provisional_title": "大唐不夜城/华纳文旅集团项目与企业介绍材料",
+          "status": "reserved_preparation_only_not_registered_as_visual_review"
+        }
+      ]
+    }
+  ],
+  "pending_followups": [
+    "第21轮12源独立放大单页复核。",
+    "第19至21批综合叙事的独立审查。",
+    "完成第22/23批后再选择第24/25批；目前后两批未登记任何阅读。",
+    "其余待查独立文件内容/代表视觉、内容重复分组、高价值深入与最终跨专题审查。"
+  ],
+  "resume_rule": "只有用户明确恢复后继续。先读暂停记录和最新台账；预选、抽取与渲染不能补记为阅读；重新检查现有证据再接续。",
+  "temporary_materials": "原PDF在原目录；兼容副本、整页图和机器准备缓存留在忽略目录.tmp，不纳入提交或站点发布。"
+}

@@ -1,0 +1,46 @@
+{
+  "status": "observed_initial_implementation_and_author_review",
+  "automatic_observation": {
+    "viewport": 320,
+    "artifact": "studio-personal-initial.htm",
+    "finding": "移动端通用span隐藏规则同时隐藏了组合签名",
+    "actual": [
+      {
+        "text": "World Map.",
+        "display": "none",
+        "width": 0,
+        "height": 0
+      },
+      {
+        "text": "World Map.",
+        "display": "none",
+        "width": 0,
+        "height": 0
+      },
+      {
+        "text": "World Map.",
+        "display": "none",
+        "width": 0,
+        "height": 0
+      }
+    ]
+  },
+  "author_review": [
+    {
+      "artifact": "route-b-initial.png",
+      "finding": "线性单一路径串起感知、追问与实践，可能暗示固定顺序；与并行入口关系不符",
+      "basis_type": "author_semantic_review"
+    },
+    {
+      "artifact": "route-c-initial.png",
+      "finding": "16px密集三框难保留层次差别；需简化变体",
+      "basis_type": "author_small_size_review"
+    },
+    {
+      "artifact": "route-c-initial.png",
+      "finding": "宣称宋体表达与实际CSS选择器不符，导出wordmark也须与页面字体角色一致",
+      "basis_type": "author_and_source_inspection"
+    }
+  ],
+  "audience_test_performed": false
+}

@@ -1,0 +1,386 @@
+[
+  {
+    "path": "aesthetics/aesthetic-experience.md",
+    "old_heading": "本轮先取哪一层",
+    "old_id": "本轮先取哪一层",
+    "new_heading": "观看条件与经验记录"
+  },
+  {
+    "path": "aesthetics/value-tonal-structure.md",
+    "old_heading": "本轮先取哪一层",
+    "old_id": "本轮先取哪一层",
+    "new_heading": "明暗关系的观察入口"
+  },
+  {
+    "path": "aesthetics/color-relations-perception.md",
+    "old_heading": "本轮先取哪一层",
+    "old_id": "本轮先取哪一层",
+    "new_heading": "色彩关系的观察入口"
+  },
+  {
+    "path": "aesthetics/texture-material-perception.md",
+    "old_heading": "本轮先取哪一层",
+    "old_id": "本轮先取哪一层",
+    "new_heading": "从材料问题选择观察关系"
+  },
+  {
+    "path": "aesthetics/form-meaning.md",
+    "old_heading": "本轮先取哪一层",
+    "old_id": "本轮先取哪一层",
+    "new_heading": "从形式细节进入解释"
+  },
+  {
+    "path": "aesthetics/realm-conception.md",
+    "old_heading": "本轮先取哪一层",
+    "old_id": "本轮先取哪一层",
+    "new_heading": "从相遇方式研究整体经验"
+  },
+  {
+    "path": "aesthetics/00-structures/conception-creation.md",
+    "old_heading": "长出的下一步：认出材料之后，职责怎样分工",
+    "old_id": "长出的下一步-认出材料之后-职责怎样分工",
+    "new_heading": "材料表达与资产职责"
+  },
+  {
+    "path": "aesthetics/00-structures/context-interpretation.md",
+    "old_heading": "长出的下一步：这份文件写给谁，决定你能借用什么",
+    "old_id": "长出的下一步-这份文件写给谁-决定你能借用什么",
+    "new_heading": "文件用途怎样决定借用范围"
+  },
+  {
+    "path": "aesthetics/00-structures/medium-generation.md",
+    "old_heading": "长出的下一步：同一种外观，换到另一种工具里还成立吗",
+    "old_id": "长出的下一步-同一种外观-换到另一种工具里还成立吗",
+    "new_heading": "跨工具与输出条件的适配"
+  },
+  {
+    "path": "aesthetics/00-structures/conception-creation.md",
+    "old_heading": "现有内容与待补充",
+    "old_id": "现有内容与待补充",
+    "new_heading": "相关专题与研究边界"
+  },
+  {
+    "path": "aesthetics/00-structures/context-interpretation.md",
+    "old_heading": "现有内容与待补充",
+    "old_id": "现有内容与待补充",
+    "new_heading": "相关专题与研究边界"
+  },
+  {
+    "path": "aesthetics/00-structures/critique-development.md",
+    "old_heading": "现有内容与待补充",
+    "old_id": "现有内容与待补充",
+    "new_heading": "相关专题与研究边界"
+  },
+  {
+    "path": "aesthetics/00-structures/medium-generation.md",
+    "old_heading": "现有内容与待补充",
+    "old_id": "现有内容与待补充",
+    "new_heading": "相关专题与研究边界"
+  },
+  {
+    "path": "aesthetics/00-structures/index.md",
+    "old_heading": "后续内容怎样生长",
+    "old_id": "后续内容怎样生长",
+    "new_heading": "知识怎样在作品中相互修正"
+  },
+  {
+    "path": "aesthetics/brand-capabilities/index.md",
+    "old_heading": "已有一轮实际运行",
+    "old_id": "已有一轮实际运行",
+    "new_heading": "World Map的公共知识品牌案例"
+  },
+  {
+    "path": "aesthetics/brand-capabilities/index.md",
+    "old_heading": "怎样接续补充",
+    "old_id": "怎样接续补充",
+    "new_heading": "专题之间怎样共同解决问题"
+  },
+  {
+    "path": "aesthetics/brand-capabilities/agent-execution.md",
+    "old_heading": "已有基础",
+    "old_id": "已有基础",
+    "new_heading": "任务 方法与执行的分工"
+  },
+  {
+    "path": "aesthetics/brand-capabilities/agent-execution.md",
+    "old_heading": "本轮补入 把创意动作接到任务条件",
+    "old_id": "本轮补入-把创意动作接到任务条件",
+    "new_heading": "创意动作怎样回应任务条件"
+  },
+  {
+    "path": "aesthetics/brand-capabilities/agent-execution.md",
+    "old_heading": "仍待补充",
+    "old_id": "仍待补充",
+    "new_heading": "执行接口需要覆盖的关系"
+  },
+  {
+    "path": "aesthetics/brand-capabilities/agent-execution.md",
+    "old_heading": "补充完成条件",
+    "old_id": "补充完成条件",
+    "new_heading": "怎样验证接续"
+  },
+  {
+    "path": "aesthetics/brand-capabilities/end-to-end-validation.md",
+    "old_heading": "先约定本次要贯通的范围",
+    "old_id": "先约定本次要贯通的范围",
+    "new_heading": "约定贯通范围"
+  },
+  {
+    "path": "aesthetics/brand-capabilities/end-to-end-validation.md",
+    "old_heading": "当前进展与下一次实践",
+    "old_id": "当前进展与下一次实践",
+    "new_heading": "案例范围与应用条件"
+  },
+  {
+    "path": "aesthetics/brand-capabilities/strategy-to-concept.md",
+    "old_heading": "继续补充什么",
+    "old_id": "继续补充什么",
+    "new_heading": "概念的适用范围"
+  },
+  {
+    "path": "aesthetics/brand-capabilities/evaluation-selection.md",
+    "old_heading": "继续补充什么",
+    "old_id": "继续补充什么",
+    "new_heading": "评价的适用范围"
+  },
+  {
+    "path": "aesthetics/brand-sensory-direction.md",
+    "old_heading": "本轮补足的中间环节",
+    "old_id": "本轮补足的中间环节",
+    "new_heading": "从品牌关系到感知形式"
+  },
+  {
+    "path": "aesthetics/brand-sensory-direction.md",
+    "old_heading": "把前面三篇研究接起来",
+    "old_id": "把前面三篇研究接起来",
+    "new_heading": "明暗 色彩与肌理的分工"
+  },
+  {
+    "path": "aesthetics/brand-creative-mechanisms.md",
+    "old_heading": "哪些缺口能由这轮补进",
+    "old_id": "哪些缺口能由这轮补进",
+    "new_heading": "创作机制与专项能力的分工"
+  },
+  {
+    "path": "aesthetics/brand-vi-framework.md",
+    "old_heading": "品牌 VI 设计骨架研究稿",
+    "old_id": "品牌-vi-设计骨架研究稿",
+    "new_heading": "品牌 VI 设计骨架"
+  },
+  {
+    "path": "aesthetics/brand-vi-framework.md",
+    "old_heading": "当前结论与使用范围",
+    "old_id": "当前结论与使用范围",
+    "new_heading": "视觉系统的目标与组织"
+  },
+  {
+    "path": "aesthetics/brand-vi-framework.md",
+    "old_heading": "VI2 的完善接口",
+    "old_id": "vi2-的完善接口",
+    "new_heading": "VI2的调性与感知形式"
+  },
+  {
+    "path": "aesthetics/brand-vi-framework.md",
+    "old_heading": "VI3 的资产推导与协调接口",
+    "old_id": "vi3-的资产推导与协调接口",
+    "new_heading": "VI3的资产推导与协调"
+  },
+  {
+    "path": "aesthetics/brand-vi-framework.md",
+    "old_heading": "VI4 的组合与变化接口",
+    "old_id": "vi4-的组合与变化接口",
+    "new_heading": "VI4的组合与变化"
+  },
+  {
+    "path": "aesthetics/brand-vi-framework.md",
+    "old_heading": "VI5 的数字校样与实体接口",
+    "old_id": "vi5-的数字校样与实体接口",
+    "new_heading": "VI5的输出与确认"
+  },
+  {
+    "path": "aesthetics/brand-vi-framework.md",
+    "old_heading": "八项能力怎样在模块中发生作用",
+    "old_id": "八项能力怎样在模块中发生作用",
+    "new_heading": "专项能力怎样共同参与设计"
+  },
+  {
+    "path": "aesthetics/brand-vi-framework.md",
+    "old_heading": "修订历史",
+    "old_id": "修订历史",
+    "new_heading": "案例依据与适用范围"
+  },
+  {
+    "path": "aesthetics/brand-vi-framework.md",
+    "old_heading": "本页独有，evolution 未承接的三条",
+    "old_id": "本页独有-evolution-未承接的三条",
+    "new_heading": "案例依据与适用范围"
+  },
+  {
+    "path": "aesthetics/brand-vi-framework.md",
+    "old_heading": "资产层完善",
+    "old_id": "资产层完善",
+    "new_heading": "案例依据与适用范围"
+  },
+  {
+    "path": "aesthetics/brand-vi-framework.md",
+    "old_heading": "初始案例依据",
+    "old_id": "初始案例依据",
+    "new_heading": "案例依据与适用范围"
+  },
+  {
+    "path": "aesthetics/brand-vi-framework.md",
+    "old_heading": "骨架如何变化",
+    "old_id": "骨架如何变化",
+    "new_heading": "按任务检验模块边界"
+  },
+  {
+    "path": "aesthetics/brand-vi-framework.md",
+    "old_heading": "VI6的新接口：参照 决定与更新",
+    "old_id": "vi6的新接口-参照-决定与更新",
+    "new_heading": "VI6的参照 决定与更新"
+  },
+  {
+    "path": "aesthetics/00-structures/content-map.md",
+    "old_heading": "新内容从哪项认识继续长出",
+    "old_id": "新内容从哪项认识继续长出",
+    "new_heading": "认识与创作的六类工作"
+  },
+  {
+    "path": "aesthetics/00-structures/content-map.md",
+    "old_heading": "从研究领域扩充知识",
+    "old_id": "从研究领域扩充知识",
+    "new_heading": "研究领域与专题"
+  },
+  {
+    "path": "aesthetics/00-structures/content-map.md",
+    "old_heading": "每一层怎样向读者展开",
+    "old_id": "每一层怎样向读者展开",
+    "new_heading": "文档分工与阅读方式"
+  },
+  {
+    "path": "aesthetics/00-structures/content-map.md",
+    "old_heading": "归位后的使用入口",
+    "old_id": "归位后的使用入口",
+    "new_heading": "学习单元与工作台"
+  },
+  {
+    "path": "aesthetics/00-structures/content-map.md",
+    "old_heading": "研究与实践档案",
+    "old_id": "研究与实践档案",
+    "new_heading": "来源与案例档案"
+  },
+  {
+    "path": "aesthetics/00-structures/content-map.md",
+    "old_heading": "新VI研究的回流位置",
+    "old_id": "新vi研究的回流位置",
+    "new_heading": "来源与案例档案"
+  },
+  {
+    "path": "aesthetics/00-structures/content-map.md",
+    "old_heading": "后续检验从哪个缺口继续生长",
+    "old_id": "后续检验从哪个缺口继续生长",
+    "new_heading": "作品怎样检验知识"
+  },
+  {
+    "path": "aesthetics/00-structures/content-map.md",
+    "old_heading": "优先补齐的接口",
+    "old_id": "优先补齐的接口",
+    "new_heading": "作品怎样检验知识"
+  },
+  {
+    "path": "aesthetics/brand-vi-handoff.md",
+    "old_heading": "哪项新认识改变自己的选择",
+    "old_id": "哪项新认识改变自己的选择",
+    "new_heading": "借用规则时要辨清的关系"
+  },
+  {
+    "path": "aesthetics/brand-vi-handoff.md",
+    "old_heading": "研究范围与旧稿",
+    "old_id": "研究范围与旧稿",
+    "new_heading": "依据与适用范围"
+  },
+  {
+    "path": "aesthetics/brand-vi-working-conclusions.md",
+    "old_heading": "品牌 VI 的阶段性认知与设计判断",
+    "old_id": "品牌-vi-的阶段性认知与设计判断",
+    "new_heading": "品牌 VI 的设计判断"
+  },
+  {
+    "path": "aesthetics/brand-vi-working-conclusions.md",
+    "old_heading": "这一阶段怎样完成整理",
+    "old_id": "这一阶段怎样完成整理",
+    "new_heading": "怎样用判断选择下一动作"
+  },
+  {
+    "path": "aesthetics/brand-vi-appreciating-method.md",
+    "old_heading": "来源、修正与下一步",
+    "old_id": "来源、修正与下一步",
+    "new_heading": "来源与适用范围"
+  },
+  {
+    "path": "aesthetics/material-vi-derivation.md",
+    "old_heading": "本次成功提供了什么依据",
+    "old_id": "本次成功提供了什么依据",
+    "new_heading": "纸材料案例提供的依据"
+  },
+  {
+    "path": "aesthetics/brand-vi-design-reasoning.md",
+    "old_heading": "新方法的操作与适用条件",
+    "old_id": "新方法的操作与适用条件",
+    "new_heading": "方法的操作与适用条件"
+  },
+  {
+    "path": "aesthetics/03-applications/art-practice.md",
+    "old_heading": "先选本轮要承担的决定",
+    "old_id": "先选本轮要承担的决定",
+    "new_heading": "选择课题要承担的决定"
+  },
+  {
+    "path": "aesthetics/01-learning/objects-to-inquiry.md",
+    "old_heading": "从这轮所得长出下一件作品",
+    "old_id": "从这轮所得长出下一件作品",
+    "new_heading": "从课题所得发展新作品"
+  },
+  {
+    "path": "aesthetics/02-methods/index.md",
+    "old_heading": "与原有武器库的分工",
+    "old_id": "与原有武器库的分工",
+    "new_heading": "通用方法与品牌专项的分工"
+  },
+  {
+    "path": "aesthetics/commercial-art-development.md",
+    "old_heading": "接下来的赏析与调查",
+    "old_id": "接下来的赏析与调查",
+    "new_heading": "案例比较与推论范围"
+  },
+  {
+    "path": "aesthetics/00-structures/research-fields.md",
+    "old_heading": "接下来怎样扩充知识",
+    "old_id": "接下来怎样扩充知识",
+    "new_heading": "围绕课题组织知识"
+  },
+  {
+    "path": "aesthetics/form-organization-expression.md",
+    "old_heading": "怎样进入已有方法",
+    "old_id": "怎样进入已有方法",
+    "new_heading": "理论与操作怎样相接"
+  },
+  {
+    "path": "aesthetics/index.md",
+    "old_heading": "知识会怎样逐层展开",
+    "old_id": "知识会怎样逐层展开",
+    "new_heading": "知识怎样共同参与创作"
+  },
+  {
+    "path": "aesthetics/00-structures/content-map.md",
+    "old_heading": "美学内容归位与补充顺序",
+    "old_id": "美学内容归位与补充顺序",
+    "new_heading": "美学内容地图"
+  },
+  {
+    "path": "aesthetics/00-structures/content-map.md",
+    "old_heading": "VI专项怎样继续接上",
+    "old_id": "vi专项怎样继续接上",
+    "new_heading": "VI应用与武器库"
+  }
+]

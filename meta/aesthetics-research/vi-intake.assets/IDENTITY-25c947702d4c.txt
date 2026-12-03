@@ -1,0 +1,58 @@
+仓库里的叫法	库内实际路径	页数	MD5(前12)	Producer	印刷页码形态	是否跨页	文本层状态	备注
+UCL 38p（仓库实际引用）	【必看166】伦敦大学学院视觉识别.pdf	38	8ffc887d9c2d	Adobe PDF Library 9.9	常规阿拉伯，偏移 0（p28 印 28，100dpi 目视确认）	否（竖版）	35165B / 925字每页	仓库 :4660/:4715 引用的是这一份。p28 = www.ucl.ac.uk/procurement/agreements/reprographics
+UCL 22p	【手册VI 887】ucl.pdf	22	c01ec30dad00	Adobe PDF Library 17.0	常规阿拉伯，偏移 +2（物20=印18，100dpi 目视确认）	否	19760B / 898字每页	⚠️ 内容不同：procurement 全书 0 命中；内容为 'Working with partners' 合作方规范
+HKUST 144p（仓库实际引用）	【手册VI 416】HKUST香港科技大学.pdf	144	27d775f828ee	Adobe PDF Library 16.0.3	常规阿拉伯，偏移 +3（物105=印102，100dpi 目视确认）	否（横版 2:1 单页设计）	92920B / 645字每页	p107 = 4.0 UNIVERSITY AFFILIATED UNITS，MTPC→PAO→VP→Legal 四环节签核链在此
+HKUST 107p	【手册VI 415】HKUST_Brand.pdf	107	5deaf58ac951	Adobe PDF Library 15.0	常规阿拉伯，偏移 +3（物105=印102，同为 100dpi 目视确认）	否	58297B / 545字每页	⚠️ 陷阱：偏移与 144p 件【完全相同】，但同号页内容迥异（物105 印102 = 'COMMUNICATIONS-VIDEO'）。MTPC 全书 0 命中
+微软 88p（仓库主体引用）	【手册VI 434】Microsoft 视觉识别指南.pdf	88	aa339a2091a1	Adobe PDF Library 9.9	常规阿拉伯，偏移 +3（物84=印81，物87=印84）	否	65601B / 745字每页	2012-08。corbrand@microsoft.com 11 命中；brandtools.microsoft.com 在物87=印84。物88='Thank you Microsoft confidential.'封底
+微软 90p	【必看111】世界五百强微软VI品牌系统.pdf	90	8c70f5289173	Adobe PDF Library 10.0.1	常规阿拉伯，偏移 +3（物84=印81，物87=印84，物88=印85）	否	67354B / 748字每页	2013-07。corbrand 全书 0 命中；'Promotional Product Requests' 仅此件有。同一库内编号 865 为同 MD5 副本
+EMN 12p（=EMN 欧洲博物馆之夜）	【手册VI 265】欧洲博物馆之夜VI手册.pdf	12	f9469d48564c	Adobe PDF Library 16.0.5	无页码（p8 '5/0/46'、p9 '100/95/49/75' 是 CMYK 色值，非页码）	否	4155B / 346字每页	★已定位。InDesign 17.1，2022-04-13，A4 横版。p12 = Minuit Studio 代理署名整块
+蔚来 v1.4（398p，仓库引用）	2.【笔记同款】…/S042-蔚来汽车VI手册 398页完整版…/蔚来_主品牌_完整版_视觉识别系统_v1.4 (2019年中文版).pdf 【本轮未定位到该路径】	398	（未单独计算，见备注）	（见 REPORT-VERSION-DIR）	常规阿拉伯，偏移 0	否	未抽取（本轮未验证）	真 VI 手册，287 条约束，封面印「严格保密」
+蔚来 176p	【手册VI 1002】蔚来汽车品牌手册（176P）.pdf	176	8c8657e3ead0	Adobe PDF Library 15.0	未实测（本轮未渲染）	否	103942B / 591字每页	⚠️ 零 VI 章节：《一个PDF看懂蔚来》企业宣传册。视觉识别/标志 0 命中
+蔚来 198p	【手册VI 1102】蔚来汽车品牌手册.pdf	198	fcf716cbbaaf	Adobe PDF Library 16.0.3	未实测（本轮未渲染）	否	83256B / 420字每页	⚠️ 与 176p 同一本企业册的另一版，零 VI 章节。与 398p 无版本继承关系
+华为 175p（1.x 世代）	【手册VI 665】华为视觉识别手册VI.pdf	175	fff70851da26	Adobe PDF Library 7.0	不印连续页码，页眉印章节号；目录第8章比页眉小 1	否	356018B / 2034字每页	2006 年 1.x 世代，方形开本。视觉识别 55 命中
+华为 134p（2.0）	【必看175】华为Huawei视觉识别手册2.0（134p）.pdf	134	3a6a2833f791	Adobe PDF Library 15.0	未实测（本轮未渲染）	否	251610B / 1878字每页	⚠️ 文件名写 175 实为 134 页；Illustrator(Windows) 生成，16:9 横幅。库内 666 为同 MD5 副本。与 175p 件不可迁移页码
+华为 SI 建设手册	【手册VI 664】华为体验店SI建设手册-CH.pdf	131	8adab27d606d	Microsoft® Office PowerPoint	未实测（本轮未渲染）	否	65422B / 499字每页	第三份华为文件，独立 SI 层，非 VI 母册
+麦当劳 10p（真 VI）	【必看042】麦当劳_McDonalds-全球推广手册.pdf	10	0a53d6bf7bde	Adobe PDF Library 15.0	全篇无印刷页码，物理页即唯一编号	否	18610B / 1861字每页	【必看126】与【手册VI 751】为同 MD5 副本，共三份
+麦当劳 104p ★学生作业	【手册VI 428】McDonald麦当劳.pdf	104	24ef5370916f	TCPDF 6.2.26 (http://www.tcpdf.org)	常规阿拉伯，偏移 +3（5 锚点）	否	138B / 1.3字每页＝页面伪影，无有效文本层	★伪正本：p3 人名+学号 N0753203；p85 加拿大沃尔玛优惠券
+蒂芙尼 21p	【手册VI 1208】蒂芙尼 (Tiffany - Co)品牌手册.pdf	21	06aff7131ca7	PyPDF2	未实测（本轮未渲染）	否	21B / 1.0字每页＝页面伪影，无有效文本层	文本层 21 字节＝无有效文本层
+蒂芙尼 58p ★学生作业	【必看088】Tiffany & Co. Brand Book.pdf	58	37430fdd7284	https://issuudownload.net	未实测（本轮未渲染）	否	58B / 1.0字每页＝页面伪影，无有效文本层	★伪正本：学号 N0733170。文本层 58 字节＝无有效文本层。同容器匡威为正本
+Spotify 21p A	【手册VI 286】Spotify-Visuals-Guidelines-Logo.pdf	21	d8c0f2267766	Adobe PDF Library 11.0	未实测（本轮未渲染）	否	12902B / 614字每页	页眉 'Spotify Partner Guidelines'
+Spotify 21p B（仓库引用）	【手册VI 533】spotify-识别指南.pdf	21	bf558840ce4c	Adobe PDF Library 10.0.1	未实测（本轮未渲染）	否	11164B / 532字每页	⚠️ 与 A 页数相同内容不同；p16 出现 Telefonica，属单客户定制交付物
+星巴克 WPS 12p（仓库引用）	【必看152】星巴克 Starbucks识别VI手册1.0版.pdf	12	edd618d549e2	Adobe PDF Library 9.0	常规阿拉伯，偏移 0	否	18440B / 1537字每页	WPS 命中 40。库内 947 为同 MD5 副本
+星巴克 51p	【必看074】星巴克 Starbucks.pdf	51	5532ba35cbc7	pdfmake	未实测（本轮未渲染）	否	51B / 1.0字每页＝页面伪影，无有效文本层	文本层 51 字节＝无有效文本层。库内 946 为同 MD5 副本
+星巴克 Logo 指南 12p	【手册VI 520】Starbucks-星巴克-Logo-指南.pdf	12	de60f3806784	Adobe PDF Library 10.0.1	未实测（本轮未渲染）	否	16762B / 1397字每页	★第三份 12 页星巴克件，与 152 件 MD5 不同
+全季母册 107p	【手册VI 964】全季4.0手册-V1.0.pdf	107	553955127c7b	Adobe PDF Library 15.0	未实测（本轮未渲染）	否	30756B / 287字每页	⚠️ 封面印「设计标准手册 V 4.0」，文件名写 V1.0。库内共 39 份全季件
+全季会议室标准 10p A	【手册VI 956】全季4.0-会议室标准V1.0 ().pdf	0	（见 PITFALLS 二十）	（未测）	未实测	否	16718B	与 957 为不同修订版：p7 有「投影仪安装须知」虚线框
+全季会议室标准 10p B	【手册VI 957】全季4.0-会议室标准V1.0（).pdf	0	（见 PITFALLS 二十）	（未测）	未实测	否	16375B	与 956 MD5/字节不同，7 探针中 6 个不同
+蓝瓶 62p	【必看120】Blue Bottle Coffee 蓝瓶咖啡品牌推广及门店.pdf	62	e7a92e93bc46	Adobe PDF Library 15.0	未实测（本轮未渲染）	否	4523B / 73字每页	库内 1088 为同 MD5 副本。既有引用 p77/122/134 在此件不存在
+蓝瓶 139p	【必看122】蓝瓶咖啡Blue Bottle Coffee品牌资料全收录.pdf	139	4fe0de7a3e99	PyPDF2	未实测（本轮未渲染）	否	28619B / 206字每页	库内 1218 为同 MD5 副本。既有引用 p77/122/134 只能属于此件
+观夏 71p	【必看010】观夏品牌介绍.pdf	71	065b6cfa75cc	macOS 版本 10.14.6（版号 18G103）	无页码，按物理页计	否	47675B / 671字每页	库内 1080 为同 MD5 副本。零 VI 章节
+闻献 65p	【必看006】闻献DOCUMENTS 品牌手册.pdf	65	61598a7ca35b	Adobe PDF Library 15.0	常规阿拉伯，偏移 0（p3 右下 003）	否	26924B / 414字每页	库内 1100 为同 MD5 副本。文本层 CJK 严重乱码，有效比 0.416
+花西子 100p	【必看011】花西子品牌手册.pdf	100	a93861279fa5	CreationDate: Thu Mar 2…	无页码，按物理页计	否	32756B / 328字每页	库内 1161 为同 MD5 副本。p3 八章目录零 VI 模块
+pidan 1.0 75p	【必看032】宠物品牌pidan猫用製品品牌手册1.0.pdf	75	ae350de096f5	Adobe PDF Library 15.0	未实测（本轮未渲染）	否	61876B / 825字每页	库内 1070 为同 MD5 副本
+pidan 旧版 63p	【必看140】pidan品牌手册规范旧版.pdf	63	091e9a329669	Adobe PDF Library 15.0	未实测（本轮未渲染）	否	33033B / 524字每页	库内 1118 为同 MD5 副本
+pidan 2.0（2026版）	【必看031】2026版Pidan宠物品牌手册2.0版.pdf	0	（未测）	（未测）	未实测	否	32B	实为产品目录，SKU 主导。1.0 由 InDesign(Mac)、2.0 由 Illustrator(Windows)
+pidan 32p	【手册VI 】pidan宠物品牌合集/pidan 手册pdf32.pdf 【本轮未定位到该路径】	0	（未测）	（未测）	未实测	否	未抽取（本轮未验证）	库内 pidan 共 9 份，跨 1.0/旧版/2.0/产品册四类
+lululemon 219p	【手册VI 1122】lululemon品牌手册.pdf	219	f10a794db851	PDF Squeezer 4	未实测（本轮未渲染）	否	194476B / 888字每页	里面没有 VI
+lululemon 16p	【手册VI 1123】lululemon-品牌LOGO 规范手册.pdf	16	80ad92ba9ba0	Adobe PDF Library 9.9	未实测（本轮未渲染）	否	8271B / 517字每页	里面没有品牌故事。与 219p 是两份不同文件，不可混引
+万科 124p（仓库引用）	【手册VI 862】万科品牌视觉识别手册.pdf	124	eca2c52c3042	Adobe PDF Library 7.0	★全书无任何印刷页码；唯一导航是页眉「章名+章节号」	否	139719B / 1127字每页	2007-10-09 InDesign CS2。章节扉页右侧竖排红色数字是旋转的章节号，不是页码
+万科 79p	【必看113】万科品牌视觉识别手册(最新全套VI系统).pdf	79	d0aeb1758d12	Adobe Acrobat 8.13 Image Conversion	无有效文本层（Image Conversion）	否	13458B / 170字每页	⚠️ 与 862 件同名不同内容。既有 'P.xx' 引用只可能指向此件
+奥委会 129p	【必看070】国际奥委会 全新视觉识别系统.pdf	129	b00b0163cbce	Adobe PDF Library 16.0.7	未实测（本轮未渲染）	否	128971B / 1000字每页	库内 778 为同 MD5 副本
+奥委会 136p	【手册VI 356】Olympic-国际奥运会视觉系统.pdf	136	ad471998a124	Adobe PDF Library 17.0	未实测（本轮未渲染）	否	136690B / 1005字每页	⚠️ 与 129p 件同名不同内容，页数亦不同
+巴黎 43p	【手册VI 1051】巴黎奥运会品牌VIS手册.pdf	43	66b514227c3f	Adobe PDF Library 17.0	常规阿拉伯，偏移 0	否	38997B / 907字每页	文本层 37,586 字／874 字每页，工具正常
+F1 205p	【必看187】F1-Master-品牌指南.pdf	205	（见 REPORT-AUDIT）	（未测）	常规阿拉伯，偏移 0	否	136371B / 665字每页	文本层 133,991 字／653.6 字每页。p2 含 'not limit it' 与 'from us'
+亚朵 179p	【手册VI 1134】亚朵酒店VI全部.pdf	179	831c722aaab4	Mac OS X 10.11.3 Quartz PDFContext	常规阿拉伯，偏移 0	否	179B / 1.0字每页＝页面伪影，无有效文本层	文本层 179 字符/180 页＝无有效文本层
+招行 1.0 45p	【手册VI 】招商银行VI/1.0_基础系统.pdf 【本轮未定位到该路径】	45	（见 paths.json）	（未测）	★无页码（页码＝章节号）	否	未抽取（本轮未验证）	文本层 45 字节/45 页＝页面伪影，等效于无有效文本层
+SETU 49p	【手册VI 486】South East Technological University大学-品牌VI手册.pdf	49	fb3435fc0ba7	Adobe PDF Library 16.0.5	常规阿拉伯，偏移 0	否	33872B / 691字每页	仓库 :4660 引用
+NatGeo 113p	【手册VI 444】National-Geographic-国家地理风格识别.pdf	113	e65bae9396d9	Adobe PDF Library 10.0.1	常规阿拉伯，偏移 0	否	41623B / 368字每页	全英文。p113 页眉 CASE CONTACT，2 人具名 @natgeo.com
+广汽丰田 211p	【手册VI 1226】广汽丰田VI手册.pdf	211	46f40b777723	Adobe Acrobat Pro DC 15.7.20	常规阿拉伯，偏移 0；页面尺寸 A4 横版 841.89×595.276	★是（真跨页，比例≈2.00）	未抽取（本轮未验证）	PITFALLS 十二：跨页本，页面尺寸筛查抓不到，须逐份目视中缝
+伏牛山泉 46p	【手册VI 1139】天然水品牌伏牛山泉品牌手册【快消品】.pdf	46	6a968b2ad0fa	3-Heights(TM) PDF Optimization	常规阿拉伯，偏移 +10（物17=印07）	否	19033B / 414字每页	页脚印「基 础 系 统 07」
+FILA 19p	【必看038】斐乐FILA品牌VI手册【服饰服装】.pdf	19	c596a204e692	Adobe PDF library 16.07	未实测（本轮未渲染）	否	5408B / 285字每页	★文本层是替换密码（'Official'→'0GýDJBM'），数值全部丢失，禁 OCR
+NASA 60p A	【必看049】NASA品牌手册【经典第一版】.pdf	60	c33b23b566f8	Adobe Acrobat Pro 11.0.0 Pap…	常规但被空白隔页打乱（偏移在 4/6/7/8/44 处跳变）	否	104369B / 1739字每页	与 634 件 MD5 不同、页数相同、同扫描仪 Canon DR-7550C，仅页面尺寸不同
+NASA 60p B	【手册VI 634】nasa_graphics_manual.pdf	60	fcf8c4b3b0fd	Adobe Acrobat Pro 11.0.0 Pap…	同上	否	104369B / 1739字每页	与 049 件 MD5 不同——md5 查不出的重复（陷阱 1b 类型 A）
+麦当劳 104p 副本组	【必看042】/【必看126】/【手册VI 751】 【本轮未定位到该路径】	10	0a53d6bf7bde	Adobe PDF Library 15.0	无印刷页码	否	未抽取（本轮未验证）	三份 MD5 完全相同，是同一文件收录三次
+蜜雪冰城 36p	【必看199】蜜雪冰城品牌介绍（ppt可编辑 36p）.pdf	36	c569e84c740c	Adobe PDF Library 22.1.174	未实测（本轮未渲染）	否	12652B / 351字每页	库内 1017 为同 MD5 副本
+袁记云饺 37p	【必看161】袁记云饺-品牌手册【餐饮】【品牌定位】【品牌手册】.pdf	37	84b0d587d4cb	Adobe PDF library 15.00	未实测（本轮未渲染）	否	19158B / 518字每页	库内 801 为同 MD5 副本
+贝壳 111p	（见 library-coverage.md） 【本轮未定位到该路径】	111	（贝壳 必看071 = 手册VI 1148）	（未测）	常规阿拉伯，偏移 +3	否	未抽取（本轮未验证）	BRIEF 记为 111 页；库内两份 MD5 相同
+可口可乐 Zero 146p	【手册VI 320】Coca-Cola_Zero_Brand_Identity_and_Design_S…pdf 【本轮未定位到该路径】	146	9134bcd13f20	Adobe Acrobat 15.7 Image Con…	★印刷号是「章.节」小数码（1.0/2.03/9.02）不是页码；偏移从 +4 漂到 +138	否	未抽取（本轮未验证）	无有效文本层（Image Conversion）
+Volkswagen/VOLVO	（见 library-coverage.md） 【本轮未定位到该路径】	0	（未测）	（未测）	常规阿拉伯，偏移 0	否	未抽取（本轮未验证）	仓库记 0 偏移；Pantone 全书 0 次

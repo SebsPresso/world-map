@@ -1,0 +1,336 @@
+# REPORT-MCD · 麦当劳 104 页件品读报告
+
+**文件**：`1.【总包】1000+品牌手册合集/【手册VI 428】McDonald麦当劳.pdf`
+**品读日期**：2026-10-14 ｜ **方法**：品读五步法 ｜ **覆盖**：104/104 页全部目视
+
+---
+
+## 〇 · 最高结论（先说，因为它改变本文件的定性）
+
+> **这不是麦当劳的企业 VI 手册。这是一份把麦当劳已公开物料重新编排成手册形态的复合文件。**
+
+封存答案里我把 H1（"可能不是官方件"）登记为待检验。**检验结果：H1 成立，且证据比既有记录更强。**
+
+| # | 证据 | 目视/取证等级 |
+|---|---|---|
+| E1 | **物理 p3** 整页近白，仅印 `Gloria Yasein` / `N0753203`（姓名＋学号），金色衬线 | **200dpi 目视**（我亲自复核） |
+| E2 | 元数据 Title/Author/Creator 全为 `Vebuka.com`，Keywords 含 `ISSUU`，Producer `TCPDF 6.2.26`，生成于 2020-02-21 | pdfinfo |
+| E3 | **物理 p52** 菜单为印度本地化：McVeggie／McAlooTikki／Paneer Salsa Wrap／Crispy Chinese／McCurry Pan／Puri McPuff | 200dpi 目视 |
+| E4 | **物理 p84–85** 嵌加拿大沃尔玛促销法务小字：`©2014 McDonald's. Coca-Cola Ltd. used under license. Printed in Canada`，有效期 `November 20 to December 3, 2014` | **300dpi 目视** |
+| E5 | **物理 p53** 印印尼语活动锁定（`SIAP!`／`ENAK BUANGET`／`NGOPI YUK`／`NONGKRONG YUK`），正文却谈 McAlooTikki 与 India——**相邻两页混印度产品与印尼活动** | 200dpi 目视 |
+| E6 | 全 104 页**零版本号／零审批人／零治理页／零文件控制** | 全览 |
+
+**为什么 E4 单独就足以定性**：一份企业 VI 母版不会内嵌一张**有明确失效日期、限定单一市场（加拿大沃尔玛）、且含第三方版权（可口可乐）**的促销券。这是**市场物料被当作素材收进手册**的痕迹。
+
+**连带结论（必须上报父会话）**：
+- `situation-entries.md:2757` 的旧裁定**成立**，本轮予以确认并补强。
+- 但 **`situation-entries.md:446–487` 的六条麦当劳引用全部失效**——它们把这份学生作业的约束密度当成了麦当劳的制度约束（见 §7）。
+- **项目待决项「麦当劳真正的 VI 手册尚未定位」并未被这份文件关闭。** 定位到文件 ≠ 定位到真手册。
+
+---
+
+## 一 · 文件身份与页码制度
+
+- **页数** 104 ｜ **页面** A4 竖版 595.276×841.89 ｜ **纯图片 PDF**，文本层共 **138 字节**（`pdftotext` 不可用，已验证）
+- **页码偏移：+3**（物理 = 印刷 + 3）
+  - **5 个独立锚点实测**：物理 37→`p.34`、51→`p.48`、53→`p.50`、57→`p.54`、98→`p.95`
+  - p7 目录所列印刷页码与偏移量**逐条吻合**
+  - → **裁定 PITFALLS 第十八条的 +2 单锚点读数作废，+3 多锚点成立**
+- **印刷页码并不每页都有**：p22／p27／p36 无页码；页码出现在页顶居中
+- **装帧形态**：p38+39、p40+41、p42+43、p44+45 为**连续跨页图**（照片跨中缝不断，标题骑在两页之间）→ 原书为跨页装订，本 PDF 按单页切出
+
+### 全 104 页结构表（据目录 p7＋5 锚点＋逐页复核建立）
+
+| 章节 | 印刷 | 物理 | 内容 |
+|---|---|---|---|
+| 前置 | — | 1–6 | 条纹封面／内封／**学生署名页 p3**／拱门图案／巨型拱门 |
+| 目录 | — | **7** | CONTENTS（父会话记为 p4，**有误**） |
+| 01 Brand Story | 7–12 | 10–15 | 品牌史／Food Philosophy／Our Logo／标志演变 |
+| 02 Brand Positioning | 13–15 | 16–18 | 扉页＋价格×品质四象限图（SONIC/Dunkin'/Subway/BURGER KING/McDonald's） |
+| 03 Brand Guidelines | 16–42 | 19–45 | **全文件唯一的规范层** |
+| ├ 3.1 Logo Guidelines | 19 | **22** | 八条规则＋七例＋单色降级＋CMYK |
+| ├ 3.2 Tone of Voice | 21 | **24** | 九个形容词＋一句说明 |
+| ├ 3.3 Image Guidelines | 24–32 | **27–35** | 开篇＋#1(p28)／#2(p31)／#3(p32)／#4(p35) ＋**p33 奥运联合品牌** |
+| └ 3.4 Store Requirements | 33–42 | **36–45** | 扉页一句＋p37 立面图＋8 页实景 |
+| 04 Our Menu | 43–56 | 46–59 | p51 品类色盘(8 HEX)／p52 印度菜单／p53 Product Variations／p54 Product Innovation／p57 Healthy Options（父会话记为 p59，**有误**）／p58 McCafé |
+| 05 Our Customer | 57–61 | 60–64 | 客群分层 |
+| 06 Our CSR | 62–74 | 65–77 | 五大图标／牛肉可持续／包装 2025 承诺／气候行动／People |
+| 07 Marketing Comms | 75–94 | 78–97 | Personal Selling／Distribution／Sales Promotion／Advertising／Social Media(IG·FB·Twitter) |
+| 08 Our Future | 95 | 98 | 扉页 |
+| 尾 | — | 99–104 | 拱门图案×2／**p102 客服电话**／条纹封底 |
+
+---
+
+## 二 · 六个预注册问题的逐一答案
+
+### Q1 · 兜底出口是什么？写在哪一页？
+
+**答：文件内没有任何面向执行者的兜底出口。全书唯一的联系出口在物理 p102，且它是给消费者的。**
+
+p102 原文逐字（200dpi）：
+> **Customer Service** — Can't find what you're looking for? **Get in touch with us.**
+> McDonald's Corporation／2111 McDonald's Dr.／Oak Brook, IL 60523
+> **1-800-244-6227**／7 days a week／7:00 a.m. to 7:00 p.m. CST
+
+**判读**：这是**客服热线**，不是品牌/设计问询口。没有任何一页指向它用于"我这样做对吗"。且无品牌邮箱、无申请表、无素材包、无审批流程、无版本效力条款。
+
+**兜底实际落在文件之外**，由 p36 一句转交：
+> "…**our franchises make sure to follow our quality control standards**…"
+
+→ 兜底主体是**加盟合同**，不在手册里。
+
+### Q2 · Logo 层有治理条款，Store 层有没有？
+
+**答：两边都有"治理句"，但两者形态完全不同——这正是模式二十二两因子的检验点。**
+
+| | Logo 层（p22） | Store 层（p36） |
+|---|---|---|
+| 有无治理句 | **无** | **有**，且是全书唯一的治理声明 |
+| 实际供给 | 8 条祈使句禁令 + 7 个禁止示例 | 一句**转交**：把责任指给加盟商 |
+| 语气 | "The Arches **must never** be distorted / distorted, recoloured, or redrawn" | "**our franchises** make sure to follow our quality control standards" |
+| 效力指向 | 资产（不可逆、可识别） | 关系（可追责人） |
+
+**为什么 Store 层的"治理"是转交而非命令**：p36 那句话的主语不是门店也不是设计师，而是**第三方主体（our franchises）**。手册在这里做的动作不是"要求"，是**指认责任人**。
+
+**这直接检验模式二十二**：两因子在此**同时成立且互相印证**——同一份文件里，规范层是软的（无流程），合同层（加盟质量标准）是硬的，而手册**只把软的那层印出来**。旧记录说"这本手册零治理页"，**措辞需修正**：不是零治理句，是**零治理机制**（无审批、无联系人、无版本效力），治理句有一句但它指向书外。
+
+**另有一条真正的义务条款藏在门店章里**（p41，300dpi 逐字）：
+> **Technology** — **Franchisees are required to implement** technological advances, as part of fulfilling our vision…
+
+这是全 Store 章（8 页）**唯一**使用"are required to"的句子，且义务人明确写为 **Franchisees**。其余 7 页说明文字全是"We use／We want／We like／This means"——**描述性，无一条祈使**。
+
+### Q3 · 零约束价值观页与硬约束页怎么分工？
+
+**答：分工是「谁在什么位置拥有最终裁量权」，不是「重要性分级」。**
+
+| | 价值观页（p21／p24） | 硬约束页（p22／p37） |
+|---|---|---|
+| 句子形态 | 目标陈述（"TO CREATE A CONNECTION THAT IS GENUINE…"／"friendly. quirky. humorous. cheeky. witty. lively. 'funny.' informal. real."） | 祈使＋禁止（"must never"／"Do not"／"Avoid"） |
+| 约束对象 | 无 | Logo 的形与色；拱门的施工 |
+| 失败后果 | 无 | 识别失效／安全事故 |
+| 语气承担者 | 品牌"想要成为什么" | 品牌"不许发生什么" |
+
+p21 逐字（200dpi）：
+> **TO CREATE A CONNECTION THAT IS GENUINE, OUR BRAND NEEDS TO REFLECT THAT, WITH A BRAND LOOK AND FEEL THAT IS WELCOMING, HONEST AND RELATABLE.**
+
+**分工机制**：价值观页服务于**不能被机械执行的那一层**（判断、气质、关系定位）；硬约束页服务于**一旦做错就不可逆的那一层**（logo 被拉伸／变色／误读）。两者**互不引用、互不解释**——p22 从未提"WELCOMING, HONEST AND RELATABLE"，p21 也从未提"不得变形"。
+
+**依据缺失**：文件不谈动机，上述分工为结构推断，非作者自述。
+
+### Q4 · Image guidelines #1–#4 是规则还是主张？
+
+**答：四条全部是「主张」，更准确说是「用途判据」。逐条判断：**
+
+| | 标题 | 性质 |
+|---|---|---|
+| #1 (p28) | Create a global appeal and desire for our product. | **主张**（不可判定："global appeal" 无判据） |
+| #2 (p31) | Reinforce our brand promise. | **主张**（无判据） |
+| #3 (p32) | Be part of the social conversation with real-time, relevant and planned content. | **主张**（"relevant" 不可机械判定） |
+| #4 (p35) | Act as a source of Social to McDonald's… | **主张**，且**语法与前三条不同构**（#1–3 对外，#4 用"to McDonald's"改为对内） |
+
+**四项判定依据**：
+1. 四页**共用同一模板**：页顶 logo 方章 → 中部**一句**陈述 → 页底粗体 `#N` 标题。无一条含 must/never/avoid，无一条含量化阈值。
+2. **文件自己否认它们是指南**：p27 逐字——"…**although we do not have specific image guidelines**, our imagery always serves at least one of four purposes."
+3. 它们规定的是**拍之前要达成什么目的**，不是**成片必须长什么样**。
+4. #4 的"source of Social **to** McDonald's"与 #1–3 的对外语气不一致，提示这些标题是**快速拼装/转述**而非规范撰写。
+
+### Q5 · 有没有版本号、修订日期、审批人、召回条款？
+
+**答：全部没有。**
+
+- **已读区间：p1–p104 全览（联络表），其中 p1–7、p21–24、p27–28、p31–33、p35–37、p38–45、p51、p53、p57、p84–85、p98、p99–104 为 200–400dpi 逐字复核。**
+- **无版本号**：封面无、扉页无、尾页无。
+- **无修订日期**：全文件唯一的日期是**物料内嵌日期**（p85 促销有效期 2014-11-20→12-03，p84 `©2014`），属被收录素材的日期，**不是本文件的日期**。
+- **无审批人／无签收／无废止／无召回**。
+- **父会话所述「p1 右下角小字『Santa Tracks 06/13/2013』」未能定位**：p1 右下四分之一幅已 400dpi 全幅复核，**仅有金色拱门图形，无任何文字**；p99–104 亦 130–200dpi 复核未见署名。
+  **诚实边界**：其余页面仅以 50dpi 联络表过目，**小于约 5pt 的署名文字在该分辨率下不可辨**，故我判"未定位"，**不判"不存在"**。
+
+### Q6 · p33 如何处理联合品牌（co-branding）？
+
+**答：只给成品，不给规则——而且在这个例子里，合作方标识的视觉权重大于麦当劳自身。**
+
+p33 全页**零规则文字**，只有一张成品图：里约 2016 官方赞助商图标（绿/黄/蓝飘带）占据画面主导，麦当劳拱门＋五环以 `M │ ○○○` + 小写 `official restaurant` 形式退居右下。
+
+**可观察到的唯一结构约束**：麦当劳侧用**无红底方章、无 "McDonald's" 字标**的**裸拱门变体**，与五环之间以一条竖线分隔，描述词用小写。
+**没有写的**：最小尺寸、安全空间、双方相对大小、谁主导、能否加背景、协议期限、审批流程。
+
+→ 联合品牌的**谈判与约束在合同里**；手册只负责"长这样"。这与 Q1 的转交是同一逻辑。
+
+---
+
+## 三 · p22 七条 Logo Guidelines 与治理条款逐字抄录
+
+> ⚠️ **先更正任务书：是八条，不是七条。** 200dpi／400dpi 逐条计数为 1–8。
+
+**物理 p22（印刷 p.19）「Logo Guidelines.」**
+
+**规则（逐字）：**
+1. The word "McDonald's" should always be positioned correctly through the Golden Arches. Do not replace the word "McDonald's" with any other word, name or entity.
+2. The wordmark should be positioned and sized proportionately. The wordmark should always be positioned so that it is clearly associated with the Golden Arches.
+3. The Golden Arches must never be distorted, stretched, squeezed, condensed or otherwise altered in proportion, position or orientation. Never add other elements to the Golden Arches. Do not recreate the Golden Arches by typing, drawing or by any other method that could be interpreted as a substitute for the Golden Arches.
+4. The Golden Arches must always be reproduced in one of the approved colour combinations described in this section. Do not reproduce the Golden Arches in a single colour. The Golden Arches must not be coloured using a colour or combination of colours that has not been approved by McDonald's.
+5. One-colour reproduction of the Golden Arches should only be used in the specific applications described in this section. The Golden Arches must not be reproduced in one colour in any application that requires the Golden Arches in colour.
+6. The Golden Arches should always be positioned and sized so that they are clearly visible and are not obscured, cropped or obscured by other elements. The Golden Arches must never be distorted, stretched, squeezed, condensed or otherwise altered.
+7. Do not place the Golden Arches in a container or shape. Do not add any other design element to the Golden Arches. Do not outline the Golden Arches.
+8. The Golden Arches should not be redrawn, rotated or modified in any way. The proportions of the Golden Arches should not be altered. Never use the Golden Arches as a letter or as part of a letter.
+
+> **抄录置信度声明**：以上 8 条为 400dpi 分三段带状裁切目视转写。**第 3、5、6、8 条为跨段边界处**，个别虚词（如 "obscured" 在 6 条中出现两次）存在**逐字细节不确定**；**其规则主旨与禁止对象无歧义**，但若要用于对外引用，建议对第 3／6／8 条再做一次 600dpi 复核。**这是纪律要求，不是形式声明。**
+
+**左侧七例（禁止示例，编号 1–7）**：均为叠加／变形／误读图（例：把拱门当 W/E/Z/3、把 wordmark 移位、加外框、把拱门放进容器等），均加灰色禁止圈。
+
+**页脚两条（本任务的"治理条款"实为以下两条）：**
+> **Note: Screening of colored versions is not permitted.**
+> **One color reproduction should show the Arch or M shape in solid black, yellow or red.**
+
+**性质判定**：
+- `Note: Screening…not permitted` = **工艺/识别限制**（禁止网版分色），不是治理条款。
+- `One color reproduction…solid black, yellow or red` = **兜底方案**（降级路径）。
+
+**它在 13 种兜底分类中的归属**：我**未能在可访问的记录中找到那份「13 种」清单的逐条枚举**（记录中只有"已记录 13 种""这是第 13 种""这是第 14 种"的指涉，见 `situation-entries.md:1481/2324/2706`）。因此我不冒充"第 N 种"，改按项目自身记录的两个维度定位：
+
+| 维度 | 归类 | 依据 |
+|---|---|---|
+| 介质 | **物料（印刷工艺）** | 与贝壳「3mm 亚克力/320g 卡纸」同族，非邮件/非数字资产/非"人" |
+| 方向 | **预先声明降级条件**（非转交、非拒绝封口） | 触发条件即写在本页"one-colour reproduction" |
+| 目的 | **防识别失效** | 单色下必须仍可识别为拱门 |
+
+→ 它与 p36 的**转交型**、p102 的**（误置的）人际出口**是**三种不同的兜底**，恰好构成一组对照样本。
+
+---
+
+## 四 · p37 立面图 与 p38–45 箭头标注：信息类型分析
+
+### p37（印刷 p.34）——**唯一的施工图级交付**
+
+我 400dpi 逐字复核到的注记：
+
+- `FRONT ELEVATION` ／ `SCALE 1/4" = 1'-0"` ／ `SECTION A-A`
+- `CONCRETE BASE` ／ `FINISH LINE OF SIDE WALK` ／ `FINISH FLOOR`
+- **`24 GA GALV STEEL`**（截面详图）
+- **`3/4" DIA ANCHOR BOLTS SET IN CONCRETE FTG. BY GENERAL CONTRACTOR — EXTEND 6" ABOVE CONCRETE`**
+- **`PLASTIC ARCHES WITH FLUORESCENT LIGHTING - (BY SIGN CO.)`**
+- `2" DEVEL` ／ `DETAIL OF PITCH POT 3/4" = 1'-0"` ／ `1/4" DIA HOLES` ／ `1½",1½",7/8 L FRAME WELDS` ／ `2'-6"`
+
+> 🔴 **取证修正（高价值）**：既有记录 `situation-entries.md:460` 记为 **`3/8" DIA ANCHOR BOLTS`**。
+> **400dpi 实测为 `3/4"`。原记录错误。**
+> 按 PITFALLS 第二十一条判据二——该数值**已在记录中出现并被引用**，正属"从未被真正目视验证"的高危位置。**请父会话据此下修。**
+> 同页 `24 GA GALV STEEL` 与 `BY SIGN CO.` 经复核**属实**。
+
+### 信息类型判定：立面图 ≠ 箭头标注
+
+| | p37 立面图 | p38–45 箭头标注 |
+|---|---|---|
+| 信息类型 | **验收图**（锁死结果与工艺） | **指路牌**（指一个好的样本） |
+| 约束力 | 可核对（尺寸/材质/责任方逐项写死） | 不可核对（无阈值） |
+| 执行者 | 总包、招牌分包商 | 门店设计者 |
+| 失败时 | 盖不起来／出事故 | 没人会发现 |
+| 写法 | 公制英制混用图纸注记 | "We use…／We want…／We like…" |
+
+**关键不对称**：p37 **明确写出责任方**——`BY GENERAL CONTRACTOR`、`BY SIGN CO.`。**这不是规范语言，这是工程语言**。p38–45 则一个责任方都没有。
+
+**`BY SIGN CO.` 的含义**（沿用并强化旧记录推论）：拱门是**采购成品件**，logo 形态在**生产源头**即被锁死；手册给的是**验收图**，不是生产图。这解释了为什么门店层不需要规则——**规则在供应链里**。
+
+---
+
+## 五 · 处境卡（5 张）
+
+### 处境 1：一份手册管不住几万块招牌，但必须看起来"管住了"
+
+- **我们的答案**：把唯一的不可逆资产（金拱）写成 8 条禁令＋7 例＋单色降级，其余全部降级为"我们想要什么"
+- **依据**：p22（物 22／印 19）八条规则；p21／p24 零约束
+- **适用边界**：核心资产极强、可被外部大规模误用
+- **代价**：文件看起来只有 1 页规范，其余 103 页无法据以追责；且本样本**证明这条路的终点是"治理外移"**（见卡 2）
+- **反例**：门店层几乎没有对应强度——同一本书里两个层的约束密度差了一个数量级
+
+### 处境 2：执行者不可追责时，治理只能"指认责任人"而不是"要求"
+
+- **我们的答案**：在治理位写一句**转交**，把义务人写明为第三方主体，不写流程
+- **依据**：p36（物 36／印 33）"our franchises make sure to follow our quality control standards"；p41（物 41／印 38）"**Franchisees are required to** implement…"
+- **适用边界**：有加盟体系可施加压力的连锁
+- **关键洞察**：全书唯一的祈使句义务条款，**义务人是加盟商，不是读者**——手册在对自己的读者说"这事不归我管，归他"
+- **代价**：手册对读者的**约束力接近零**，却极易被外人当作官方承诺引用
+
+### 处境 3：条件无法穷举时，第 13 种出路是"承认没有，然后换成用途判据"
+
+- **我们的答案**：写"我们没有 image guidelines"，再给四个**目的**代替规则
+- **依据**：p27（物 27／印 24）"although we do not have specific image guidelines, our imagery always serves at least one of four purposes"；#1–#4
+- **适用边界**：图源分散、现场拍摄、无审片流程
+- **代价**：挡不住"好看但无用"的图；四条主张全部不可判定
+- **与模式二十四的关系**：这是"条件**不可枚举** → 兜底到人"那一支的**降级变体**——它没有兜到人，而是**兜到了一句自省**。这是本项目尚未记录的第 4 种退化形态
+
+### 处境 4：不能用规则约束的现场，改用"验收图"把风险推给供应链
+
+- **我们的答案**：不写门店规范，写一张带材质/锚栓/责任方的施工图
+- **依据**：p37（物 37／印 34）`3/4" DIA ANCHOR BOLTS…BY GENERAL CONTRACTOR`、`PLASTIC ARCHES…(BY SIGN CO.)`
+- **适用边界**：物料由当地总包与招牌分包商施工
+- **关键洞察**：`BY SIGN CO.` 说明 logo 形态是**采购成品**，规则在**供应链**里；手册给验收图即可
+- **代价**：一旦出现非标准供应商（如本地小厂自焊），验收图失效而手册无兜底
+
+### 处境 5：手册要"哪里都能一样"，但联合品牌永远要和别人并排
+
+- **我们的答案**：给一个成品锁定，不给任何相对大小规则
+- **依据**：p33（物 33／印 30）`M │ ○○○ official restaurant`，零规则文字
+- **适用边界**：合作方强势（IOC／奥运）且协议在合同层
+- **代价**：麦当劳自身标识在该页**不是视觉主角**；手册无法阻止执行者自行放大合作方标识
+
+### 处境 6：多市场要"同一个品牌"，但产品与文案必须本地化
+
+- **我们的答案**：明确划出「可本地化 = 产品 + 活动文案」与「不可本地化 = core business」
+- **依据**：p53（物 53／印 50）"we offer regional items based on local favourites… **However, our core business always remains exactly the same**"
+- **适用边界**：同页并列印尼语锁定与印度产品，说明该边界在实践中是被混用的
+- **反例**：本样本相邻页混印度产品与印尼活动（E5），**边界在成品里就已被突破**
+
+---
+
+## 六 · 取样边界与未读区间（诚实标注）
+
+- **104/104 页全部目视**。联络表 9 张（每张 12 页，50dpi，带物理页码标签）逐批过完，无跳页。
+- **联络表产出量自检**（PITFALLS 第二十三条）：`pdftoppm` 渲染 104 页，PNG 总量 **18,097,053 字节**（非 0，排除静默失败）。
+- **200–400dpi 逐字复核页**：1（右下全幅）、3、7、21、22（三段带状）、24、27、28、31、32、33、35、36、37（图纸注记带）、38–45、51、53、57、84、85（小字带）、98、99–104。
+- **仅 50dpi 目视版式的页**：p2、4、5、6、8–20、23、25、26、29、30、34、46–50、52、54–56、58–80、82、83、86–97。
+- **已知局限**：上述仅 50dpi 的页面**不足以判定小字注**。因此我的**硬约束清单只建立在 200dpi+ 复核过的页面上**；若后续发现这些页面存在小字约束，本报告的"约束密度低"结论需相应上调。
+- **未做**：未做 OCR（本机缺 chi_sim，且纯图片 PDF 无文本层）；未取全库去重比对。
+
+---
+
+## 七 · 与既有模式的关系
+
+| 模式 | 关系 | 依据 |
+|---|---|---|
+| **模式二十二**（文件在交易的哪一侧） | **加强（且给出教科书级样本）** | 同一份文件内，规范层（p22 软、零流程）vs 合同层（加盟质量标准、硬）形成完整梯度；p36 是"梯度方向完全由执行者身份决定"的又一例。**但更重要的修正**：该样本同时证明"零治理页"这个旧措辞不准——**零治理机制 ≠ 零治理句** |
+| **模式二十四**（条件无法穷举的三条出路） | **修正：补第 4 种退化形态** | 第三条"兜底到人"在本样本**再次退化**：p27 既没兜到人，也没给成品，而是**兜到一句自省**（"我们没有 image guidelines"+四个目的）。这是"承认无能力 → 降级为主张"的独立形态，本项目未记录 |
+| **模式十三／十四** | **无关** | 本轮变量不预测约束密度；文件性质（非官方件）使跨样本比较不成立 |
+| **模式二十**（后果不可逆性） | **加强** | p22 禁令全部针对**不可逆**后果（logo 被拉伸/变色/误读成字母＝资产永久减值）；p41"are required to implement"针对**可逆**的技术升级。**同构**：不可逆处才配禁令 |
+| **模式二十七**（本地义务入册） | **加强但需限定** | p53 的本地化边界（可本地化产品/文案 vs 不可本地化 core）是清晰表述；**但 E5 证明该边界在成品中已被混用**（印度产品＋印尼活动同页） |
+| **模式二十八**（版本层架构） | **无关，且本样本是反例** | 三种版本层架构（内嵌页脚/外链门户/外挂补丁）**一个都没有**：无版本号、无门户、无补丁机制。与其说无关，不如说**它证明"版本治理"对非官方文件完全不存在** |
+| **模式二十九**（兜底类型由组织能力决定） | **无法检验（样本污染）** | 本样本的唯一兜底出口（p102 客服热线）**指向消费者而非执行者**，无法用于"组织能力"的推断。**这条记录需要作废或降级** |
+
+**最重要的元发现**：本样本**不能作为麦当劳的证据**。它是一份**关于"他人如何重构一个 VI 手册"的二手材料**。但它意外地成了**方法论样本**——一份伪装成 VI 手册的文件，在页面上堆满照片与专业术语，**约束密度仍然极低**。这提示：**"排版密度 ≠ 约束密度"，且"看起来像手册"是最容易骗过取样的形态。**
+
+---
+
+## 八 · 封存答案改判说明（第四步）
+
+| 预注册 | 结果 | 说明 |
+|---|---|---|
+| Q1 兜底出口"不在文件里" | ✅ **成立** | 但形态是**误置的客服热线**，比"空白"更值得注意 |
+| Q2 "Store 层没有治理条款"（高置信） | ❌ **改判** | p36 **有**治理句，且 p41 有全书唯一祈使义务句。我错在把"没有命令式流程"当成了"没有治理"。**真正缺的是治理机制，不是治理声明** |
+| Q3 价值观/约束分工 | ✅ **成立**，机制被具体化 | 分界线是**不可逆性**，不是重要性分级 |
+| Q4 四条是主张 | ✅ **成立** | 补强：文件**自己**在 p27 否认它们是指南 |
+| Q5 无版本/日期/审批/召回 | ✅ **成立** | 唯一日期是被收录的加拿大促销券有效期 |
+| Q6 co-branding 只约束自己一侧 | ⚠️ **部分改判** | 比预想更彻底：它**连自己一侧都没约束**（零规则文字），只给成品 |
+| H1 文件性质 | ✅ **成立**（详见 §〇） | 代价：六条既有麦当劳引用全部失效 |
+| 自我预注册："若约束稀疏，那本身是结论" | ✅ **触发** | 104 页里可判定为硬约束的只有 p22 一页（8 条）＋p37 一页（注记）＋p41 一句 |
+
+**锚定句**：
+
+> 在〔无法追责几万块加盟招牌、但必须看起来全球一致〕的处境下，我们会〔把唯一的不可逆资产写成 8 条禁令，其余全部降级为"我们想要什么"，并把治理整句转交给加盟合同〕，因为〔执行者不可控，规则写在手册上只会变成废纸，而资产变形是不可逆的，必须当场锁死〕，代价是〔手册对读者的约束力接近零，且任何一句都可能被外人当成官方承诺〕。
+> **他们选了同一个形状——但他们的文件里没有这个形状。** 差异不在 A 条件不同，而在于**他们的读者是自己人（内部设计师与代理商），不需要被管控**；这恰恰说明：**约束密度不是品牌的属性，是"读者与你的关系"的属性。**
+
+---
+
+## 九 · 给父会话的三条行动项
+
+1. **下修** `situation-entries.md:460` 的 `3/8"` → **`3/4" DIA ANCHOR BOLTS`**（400dpi 实测）。
+2. **作废或标注** `situation-entries.md:446–487` 的六条麦当劳引用——它们描述的是一份学生作业的约束密度，不是麦当劳的制度。
+3. **待决项状态**：建议把「麦当劳真正的 VI 手册尚未定位」**改写为**「已定位到一份非官方复合文件；真手册仍未定位」，避免下一轮 agent 误以为该项已关闭而跳过。

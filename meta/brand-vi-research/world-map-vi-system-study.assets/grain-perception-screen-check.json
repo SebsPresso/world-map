@@ -1,0 +1,97 @@
+{
+  "cases": [
+    {
+      "theme": "light",
+      "width": 736,
+      "overflow": false,
+      "textFits": true,
+      "samples": [
+        {
+          "mean": 184,
+          "sd": 17,
+          "achromatic": true
+        },
+        {
+          "mean": 184,
+          "sd": 17,
+          "achromatic": true
+        },
+        {
+          "mean": 184,
+          "sd": 17,
+          "achromatic": true
+        }
+      ]
+    },
+    {
+      "theme": "dark",
+      "width": 736,
+      "overflow": false,
+      "textFits": true,
+      "samples": [
+        {
+          "mean": 135,
+          "sd": 17,
+          "achromatic": true
+        },
+        {
+          "mean": 135,
+          "sd": 17,
+          "achromatic": true
+        },
+        {
+          "mean": 135,
+          "sd": 17,
+          "achromatic": true
+        }
+      ]
+    },
+    {
+      "theme": "light",
+      "width": 320,
+      "overflow": false,
+      "textFits": true,
+      "samples": [
+        {
+          "mean": 184,
+          "sd": 17,
+          "achromatic": true
+        },
+        {
+          "mean": 184,
+          "sd": 17,
+          "achromatic": true
+        },
+        {
+          "mean": 184,
+          "sd": 17,
+          "achromatic": true
+        }
+      ]
+    },
+    {
+      "theme": "dark",
+      "width": 320,
+      "overflow": false,
+      "textFits": true,
+      "samples": [
+        {
+          "mean": 135,
+          "sd": 17,
+          "achromatic": true
+        },
+        {
+          "mean": 135,
+          "sd": 17,
+          "achromatic": true
+        },
+        {
+          "mean": 135,
+          "sd": 17,
+          "achromatic": true
+        }
+      ]
+    }
+  ],
+  "page_errors": []
+}

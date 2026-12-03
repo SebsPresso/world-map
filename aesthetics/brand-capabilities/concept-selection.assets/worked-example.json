@@ -1,0 +1,136 @@
+{
+  "version": "0.1",
+  "status": "authored_specification_exercise",
+  "audience_test_performed": false,
+  "brand_project_completed": false,
+  "brief": {
+    "name": "邻里共餐 教学设定",
+    "basis_status": "hypothetical",
+    "purpose": "让第一次来的人容易加入，同时保留不同饮食与来处",
+    "mandatory_requirements": [
+      {
+        "id": "initial-info",
+        "requirement": "邀请初始状态可查时间、地点与参与方式",
+        "basis": "本教学简报约定，非品牌通用阈值"
+      }
+    ],
+    "planned_content": {
+      "time": "周六18:00",
+      "place": "社区厨房",
+      "participation": "可带一道菜，也可空手参加"
+    },
+    "unverified": [
+      "真实受众困难",
+      "实际运营能力",
+      "食物与提供者来处资料"
+    ]
+  },
+  "candidates": [
+    {
+      "id": "shared-table",
+      "claim": "同席而不同味",
+      "mechanism": "共同边界容纳不同单元",
+      "status": "specification_only",
+      "initial_information": "时间、地点、参与方式常显",
+      "next_deliverable": "菜单、署名与活动邀请联合稿"
+    },
+    {
+      "id": "progressive-initial",
+      "claim": "一步步加入",
+      "mechanism": "分段展开",
+      "status": "authored_diagram",
+      "artifact": "progressive-invitation.svg",
+      "artifact_panel_id": "progressive-initial",
+      "initial_information": "参与方式常显；时间和地点在待展开层",
+      "revised_by": "progressive-revised"
+    },
+    {
+      "id": "progressive-revised",
+      "claim": "一步步加入",
+      "mechanism": "必要信息常显；故事按兴趣分段",
+      "status": "authored_diagram",
+      "artifact": "progressive-invitation.svg",
+      "artifact_panel_id": "progressive-revised",
+      "initial_information": "时间、地点、参与方式常显"
+    },
+    {
+      "id": "origins",
+      "claim": "让来处上桌",
+      "mechanism": "食物与提供者的来处索引",
+      "status": "proposal_waiting_for_basis",
+      "needed_basis": "尚未取得的来处资料"
+    }
+  ],
+  "method_trace": [
+    {
+      "method_id": "concept-claim",
+      "output": "三个命题及各自待查的品牌依据"
+    },
+    {
+      "method_id": "concept-tension",
+      "output": "容易加入与保留差异；明确必要信息不随探索层隐藏"
+    },
+    {
+      "method_id": "concept-mechanisms",
+      "output": "共同边界、分段展开、来源索引三种机制"
+    },
+    {
+      "method_id": "concept-probe",
+      "output": "初稿与修订示意图；其他路线保留规格或提议状态"
+    },
+    {
+      "method_id": "compare-frame",
+      "output": "本轮仅检查教学规格与图示，不作三路线视觉优劣排名"
+    },
+    {
+      "method_id": "compare-discriminator",
+      "output": "比较初始状态是否可查时间、地点与参与方式；实际探索意愿另待任务"
+    },
+    {
+      "method_id": "compare-evidence",
+      "output": "作者规格检查与演绎；受众理解、品牌归属、偏好均未知"
+    },
+    {
+      "method_id": "compare-decision",
+      "output": "修订逐步加入的实现；来处路线补资料；整体选优继续待比"
+    }
+  ],
+  "findings": [
+    {
+      "candidate_id": "progressive-initial",
+      "requirement_id": "initial-info",
+      "basis_type": "authored_artifact_inspection",
+      "record": "图中初始状态未列出时间、地点的具体值，标注在待展开层",
+      "inference": "未满足本教学简报的初始信息要求",
+      "scope": "对应图示与规格",
+      "action": "revise_implementation",
+      "concept_rejected": false
+    },
+    {
+      "candidate_id": "progressive-revised",
+      "requirement_id": "initial-info",
+      "basis_type": "authored_artifact_inspection",
+      "record": "图中初始状态列出周六18:00、社区厨房及参与方式",
+      "inference": "支持该项信息配置检查",
+      "scope": "对应图示；未观察实际阅读",
+      "action": "continue_to_task_comparison"
+    },
+    {
+      "candidate_id": "origins",
+      "basis_type": "missing_input",
+      "record": "练习未提供已核实的来处资料",
+      "inference": "关键品牌依据未知",
+      "action": "request_basis_or_narrow_claim",
+      "concept_rejected": false
+    }
+  ],
+  "selection": {
+    "overall_winner": null,
+    "reason": "候选成熟度和依据不同，实际理解与使用未取得；不作总分排名",
+    "next_tasks": [
+      "给各路线准备可比较的内容与联合稿",
+      "补会改变命题选择的品牌依据",
+      "分别研究取得必要信息与继续探索的任务"
+    ]
+  }
+}

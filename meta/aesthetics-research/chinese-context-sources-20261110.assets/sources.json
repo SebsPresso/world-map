@@ -1,0 +1,222 @@
+{
+  "checked_on": "2026-11-10",
+  "verification": "公开网页文字与来源自述的核查；非原作现场或全部原典精读",
+  "sources": [
+    {
+      "title": "Materials of the Future: project preface",
+      "url": "https://www.china1980s.org/en/about1.aspx",
+      "read_scope": "HTML正文第7–48行；重点第17–20、39–48行。未观看访谈或影片，未检索完整档案。",
+      "supports": "前言质疑以85新潮代表整个1980年代；说明书刊、私人文献与回忆的研究路径，并强调体制/先锋边界流动。",
+      "limits": "项目方法自述与历史解释，不是全部档案原件，不推广为今天所有制度状况。",
+      "id": "CN01",
+      "checked_on": "2026-11-10"
+    },
+    {
+      "title": "’85新潮：中国第一次当代艺术运动",
+      "url": "https://ucca.org.cn/exhibition/85-new-wave-birth-chinese-contemporary-art/",
+      "read_scope": "展期、关于展览及可解析的作品条目，HTML第48–147行；未读完整图录。",
+      "supports": "2007年回顾展以85新潮为当代艺术起源叙述，结合作品与文献。",
+      "limits": "“第一次”等是该展策展命名，不是本项目历史定论。",
+      "id": "CN02",
+      "checked_on": "2026-11-10"
+    },
+    {
+      "title": "Canton Express",
+      "url": "https://www.mplus.org.hk/en/exhibitions/canton-express/",
+      "read_scope": "HTML第18–29行展期与三段完整介绍。",
+      "supports": "珠三角多媒体/场域实践与城市化和工业环境的策展联系；2003项目、2013捐赠、2017再展关系。",
+      "limits": "机构叙述，不证明全部珠三角艺术风格、全部交易细节或原现场完整重现。",
+      "id": "CN03",
+      "checked_on": "2026-11-10"
+    },
+    {
+      "title": "An Homage to Huang Yong Ping",
+      "url": "https://www.mplus.org.hk/en/magazine/an-homage-to-huang-yong-ping-1/",
+      "read_scope": "HTML第34–75行文章；正文采用第42–50行关于厦门行动与跨国活动的信息。",
+      "supports": "厦门达达1986焚烧行动及黄永砯之后巴黎/国际活动，可用于地方与跨国联系。",
+      "limits": "2016颂词于2019重刊，立场鲜明；不用其价值赞誉当客观排名，不以单一艺术家代替离散历史。",
+      "id": "CN04",
+      "checked_on": "2026-11-10"
+    },
+    {
+      "title": "Women Adventurers: Five Eras of Taiwanese Art, 1930–1983",
+      "url": "https://www.tfam.museum/Exhibition/Exhibition_page.aspx?ddlLang=en-us&id=489",
+      "read_scope": "HTML第168–207行作品条目、两段展览介绍、艺术家名单与展期。",
+      "supports": "展览以女性活动重组台湾1930–1983的现代性、殖民时期、师范教育、艺术团体与美术馆条件。",
+      "limits": "专题策展框架不是台湾完整艺术史，也不能证明大陆女性共同经历；未读展览出版物。",
+      "id": "CN05",
+      "checked_on": "2026-11-10"
+    },
+    {
+      "title": "Active Archives II: TFAM Exhibition Archive 1983–1994",
+      "url": "https://www.tfam.museum/Common/editor.aspx?ddlLang=en-us&id=296",
+      "read_scope": "HTML第165–176行About正文；未逐项检索数据库。",
+      "supports": "事件＋物件的组织方式；教育宣传亦入档；材料缺失与部分版权限制，部分内容仅馆内访问。",
+      "limits": "数据库方法自述，不可宣称查看实际合同、会议记录或已验证全部档案完整性。",
+      "id": "CN06",
+      "checked_on": "2026-11-10"
+    },
+    {
+      "title": "Projects 92: Yin Xiuzhen",
+      "url": "https://www.moma.org/calendar/exhibitions/1031",
+      "read_scope": "HTML第25–44行展期、作品说明与公共进入邀请。未逐张评估14张安装图，未读取新闻稿PDF。",
+      "supports": "集体潜意识采用改造小客车、旧衣、座椅与音乐，机构邀请观众进入交谈。",
+      "limits": "邀请与设置不证明实际参与体验、平等对话或社会效果；不由作者性别与织物推出女性本质。",
+      "id": "CN07",
+      "checked_on": "2026-11-10"
+    },
+    {
+      "title": "徐冰：思想与方法",
+      "url": "https://www.ucca.org.cn/exhibition/xu-bing/",
+      "read_scope": "HTML第49–77行展期与展览正文，采用第59行《烂漫山花》1975–1977与手工油印刊物资料。未读图录或观看影片。；另核对关于展览及语言／媒介创作段，未读完整图录或实看作品",
+      "supports": "徐冰参与《烂漫山花》手工油印刊物，时间1975–1977。；伪汉字、阅读形式及跨文化方法的作品线索",
+      "limits": "《烂漫山花》仅用于前史定位；《天书》等采用页面所述语言与媒介事实，不采用机构价值排名或全国影响断言。",
+      "id": "CN08",
+      "checked_on": "2026-11-10"
+    },
+    {
+      "title": "曹斐：时代舞台",
+      "url": "https://ucca.org.cn/exhibition/cao-fei/",
+      "read_scope": "HTML第49–74行展期与展览正文；重点第64–65行2007第二人生、2018物流影像、2019红霞项目材料。未观看作品或导览。；另核对关于展览、纪实／虚构与数字平台段；未观看影片或VR",
+      "supports": "2007虚拟平台实践；2018物流相关影像和含2019影片及档案的红霞项目。；纪实与虚构区分；虚拟平台创作线索",
+      "limits": "采用该馆回顾的时间定位，不将其互联网艺术起点评价当公认事实，不声称平台或社群效果。；不把虚构情节当现实记录，不推断实际观众感受",
+      "id": "CN09",
+      "checked_on": "2026-11-10"
+    },
+    {
+      "title": "GDC Show 2019 - 深圳：27年，问题与回答",
+      "url": "https://www.gdcaward.com/gdc-show-260.html",
+      "read_scope": "官方组织页面；读取1992回顾、活动形式、人物职业、2019字体发布段",
+      "supports": "1992深圳展览节点；协会、院校、设计机构交叉；专业共同体",
+      "limits": "组织自述；不采用最高级为独立史学判断；不证明行业整体效果",
+      "id": "CN10",
+      "checked_on": "2026-11-10"
+    },
+    {
+      "title": "中国银行标志获得北京国际设计周“经典设计奖”",
+      "url": "https://www.boc.cn/aboutboc/bi1/201110/t20111014_1556052.html",
+      "read_scope": "2011-10-14官方新闻正文全部",
+      "supports": "行徽作者靳埭强、1986启用；行徽与郭沫若题字分别；机构符号解释",
+      "limits": "品牌自述；不证明受众理解、识别或商业效果",
+      "id": "CN11",
+      "checked_on": "2026-11-10"
+    },
+    {
+      "title": "GU - PINWU",
+      "url": "https://pinwu.net/en/works/gu-1",
+      "read_scope": "官方项目正文、2013版本元数据及材料研究署名；www页超时后无www页成功",
+      "supports": "竹纸/纸浆向家具转用；材料研究角色；2013本页版本",
+      "limits": "创作者自述；未独立观察物件、未取得测试；不推断耐久、环保、量产、成本",
+      "id": "CN12",
+      "checked_on": "2026-11-10"
+    },
+    {
+      "title": "Poster, Progress Hong Kong (1975)",
+      "url": "https://www.mplus.org.hk/en/collection/objects/poster-progress-hong-kong-20175/",
+      "read_scope": "藏品著录、正文、材料与版权字段",
+      "supports": "1975香港贸发局委托、石汉瑞设计、胶印；机构描述的中英文构图关系",
+      "limits": "实物元数据及馆方解释分开；本轮未做独立图像细读，不证明效果",
+      "id": "CN13",
+      "checked_on": "2026-11-10"
+    },
+    {
+      "title": "Henry Steiner: Branding Hong Kong",
+      "url": "https://www.mplus.org.hk/en/magazine/henry-steiner-branding-hong-kong/",
+      "read_scope": "2019-11-29访谈文字稿及馆方引言",
+      "supports": "牛奶公司识别中英文对等是作者说明的设计意图；跨文化职业实践",
+      "limits": "作者回顾非受众效果；不与1975展览项目混同",
+      "id": "CN14",
+      "checked_on": "2026-11-10"
+    },
+    {
+      "title": "Selling Happiness: Calender Posters and Visual Culture in Early Twentieth-Century Shanghai",
+      "url": "https://www.aaa-a.org/collection/selling-happiness-calender-posters-and-visual-culture-in-early-twentieth-century-shanghai",
+      "read_scope": "AAA-A书目元数据及摘要L72–91；未读2004原书",
+      "supports": "早期上海商业图像、月份牌、生产营销为研究领域；摘要提及部分画风转入1950–60年代宣传图像",
+      "limits": "只支持书目与研究线索；不支撑个案归因、全国史或具体制度变化",
+      "id": "CN15",
+      "checked_on": "2026-11-10"
+    },
+    {
+      "title": "Requirements for Chinese Text Layout / 中文排版需求",
+      "url": "https://www.w3.org/TR/2026/DNOTE-clreq-20261104/",
+      "read_scope": "通过https://www.w3.org/TR/clreq/读取当日指向的2026-11-04版本：摘要、状态、目录",
+      "supports": "中文数字排版需要讨论行文、混排、标点、字体、换行等；明确草案身份",
+      "limits": "组注草案（W3C Group Note Draft），未获W3C或成员认可；未逐节核查，不当作已确认技术规则",
+      "id": "CN16",
+      "checked_on": "2026-11-10"
+    },
+    {
+      "title": "邱志杰：寰宇全图",
+      "url": "https://www.ucca.org.cn/exhibition/qiu-zhijie-mappa-mundi/",
+      "read_scope": "关于展览、系列与媒介说明，未观看视频或独立细读原作",
+      "supports": "地图连接研究、写作与幻想等创作活动",
+      "limits": "策展叙述；方法提炼为项目综合",
+      "id": "CN17",
+      "checked_on": "2026-11-10"
+    },
+    {
+      "title": "Ink Art: Past as Present in Contemporary China",
+      "url": "https://www.metmuseum.org/exhibitions/listings/2013/ink-art",
+      "read_scope": "展览概述及文字、风景等分区说明；未读图录",
+      "supports": "传统与全球艺术视角并读，多媒介策展方式",
+      "limits": "策展选择不等于全部中国艺术的定义",
+      "id": "CN18",
+      "checked_on": "2026-11-10"
+    },
+    {
+      "title": "Zhang Peili: Weaving the Web",
+      "url": "https://www.mplus.org.hk/en/cinema/asian-avant-garde-film-festival-2024/zhang-peili-weaving-the-web/",
+      "read_scope": "2024放映项目介绍与片单；未观看全片或座谈",
+      "supports": "录像与教育网络的机构叙述",
+      "limits": "不采用第一部录像的排他断言，不报告观看经验",
+      "id": "CN19",
+      "checked_on": "2026-11-10"
+    },
+    {
+      "title": "Yin Xiuzhen",
+      "url": "https://www.kunsthalle-duesseldorf.de/en/exhibitions/yin-xiuzhen/",
+      "read_scope": "2012—2013展览正文及作品文字著录；未独立看图或图录",
+      "supports": "可携带城市的旧衣材料；洗河的行动记录线索",
+      "limits": "不使用旧人口数据；不推导环境净化或社会成效",
+      "id": "CN20",
+      "checked_on": "2026-11-10"
+    },
+    {
+      "title": "Projects 90: Song Dong",
+      "url": "https://www.moma.org/interactives/exhibitions/projects_archive/projects90/",
+      "read_scope": "历史展览页面的作品正文；未独立观看安装图",
+      "supports": "家庭物件、共同创作与物尽其用的记录",
+      "limits": "不推导真实心理疗效或家庭修复成效",
+      "id": "CN21",
+      "checked_on": "2026-11-10"
+    },
+    {
+      "title": "The Definition of Art",
+      "url": "https://plato.stanford.edu/entries/art-definition/",
+      "read_scope": "2024修订版导言、目录及定义问题部分；非全部原典",
+      "supports": "艺术定义有争论；美学、制度、历史及混合路径",
+      "limits": "百科为二级学术综述；不代表全学科已达共识",
+      "id": "CN22",
+      "checked_on": "2026-11-10"
+    },
+    {
+      "title": "Feminist Aesthetics",
+      "url": "https://plato.stanford.edu/entries/feminism-aesthetics/",
+      "read_scope": "2025修订版导言及第1节局部，非完整全文精读",
+      "supports": "性别、艺术分类及社会位置之间的问题",
+      "limits": "不以西方历史直接推定中国经验或女性共同本质",
+      "id": "CN23",
+      "checked_on": "2026-11-10"
+    },
+    {
+      "title": "Understanding Formal Analysis",
+      "url": "https://www.getty.edu/education/teachers/classroom_resources/formal_analysis.html",
+      "read_scope": "教学入口说明与资源目录；未读所链教学PDF",
+      "supports": "形式分析提供构成分析与批评词汇",
+      "limits": "教学工具不构成作品意义或质量的自动判据",
+      "id": "CN24",
+      "checked_on": "2026-11-10"
+    }
+  ]
+}

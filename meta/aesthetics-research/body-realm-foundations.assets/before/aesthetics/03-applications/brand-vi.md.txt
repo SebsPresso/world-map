@@ -1,0 +1,68 @@
+---
+title: 品牌VI设计工作台
+type: overview
+layer: aesthetics
+group: aesthetics-applications
+status: mature
+confidence: ★★★☆☆
+source: 既有VI骨架 路由 操作与实践记录
+last_updated: 2026-10-16
+related:
+  - /aesthetics/00-structures/
+  - /aesthetics/brand-vi-framework
+  - /aesthetics/02-methods/
+---
+
+# 品牌VI设计工作台
+
+带一项品牌任务或一份试作进入，先找会改变下一步的未知，再调用方向、资产、组合与交接方法。
+
+<span id="从当前困难进入"></span>
+
+## 从一张图选择下一项任务
+
+![材料工作室的信息页：材料图形与不同文字角色共同工作](../../meta/brand-vi-research/paper-graphic-language.assets/info-736-light.png)
+
+*本项目试作之一。用户已对整组纸感、统一和审美表示认可，具体理解、品牌归属与使用效果仍需分别判断。*
+
+这张图可以引出几条不同的工作。已有反馈允许保留表达基准；下一步由当前任务与未知选择。
+
+| 此刻最重要的未知 | 先做什么比较 | 所得怎样进入下一层 |
+|---|---|---|
+| 陌生读者会把它理解成什么 | 在目标尺寸呈现原稿，先记录自由描述，再问线索 | 对象联想不足则去[材料转译](/aesthetics/material-vi-derivation)补候选；业务不清则回简报与内容 |
+| 材料印象怎样属于这个工作室 | 在明确接触背景下，与相关品牌及自己的不同候选对读 | 判断共同归属与区分依据，带到[调性](/aesthetics/brand-tone-strategy)和[资产分工](/aesthetics/brand-vi-asset-derivation) |
+| 长说明、另一语言或小尺寸还能否工作 | 换一项真实输入，保留原稿比较 | 在[字体](/aesthetics/brand-vi-typography-system)与[组合](/aesthetics/brand-vi-composition-rules)调整关系，再提炼适用条件 |
+| 别人能否继续做下一份 | 给可用资料和未展示的真实输入，观察选择与制作 | 定位理解、取得、实现或规则缺口，回写[交接工作台](/aesthetics/03-applications/vi-rules-handoff) |
+
+先选当前最关键的一项。比如要研究材料理解，就暂时不要同时删文字、换颜色、改版式；若确实需要整组改方向，记录整体比较，原因再由后续局部样稿辨明。上表是待执行的检查建议，不能当成此作品已有结果。
+
+<span id="先把关键知识读扎实"></span>
+
+<span id="让一份产物推动下一份"></span>
+
+<span id="哪套工具回答哪种问题"></span>
+
+## 把问题带回同一份稿
+
+假设这张信息页需要加入更长的材料说明，先保留它作为基准。当前要理解的已经不只是“用了哪款字体”，而是标题、材料图和正文如何分配空间。[字体专题](../brand-vi-typography-system)研究文字职责及实际配置，[组合规则](../brand-vi-composition-rules)研究内容变化后谁让位。
+
+做出一份重排稿以后，带它进[形式品评](../brand-form-critique)：解释新的空白、字重与图形比例形成了什么整体，保留了多少材料表现，再对照[选优方法](../brand-capabilities/evaluation-selection)判断它是否承担必要内容。若只有调整字号而阅读仍受压，就返回图文职责；若新分工使作品失去气势，就继续比较另一配置。此例是工作推演，原作品的已有反馈保留自己的范围。
+
+这段工作按需要使用[方法地图](../02-methods/)中的比较与配套方法，具体制作进入[操作卡](../brand-vi-operation-library)，关键决定和未知由[过程档案](../01-learning/independent-project)记录。无需先读完所有目录。
+
+## 跑一次完整品牌推导
+
+[World Map贯通分析](../brand-capabilities/end-to-end-validation#知识链怎样形成有内容的闭环)将研究、概念、形式、意味、选择和实际页面放在同一对象上审视；[原项目](../../meta/brand-vi-research/world-map-brand-round1)保留A、B、C稿件及反馈，[C站点](../../meta/brand-vi-research/world-map-c-live)提供首页、主题和阅读实现。可以对照每项认识怎样实际改变作品，哪些效果仍需对应观察。
+
+## 调用已有实践
+
+[纸材料推导](../material-vi-derivation)负责特征怎样成为操作与联合稿；[颗粒研究](../../meta/brand-vi-research/grain-perception-study)负责细节怎样在目标尺寸被感知；[入口与空间](../../meta/brand-vi-research/world-map-entry-guidance-study)负责图像立意怎样被看见；[规则练习](../01-learning/rules-to-practice)负责同一份稿怎样经历内容与接手变化。
+
+带当前问题选择一个案例，说明借用哪项关系及改变了哪些条件。需要系统研究某项知识，回[品牌知识地图](../brand-capabilities/)；需要检查任务覆盖和依赖，回[VI骨架](../brand-vi-framework)。
+
+## 相关链接
+
+- [品牌知识与能力地图](../brand-capabilities/)
+- [方法调用地图](../02-methods/)
+- [艺术实践工作台](./art-practice)
+- [规则与交接工作台](./vi-rules-handoff)

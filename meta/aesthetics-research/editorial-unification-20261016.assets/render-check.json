@@ -1,0 +1,165 @@
+{
+  "date": "2026-10-16",
+  "checks": [
+    {
+      "path": "aesthetics/",
+      "width": 1440,
+      "title": "美学 ​",
+      "overflow": false,
+      "headings": 4,
+      "brokenImages": [],
+      "authoringNoise": [],
+      "errors": []
+    },
+    {
+      "path": "aesthetics/",
+      "width": 390,
+      "title": "美学 ​",
+      "overflow": false,
+      "headings": 4,
+      "brokenImages": [],
+      "authoringNoise": [],
+      "errors": []
+    },
+    {
+      "path": "aesthetics/00-structures/content-map",
+      "width": 1440,
+      "title": "美学内容地图 ​",
+      "overflow": false,
+      "headings": 10,
+      "brokenImages": [],
+      "authoringNoise": [],
+      "errors": []
+    },
+    {
+      "path": "aesthetics/00-structures/content-map",
+      "width": 390,
+      "title": "美学内容地图 ​",
+      "overflow": false,
+      "headings": 10,
+      "brokenImages": [],
+      "authoringNoise": [],
+      "errors": []
+    },
+    {
+      "path": "aesthetics/brand-vi-framework",
+      "width": 1440,
+      "title": "品牌 VI 设计骨架 ​",
+      "overflow": false,
+      "headings": 16,
+      "brokenImages": [],
+      "authoringNoise": [],
+      "errors": []
+    },
+    {
+      "path": "aesthetics/brand-vi-framework",
+      "width": 390,
+      "title": "品牌 VI 设计骨架 ​",
+      "overflow": false,
+      "headings": 16,
+      "brokenImages": [],
+      "authoringNoise": [],
+      "errors": []
+    },
+    {
+      "path": "aesthetics/brand-capabilities/",
+      "width": 1440,
+      "title": "品牌设计知识与能力地图 ​",
+      "overflow": false,
+      "headings": 6,
+      "brokenImages": [],
+      "authoringNoise": [],
+      "errors": []
+    },
+    {
+      "path": "aesthetics/brand-capabilities/",
+      "width": 390,
+      "title": "品牌设计知识与能力地图 ​",
+      "overflow": false,
+      "headings": 6,
+      "brokenImages": [],
+      "authoringNoise": [],
+      "errors": []
+    },
+    {
+      "path": "aesthetics/form-organization-expression",
+      "width": 1440,
+      "title": "形式组织与表现性 ​",
+      "overflow": false,
+      "headings": 6,
+      "brokenImages": [],
+      "authoringNoise": [],
+      "errors": []
+    },
+    {
+      "path": "aesthetics/form-organization-expression",
+      "width": 390,
+      "title": "形式组织与表现性 ​",
+      "overflow": false,
+      "headings": 6,
+      "brokenImages": [],
+      "authoringNoise": [],
+      "errors": []
+    },
+    {
+      "path": "aesthetics/form-meaning",
+      "width": 1440,
+      "title": "形式与意味 ​",
+      "overflow": false,
+      "headings": 8,
+      "brokenImages": [],
+      "authoringNoise": [],
+      "errors": []
+    },
+    {
+      "path": "aesthetics/form-meaning",
+      "width": 390,
+      "title": "形式与意味 ​",
+      "overflow": false,
+      "headings": 8,
+      "brokenImages": [],
+      "authoringNoise": [],
+      "errors": []
+    },
+    {
+      "path": "aesthetics/brand-vi-design-reasoning",
+      "width": 1440,
+      "title": "品牌 VI 的切入点与设计方法库 ​",
+      "overflow": false,
+      "headings": 11,
+      "brokenImages": [],
+      "authoringNoise": [],
+      "errors": []
+    },
+    {
+      "path": "aesthetics/brand-vi-design-reasoning",
+      "width": 390,
+      "title": "品牌 VI 的切入点与设计方法库 ​",
+      "overflow": false,
+      "headings": 11,
+      "brokenImages": [],
+      "authoringNoise": [],
+      "errors": []
+    },
+    {
+      "path": "aesthetics/brand-capabilities/agent-execution",
+      "width": 1440,
+      "title": "AI agent的品牌创作执行接口 ​",
+      "overflow": false,
+      "headings": 10,
+      "brokenImages": [],
+      "authoringNoise": [],
+      "errors": []
+    },
+    {
+      "path": "aesthetics/brand-capabilities/agent-execution",
+      "width": 390,
+      "title": "AI agent的品牌创作执行接口 ​",
+      "overflow": false,
+      "headings": 10,
+      "brokenImages": [],
+      "authoringNoise": [],
+      "errors": []
+    }
+  ]
+}

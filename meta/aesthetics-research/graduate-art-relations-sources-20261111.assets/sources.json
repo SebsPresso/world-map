@@ -1,0 +1,136 @@
+{
+  "research_date": "2026-11-11",
+  "window_graduation_years": [
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "baseline_pr": 17,
+  "baseline_sha": "94f5b93b000e68eaad927f50d8bbe28a1df8c0b4",
+  "new_case_count": 4,
+  "cumulative_case_count": 7,
+  "cumulative_institution_count": 3,
+  "evidence_policy": "Short source summaries are separated from original analysis. No site visit, full media viewing, system test or independent audience research. Alias pages are deduplicated.",
+  "sources": [
+    {
+      "id": "R01",
+      "url": "https://www.cafa.com.cn/cn/news/details/8332945",
+      "title": "CAFA Art Info万希玄访谈",
+      "publication_date": "2026-05-19",
+      "accessed": "2026-11-11",
+      "access_mode": "official_search_index",
+      "read_scope": "Direct page timed out. Read relevant work, making and feedback answers in official-site index.",
+      "cases": [
+        "mycelium-dub-network"
+      ],
+      "limits": "Artist-reported mechanism and standalone-hardware effort; not independent implementation or audience verification."
+    },
+    {
+      "id": "R02",
+      "url": "https://2023.rca.ac.uk/students/sara-osman/",
+      "title": "RCA2023 Sara Osman档案",
+      "publication_date": null,
+      "accessed": "2026-11-11",
+      "access_mode": "official_search_index",
+      "read_scope": "Direct page returned 502. Read About, Statement and relevant work entries through official-site index.",
+      "cases": [
+        "battle-for-home"
+      ],
+      "limits": "Distinguish overall three-city statement, Homs project origin and separate Home work. No image/audio inspection."
+    },
+    {
+      "id": "R03",
+      "url": "https://www.newcontemporaries.org.uk/artists/sara-osman",
+      "title": "New Contemporaries Sara档案",
+      "publication_date": null,
+      "accessed": "2026-11-11",
+      "access_mode": "direct_text",
+      "read_scope": "Read education and work captions.",
+      "cases": [
+        "battle-for-home"
+      ],
+      "limits": "Materials record differs by including soil; reason unknown. Images not inspected."
+    },
+    {
+      "id": "R04",
+      "url": "https://www.lboro.ac.uk/alumni/news/2024/august/alumna-selected-for-bloomberg-new-contemporaries/",
+      "title": "拉夫堡大学Sara访谈",
+      "publication_date": "2024-08-29",
+      "accessed": "2026-11-11",
+      "access_mode": "direct_text",
+      "read_scope": "Read announcement and artist quotations.",
+      "cases": [
+        "battle-for-home"
+      ],
+      "limits": "Author intention is not independently measured audience response."
+    },
+    {
+      "id": "R05",
+      "url": "https://www.rca.ac.uk/news-and-events/news/5-rca-artists-join-bloomberg-new-contemporaries-2024/",
+      "title": "RCA2024 New Contemporaries入选报道",
+      "publication_date": "2024-09-16",
+      "accessed": "2026-11-11",
+      "access_mode": "direct_text",
+      "read_scope": "Read Sara and Danilo sections.",
+      "cases": [
+        "battle-for-home",
+        "dear-father"
+      ],
+      "limits": "Selection is not an award; repeated artist narratives are not independent relationship evidence."
+    },
+    {
+      "id": "R06",
+      "url": "https://www.danilozocatelli.com/d-work/dear-father",
+      "title": "Danilo Dear Father项目自述",
+      "publication_date": null,
+      "accessed": "2026-11-11",
+      "access_mode": "direct_text",
+      "read_scope": "Read project statement, place and 2023 ongoing date.",
+      "cases": [
+        "dear-father"
+      ],
+      "limits": "Current ongoing page does not identify the full 2024 graduate-show version. Father not independently interviewed."
+    },
+    {
+      "id": "R07",
+      "url": "https://2024.rca.ac.uk/school-of-arts-humanities/photography-ma/profile/danilo-zocatelli-cesco/",
+      "title": "RCA2024 Danilo档案",
+      "publication_date": null,
+      "accessed": "2026-11-11",
+      "access_mode": "official_search_index",
+      "read_scope": "Direct page returned 502. Read official index bio and project statement.",
+      "cases": [
+        "dear-father"
+      ],
+      "limits": "Includes later recognition; not an opening-day frozen record. Alt text is not visual inspection."
+    },
+    {
+      "id": "R08",
+      "url": "https://www.rca.ac.uk/news-and-events/news/graduate-prizes-from-the-school-of-arts-humanities-2024/",
+      "title": "RCA2024毕业奖项",
+      "publication_date": "2024-07-31",
+      "accessed": "2026-11-11",
+      "access_mode": "direct_text",
+      "read_scope": "Read the two photography-award entries naming Danilo.",
+      "cases": [
+        "dear-father"
+      ],
+      "limits": "Awards verify recognition, not consent process or audience outcomes."
+    },
+    {
+      "id": "R09",
+      "url": "https://www.cafa.com.cn/cn/news/details/8332778",
+      "title": "CAFA Art Info林恬琪访谈",
+      "publication_date": "2025-06-27",
+      "accessed": "2026-11-11",
+      "access_mode": "official_search_index",
+      "read_scope": "Direct news, education and non-www aliases timed out. Read relevant official-index answers.",
+      "cases": [
+        "neither-this-nor-that"
+      ],
+      "limits": "Do not transfer another work award. Construction counts, finish and viewing effects remain unverified."
+    }
+  ]
+}

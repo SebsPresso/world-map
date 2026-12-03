@@ -1,0 +1,17 @@
+编号	品牌	页数	MD5前12	偏移	跨页	法域	法域依据等级	法域可指认证据	条款层	应用稿件层	版式标注层	具名法条	入册位置与目视dpi
+手册VI 591	UL医院集团	37p	1483682b23a3	0	未判	爱尔兰	A-法名+年份+法规号	Official Languages Act 2003; S.I. No. 391 of 2008; hse.ie; Gaeilge	是	无	©1	是(OIA2003+S.I.391/2008+March1st2009)	条款层p17 400dpi+600dpi裁切
+手册VI 422	IF-Use-of-Paris-Marks	11p	1e72642e4219	未判	未判	法国/IOC	B-超国家宪章	Olympic Charter; IOC; Paris 2024	是	无	©2	宪章非法条	条款层 In accordance with the Olympic Charter
+手册VI 869	沙特阿美Aramco	166p	81a4db59c92a	多段	未判	沙特	B-境内境外分商标符	© 2020 Saudi Aramco; in/out of kingdom	是(设计指令)	无	©164页脚	否	条款层p51 400dpi: ®In kingdom / ™Out of kingdom
+手册VI 1051	巴黎奥运会VIS	43p	66b514227c3f	0	未判	法国	B-法式法人名+法定短语	Comité d'organisation des Jeux...Paris 2024; Tous droits réservés	无	无	是(©+Tousdroitsréservés)	否	版式标注层p1 400dpi
+手册VI 827	土耳其国家旅游	76p	10538c40770f	多段分页	未判	土耳其	A-机构页眉	Turkey DTP Guidelines(每页页眉); Version 2.0	是(独立免责页)	无	无	否	条款层物76 Disclaimer 400dpi
+手册VI 532	沙特建国日	80p	10717ea410f4	未判	未判	沙特	A-国名正文	Kingdom of Saudi Arabia's rich diversity	无	无	是(©在页眉)	否	版式标注层物10 400dpi
+手册VI 660	创维集团	186p	310fbcf61b06	未判	未判	中国大陆	A-法名	《中华人民共和国合同法》	无	是	是(©页脚)	是(合同法)	应用稿件层物97 500dpi裁切
+手册VI 648	BCH波士顿儿童医院	46p	21bc756b7a38	0	跨页(物30目视左右跨页)	美国	B-机构域名+母体	childrens.harvard.edu; Harvard Medical; Longwood	是(义务无引用)	无	无(无©无版权栏)	否	条款层物30 400dpi
+手册VI 724	荷兰喜力Heineken	70p	4e9f23027d46	未判	未判	荷兰	B-地址+国际区号	+31; Amsterdam; Tweede Weteringplantsoen	弱(1句)	无	无	否	条款层 The logo is a legal trademark.
+手册VI 225	香港BrandHK	24p	e3f7efeb5121	0	未判	香港	B-管理机构名	BrandHK Management Unit	弱(1句)	无	无	否	条款层 copyright protected
+手册VI 856	巴西联邦政府	45p	f517aaeec3f6	0	未判	巴西	B-机构名	MANUAL DE USO DA MARCA DO GOVERNO FEDERAL	未发现	未发现	未发现	否	文本层全零;标题命中为running head
+手册VI 621	EDP葡萄牙能源	40p	e2b9e5c949be	未判	未判	葡萄牙	B-地址+域名+区号	edp.pt; Lisboa-Portugal; +351	未发现	未发现	未发现	否	文本层全零(物16为镜像乱码区)
+手册VI 446	NASA	51p	869bc8c0605e	未判	未判	美国	A-机构名+域名	National Aeronautics and Space Administration; nasa.gov	未发现	未发现	未发现	否	文本层全零
+手册VI 259	CUNY纽约市立大学	54p	f2560167c7ed	未判	未判	美国	B-机构全名	The City University of New York	未发现	未发现	未发现	否	文本层全零
+手册VI 826	Turkiye国家品牌	82p	78c7b34e0b7e	未判	未判	土耳其	C-仅品牌名(证据不足)	Türkiye(仅品牌名,无法律名/机构名/区号)	未发现	未发现	未发现	否	文本层仅4007字符/82页=49字每页,分母不足
+手册VI 808	中粮	200p	1ecf241541ac	未判	未判	中国大陆(本轮不可判)	D-文本层为0	image-only; 文本层200字节全为\x0c	未发现(既有记录)	未发现(既有记录)	未发现(既有记录)	否	本轮文本层不可用;沿用模式四十二p1-p200逐页目视

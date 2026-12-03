@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "date": "2026-10-12",
+  "method": "Actual independent page viewing, not rendering inventory. Original PDFs and page images remain local.",
+  "local_sources": [
+    {
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1001】成都COSMO项目手册_20220929(1).pdf",
+      "local_absolute_path": "/Users/lisonghao/Downloads/【刘sir】1000+品牌手册阅览室/1.【总包】1000+品牌手册合集/【手册VI 1001】成都COSMO项目手册_20220929(1).pdf",
+      "local_sha256": "7ca4430d13c11d3822c8d42c01e8866aad096c966a6be7f1bb370ecb07731a7b",
+      "total_pages": 103,
+      "catalog_id": "1001",
+      "visually_checked_pages": {
+        "individually_opened_pages": [
+          7,
+          23
+        ]
+      },
+      "inspection_method": "根代理实际打开1800px长边的完整原页图像；文本提取仅辅助定位。",
+      "findings": "青年磁场展开为人/品牌、空间/设计、体验/生活的主张；版面以黑底、荧光绿标题及黄圈标签组织。是来源提出的内容/场景路径，不证明实施或完整设计史。",
+      "report": "meta/brand-vi-research/round22-23-investigation.md",
+      "role": "independent_root_review",
+      "limits": "仅所列页的独立检查，不增记新来源；未查页、实际采用、现场及效果保留未知。"
+    },
+    {
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1022】成都麓湖CPI BRANDBOOK.pdf",
+      "local_absolute_path": "/Users/lisonghao/Downloads/【刘sir】1000+品牌手册阅览室/1.【总包】1000+品牌手册合集/【手册VI 1022】成都麓湖CPI BRANDBOOK.pdf",
+      "local_sha256": "41a35ffb850b448e72054141667791a3e9a368d069b252d110454be582005616",
+      "total_pages": 61,
+      "catalog_id": "1022",
+      "visually_checked_pages": {
+        "individually_opened_pages": [
+          7,
+          30
+        ]
+      },
+      "inspection_method": "根代理实际打开1800px长边的完整原页图像；文本提取仅辅助定位。",
+      "findings": "定位、区位、内容三项组织，自然照片作底；合作页并置场所照片与机构标志。名单与配图不逐项证明委托或采用。",
+      "report": "meta/brand-vi-research/round22-23-investigation.md",
+      "role": "independent_root_review",
+      "limits": "仅所列页的独立检查，不增记新来源；未查页、实际采用、现场及效果保留未知。"
+    },
+    {
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1124】LG_品牌识别系统指南.pdf",
+      "local_absolute_path": "/Users/lisonghao/Downloads/【刘sir】1000+品牌手册阅览室/1.【总包】1000+品牌手册合集/【手册VI 1124】LG_品牌识别系统指南.pdf",
+      "local_sha256": "aa233740739d4dc1c038a0be1e538bef2237b86a91856fb1573a05e94b50be2a",
+      "total_pages": 119,
+      "catalog_id": "1124",
+      "visually_checked_pages": {
+        "individually_opened_pages": [
+          24,
+          35
+        ]
+      },
+      "inspection_method": "根代理实际打开1800px长边的完整原页图像；文本提取仅辅助定位。",
+      "findings": "摄影明确分人物、产品剪影与环境三种任务；单页曲线文字广告示意把产品、文案、签名与色条分工，占位正文不作实际广告。",
+      "report": "meta/brand-vi-research/round22-23-investigation.md",
+      "role": "independent_root_review",
+      "limits": "仅所列页的独立检查，不增记新来源；未查页、实际采用、现场及效果保留未知。"
+    },
+    {
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1114】UCB-Brand-Guidelines_FINAL_small.pdf",
+      "local_absolute_path": "/Users/lisonghao/Downloads/【刘sir】1000+品牌手册阅览室/1.【总包】1000+品牌手册合集/【手册VI 1114】UCB-Brand-Guidelines_FINAL_small.pdf",
+      "local_sha256": "e0fd78d229bd9be6f9f20731897a17c92e5538b079bcf3abcefbe1be3f885ad7",
+      "total_pages": 132,
+      "catalog_id": "1114",
+      "visually_checked_pages": {
+        "individually_opened_pages": [
+          91,
+          92,
+          94
+        ]
+      },
+      "inspection_method": "根代理实际打开1800px长边的完整原页图像；文本提取仅辅助定位。",
+      "findings": "图形资产库允许跨作品选择多类；单件除结构元素外至多用一种图形元素。p94双图由白色结构角分隔，保留结构例外，不能归纳为所有资产互斥或所有图形同页叠加。",
+      "report": "meta/brand-vi-research/round22-23-investigation.md",
+      "role": "independent_root_review",
+      "limits": "仅所列页的独立检查，不增记新来源；未查页、实际采用、现场及效果保留未知。"
+    },
+    {
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 559】Creighton_BrandGuidelines_V10.pdf",
+      "local_absolute_path": "/Users/lisonghao/Downloads/【刘sir】1000+品牌手册阅览室/1.【总包】1000+品牌手册合集/【手册VI 559】Creighton_BrandGuidelines_V10.pdf",
+      "local_sha256": "ee5bfa705fc5d785cc242a36d57e66937fdd21f8abf6a935a581b0ed553aae96",
+      "total_pages": 44,
+      "catalog_id": "手册VI 559",
+      "visually_checked_pages": {
+        "individually_opened_pages": [
+          13,
+          37
+        ]
+      },
+      "inspection_method": "根代理实际打开1800px长边的完整原页图像；文本仅辅助定位。",
+      "findings": "内容条件触发文案人称选择；facet配套规定PMS底色、渐变、旋转、Multiply混合模式与20–30%不透明度及避开标题切线。",
+      "report": "meta/brand-vi-research/round22-23-investigation.md",
+      "role": "independent_root_review",
+      "limits": "仅所列页的独立检查，不增记新来源；实际采用与效果另查。"
+    },
+    {
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 713】Volvo-Dealer_Edition-CN.pdf",
+      "local_absolute_path": "/Users/lisonghao/Downloads/【刘sir】1000+品牌手册阅览室/1.【总包】1000+品牌手册合集/【手册VI 713】Volvo-Dealer_Edition-CN.pdf",
+      "local_sha256": "396b63af8ec283cca25e06d8823d9476597ff670d3df8340bcacb0c1e35c16ec",
+      "total_pages": 95,
+      "catalog_id": "手册VI 713",
+      "visually_checked_pages": {
+        "individually_opened_pages": [
+          44
+        ]
+      },
+      "inspection_method": "根代理实际打开1800px长边的完整原页图像；文本仅辅助定位。",
+      "findings": "经销商联系字段与主品牌标志分侧/对角；品牌产品宣传与统一制作的产品信息资料分开。",
+      "report": "meta/brand-vi-research/round22-23-investigation.md",
+      "role": "independent_root_review",
+      "limits": "仅所列页的独立检查，不增记新来源；实际采用与效果另查。"
+    },
+    {
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1113】品牌手册丨大唐不夜城.pdf",
+      "local_absolute_path": "/Users/lisonghao/Downloads/【刘sir】1000+品牌手册阅览室/1.【总包】1000+品牌手册合集/【手册VI 1113】品牌手册丨大唐不夜城.pdf",
+      "local_sha256": "d03c648bc2f0f51012e472ea53d6307260aecafa85a12ef099de47192314f37b",
+      "total_pages": 119,
+      "catalog_id": "手册VI 1113",
+      "visually_checked_pages": {
+        "individually_opened_pages": [
+          19
+        ]
+      },
+      "inspection_method": "根代理实际打开1800px长边的完整原页图像；文本仅辅助定位。",
+      "findings": "实际华纳文旅案例合集中的张飞IP、鱼灯及空间装置章节；不是大唐不夜城完整VI。",
+      "report": "meta/brand-vi-research/round22-23-investigation.md",
+      "role": "independent_root_review",
+      "limits": "仅所列页的独立检查，不增记新来源；实际采用与效果另查。"
+    }
+  ],
+  "total_independently_opened_pages": 13
+}

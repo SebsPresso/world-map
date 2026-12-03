@@ -1,0 +1,299 @@
+{
+  "scope": "第七批四篇完成深读及一篇待补图稿；28条去重来源、图片、失败及排除记录，不等于独立论据数",
+  "completed_cases": 4,
+  "pending_drafts": 1,
+  "images_visually_reviewed": 8,
+  "source_count": 28,
+  "sources": [
+    {
+      "url": "https://www.cafamuseum.org/exhibit/newsdetail/3814",
+      "title": "馆方版画毕业展专题",
+      "read_scope": "官方搜索索引读取本作条目；正文工具超时，直接HTTP读取503",
+      "supports": [
+        "汪沣、衍、纸本拓印拼裱、1.2×4.15m；机构释意"
+      ],
+      "limits": "未直接读取官方正文；不当作作者访谈",
+      "checked_date": "2026-11-11",
+      "id": "Z01"
+    },
+    {
+      "url": "https://www.sohu.com/a/897721374_422774",
+      "title": "馆方展览专题公开转载",
+      "read_scope": "直接正文与本作三张配图，来源栏中央美术学院美术馆",
+      "supports": [
+        "2025本科毕业作品条目、分层叙事、材料及尺寸；图像可定位整体与局部"
+      ],
+      "limits": "与Z01属同一文章，不算独立佐证；网页复制图非原印；来源释意非第一人称作者",
+      "checked_date": "2026-11-11",
+      "id": "Z02"
+    },
+    {
+      "url": "https://www.cafamuseum.org/exhibit/newsdetail/3840",
+      "title": "馆方35件毕业作品入藏公告",
+      "read_scope": "官方搜索索引读取展期与收藏总体；正文直取超时",
+      "supports": [
+        "2025毕业季馆藏遴选背景"
+      ],
+      "limits": "本作条目正文依据转载；收藏不是单作金奖",
+      "checked_date": "2026-11-11",
+      "id": "Z03"
+    },
+    {
+      "url": "https://www.sohu.com/a/907803758_422774",
+      "title": "馆藏名单公开转载",
+      "read_scope": "直接读取本科条目及来源署名",
+      "supports": [
+        "2025届本科汪沣衍入藏；尺寸印为4150×120cm"
+      ],
+      "limits": "与展览稿1.2×4.15m冲突，不擅自改数或认定哪一项正确",
+      "checked_date": "2026-11-11",
+      "id": "Z04"
+    },
+    {
+      "url": "https://www.hj.cn/content/2025-07/04/content_7285251.html",
+      "title": "襄阳品鉴版画报道",
+      "read_scope": "直接正文，王军讲解段",
+      "supports": [
+        "教师转述义乌购入近万件玩具，拓印制作；现场称4米高"
+      ],
+      "limits": "新闻中的近万件不是清点值；教师引语不是作者；记者惊叹不能代受众研究",
+      "checked_date": "2026-11-11",
+      "id": "Z05"
+    },
+    {
+      "url": "https://culture.neamco.com/2025-07/04/content_38134593.htm",
+      "title": "中新网首届高等院校版画展报道转载",
+      "read_scope": "直接正文，本作段与图·美术馆供图图注",
+      "supports": [
+        "同名作者、作品、义乌玩具拓印；该稿用上万件措辞"
+      ],
+      "limits": "与Z05数量口径不同；不由两篇报道认定精确用量或独立工艺验证；未采用该页图像",
+      "checked_date": "2026-11-11",
+      "id": "Z06"
+    },
+    {
+      "url": "https://q6.itc.cn/q_70/images03/20250522/bf64055d85174e22be7e53cdf436ab22.jpeg",
+      "title": "衍：实际检视图像",
+      "read_scope": "纵向整体图，横向群列、层次与空白",
+      "supports": "已见范围中的重复、方向、疏密和相邻关系",
+      "limits": "不核原物材质、拼接背面、全工序、实际尺寸或每个图形身份",
+      "checked_date": "2026-11-11",
+      "id": "Z07",
+      "image_visually_reviewed": true
+    },
+    {
+      "url": "https://q2.itc.cn/q_70/images03/20250522/3134107709d34cdd9c7584c852060f25.jpeg",
+      "title": "衍：实际检视图像",
+      "read_scope": "上段局部，山形、动物与悬垂形状",
+      "supports": "已见范围中的重复、方向、疏密和相邻关系",
+      "limits": "不核原物材质、拼接背面、全工序、实际尺寸或每个图形身份",
+      "checked_date": "2026-11-11",
+      "id": "Z08",
+      "image_visually_reviewed": true
+    },
+    {
+      "url": "https://q8.itc.cn/q_70/images03/20250522/9327e235f65740ea92f8564f923834ef.jpeg",
+      "title": "衍：实际检视图像",
+      "read_scope": "中段局部，骨架样人物、动物、车辆与建筑",
+      "supports": "已见范围中的重复、方向、疏密和相邻关系",
+      "limits": "不核原物材质、拼接背面、全工序、实际尺寸或每个图形身份",
+      "checked_date": "2026-11-11",
+      "id": "Z09",
+      "image_visually_reviewed": true
+    },
+    {
+      "url": "https://www.cafa.edu.cn/st/2025/90133128.htm",
+      "role": "官方奖项及作品元数据",
+      "read_scope": "搜索索引的获奖名单、作者学历、作品与材料列表；正文打开超时，HTTP远端连接失败。非直接正文读取。；另定点读取倪林博身份、20×700厘米木刻与作者层级提名奖。",
+      "id": "Z10",
+      "checked_date": "2026-11-11",
+      "title": "官方奖项及作品元数据"
+    },
+    {
+      "url": "https://news.cafa.edu.cn/MobileNews/independenWeixinContent?contentId=225465093",
+      "role": "官方作品阐述",
+      "read_scope": "搜索索引定点返回单俊博完整条目，含多件题名、整组尺寸与阐述；直接正文打开超时，HTTP失败。；另读取倪林博《兴啊顺啊》的营老爷与乡情阐述，非独立访谈。",
+      "id": "Z11",
+      "checked_date": "2026-11-11",
+      "title": "官方作品阐述"
+    },
+    {
+      "url": "https://post.smzdm.com/p/a95one7e/",
+      "read_scope": "直接打开正文、参考来源与内容由AI生成标记",
+      "reason": "AI生成聚合页，混用2026毕业展与本作，无单件对应图；不采用其一等奖或篆书判断。",
+      "id": "Z12",
+      "checked_date": "2026-11-11",
+      "adopted_as_support": false,
+      "title": "未采用：对联相关AI聚合文"
+    },
+    {
+      "url": "https://fun.dakabang.net/fun/fun/19763/",
+      "role": "2025年8月16日至9月28日邀请展内容转载，非官方域名",
+      "read_scope": "直接打开，读取倪林博毕业身份及作品段、展览主承办信息，实际检视对应图；不将邀请展版本倒当毕业展现场。",
+      "id": "Z13",
+      "checked_date": "2026-11-11",
+      "title": "2025年8月16日至9月28日邀请展内容转载，非官方域名"
+    },
+    {
+      "url": "https://mmbiz.qpic.cn/sz_mmbiz_png/vObqZnXY3G5c7jzJqdMbzvDGRyPcQHzV3sz7EyDu4Tbs3JeBXMZcBc1VCJib6RvkdErDeibrrhrCIp6kr7ab6xkA/640?from=appmsg&wx_fmt=png",
+      "role": "上述转载页《兴啊顺啊》题名之前紧邻图",
+      "read_scope": "下载后实际检视；五条图带组合图，非原作全尺度、非工序图。",
+      "id": "Z14",
+      "checked_date": "2026-11-11",
+      "image_visually_reviewed": true,
+      "title": "上述转载页《兴啊顺啊》题名之前紧邻图"
+    },
+    {
+      "url": "https://finance.sina.com.cn/jjxw/2026-01-30/doc-inhizxrt0636460.shtml",
+      "role": "排除材料",
+      "read_scope": "直接读取B组段与末尾免责声明；内容标为广告，称致敬绵竹迎春图但未提供作者直述，未采用该工序起因或赛事奖项推论。",
+      "id": "Z15",
+      "checked_date": "2026-11-11",
+      "adopted_as_support": false,
+      "title": "排除材料"
+    },
+    {
+      "url": "https://www.scfai.edu.cn/info/1033/247784.htm",
+      "supports": [
+        "2025曾竹韶奖",
+        "作者、作品、本科身份"
+      ],
+      "read_scope": "正文72—109行，完整获奖/入围表；图未读取",
+      "type": "学校官方发布",
+      "publication_date": "2025-09-29",
+      "id": "Z16",
+      "checked_date": "2026-11-11",
+      "title": "学校官方发布"
+    },
+    {
+      "url": "https://www.scfai.edu.cn/info/1094/223404.htm",
+      "supports": [
+        "2025本科毕业作品",
+        "学院奖",
+        "作者受访的工艺起因、亲友人数、折叠时间、材料用量、部分纸片写祝词",
+        "记者所述三个组成部分"
+      ],
+      "read_scope": "正文67—130行；下载并图像工具检视作品整体和局部图",
+      "type": "学校官网转载上游新闻，记者裘晋奕、摄影张锦旗",
+      "publication_date": "2025-05-27",
+      "id": "Z17",
+      "checked_date": "2026-11-11",
+      "title": "学校官网转载上游新闻，记者裘晋奕、摄影张锦旗"
+    },
+    {
+      "url": "https://www.scfai.edu.cn/__local/8/C4/64/9E43248E29EF8FCF4FE4A7E5761_9130A287_3D90C.png",
+      "scope": "750×536整体照；低置翼状物和竖立组合；非全场证明",
+      "id": "Z18",
+      "checked_date": "2026-11-11",
+      "read_scope": "750×536整体照；低置翼状物和竖立组合；非全场证明",
+      "image_visually_reviewed": true,
+      "title": "叠愿整体照片"
+    },
+    {
+      "url": "https://www.scfai.edu.cn/__local/E/17/4A/792878213185C558CAF76BCBB0A_545CACD5_2B309.png",
+      "scope": "750×536近摄，层叠纸片与曲面；祝词未辨读",
+      "id": "Z19",
+      "checked_date": "2026-11-11",
+      "read_scope": "750×536近摄，层叠纸片与曲面；祝词未辨读",
+      "image_visually_reviewed": true,
+      "title": "叠愿局部照片"
+    },
+    {
+      "url": "https://www.sdada.edu.cn/info/1013/116922.htm",
+      "supports": [
+        "2025届",
+        "金奖",
+        "纤维艺术",
+        "指导教师周晨"
+      ],
+      "read_scope": "正文167—188行，金奖条目；下载检视54号图片",
+      "type": "学校官方发布",
+      "publication_date": "2025-10-03",
+      "id": "Z20",
+      "checked_date": "2026-11-11",
+      "title": "学校官方发布"
+    },
+    {
+      "url": "https://www.ad.tsinghua.edu.cn/info/1061/32086.htm",
+      "supports": [
+        "太湖石形态",
+        "两万根扎带替代传统编织材料",
+        "主办展机构解释"
+      ],
+      "read_scope": "正文148—170及235—239行；47号图网页直取超时后从同一公开URL下载检视",
+      "type": "展览共同主办院校报道，资料提供为展览团队",
+      "publication_date": "2025-09-26",
+      "id": "Z21",
+      "checked_date": "2026-11-11",
+      "title": "展览共同主办院校报道，资料提供为展览团队"
+    },
+    {
+      "url": "https://sdada.edu.cn/info/1013/100430.htm",
+      "supports": [
+        "2025本科毕业展",
+        "作者题名列于展览预告"
+      ],
+      "read_scope": "打开读取正文167—209行，确认2025本科毕业展范围；作者题名只见搜索摘录，未见条目行的打开结果，find再次定位超时。毕业年份主要据10月金奖正文。",
+      "type": "学校官方发布",
+      "publication_date": "2025-05-27",
+      "id": "Z22",
+      "checked_date": "2026-11-11",
+      "title": "学校官方发布"
+    },
+    {
+      "url": "https://www.sohu.com/a/915247090_121124345",
+      "supports": [
+        "仅候选线索：另场比赛文字称辅以羊毛"
+      ],
+      "read_scope": "57—64行",
+      "type": "第三方转载，未用于正式材料清单或作者原述",
+      "reason_not_adopted": "缺直接作者身份及与毕业版本一致性证据",
+      "id": "Z23",
+      "checked_date": "2026-11-11",
+      "adopted_as_support": false,
+      "title": "第三方转载，未用于正式材料清单或作者原述"
+    },
+    {
+      "url": "https://www.sdada.edu.cn/__local/3/26/38/33D1887268B75B2EDF6057DDEAD_35535E5F_10029.png",
+      "scope": "692×480整体/细节拼图；底部有黑区，不据此推断完整展示",
+      "id": "Z24",
+      "checked_date": "2026-11-11",
+      "read_scope": "692×480整体/细节拼图；底部有黑区，不据此推断完整展示",
+      "image_visually_reviewed": true,
+      "title": "石杼·游影整体与细节拼图"
+    },
+    {
+      "url": "https://www.ad.tsinghua.edu.cn/__local/A/CC/CB/4125A60F080097B93525A03D471_62D19B86_1183F98.jpeg",
+      "scope": "4000×6000原下载，实际用1400像素高缩图图像工具检视；原尺寸直接工具显示超限，未冒称全分辨率细读；可见红底、孔洞、杆件、细线",
+      "id": "Z25",
+      "checked_date": "2026-11-11",
+      "read_scope": "4000×6000原下载，实际用1400像素高缩图图像工具检视；原尺寸直接工具显示超限，未冒称全分辨率细读；可见红底、孔洞、杆件、细线",
+      "image_visually_reviewed": true,
+      "title": "石杼·游影清华展场照片"
+    },
+    {
+      "url": "https://www.hifa.edu.cn/info/1029/34254.htm",
+      "reason": "湖美2025奖项及作品列表已读；不足以取得作者过程，未仅凭名单和照片写完整过程案例。",
+      "id": "Z26",
+      "checked_date": "2026-11-11",
+      "adopted_as_support": false,
+      "title": "未采用为深读：湖美2025奖项作品列表"
+    },
+    {
+      "url": "https://jwc.hifa.edu.cn/info/1091/2848.htm",
+      "reason": "正文可读，名单为图片；未读名单，不作具体荣誉依据。",
+      "id": "Z27",
+      "checked_date": "2026-11-11",
+      "adopted_as_support": false,
+      "title": "未读图像名单：湖美评审公告"
+    },
+    {
+      "url": "https://xdsgy.sdada.edu.cn/info.jsp?urltype=news.NewsContentUrl&wbnewsid=3461&wbtreeid=1026",
+      "reason": "搜索摘录有青未了优秀作品信息，但正文打开超时；已有更强可读金奖来源，未用此项扩增荣誉。",
+      "id": "Z28",
+      "checked_date": "2026-11-11",
+      "adopted_as_support": false,
+      "title": "未采用：山工艺另一奖展索引"
+    }
+  ]
+}

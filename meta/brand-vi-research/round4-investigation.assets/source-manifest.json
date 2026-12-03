@@ -1,0 +1,2220 @@
+{
+  "schema_version": 1,
+  "date": "2026-10-11",
+  "round": 4,
+  "completion_status": "stage_results_library_in_progress",
+  "method": "Preserves explicit agent/root actual visual scope declarations. Preparation, source extraction, and validation are not visual reading. Contact-sheet and enlarged scopes remain distinct. Publication of these records does not prove full-document reading or independent outcomes.",
+  "reports": [
+    "meta/brand-vi-research/round4-information-breadth.md",
+    "meta/brand-vi-research/round4-sensorial-breadth.md",
+    "meta/brand-vi-research/round4-typography-breadth.md",
+    "meta/brand-vi-research/round4-payments-interface.md",
+    "meta/brand-vi-research/round4-recovered-observations.md"
+  ],
+  "local_sources": [
+    {
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 259】纽约市立大学CUNYBrandBook06242011.pdf",
+      "total_pages": 54,
+      "visually_checked_pages": [
+        8,
+        14,
+        21,
+        47,
+        48
+      ],
+      "inspection_method": "PDF物理页用本地 pdf_scan.py 以长边 1400px 渲染；以下五页均在联系表缩略图上逐页目视，另在单页PNG以原始显示尺寸放大核看。页码均为PDF物理页，不代表全文逐页核读。",
+      "contact_sheet_thumbnail_pages": [
+        8,
+        14,
+        21,
+        47,
+        48
+      ],
+      "full_size_zoom_pages": [
+        47,
+        48
+      ],
+      "findings": "第47物理页以蓝色竖向方向牌把房间名称和右侧箭头分列；下方房号大字、Conference Room名称与盲文并存。第48页用两档高度的重复窗贴表现玻璃安全提示，并以人形剪影提供尺度参照。页面是规范图和效果示意，不证明安装或理解效果。",
+      "source_identity": "PDF封面及第3页标注 The City University of New York / CUNY；元数据题名 Brand Book 9-30、作者字段 sheinaus，创建于2010年、修改于2011年。未在本轮找到与该版本逐页对应的校方网页。",
+      "content_screening": {
+        "source_id_from_path": "a2030a68847dcf80",
+        "scout_status": "text_scout_preparation_only",
+        "scout_sampled_page_count": 11,
+        "scout_sampled_pages": [
+          1,
+          2,
+          3,
+          8,
+          14,
+          21,
+          28,
+          34,
+          41,
+          47,
+          54
+        ],
+        "scout_basis": "先读逐文件机器抽样文本与页面结构；同时用coverage.json确认尚无已登记视觉检查。Scout只是预筛，不计作人工阅读或视觉检查。",
+        "screening_signal": "抽样文本覆盖大学品牌导言、标志与色彩、学院共同署名、网页与车辆应用、内部导视；方向牌样本与制度主题直接匹配。",
+        "retain_and_deep_read_reason": "校园牌面把机构归属、房间识别、箭头、盲文和玻璃防碰撞提示并置，适合深读身份信息与寻路信息的分工。"
+      },
+      "root_followup_visual_checks": [
+        47,
+        48
+      ],
+      "root_followup_findings": "Root actually enlarged the listed images; CUNY braille sits below room number above the grey function band; Auckland26 has one bottom row of four photographs, not four per rule.",
+      "report": "meta/brand-vi-research/round4-information-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 334】Auckland-Botanic-Gardens.pdf",
+      "total_pages": 30,
+      "visually_checked_pages": [
+        8,
+        16,
+        19,
+        23,
+        26
+      ],
+      "inspection_method": "PDF物理页用本地 pdf_scan.py 以长边 1400px 渲染；以下五页均在联系表缩略图上逐页目视，另在单页PNG以原始显示尺寸放大核看。页码均为PDF物理页，不代表全文逐页核读。",
+      "contact_sheet_thumbnail_pages": [
+        8,
+        16,
+        19,
+        23,
+        26
+      ],
+      "full_size_zoom_pages": [
+        16,
+        26
+      ],
+      "findings": "第16页将人物、园林与鸟类压成平涂模块插画，旁侧显示叶片、花、鸟和水纹的形状词汇；第26页把摄影指导拆成焦点、负空间、近景和透视四条规则，每条配人物或园中物件照片。缩略页还显示园区标志与Auckland Council品牌关系。",
+      "source_identity": "第1页标题为 Tā mātou waitohu / our brand Auckland Botanic Gardens，日期为 February 2023；正文以第一人称描述园方标识和传播规则。",
+      "content_screening": {
+        "source_id_from_path": "f9a1ab8fd1434c50",
+        "scout_status": "text_scout_preparation_only",
+        "scout_sampled_page_count": 11,
+        "scout_sampled_pages": [
+          1,
+          2,
+          3,
+          5,
+          8,
+          12,
+          16,
+          19,
+          23,
+          26,
+          30
+        ],
+        "scout_basis": "先读逐文件机器抽样文本与页面结构；同时用coverage.json确认尚无已登记视觉检查。Scout只是预筛，不计作人工阅读或视觉检查。",
+        "screening_signal": "抽样文本呈现2023年指南、Auckland Council母品牌、植物园标志、插画、网格、社交媒体与摄影规范，具备身份到传播媒介的完整序列。",
+        "retain_and_deep_read_reason": "毛利语/英语语境和园区物种标识与市政母品牌共存，且有插画和摄影成页，适合观察地方特征如何进入机构传播。"
+      },
+      "root_followup_visual_checks": [
+        26
+      ],
+      "root_followup_findings": "Root actually enlarged the listed images; CUNY braille sits below room number above the grey function band; Auckland26 has one bottom row of four photographs, not four per rule.",
+      "report": "meta/brand-vi-research/round4-information-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 487】TFE-Guidelines-March.pdf",
+      "total_pages": 70,
+      "visually_checked_pages": [
+        18,
+        27,
+        36,
+        44,
+        61
+      ],
+      "inspection_method": "PDF物理页用本地 pdf_scan.py 以长边 1400px 渲染；以下五页均在联系表缩略图上逐页目视，另在单页PNG以原始显示尺寸放大核看。页码均为PDF物理页，不代表全文逐页核读。",
+      "contact_sheet_thumbnail_pages": [
+        18,
+        27,
+        36,
+        44,
+        61
+      ],
+      "full_size_zoom_pages": [
+        36,
+        44
+      ],
+      "findings": "第36页以绿底/绿字示出Lothian Country Buses标识的两种主色用法；第44页把Airlink主色Pantone 307与表示交通模式的金色圆盘分栏，文字说明每种交通方式对应独有圆盘色。第61页展示从圆形标志抽出的连续重复纹样。",
+      "source_identity": "PDF第1页标 Brand Guidelines March 2015；正文明确Transport for Edinburgh及各子品牌名，页脚出现sucaifu.com网址线索。没有将其认定为设计署名。",
+      "content_screening": {
+        "source_id_from_path": "5cea8524b85792a9",
+        "scout_status": "text_scout_preparation_only",
+        "scout_sampled_page_count": 11,
+        "scout_sampled_pages": [
+          1,
+          2,
+          3,
+          10,
+          18,
+          27,
+          36,
+          44,
+          53,
+          61,
+          70
+        ],
+        "scout_basis": "先读逐文件机器抽样文本与页面结构；同时用coverage.json确认尚无已登记视觉检查。Scout只是预筛，不计作人工阅读或视觉检查。",
+        "screening_signal": "抽样文本显示2015品牌指南及公交、乡村公交、机场巴士、电车、Park & Ride分节；同一圆形线路标识在多服务身份中重复。",
+        "retain_and_deep_read_reason": "可深入考察交通母品牌如何让子服务按色彩、名称和圆形线路图形区分，同时保持归属关系。"
+      },
+      "report": "meta/brand-vi-research/round4-information-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 490】Tokyo NIPPON Festival OFFICIAL GUIDEBOOK (print également dispo).pdf",
+      "total_pages": 28,
+      "visually_checked_pages": [
+        8,
+        11,
+        14,
+        18,
+        25
+      ],
+      "inspection_method": "PDF物理页用本地 pdf_scan.py 以长边 1400px 渲染；以下五页均在联系表缩略图上逐页目视，另在单页PNG以原始显示尺寸放大核看。页码均为PDF物理页，不代表全文逐页核读。",
+      "contact_sheet_thumbnail_pages": [
+        8,
+        11,
+        14,
+        18,
+        25
+      ],
+      "full_size_zoom_pages": [
+        8,
+        18
+      ],
+      "findings": "第8页以节庆插画封面配右侧三项项目综述；第18页四个合作项目按块排列，标题、场地、主办方与日英简介靠近项目照片；缩略页第14页把东北地区地图与行程项目联系。版面内容很密，项目并列可见，但未做读者检索测试。",
+      "source_identity": "封面页将其称为 Tokyo 2020 NIPPON Festival Official Guidebook，并署名 The Tokyo Organising Committee of the Olympic and Paralympic Games。",
+      "content_screening": {
+        "source_id_from_path": "1cf38ab3b31920dc",
+        "scout_status": "text_scout_preparation_only",
+        "scout_sampled_page_count": 11,
+        "scout_sampled_pages": [
+          1,
+          2,
+          3,
+          4,
+          8,
+          11,
+          14,
+          18,
+          21,
+          25,
+          28
+        ],
+        "scout_basis": "先读逐文件机器抽样文本与页面结构；同时用coverage.json确认尚无已登记视觉检查。Scout只是预筛，不计作人工阅读或视觉检查。",
+        "screening_signal": "抽样文本覆盖目录、三项主办节目、合作节目、场地和理事介绍；日英并列，文本具有项目卡片与导览册特征。",
+        "retain_and_deep_read_reason": "活动手册把日期、场地、组织者、说明和图像放在一个检索体系中，补充实体导视之外的时间/项目路径。"
+      },
+      "report": "meta/brand-vi-research/round4-information-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 636】北大视觉识别系统速查手册.pdf",
+      "total_pages": 98,
+      "visually_checked_pages": [
+        13,
+        25,
+        70,
+        74,
+        75
+      ],
+      "inspection_method": "PDF物理页用本地 pdf_scan.py 以长边 1400px 渲染；以下五页均在联系表缩略图上逐页目视，另在单页PNG以原始显示尺寸放大核看。页码均为PDF物理页，不代表全文逐页核读。",
+      "contact_sheet_thumbnail_pages": [
+        13,
+        25,
+        70,
+        74,
+        75
+      ],
+      "full_size_zoom_pages": [
+        70,
+        74
+      ],
+      "findings": "第70页把白色校徽和两级中文标题置于红色舞台背景板，并附礼堂照片；第74页的桌签与议程沿用红色顶带和校徽，但放大参会者姓名、压低辅助图案。缩略页显示会务系统目录、字体和展陈应用。",
+      "source_identity": "封面标题为《视觉形象识别系统速查手册 / Visual Identity System Handbook》；第98页标注北京大学标识管理办公室监制、2008年12月。",
+      "content_screening": {
+        "source_id_from_path": "52be9e938380b0a4",
+        "scout_status": "text_scout_preparation_only",
+        "scout_sampled_page_count": 11,
+        "scout_sampled_pages": [
+          1,
+          2,
+          3,
+          13,
+          25,
+          37,
+          50,
+          62,
+          74,
+          86,
+          98
+        ],
+        "scout_basis": "先读逐文件机器抽样文本与页面结构；同时用coverage.json确认尚无已登记视觉检查。Scout只是预筛，不计作人工阅读或视觉检查。",
+        "screening_signal": "抽样文本含双语目录、基础识别、办公用品、事务用品和完整会务系统；会议背景与桌面物料为实际视觉审核优先页。",
+        "retain_and_deep_read_reason": "校园识别延伸到会议流程，能观察大型舞台识别和桌面姓名/议程如何使用同一系统但改变字号和信息主次。"
+      },
+      "report": "meta/brand-vi-research/round4-information-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 686】卡塔尔世界杯-国际足联球迷指南.pdf",
+      "total_pages": 76,
+      "visually_checked_pages": [
+        3,
+        29,
+        48,
+        57,
+        67
+      ],
+      "inspection_method": "PDF物理页用本地 pdf_scan.py 以长边 1400px 渲染；以下五页均在联系表缩略图上逐页目视，另在单页PNG以原始显示尺寸放大核看。页码均为PDF物理页，不代表全文逐页核读。",
+      "contact_sheet_thumbnail_pages": [
+        3,
+        29,
+        48,
+        57,
+        67
+      ],
+      "full_size_zoom_pages": [
+        3,
+        67
+      ],
+      "findings": "第3页的多哈总图同时标球场、机场和三色地铁线路，并带有较大尺度定位插图；第67页顶端保留章节色签，正文按抵达、交通、地铁、公交、出租和住宿分栏，五组服务二维码独立标注。第29页缩略图显示场馆座席与区块信息。",
+      "source_identity": "封面页题为 FIFA World Cup Qatar 2022 Fan Guide；第76物理页联系信息列Federation Internationale de Football Association与fifa.com。",
+      "content_screening": {
+        "source_id_from_path": "76afe730763d8ac0",
+        "scout_status": "text_scout_preparation_only",
+        "scout_sampled_page_count": 11,
+        "scout_sampled_pages": [
+          1,
+          2,
+          3,
+          10,
+          20,
+          29,
+          38,
+          48,
+          57,
+          67,
+          76
+        ],
+        "scout_basis": "先读逐文件机器抽样文本与页面结构；同时用coverage.json确认尚无已登记视觉检查。Scout只是预筛，不计作人工阅读或视觉检查。",
+        "screening_signal": "抽样文本包含世界杯主目录、球场编号、场内座席、出行和无障碍内容；联系页标出FIFA机构地址。",
+        "retain_and_deep_read_reason": "城市/球场/交通/末端步行和无障碍信息在固定章节导航中串联，是大型短期赛事信息层级的独特案例。"
+      },
+      "report": "meta/brand-vi-research/round4-information-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 884】启德品牌识别VI手册和公共创意指南.pdf",
+      "total_pages": 157,
+      "visually_checked_pages": [
+        20,
+        60,
+        79,
+        98,
+        138
+      ],
+      "inspection_method": "PDF物理页用本地 pdf_scan.py 以长边 1400px 渲染；以下五页均在联系表缩略图上逐页目视，另在单页PNG以原始显示尺寸放大核看。页码均为PDF物理页，不代表全文逐页核读。",
+      "contact_sheet_thumbnail_pages": [
+        20,
+        60,
+        79,
+        98,
+        138
+      ],
+      "full_size_zoom_pages": [
+        79,
+        138
+      ],
+      "findings": "第79页说明围挡使用1.2米长模块并展示施工现场样张；第138页渲染只见两只紫顶邮筒示意；同页提取文字层含Design Proposal | Package 2，并提出背面作为本地艺术展示平台，标题并非渲染图中可见文字。缩略第20页展示开发项目与全区品牌的关系图，第98页映射树的不同部分与图形元素。",
+      "source_identity": "PDF标题页为 Kai Tak Brand Identity Manual and Public Creatives Guideline；由启德发展署公共创意官方网页提供同名手册下载。文档本身混合指导规则、施工场景样张及明确标注的设计提案。",
+      "content_screening": {
+        "source_id_from_path": "f1a80504b3e6fcb0",
+        "scout_status": "text_scout_preparation_only",
+        "scout_sampled_page_count": 11,
+        "scout_sampled_pages": [
+          1,
+          2,
+          3,
+          20,
+          40,
+          60,
+          79,
+          98,
+          118,
+          138,
+          157
+        ],
+        "scout_basis": "先读逐文件机器抽样文本与页面结构；同时用coverage.json确认尚无已登记视觉检查。Scout只是预筛，不计作人工阅读或视觉检查。",
+        "screening_signal": "抽样文本展示地方性格、Current of Vitality主题、AAII流程、围挡、导视图标、分区氛围及公共家具章节；公共创意是超出单一标志手册的机制。",
+        "retain_and_deep_read_reason": "深读能显示共同地方主题如何由图形规则延伸到围挡、设施和公共艺术，同时区分建设提案与实施样张。"
+      },
+      "root_followup_visual_checks": [
+        138
+      ],
+      "root_followup_findings": "Root actually enlarged the listed images; CUNY braille sits below room number above the grey function band; Auckland26 has one bottom row of four photographs, not four per rule.",
+      "report": "meta/brand-vi-research/round4-information-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 995】UCCA全馆品牌手册.pdf",
+      "total_pages": 51,
+      "visually_checked_pages": [
+        3,
+        7,
+        20,
+        26,
+        38
+      ],
+      "inspection_method": "PDF物理页用本地 pdf_scan.py 以长边 1400px 渲染；以下五页均在联系表缩略图上逐页目视，另在单页PNG以原始显示尺寸放大核看。页码均为PDF物理页，不代表全文逐页核读。",
+      "contact_sheet_thumbnail_pages": [
+        3,
+        7,
+        20,
+        26,
+        38
+      ],
+      "full_size_zoom_pages": [
+        3,
+        20,
+        26
+      ],
+      "findings": "第3页红色标题区与黑底三列数据形成高对比总览；第20页左栏用浅绿底排列展名、日期、场馆和说明，右侧大作品图与之平衡；第26页在左侧排图书馆计划文字，右侧以海报墙图示档案类型。",
+      "source_identity": "第1页题为《UCCA全馆介绍 2023》；本轮将其作为机构自述材料，不将所列年度数字或计划状态当作外部核验数据。",
+      "content_screening": {
+        "source_id_from_path": "c0952d9b9c777ce6",
+        "scout_status": "text_scout_preparation_only",
+        "scout_sampled_page_count": 11,
+        "scout_sampled_pages": [
+          1,
+          2,
+          3,
+          7,
+          14,
+          20,
+          26,
+          32,
+          38,
+          45,
+          51
+        ],
+        "scout_basis": "先读逐文件机器抽样文本与页面结构；同时用coverage.json确认尚无已登记视觉检查。Scout只是预筛，不计作人工阅读或视觉检查。",
+        "screening_signal": "抽样文本以UCCA机构介绍、场馆、2022数据、展览、公共实践、图书与文献、发展/赞助、Gala等为主；它是机构介绍册而非标准型导视手册。",
+        "retain_and_deep_read_reason": "美术馆信息不止方向牌，机构目录将空间、展览、公众项目、文献、会员与支持网络纳入同一品牌叙述，适合扩展公共信息的概念范围。"
+      },
+      "root_followup_visual_checks": [
+        20
+      ],
+      "root_followup_findings": "Root actually enlarged the listed images; CUNY braille sits below room number above the grey function band; Auckland26 has one bottom row of four photographs, not four per rule.",
+      "report": "meta/brand-vi-research/round4-information-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "source_id_from_path": "16a110494627eeaa",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【必看085】2025观夏香氛产品手册.pdf",
+      "total_pages": 16,
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          2,
+          5,
+          8,
+          10,
+          16
+        ],
+        "full_page_zoom_pages": [
+          5,
+          8,
+          10
+        ],
+        "render": "pdf_scan.py + Poppler，原PDF物理页缩放至1400px；contact sheet 已实际查看。"
+      },
+      "inspection_method": "pdf_scan.py + Poppler，原PDF物理页缩放至1400px；contact sheet 已实际查看。",
+      "findings": [
+        {
+          "page": 2,
+          "observation": "女性持扩香器坐在海边场景，叠印长篇创作故事；人物与瓶器同框，背景大面积灰蓝海面，作为旅程叙事。"
+        },
+        {
+          "page": 5,
+          "observation": "灰蓝纯色和虚焦手/花朵占下方背景，白字置于空处；同页文字列成分与调香师 David Huang。"
+        },
+        {
+          "page": 8,
+          "observation": "单只“霜降白柚”瓶器居中，灰绿透明上部与白色下座对比，背景/台面连续成冷灰；柔光、浅接触阴影强化瓶形，边缘留出大片空白。文字列200ml、产品包含和价格。"
+        },
+        {
+          "page": 10,
+          "observation": "人物侧脸、手持燃着的蜡烛构成近景；环境保持蓝灰暗部，火焰成为小面积暖色高光，明显给出手与蜡杯的相对尺度。下面另列系列组合规格/价格。"
+        },
+        {
+          "page": 16,
+          "observation": "海面夕照被人物轮廓遮挡，品牌故事文字压在虚焦主体上；是叙事收尾，不是产品规格照。"
+        }
+      ],
+      "source_identity": {
+        "document_identity": "PDF封面为“IMMERSED in PURE SUMMER / 夏日凝结成冰”，限定季节产品册；文件名带“2025”，正文样本仅显示 Pure Summer limited collection，未标明公开发行年。",
+        "date_version": "PDF元数据创建2024-05-13、修改2024-10-23；这是文件属性，不当作版次日期。",
+        "author_identity": "抽查页未显示摄影/设计署名；第5页文字署调香师 David Huang。",
+        "limits": "文件身份与PDF可见信息分列；香气/实体容器材质没有外部验证。"
+      },
+      "content_screening": {
+        "method": "pdf_scan.py抽取全16页文字，随后检查各页标题和产品文本；第2、5、8、10、16页做实际图像检查。",
+        "structure": "品牌创香故事、香型/成分/调香师、瓷香插、蜡烛套装、车载香氛、产品组合/价格、品牌故事。",
+        "limits": "中文/英文文本结构清晰；品牌文案是品牌主张，不作气味效果事实。"
+      },
+      "report": "meta/brand-vi-research/round4-sensorial-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "source_id_from_path": "fe9d605e5fd61049",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 993】桔子酒店品牌手册 标准手册.pdf",
+      "total_pages": 90,
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          23,
+          34,
+          57,
+          68,
+          79
+        ],
+        "full_page_zoom_pages": [
+          57,
+          68
+        ],
+        "render": "pdf_scan.py + Poppler，原PDF物理页缩放至1400px；contact sheet 已实际查看。"
+      },
+      "inspection_method": "pdf_scan.py + Poppler，原PDF物理页缩放至1400px；contact sheet 已实际查看。",
+      "findings": [
+        {
+          "page": 23,
+          "observation": "门面页把街景照片与方案图并置，并用“不建议/优化后”标签区分现状问题与建议方向。"
+        },
+        {
+          "page": 34,
+          "observation": "大堂参考案例以两张横向室内图并排，重点是光带、木色竖向格栅、绿植与橙绿座椅的空间关系。"
+        },
+        {
+          "page": 57,
+          "observation": "洗衣房深棕/暖金渲染上压红圈编号，右侧另列木饰面、人造石、不锈钢、茶玻、地砖、艺术漆和绿壁布小样，编号连接图面位置与材名。"
+        },
+        {
+          "page": 68,
+          "observation": "走廊两视点效果图展示深色门框和图案地毯；右列咖色涂料、橘/绿横纹墙布、木纹板、黑哑光不锈钢、桔子图案地毯等样片。画面中灯带形成纵深，材料表提供名称而非实物测量。"
+        },
+        {
+          "page": 79,
+          "observation": "客房方案以床区/床头发光装饰、木色柜体和浅色床品横向展示，属于概念图。"
+        }
+      ],
+      "source_identity": {
+        "document_identity": "第1页题“品牌方案手册”，标“桔子事业部”；第2页为 Orange Hotel / Conceptual Scheme。",
+        "date_version": "第1页标2023年7月；PDF属性2024-07-31创建。分清方案标注与文件转换/制作时间。",
+        "author_identity": "抽查页未见设计团队/摄影署名。",
+        "limits": "正文为概念方案与标准建议；空间效果图不能证明已建成状态。"
+      },
+      "content_screening": {
+        "method": "全90页文本抽取并按章节/页标题梳理，抽查空间指标、流程、材料表与客房章节。",
+        "structure": "品牌灵感与印象、物业要求和加盟/设计流程；公共空间含门面、大堂、餐厅、健身、洗衣、会议、电梯廊道；客房含加州阳光/月若流金/乐活等主题；反复穿插材料表、灯光/软装配置与参考案例。",
+        "limits": "中文结构与材料名称提取清楚；当前只视觉核看所列物理页，其他页不据文本判断图像。"
+      },
+      "report": "meta/brand-vi-research/round4-sensorial-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "source_id_from_path": "fa8d45e723c7bb24",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【必看090】野兽生活品牌手册.pdf",
+      "total_pages": 13,
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          6,
+          7,
+          8,
+          10,
+          12
+        ],
+        "full_page_zoom_pages": [
+          6,
+          7
+        ],
+        "render": "pdf_scan.py + Poppler，原PDF物理页缩放至1400px；contact sheet 已实际查看。"
+      },
+      "inspection_method": "pdf_scan.py + Poppler，原PDF物理页缩放至1400px；contact sheet 已实际查看。",
+      "findings": [
+        {
+          "page": 6,
+          "observation": "“理想燃料”以一只瓶子压在橙子近摄上，旁配手持瓶的银灰图和浅黄阶梯式礼盒组合；橙色切片提供主图尺度，另两图分别演示手持和组合。"
+        },
+        {
+          "page": 7,
+          "observation": "“丢糖”四格产品图中，五日餐盒被分层摆在黄色台阶，奶茶瓶放在浅粉台座，鱼肉面包装与虾等食材并列，意面盒与盘中食物同框；薄荷绿曲面是页面图形背景。"
+        },
+        {
+          "page": 8,
+          "observation": "营养学院内容平台页转成阅读量数字、平台图标和文本，不再用产品摄影作为主证据。"
+        },
+        {
+          "page": 10,
+          "observation": "达人图像/短视频截屏矩阵与产品专题并置，能辨认社交媒介内容，不是棚拍产品页。"
+        },
+        {
+          "page": 12,
+          "observation": "荣誉标记和公众号/产品内容截图以证明材料的版式出现；页内获奖/供应信息属文本主张。"
+        }
+      ],
+      "source_identity": {
+        "document_identity": "内页署“Beast Life Food Technology Co., Ltd.”；第2-4页称2016年成立，并列理想燃料、丢糖与丢糖营养学院。",
+        "date_version": "抽查页没有手册版次/发行日期；文中时间线覆盖2016-2019。",
+        "author_identity": "抽查页署创始人程鹏，未显示设计/摄影团队。",
+        "limits": "关于规模、销量、荣誉和营养功能均为资料册自述，未在本轮核验。"
+      },
+      "content_screening": {
+        "method": "全13页文本抽取，依次核对公司介绍、里程碑、品牌/产品矩阵、内容平台与荣誉页。",
+        "structure": "公司背景和转型时间线；理想燃料、丢糖两个产品子品牌；社群/自媒体内容平台；KOL与奖项拼版。",
+        "limits": "文本结构清楚；是企业品牌/产品组合介绍，不是单品包装规范。"
+      },
+      "report": "meta/brand-vi-research/round4-sensorial-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "source_id_from_path": "1ae38f1d2630057b",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【必看037】TWO PIECE 内衣品牌手册【服饰服装】.pdf",
+      "total_pages": 26,
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          3,
+          7,
+          20,
+          23
+        ],
+        "full_page_zoom_pages": [
+          7,
+          20
+        ],
+        "render": "pdf_scan.py + Poppler，原PDF物理页缩放至1400px；contact sheet 已实际查看。"
+      },
+      "inspection_method": "pdf_scan.py + Poppler，原PDF物理页缩放至1400px；contact sheet 已实际查看。",
+      "findings": [
+        {
+          "page": 3,
+          "observation": "橙色背景上一位模特与浅色内衣占右半页，左侧大标题和密集正文切出明确文字/人物分区。"
+        },
+        {
+          "page": 7,
+          "observation": "EVERYDAY页面有三张竖图：左图人物持柠檬、右两图以抬手/站姿呈现彩色内衣，统一浅灰底、图间留白很宽；文案称抗菌面料、适合日常。"
+        },
+        {
+          "page": 20,
+          "observation": "两位模特着黑色连体款靠近画面左侧，摄影背景为淡灰白；右侧赛事合作说明和一张较小的后台/造型图，区分主形象与活动记录。"
+        },
+        {
+          "page": 23,
+          "observation": "多位模特穿不同彩色款横向排成等高小图，姓名标注在下，形成可辨认的品牌人物阵列。"
+        }
+      ],
+      "source_identity": {
+        "document_identity": "内页自述品牌建立于2020年；目录后重点讲色彩/场景/健康与产品系列。",
+        "date_version": "抽查页可见2021 F/W系列和2021模特赛事合作；PDF属性时间不是公开版次。",
+        "author_identity": "抽查页列模特名字和赛事合作，没有摄影、造型或设计署名。",
+        "limits": "面料描述来自品牌文案；照片不提供织物纤维/克重/触感证据。"
+      },
+      "content_screening": {
+        "method": "全26页文字抽取并按系列、产品与合作页筛查；抽查品牌叙述、季节产品、模特与会员传播。",
+        "structure": "品牌价值与色彩/场景宣言、2021 F/W和2022 S/S产品系列、模特/大赛合作、TP Girls社群。",
+        "limits": "抽取文本较清楚，夹有轻微OCR断词；目标是内容结构与图片角色，不评价穿着性能。"
+      },
+      "report": "meta/brand-vi-research/round4-sensorial-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "source_id_from_path": "206d366af4d73d12",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【必看068】品牌手册丨新茶饮品牌T9介绍.pdf",
+      "total_pages": 43,
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          6,
+          22,
+          27,
+          38
+        ],
+        "full_page_zoom_pages": [
+          27,
+          38
+        ],
+        "render": "pdf_scan.py + Poppler，原PDF物理页缩放至1400px；contact sheet 已实际查看。"
+      },
+      "inspection_method": "pdf_scan.py + Poppler，原PDF物理页缩放至1400px；contact sheet 已实际查看。",
+      "findings": [
+        {
+          "page": 6,
+          "observation": "实验室/质量介绍页把两名白衣研究人员与证书/认证标识放在正文旁，采用较冷静的白底橙框。"
+        },
+        {
+          "page": 22,
+          "observation": "传奇精选茶礼在橙色盒/底纹上斜放彩色茶盒，借品牌色背景制造陈列而不是独立白底规格照。"
+        },
+        {
+          "page": 27,
+          "observation": "皇家系列的开盒礼盒置于白底：橙色硬盒与黑色内托占画面主体，两包几何纹样茶、金色人像/茶具和茶杯作为陪衬，阴影勾出盒体厚度。"
+        },
+        {
+          "page": 38,
+          "observation": "北京门店由入口、商场全景和柜前顾客三张横图组成；橙色高柜在明亮室内反复出现，照片承担地点/实际营业情境记录。"
+        }
+      ],
+      "source_identity": {
+        "document_identity": "内页使用“T9 PREMIUM TEA”及“T9 Brand Introduction”；物理第3页目录列饮品、茗茶、茶点、茶器、店铺模式/店铺形象。",
+        "date_version": "第38页明确写北京国贸店、80+40m²外摆、2021年5月开业；未找到封面版次或作者署名。",
+        "author_identity": "PDF内未识别设计/摄影团队。",
+        "limits": "第6页品质/实验室文字抽取有编码乱码，相关结构以可见标题与页面画面为准。"
+      },
+      "content_screening": {
+        "method": "全43页文本抽取与物理第6、22、27、38页实看；用目录和页面题名核对主要部分。",
+        "structure": "质量与研发、精品拼配/茗茶收藏、茶点/器具、品牌店模型与门店案例。",
+        "limits": "文字抽取仅623字符且部分乱码；不可据此补写具体茶种、检测或产品工艺。"
+      },
+      "report": "meta/brand-vi-research/round4-sensorial-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "source_id_from_path": "c404aff01eae143e",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【必看061】东边野兽品牌手册1.0版-护肤品牌.pdf",
+      "total_pages": 23,
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          6,
+          15,
+          18,
+          20
+        ],
+        "full_page_zoom_pages": [
+          18
+        ],
+        "render": "pdf_scan.py + Poppler，原PDF物理页缩放至1400px；contact sheet 已实际查看。"
+      },
+      "inspection_method": "pdf_scan.py + Poppler，原PDF物理页缩放至1400px；contact sheet 已实际查看。",
+      "findings": [
+        {
+          "page": 6,
+          "observation": "大红衬线字“it heals, it inspires”压在浅灰分区，下面产品红色瓶器横置于深色木纹/树皮状基底；标题层级和暗/亮材料背景对置。"
+        },
+        {
+          "page": 15,
+          "observation": "玫瑰枝条围出产品框，透明琥珀色瓶器与红色侧栏并排，正文/产品名以大黑字叠加；图片是植物与包装组合，不是原料检测图。"
+        },
+        {
+          "page": 18,
+          "observation": "包装原则页以两支红色半透明试管形内芯放在浅灰空场；旁列“Renewable/Degradable/Secondary use/Recycleable/Recharge”等条目，正文提出替换芯。"
+        },
+        {
+          "page": 20,
+          "observation": "系列产品与纸张图用横向拼版呈现可替换瓶器和纸包装；更具体的闭合结构和材料属性不能从缩略物件图确认。"
+        }
+      ],
+      "source_identity": {
+        "document_identity": "文件名标“1.0”；内页有 It heals / It inspires.、品牌宣言、创始团队与产品开发内容，末页标 Shanghai / since 2020 / 2021.11。",
+        "date_version": "末页见2021.11；PDF属性另有文件时间，不将元数据当发行日。",
+        "author_identity": "第3页有创始团队介绍；设计团队署名由作者文章另行核对。",
+        "limits": "产品及环保表述来自品牌自述与设计团队文章；未核实材料成分或回收体系执行。"
+      },
+      "content_screening": {
+        "method": "全23页文本抽取并分辨章节；第2-4页存在大段中文乱码，英文宣言、页题、产品/包装段落较可辨。",
+        "structure": "品牌/创始人叙述、产品页、包装开发与可持续理念、品牌传播及结尾。",
+        "limits": "乱码处不作推断；第18/20页较清楚，文本声明不等于性能或生命周期认证。"
+      },
+      "report": "meta/brand-vi-research/round4-sensorial-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "source_id_from_path": "ae095deffb0b5c94",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 889】who.116880 W Hotels Communication Toolkit.pdf",
+      "total_pages": 64,
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          9,
+          40,
+          48,
+          56
+        ],
+        "full_page_zoom_pages": [
+          9,
+          40
+        ],
+        "render": "pdf_scan.py + Poppler，原PDF物理页缩放至1400px；contact sheet 已实际查看。"
+      },
+      "inspection_method": "pdf_scan.py + Poppler，原PDF物理页缩放至1400px；contact sheet 已实际查看。",
+      "findings": [
+        {
+          "page": 9,
+          "observation": "“Passion Points: Design/Fashion/Music”大幅占满版面；深紫/洋红背景由羽毛状彩色近摄纹理形成，白色粗体叠字压左，纹理照片作为情绪面而非地点写实。"
+        },
+        {
+          "page": 40,
+          "observation": "图像库缩略图按五行矩阵排列并逐一标SAL编号；主体多为紫/蓝/粉/绿的光线、纤维、结构微距及抽象色面，页脚提示下载完整摄影指南/资产库。"
+        },
+        {
+          "page": 48,
+          "observation": "客房物件/服务触点铺满一页灰色线稿与少数黑白/彩色应用，包含水瓶、标签、卡片等；以套件清单组织而非环境照片。"
+        },
+        {
+          "page": 56,
+          "observation": "时尚活动邀请页展示无图片模板；黑底海报用洋红和白字、斜线和多级信息完成构图，图片不是必要识别条件。"
+        }
+      ],
+      "source_identity": {
+        "document_identity": "封面为W Hotels Worldwide Communication Guidelines；封面标 February 29, 2012；第2页声明©2012 Starwood Hotels & Resorts Worldwide并标internal/confidential/proprietary。",
+        "date_version": "文内另有部分页脚©2011；是具有内部保密标记的传播指南，存在年份脚注差异。",
+        "author_identity": "文本未列设计者/摄影作者；第40页素材以SAL#资产编号和Starwood Asset Library定位。",
+        "limits": "只从样本页核看图片库/应用；页上提及更完整的摄影指南存于资产库，本轮未取得该指南。"
+      },
+      "content_screening": {
+        "method": "全64页文本抽取，按Foundation、Visual Identity、Implementation、Tone/communication等题目筛查。",
+        "structure": "品牌根源/定位、视觉规范、文字语气与社交活动、图库资产索引、酒店客房/活动触点和无图模板。",
+        "limits": "小写字母提取混淆，依页眉和版面辨识；文件自身标为内部保密材料，不作外部商业合规判断。"
+      },
+      "report": "meta/brand-vi-research/round4-sensorial-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "source_id_from_path": "55242b8fd9d1bdea",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1127】西班牙Roca卫浴品牌VI手册.pdf",
+      "total_pages": 52,
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          14,
+          20,
+          26,
+          33,
+          46
+        ],
+        "full_page_zoom_pages": [
+          26,
+          33
+        ],
+        "render": "pdf_scan.py + Poppler，原PDF物理页缩放至1400px；contact sheet 已实际查看。"
+      },
+      "inspection_method": "pdf_scan.py + Poppler，原PDF物理页缩放至1400px；contact sheet 已实际查看。",
+      "findings": [
+        {
+          "page": 14,
+          "observation": "目录应用把宣传册封面以斜放纸叠/轻阴影方式呈现，说明Clip在纸面载体中的位置。"
+        },
+        {
+          "page": 20,
+          "observation": "展会广告把“what shapes your life?”文字、浴室产品和使用者照片并置于大幅横向广告；空间照片/人物负责使用场景，黑色Clip负责署名。"
+        },
+        {
+          "page": 26,
+          "observation": "浴缸线描图占左侧较大位置，右侧更小的9个线性图标分类标出马桶、家具、水龙头、淋浴盘、隔断、瓷砖、智能马桶、配件、浴缸；宽空白强调分类导航，舍弃材料表面细节。"
+        },
+        {
+          "page": 33,
+          "observation": "黑色控制器产品示意图以蓝色屏幕、细线刻度和按钮图标为中心，标注为产品上的应用样例；呈现信息界面，不证明实体设备最终材质/生产状态。"
+        },
+        {
+          "page": 46,
+          "observation": "Roca Pro专属蓝色色块和Pantone/CYMK/RGB/HEX数值将色彩要求直接绑定渠道。"
+        }
+      ],
+      "source_identity": {
+        "document_identity": "第1页为Marketing Communications Manuals / Visual Identity；第2页明确用于Roca品牌商业传播，不适用于企业、机构、内部传播或Laufen/Armani-Roca/Gala等其他品牌。",
+        "date_version": "PDF元数据创建2019-02-15；封面未见版次日期，不将属性时间称作正式发行日。第51页说明其属于一套Marketing Communication Manuals。",
+        "author_identity": "PDF内无设计团队/摄影作者署名。",
+        "limits": "内容是标志、Iconography/Illustrations、各商业渠道规范；不是卫浴产品材料目录。"
+      },
+      "content_screening": {
+        "method": "全52页文字抽取并检查章节页题、Clip、图标/插画和Roca Life/Pro/Contract渠道。",
+        "structure": "黑色Clip标志结构、色彩和应用样例、字体、产品类别/功能图标及插画、面向终端消费者/专业人士/指定者的三类渠道。",
+        "limits": "英语可抽取；图像观察不推断器具表面材料或防水、节水等性能。"
+      },
+      "report": "meta/brand-vi-research/round4-sensorial-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "catalog_id": "TikTok",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【必看131】TikTok_guidelines LOGO规范.pdf",
+      "total_pages": 70,
+      "file_sha256": "024c0a35a2187abd7daacebba1c7746c63fc4e7a1e59c9f42b23eb079fe2b252",
+      "visually_checked_pages": {
+        "thumbnail_contact_sheet": [
+          1,
+          27,
+          36,
+          70
+        ],
+        "enlarged_full_page": [
+          27,
+          70
+        ]
+      },
+      "inspection_method": "实际查看 .tmp/commercial-art-round4/typography/tiktok/thumbnail-contact.png 所列物理页的约92dpi缩略联系表；并逐页放大约185dpi整页渲染 p27,70。两种范围分列登记，不代表通读全本。",
+      "findings": "p27 将 Sofia Pro 用于标题、副标题、正文和说明，Sofia Pro Soft 仅作搭配强调。p36 按指南内部可访问性标准限制文字高亮色，称 Splash 不应高亮，并限每个构图使用一种品牌底色；不是独立对比度/用户测量。p70 将轻松有活力的插画限定为统一 TikTok 风格、品牌色，排除渐变和3D，以 Do/Don’t 样例界定范围。圆润厚实的字形与简化插画让强调和装饰有共同语汇。",
+      "source_identity": "TikTok For Business Brand Guidelines；封面未见版次/日期或作者。PDF 元数据 Creator=Google，创建/修改于2021-03-09，仅为文件时间。",
+      "content_screening": {
+        "coverage_status_before_review": "awaiting_content_and_visual_review",
+        "scout_status": "text_scout_preparation_only；文字抽取/章节定位仅用于筛选，不计阅读。",
+        "identity_structure_and_retention_reason": "侦察定位字体、色彩、插画章节；保留因它把字族角色、品牌色约束和插画边界纳入同一套规则。",
+        "distinct_full_sha256": true
+      },
+      "report": "meta/brand-vi-research/round4-typography-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "catalog_id": "EDP",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 702】EDP.pdf",
+      "total_pages": 133,
+      "file_sha256": "de81c6be08d7e9a6a97fe943994e70561a8a27f9a6d70714a6a7c9824c1f127e",
+      "visually_checked_pages": {
+        "thumbnail_contact_sheet": [
+          1,
+          64,
+          67,
+          86
+        ],
+        "enlarged_full_page": [
+          64,
+          86
+        ]
+      },
+      "inspection_method": "实际查看 .tmp/commercial-art-round4/typography/edp/thumbnail-contact.png 所列物理页的约92dpi缩略联系表；并逐页放大约185dpi整页渲染 p64,86。两种范围分列登记，不代表通读全本。",
+      "findings": "p64 称 FT Base 为 EDP 定制字族、由 Frost Type foundry 设计，呈现 Light 至 Semibold 及斜体，另列 World Languages 支持；页面把字形圆润内腔联系到标志语言。p67 将 Arial 降为极端情形回退，客户沟通优先 FT Base。p86 页面署名 Nata Schepy；简化人物轮廓、绿紫点缀落在低饱和青绿背景，旁有“Our energy”“Our heart”；指南要求单一高亮色、适度使用并经 Brand Global Unit 核准。授权合同与可读性未独立核验。",
+      "source_identity": "EDP Brand Guidelines；封面标 June 2022，PDF 元数据创建/修改于2022-06-10，无作者字段。",
+      "content_screening": {
+        "coverage_status_before_review": "awaiting_content_and_visual_review",
+        "scout_status": "text_scout_preparation_only；文字抽取/章节定位仅用于筛选，不计阅读。",
+        "identity_structure_and_retention_reason": "侦察定位字体/语言、回退字和插画章节；保留因它同时说明专属字族的触点边界与具名插画的审查角色。",
+        "distinct_full_sha256": true
+      },
+      "report": "meta/brand-vi-research/round4-typography-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "catalog_id": "HP",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 258】casebrandbookHP.pdf",
+      "total_pages": 83,
+      "file_sha256": "4acdbdcb31dda2d5be08dde649d9a3f6db51f609c37110d86becce592a13e8ff",
+      "visually_checked_pages": {
+        "thumbnail_contact_sheet": [
+          1,
+          11,
+          52,
+          62
+        ],
+        "enlarged_full_page": [
+          11,
+          52
+        ]
+      },
+      "inspection_method": "实际查看 .tmp/commercial-art-round4/typography/hp/thumbnail-contact.png 所列物理页的约92dpi缩略联系表；并逐页放大约185dpi整页渲染 p11,52。两种范围分列登记，不代表通读全本。",
+      "findings": "p11 用五列模块、方格、边距和沟槽解释网格；版式可变列、图像可出血，空格作为休息区，网格可适配不规则图形。p52 说明插画讲故事、表现抽象概念或技术成果，广告插画可延展至企业传播；样页用明亮蝴蝶配橙色文字面板。p62 按触点和信息层级指定 Futura Book/Heavy/Light。p1 封面双箭头与脚步路径照片结合，识别意象扎进具体场景。以上是指南及样张，不是受众效果验证。",
+      "source_identity": "HP brand identity standards / How we look and how we talk；封面标 May 2006，PDF 元数据创建于2006-05-26、修改于2006-07-08，无作者字段。",
+      "content_screening": {
+        "coverage_status_before_review": "awaiting_content_and_visual_review",
+        "scout_status": "text_scout_preparation_only；文字抽取/章节定位仅用于筛选，不计阅读。",
+        "identity_structure_and_retention_reason": "侦察定位网格、插画、字体与应用章节；保留因样本连接版面呼吸、叙事图像与触点字型角色。",
+        "distinct_full_sha256": true
+      },
+      "report": "meta/brand-vi-research/round4-typography-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "catalog_id": "GE",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【必看157】世界500强美国GEVI品牌系统..pdf",
+      "total_pages": 636,
+      "file_sha256": "aae38272010ea2a6894fa3142d66f6dbcf1df63a8ddd4c3bbb7522a641fe0698",
+      "visually_checked_pages": {
+        "thumbnail_contact_sheet": [
+          1,
+          3,
+          80,
+          239,
+          318
+        ],
+        "enlarged_full_page": [
+          80,
+          318
+        ]
+      },
+      "inspection_method": "实际查看 .tmp/commercial-art-round4/typography/ge/thumbnail-contact.png 所列物理页的约92dpi缩略联系表；并逐页放大约185dpi整页渲染 p80,318。两种范围分列登记，不代表通读全本。",
+      "findings": "p3 红底目录把大型竖排 Baskerville 与右侧章节/页码树并置，商标、图形签名、颜色、字体等分层。p80 用 Univers 68 窄体粗斜体强调、Univers 48 窄体轻斜体弱化图形签名的文字角色；p239 缩略总览可见产品签名用字分支。p318 讨论投影演示表格的放大、统一和重组/拆分，并明言示例并非唯一方法。636页含多个规范与应用模块，不等于636页已读。",
+      "source_identity": "GE Identity Program Standards & Guidelines, version 3.0；元数据创建1995-01-19、修改2002-08-15；作者栏列 Smith + Bartels 及按材料类型列举的若干机构，不能推成整册完整分工。p3 可见 Revised 2001.11。",
+      "content_screening": {
+        "coverage_status_before_review": "awaiting_content_and_visual_review",
+        "scout_status": "text_scout_preparation_only；文字抽取/章节定位仅用于筛选，不计阅读。",
+        "identity_structure_and_retention_reason": "侦察显示标准、应用、特殊指南等大型结构；保留因其可比较签名字体、解释正文与演示图表的分层治理。",
+        "distinct_full_sha256": true
+      },
+      "report": "meta/brand-vi-research/round4-typography-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "catalog_id": "F1",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【必看187】F1-Master-品牌指南.pdf",
+      "total_pages": 205,
+      "file_sha256": "f94aa483fe3fe14a138a3983db76872e3a5f0f6b7ec1f9f5603e1169c98c6250",
+      "visually_checked_pages": {
+        "thumbnail_contact_sheet": [
+          1,
+          78,
+          103,
+          128,
+          154
+        ],
+        "enlarged_full_page": [
+          78,
+          154
+        ]
+      },
+      "inspection_method": "实际查看 .tmp/commercial-art-round4/typography/f1/thumbnail-contact.png 所列物理页的约92dpi缩略联系表；并逐页放大约185dpi整页渲染 p78,154。两种范围分列登记，不代表通读全本。",
+      "findings": "p78 将 F1 Wide 按 Black/Bold/Regular 展示，粗体大写用于短标题、不用于长段阅读。p103 展示定制连字；p128 用基准单位组织边距与沟槽，同时允许不同格式调整。p154 用极粗细线、极端字级、红白黑、技术网格和紧密编排演示“极端视觉工具”；标题自身执行这种机械精确节奏。它是品牌展示系统，不是正文建议或可读性实测。",
+      "source_identity": "Formula 1 Brand Guidelines；封面标 Version 1 / December 2017，PDF 创建/修改于2017-12-22，无作者字段。",
+      "content_screening": {
+        "coverage_status_before_review": "awaiting_content_and_visual_review",
+        "scout_status": "text_scout_preparation_only；文字抽取/章节定位仅用于筛选，不计阅读。",
+        "identity_structure_and_retention_reason": "侦察定位字族、连字、网格与极端视觉原则；保留因字形构造与节奏直接承担品牌识别。",
+        "distinct_full_sha256": true
+      },
+      "report": "meta/brand-vi-research/round4-typography-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "catalog_id": "Huawei",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【必看175】华为Huawei视觉识别手册2.0（134p）.pdf",
+      "total_pages": 134,
+      "file_sha256": "78f3353c61800b30bd3dddaa7c54b6fed98b953b64292e983ee52f6115929ee4",
+      "visually_checked_pages": {
+        "thumbnail_contact_sheet": [
+          1,
+          7,
+          51,
+          84
+        ],
+        "enlarged_full_page": [
+          7,
+          51
+        ]
+      },
+      "inspection_method": "实际查看 .tmp/commercial-art-round4/typography/huawei/thumbnail-contact.png 所列物理页的约92dpi缩略联系表；并逐页放大约185dpi整页渲染 p7,51。两种范围分列登记，不代表通读全本。",
+      "findings": "p7 把企业标志、品牌色、Huawei Line、插画、摄影风格和指定字体作为识别构件，面板分列并控制红色比例。p51 的 Cloud BU 插画目录按业务标记脑/云、电商、游戏和智能制造等红色细线图标，制造业图以等距视角呈现设备；页文称新插画可提交 Brand Management System 审批，获批后进入企业插画库。此流程仅为手册所载，未外核现行状态。p84 缩略页呈现中英双语纸袋和字体应用，小字尺寸未作精确读取。",
+      "source_identity": "Huawei Visual Identity Guidelines (V2.0)；封面标 V2.0，PDF 元数据创建/修改于2019-04-16，无作者字段。",
+      "content_screening": {
+        "coverage_status_before_review": "awaiting_content_and_visual_review",
+        "scout_status": "text_scout_preparation_only；文字抽取/章节定位仅用于筛选，不计阅读。",
+        "identity_structure_and_retention_reason": "侦察显示插画按业务分类；保留因它呈现目录、部门提案/审批和企业库收纳的内容治理链。",
+        "distinct_full_sha256": true
+      },
+      "report": "meta/brand-vi-research/round4-typography-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "catalog_id": "Volvo",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【必看170】volvo沃尔沃-VIS规范.pdf",
+      "total_pages": 76,
+      "file_sha256": "242960723a6fca4634cf06d5944cc9abba842f3b4ca2aae40bd41b8a2572264a",
+      "visually_checked_pages": {
+        "thumbnail_contact_sheet": [
+          1,
+          20,
+          29,
+          38,
+          57
+        ],
+        "enlarged_full_page": [
+          20,
+          29
+        ]
+      },
+      "inspection_method": "实际查看 .tmp/commercial-art-round4/typography/volvo/thumbnail-contact.png 所列物理页的约92dpi缩略联系表；并逐页放大约185dpi整页渲染 p20,29。两种范围分列登记，不代表通读全本。",
+      "findings": "p20 区分 Volvo Novum（正文、标题、副题、说明）和 Volvo Broad（短而有力的品牌陈述，不用于正文或长标题），并列字符覆盖范围；经销商用字也被指南限定于推广 Volvo 产品/服务。p29 将移动网页/应用与浅色/深色主题四屏对照，字标、字级和控件随界面调整；这是样张而非上线效果记录。p38 与 p57 缩略页分别见简洁摄影布局和宣传册层级。",
+      "source_identity": "Experience and Identity Guideline；封面标 November 2021，PDF 元数据创建/修改于2021-11-18，无作者字段。",
+      "content_screening": {
+        "coverage_status_before_review": "awaiting_content_and_visual_review",
+        "scout_status": "text_scout_preparation_only；文字抽取/章节定位仅用于筛选，不计阅读。",
+        "identity_structure_and_retention_reason": "侦察定位字体、数字、经销商、宣传册；保留因两字族按阅读长度分工，且规则覆盖响应式界面。",
+        "distinct_full_sha256": true
+      },
+      "report": "meta/brand-vi-research/round4-typography-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "catalog_id": "Mastercard Foundation",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【必看200】万事达Mastercard-Foundation-Brand-2024.pdf",
+      "total_pages": 89,
+      "file_sha256": "d68c4073f224cab450e989656a53350a5e68012b17b786c9d3a0d559af61534c",
+      "visually_checked_pages": {
+        "thumbnail_contact_sheet": [
+          1,
+          45,
+          61,
+          72,
+          82
+        ],
+        "enlarged_full_page": [
+          45,
+          61,
+          72
+        ]
+      },
+      "inspection_method": "实际查看 .tmp/commercial-art-round4/typography/mastercard-foundation/thumbnail-contact.png 所列物理页的约92dpi缩略联系表；并逐页放大约185dpi整页渲染 p45,61,72。两种范围分列登记，不代表通读全本。",
+      "findings": "p45 将 FF Mark 细粗递变与简洁、平衡、对比和留白相连，是品牌表现而非易读性测量。p61 规定插画面对青年/成人与信息图，建议适当委托非洲/原住民插画师、用基金会色、避免刻板卡通/图库；属手册政策与样张，未认证样张代表性。p72 用14行网格组织方/圆社媒头像裁切，并要求图形与完整文字标志配对。p82 缩略页示意圆形组合动画，保持完整标志、不旋转锁定组合。",
+      "source_identity": "Mastercard Foundation Brand Architecture and Guidelines；封面标 Version 4.3 / June 2023，PDF 元数据创建/修改于2023-06-13，无作者字段。",
+      "content_screening": {
+        "coverage_status_before_review": "awaiting_content_and_visual_review",
+        "scout_status": "text_scout_preparation_only；文字抽取/章节定位仅用于筛选，不计阅读。",
+        "identity_structure_and_retention_reason": "侦察定位字体、插画、动效；保留因样本同看文化委托原则、社媒裁切和数字标志动作边界。",
+        "distinct_full_sha256": true
+      },
+      "report": "meta/brand-vi-research/round4-typography-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 537】PayPal 企业主品牌指南.pdf",
+      "total_pages": 44,
+      "report": "meta/brand-vi-research/round4-payments-interface.md",
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          1,
+          3,
+          16,
+          17,
+          28,
+          29,
+          33,
+          39
+        ],
+        "full_page_zoom_pages": [
+          28,
+          33,
+          39
+        ]
+      },
+      "inspection_method": "Root actually viewed each contact sheet and separately enlarged listed page PNGs. Machine full-page text extraction is preparation, not full-document reading.",
+      "findings": "Physical28 rules distinguish action text and brand mark but visual examples are placeholders; physical33 acceptance marks in storefront examples vs register instructions; physical39 email names rendered with text/fonts instead of attached logo artwork.",
+      "source_identity": "Corporate master brand guidelines; visible August2013. Checkout/login visual examples marked coming soon. Store window imagery treated as guide examples; 2013 authors not identified.",
+      "file_metadata": {
+        "/CreationDate": "D:20130815112313-07'00'",
+        "/Creator": "Adobe InDesign CS6 (Windows)",
+        "/Keywords": "na_portal,brand,brand guidelines,logos",
+        "/ModDate": "D:20130828122200-07'00'",
+        "/Producer": "Adobe PDF Library 10.0.1",
+        "/Subject": "Your guide to using the core elements of the PayPal brand identity.",
+        "/Title": "PayPal Corporate Master Brand Guidelines",
+        "/Trapped": "/False"
+      },
+      "content_screening": {
+        "basis": "Read distributed scout excerpts; then title/contents/selected extracted rules and actual rendered key pages",
+        "decision": "retain for identity/actions/states comparison; 814 and815 are scope complements, chronological relationship unresolved",
+        "limits": "Not all pages read; no transaction behavior or performance test"
+      },
+      "round_role": "new_source_sample"
+    },
+    {
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 772】微信支付 VI DEMO201601.pdf",
+      "total_pages": 17,
+      "report": "meta/brand-vi-research/round4-payments-interface.md",
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          1,
+          3,
+          5,
+          6,
+          7,
+          9,
+          10,
+          17
+        ],
+        "full_page_zoom_pages": [
+          6,
+          17
+        ]
+      },
+      "inspection_method": "Root actually viewed each contact sheet and separately enlarged listed page PNGs. Machine full-page text extraction is preparation, not full-document reading.",
+      "findings": "Physical6 uses circles/tangents/ratio labels as construction specification, not proof of design sequence; physical17 Chinese Hanyi Qihei and Latin Helvetica samples; vertical name/graphic arrangements on9/10.",
+      "source_identity": "WeChat Payment Offline Visual Identity System; December2015 and WeChat Payment Design Center on cover. Catalog filename DEMO201601 is not release proof.",
+      "file_metadata": {
+        "/CreationDate": "D:20160129153830+08'00'",
+        "/Creator": "Adobe Illustrator CC (Macintosh)",
+        "/ModDate": "D:20160129154240+08'00'",
+        "/Producer": "Adobe PDF library 10.01",
+        "/Title": "VI DEMO12"
+      },
+      "content_screening": {
+        "basis": "Read distributed scout excerpts; then title/contents/selected extracted rules and actual rendered key pages",
+        "decision": "retain for identity/actions/states comparison; 814 and815 are scope complements, chronological relationship unresolved",
+        "limits": "Not all pages read; no transaction behavior or performance test"
+      },
+      "round_role": "new_source_sample"
+    },
+    {
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 814】支付宝视觉规范2.pdf",
+      "total_pages": 52,
+      "report": "meta/brand-vi-research/round4-payments-interface.md",
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          1,
+          2,
+          4,
+          14,
+          26,
+          39,
+          46
+        ],
+        "full_page_zoom_pages": [
+          26,
+          46
+        ]
+      },
+      "inspection_method": "Root actually viewed each contact sheet and separately enlarged listed page PNGs. Machine full-page text extraction is preparation, not full-document reading.",
+      "findings": "Physical26 same secondary button silhouette with normal/press/disabled fill/text changes; physical46 separates empty-page, entry and submit network-failure illustrations with different information positions.",
+      "source_identity": "Alipay User Experience center, wallet design guideline V1.0 on page2; metadata title mentions9.9, timestamps2016. Filename2 does not establish V2 or chronological relationship with815.",
+      "file_metadata": {
+        "/CreationDate": "D:20160719021614Z",
+        "/Creator": "Keynote",
+        "/Producer": "Mac OS X 10.11.5 Quartz PDFContext",
+        "/ModDate": "D:20161011165813+08'00'",
+        "/Title": "支付宝钱包设计规范9.9"
+      },
+      "content_screening": {
+        "basis": "Read distributed scout excerpts; then title/contents/selected extracted rules and actual rendered key pages",
+        "decision": "retain for identity/actions/states comparison; 814 and815 are scope complements, chronological relationship unresolved",
+        "limits": "Not all pages read; no transaction behavior or performance test"
+      },
+      "round_role": "new_source_sample"
+    },
+    {
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 815】支付宝Alipay_logo标志规范.pdf",
+      "total_pages": 13,
+      "report": "meta/brand-vi-research/round4-payments-interface.md",
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ],
+        "full_page_zoom_pages": [
+          11,
+          12
+        ]
+      },
+      "inspection_method": "Root actually viewed each contact sheet and separately enlarged listed page PNGs. Machine full-page text extraction is preparation, not full-document reading.",
+      "findings": "Horizontal/vertical logo/name combinations, blue/white reversals, DIN and Fangzheng Lanting font weights. Scope complements interface file814 rather than content-duplicate.",
+      "source_identity": "13-page Alipay VIS logo/color/text excerpt, no reliable publication date or author established. Raster page text extracted empty but actual page images inspected.",
+      "file_metadata": {
+        "/Title": "alipay-PATH",
+        "/Producer": "Mac OS X 10.13.5 Quartz PDFContext",
+        "/Creator": "Adobe Illustrator CC (Macintosh)",
+        "/CreationDate": "D:20180702002202Z00'00'",
+        "/ModDate": "D:20180702002202Z00'00'"
+      },
+      "content_screening": {
+        "basis": "Read distributed scout excerpts; then title/contents/selected extracted rules and actual rendered key pages",
+        "decision": "retain for identity/actions/states comparison; 814 and815 are scope complements, chronological relationship unresolved",
+        "limits": "Not all pages read; no transaction behavior or performance test"
+      },
+      "round_role": "new_source_sample"
+    },
+    {
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 910】美国金融科技企业Bolt品牌VI手册.pdf",
+      "total_pages": 59,
+      "report": "meta/brand-vi-research/round4-payments-interface.md",
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          1,
+          3,
+          20,
+          21,
+          30,
+          42,
+          44,
+          51,
+          52,
+          59
+        ],
+        "full_page_zoom_pages": [
+          3,
+          21,
+          44,
+          51,
+          52
+        ]
+      },
+      "inspection_method": "Root actually viewed each contact sheet and separately enlarged listed page PNGs. Machine full-page text extraction is preparation, not full-document reading.",
+      "findings": "Physical21 heavy capitals with diagonal lightning negative space;44 assignsSF Pro to product;51/52 use enlarged lightning and growing/repeated/highlighted words. Guide examples, not tested checkout speed.",
+      "source_identity": "Brand Guidelines January2023, metadata empty; contents has page numbers for only tone/logo/color/typography, other items greyed with dash. PDF ends at typography. Koto project text verifies project2023 attribution, not local PDF compiler.",
+      "file_metadata": {},
+      "content_screening": {
+        "basis": "Read distributed scout excerpts; then title/contents/selected extracted rules and actual rendered key pages",
+        "decision": "retain for identity/actions/states comparison; 814 and815 are scope complements, chronological relationship unresolved",
+        "limits": "Not all pages read; no transaction behavior or performance test"
+      },
+      "round_role": "new_source_sample"
+    },
+    {
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1109】始祖鸟.pdf",
+      "total_pages": 32,
+      "inspection_method": "Root actually viewed the current contact sheet; separately enlarged only root_full_page_zoom_pages. Earlier agent notes retained as prior_session_reported_scope; unknown resolution split not promoted.",
+      "findings": [
+        {
+          "pages": [
+            13,
+            20,
+            24
+          ],
+          "observation": "p13 insulated jackets in four clean front-on cuts with swatches and fabric/features text; p20 Blade packs isolated against white with volume/mass and two colorways; p24 duffles isolated side/back showing straps/hardware and technical copy. Catalog imagery pairs material claims with controlled packshots, but images do not prove textile performance."
+        }
+      ],
+      "source_identity": {
+        "identity_and_version": "Arc’teryx corporate catalogue / Corporate Sales Spring/Fall 2020; metadata created 2019-12-18, modified 2020-01-03.",
+        "limits": "Identity statements are confined to visible PDF body/metadata; where a physical photograph versus mockup/rendering was uncertain, that uncertainty is retained."
+      },
+      "content_screening": {
+        "method": "Prior task notes preserved page-specific text/section clues only; no new full-PDF text screening is claimed in this recovered log.",
+        "limits": "This is an evidence recovery note, not a replacement report; no external source/images are asserted as checked.",
+        "root_basis": "Root read prior concrete observations and current actual key-page images; first-page/contents extracted text is inspected separately, not a full read claim."
+      },
+      "prior_session_reported_scope": {
+        "contact_sheet_pages": [
+          13,
+          20,
+          24
+        ],
+        "full_page_zoom_pages": [],
+        "mode_note": "Earlier notes confirm these physical pages were actually reviewed and record concrete page-specific observations, but do not preserve which were separately inspected at contact-sheet versus larger single-page scale. Therefore this recovered log does not label any page as a verified full-page zoom."
+      },
+      "local_catalog_name": "f75dee81e373145a",
+      "source_id_from_path": "f75dee81e373145a",
+      "visually_checked_pages": {
+        "root_contact_sheet_pages": [
+          9,
+          13,
+          16,
+          20,
+          24
+        ],
+        "root_full_page_zoom_pages": []
+      },
+      "report": "meta/brand-vi-research/round4-recovered-observations.md",
+      "round_role": "recovered_and_root_rechecked"
+    },
+    {
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1203】Koestritzer啤酒品牌VIS手册.pdf",
+      "total_pages": 42,
+      "inspection_method": "Root actually viewed the current contact sheet; separately enlarged only root_full_page_zoom_pages. Earlier agent notes retained as prior_session_reported_scope; unknown resolution split not promoted.",
+      "findings": [
+        {
+          "pages": [
+            15,
+            19,
+            32,
+            37
+          ],
+          "observation": "p15 warm low-light nightlife/lifestyle contact thumbnails with people, gestures, bokeh, cups/bottles; p19 tight foam/beer/pour frames and diagonal warm highlights/dark surfaces; p32 isolated five-flavor bottle row on white with faint floor reflection; p37 bottle/glass pairs at matched scale. Distinct roles: lifestyle, moving-image detail, packshot."
+        }
+      ],
+      "source_identity": {
+        "identity_and_version": "Köstritzer Brand Manual, p1 states Stand: Juli 2018; p15 ties lifestyle image motifs to licensed asset names; p19 text says frames may be rendered from moving-image sequences; metadata July 2018.",
+        "limits": "Identity statements are confined to visible PDF body/metadata; where a physical photograph versus mockup/rendering was uncertain, that uncertainty is retained."
+      },
+      "content_screening": {
+        "method": "Prior task notes preserved page-specific text/section clues only; no new full-PDF text screening is claimed in this recovered log.",
+        "limits": "This is an evidence recovery note, not a replacement report; no external source/images are asserted as checked.",
+        "root_basis": "Root read prior concrete observations and current actual key-page images; first-page/contents extracted text is inspected separately, not a full read claim."
+      },
+      "prior_session_reported_scope": {
+        "contact_sheet_pages": [
+          15,
+          19,
+          32,
+          37
+        ],
+        "full_page_zoom_pages": [],
+        "mode_note": "Earlier notes confirm these physical pages were actually reviewed and record concrete page-specific observations, but do not preserve which were separately inspected at contact-sheet versus larger single-page scale. Therefore this recovered log does not label any page as a verified full-page zoom."
+      },
+      "local_catalog_name": "026058a0235108b4",
+      "source_id_from_path": "026058a0235108b4",
+      "visually_checked_pages": {
+        "root_contact_sheet_pages": [
+          15,
+          19,
+          22,
+          32,
+          37
+        ],
+        "root_full_page_zoom_pages": [
+          19
+        ]
+      },
+      "report": "meta/brand-vi-research/round4-recovered-observations.md",
+      "round_role": "recovered_and_root_rechecked"
+    },
+    {
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 652】柏林艺术大学-VI基础版.pdf",
+      "total_pages": 20,
+      "inspection_method": "Root actually viewed the current contact sheet; separately enlarged only root_full_page_zoom_pages. Earlier agent notes retained as prior_session_reported_scope; unknown resolution split not promoted.",
+      "findings": [
+        {
+          "pages": [
+            13,
+            15,
+            18
+          ],
+          "observation": "p13 hot-pink geometrical frame cuts through event poster and contains small photo blocks; p15 dark projector/lens photo contrasts with mostly white poster/art image and pink type; p18 four visually different open-house posters retain distinct student design approaches with named credits."
+        }
+      ],
+      "source_identity": {
+        "identity_and_version": "Universität der Künste Berlin Corporate Design Manual Kurzversion; p2 says spelled-out logo variant has been used across media since Nov 2018; page 18 credits student/faculty poster examples.",
+        "limits": "Identity statements are confined to visible PDF body/metadata; where a physical photograph versus mockup/rendering was uncertain, that uncertainty is retained."
+      },
+      "content_screening": {
+        "method": "Prior task notes preserved page-specific text/section clues only; no new full-PDF text screening is claimed in this recovered log.",
+        "limits": "This is an evidence recovery note, not a replacement report; no external source/images are asserted as checked.",
+        "root_basis": "Root read prior concrete observations and current actual key-page images; first-page/contents extracted text is inspected separately, not a full read claim."
+      },
+      "prior_session_reported_scope": {
+        "contact_sheet_pages": [
+          13,
+          15,
+          18
+        ],
+        "full_page_zoom_pages": [],
+        "mode_note": "Earlier notes confirm these physical pages were actually reviewed and record concrete page-specific observations, but do not preserve which were separately inspected at contact-sheet versus larger single-page scale. Therefore this recovered log does not label any page as a verified full-page zoom."
+      },
+      "local_catalog_name": "0d97ad06360520bb",
+      "source_id_from_path": "0d97ad06360520bb",
+      "visually_checked_pages": {
+        "root_contact_sheet_pages": [
+          2,
+          13,
+          15,
+          18
+        ],
+        "root_full_page_zoom_pages": [
+          18
+        ]
+      },
+      "report": "meta/brand-vi-research/round4-recovered-observations.md",
+      "round_role": "recovered_and_root_rechecked"
+    },
+    {
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 891】QQ空间Qzone_Brandbook.pdf",
+      "total_pages": 37,
+      "inspection_method": "Root actually viewed the current contact sheet; separately enlarged only root_full_page_zoom_pages. Earlier agent notes retained as prior_session_reported_scope; unknown resolution split not promoted.",
+      "findings": [
+        {
+          "pages": [
+            20,
+            28,
+            32
+          ],
+          "observation": "p20 exact color swatches with numeric color values; p28 letter/envelope mockups contrast small logo on white with blue envelope field; p32 circular badge mockups use bevel, glossy highlights and soft shadows to depict process/material variation."
+        }
+      ],
+      "source_identity": {
+        "identity_and_version": "Qzone Brandbook, p2 credits ISUX Brand Center, 2016.05; body contains palette and application system.",
+        "limits": "Identity statements are confined to visible PDF body/metadata; where a physical photograph versus mockup/rendering was uncertain, that uncertainty is retained."
+      },
+      "content_screening": {
+        "method": "Prior task notes preserved page-specific text/section clues only; no new full-PDF text screening is claimed in this recovered log.",
+        "limits": "This is an evidence recovery note, not a replacement report; no external source/images are asserted as checked.",
+        "root_basis": "Root read prior concrete observations and current actual key-page images; first-page/contents extracted text is inspected separately, not a full read claim."
+      },
+      "prior_session_reported_scope": {
+        "contact_sheet_pages": [
+          20,
+          28,
+          32
+        ],
+        "full_page_zoom_pages": [],
+        "mode_note": "Earlier notes confirm these physical pages were actually reviewed and record concrete page-specific observations, but do not preserve which were separately inspected at contact-sheet versus larger single-page scale. Therefore this recovered log does not label any page as a verified full-page zoom."
+      },
+      "local_catalog_name": "ce947ac153b3134e",
+      "source_id_from_path": "ce947ac153b3134e",
+      "visually_checked_pages": {
+        "root_contact_sheet_pages": [
+          6,
+          19,
+          20,
+          28,
+          32
+        ],
+        "root_full_page_zoom_pages": []
+      },
+      "report": "meta/brand-vi-research/round4-recovered-observations.md",
+      "round_role": "recovered_and_root_rechecked"
+    },
+    {
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 853】雅高酒店accor-hotels-VI手册.pdf",
+      "total_pages": 25,
+      "inspection_method": "Root actually viewed the current contact sheet; separately enlarged only root_full_page_zoom_pages. Earlier agent notes retained as prior_session_reported_scope; unknown resolution split not promoted.",
+      "findings": [
+        {
+          "pages": [
+            7,
+            16,
+            22
+          ],
+          "observation": "p7 oversized wordmark variants over yellow/navy fields; p16 scene shows woman from behind using laptop in orange textured chair, blurred shelves, with text specifying warm/saturated “Feel Welcome” imagery; p22 letterhead specs A4, two Pantone colors and named 100g paper options. Text spec and photographed appearance remain separate."
+        }
+      ],
+      "source_identity": {
+        "identity_and_version": "Accor Hotels Graphic Guidelines, June 2015; p16 image credit Alexis Armanet and rights term through June 2 2018; p22 gives paper specs.",
+        "limits": "Identity statements are confined to visible PDF body/metadata; where a physical photograph versus mockup/rendering was uncertain, that uncertainty is retained."
+      },
+      "content_screening": {
+        "method": "Prior task notes preserved page-specific text/section clues only; no new full-PDF text screening is claimed in this recovered log.",
+        "limits": "This is an evidence recovery note, not a replacement report; no external source/images are asserted as checked.",
+        "root_basis": "Root read prior concrete observations and current actual key-page images; first-page/contents extracted text is inspected separately, not a full read claim."
+      },
+      "prior_session_reported_scope": {
+        "contact_sheet_pages": [
+          7,
+          16,
+          22
+        ],
+        "full_page_zoom_pages": [],
+        "mode_note": "Earlier notes confirm these physical pages were actually reviewed and record concrete page-specific observations, but do not preserve which were separately inspected at contact-sheet versus larger single-page scale. Therefore this recovered log does not label any page as a verified full-page zoom."
+      },
+      "local_catalog_name": "7490a8530dd0e2ad",
+      "source_id_from_path": "7490a8530dd0e2ad",
+      "visually_checked_pages": {
+        "root_contact_sheet_pages": [
+          7,
+          16,
+          18,
+          22,
+          25
+        ],
+        "root_full_page_zoom_pages": [
+          16
+        ]
+      },
+      "report": "meta/brand-vi-research/round4-recovered-observations.md",
+      "round_role": "recovered_and_root_rechecked"
+    },
+    {
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 639】大众汽车企业设计手册.pdf",
+      "total_pages": 21,
+      "inspection_method": "Root actually viewed the current contact sheet; separately enlarged only root_full_page_zoom_pages. Earlier agent notes retained as prior_session_reported_scope; unknown resolution split not promoted.",
+      "findings": [
+        {
+          "pages": [
+            6,
+            9,
+            14,
+            16
+          ],
+          "observation": "p6 five service/value icons in blue with labels; p9 ad no grid; p14 genuine-deals grid; p16 dealer mailer. Photo areas are grey template placeholders, so these pages evidence layout and information structure, not final photography."
+        }
+      ],
+      "source_identity": {
+        "identity_and_version": "Volkswagen Service Corporate Design Manual, p1 last revised July 2012; metadata created July 2012.",
+        "limits": "Identity statements are confined to visible PDF body/metadata; where a physical photograph versus mockup/rendering was uncertain, that uncertainty is retained."
+      },
+      "content_screening": {
+        "method": "Prior task notes preserved page-specific text/section clues only; no new full-PDF text screening is claimed in this recovered log.",
+        "limits": "This is an evidence recovery note, not a replacement report; no external source/images are asserted as checked.",
+        "root_basis": "Root read prior concrete observations and current actual key-page images; first-page/contents extracted text is inspected separately, not a full read claim."
+      },
+      "prior_session_reported_scope": {
+        "contact_sheet_pages": [
+          6,
+          9,
+          14,
+          16
+        ],
+        "full_page_zoom_pages": [],
+        "mode_note": "Earlier notes confirm these physical pages were actually reviewed and record concrete page-specific observations, but do not preserve which were separately inspected at contact-sheet versus larger single-page scale. Therefore this recovered log does not label any page as a verified full-page zoom."
+      },
+      "local_catalog_name": "40eb5c56ca65ea2b",
+      "source_id_from_path": "40eb5c56ca65ea2b",
+      "visually_checked_pages": {
+        "root_contact_sheet_pages": [
+          6,
+          9,
+          14,
+          16
+        ],
+        "root_full_page_zoom_pages": [
+          14
+        ]
+      },
+      "report": "meta/brand-vi-research/round4-recovered-observations.md",
+      "round_role": "recovered_and_root_rechecked"
+    },
+    {
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 281】Alaska-阿拉斯加航空公司LOGO指南.pdf",
+      "total_pages": 24,
+      "inspection_method": "Root actually viewed the current contact sheet; separately enlarged only root_full_page_zoom_pages. Earlier agent notes retained as prior_session_reported_scope; unknown resolution split not promoted.",
+      "findings": [
+        {
+          "pages": [
+            12,
+            15,
+            17,
+            22
+          ],
+          "observation": "p12 aura uses crossing organic bands; p15 custom phrases next to office-wall applications; p17 People/Product/Places photography categories and visible examples; p22 blue campaign card with white wordmark and tagline. p17 text asks for natural, bright/authentic images; cannot infer actual flight/service conditions."
+        }
+      ],
+      "source_identity": {
+        "identity_and_version": "Alaska Airlines Brand Guidelines, cover updated July 2019; p15 credits custom hand-lettered phrases to Jessica Hische.",
+        "limits": "Identity statements are confined to visible PDF body/metadata; where a physical photograph versus mockup/rendering was uncertain, that uncertainty is retained."
+      },
+      "content_screening": {
+        "method": "Prior task notes preserved page-specific text/section clues only; no new full-PDF text screening is claimed in this recovered log.",
+        "limits": "This is an evidence recovery note, not a replacement report; no external source/images are asserted as checked.",
+        "root_basis": "Root read prior concrete observations and current actual key-page images; first-page/contents extracted text is inspected separately, not a full read claim."
+      },
+      "prior_session_reported_scope": {
+        "contact_sheet_pages": [
+          12,
+          15,
+          17,
+          22
+        ],
+        "full_page_zoom_pages": [],
+        "mode_note": "Earlier notes confirm these physical pages were actually reviewed and record concrete page-specific observations, but do not preserve which were separately inspected at contact-sheet versus larger single-page scale. Therefore this recovered log does not label any page as a verified full-page zoom."
+      },
+      "local_catalog_name": "a5e259a228c75e08",
+      "source_id_from_path": "a5e259a228c75e08",
+      "visually_checked_pages": {
+        "root_contact_sheet_pages": [
+          12,
+          15,
+          17,
+          22
+        ],
+        "root_full_page_zoom_pages": [
+          15
+        ]
+      },
+      "report": "meta/brand-vi-research/round4-recovered-observations.md",
+      "round_role": "recovered_and_root_rechecked"
+    },
+    {
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1040】品牌手册-一善儿童书店.pdf",
+      "total_pages": 54,
+      "inspection_method": "Root actually viewed the current contact sheet; separately enlarged only root_full_page_zoom_pages. Earlier agent notes retained as prior_session_reported_scope; unknown resolution split not promoted.",
+      "findings": [
+        {
+          "pages": [
+            3,
+            21,
+            34,
+            47
+          ],
+          "observation": "p3 rough-edged apple-like mark and 2020–2023 timeline; p21 panoramic interior image with blue suspended canopy, windows, burgundy rounded seating and display shelves; p34 illustrated volcano cover for children’s magazine; p47 children’s craft close-up and event room photos. p21 image is not classified as built photograph or rendering."
+        }
+      ],
+      "source_identity": {
+        "identity_and_version": "YiShan Books 2023 deck; page 21 captions Haikou Sky Mountain bookstore and credits Sou Fujimoto on the parent project context; edition identity from visible page/title.",
+        "limits": "Identity statements are confined to visible PDF body/metadata; where a physical photograph versus mockup/rendering was uncertain, that uncertainty is retained."
+      },
+      "content_screening": {
+        "method": "Prior task notes preserved page-specific text/section clues only; no new full-PDF text screening is claimed in this recovered log.",
+        "limits": "This is an evidence recovery note, not a replacement report; no external source/images are asserted as checked.",
+        "root_basis": "Root read prior concrete observations and current actual key-page images; first-page/contents extracted text is inspected separately, not a full read claim."
+      },
+      "prior_session_reported_scope": {
+        "contact_sheet_pages": [
+          3,
+          21,
+          34,
+          47
+        ],
+        "full_page_zoom_pages": [],
+        "mode_note": "Earlier notes confirm these physical pages were actually reviewed and record concrete page-specific observations, but do not preserve which were separately inspected at contact-sheet versus larger single-page scale. Therefore this recovered log does not label any page as a verified full-page zoom."
+      },
+      "local_catalog_name": "5f41420c553d8df2",
+      "source_id_from_path": "5f41420c553d8df2",
+      "visually_checked_pages": {
+        "root_contact_sheet_pages": [
+          3,
+          14,
+          21,
+          34,
+          47
+        ],
+        "root_full_page_zoom_pages": [
+          21
+        ]
+      },
+      "report": "meta/brand-vi-research/round4-recovered-observations.md",
+      "round_role": "recovered_and_root_rechecked"
+    }
+  ],
+  "web_sources": [
+    {
+      "url": "https://www.ktd.gov.hk/publiccreatives/en/what_is.html",
+      "source_role": "启德发展署对Public Creatives范围与公共空间触点的官方说明，用来界定城市识别超出宣传物料的机制。",
+      "images_checked": [],
+      "access_limits": "阅读了网页文字；网页图片未独立目视。官方自述能确认项目框架，不能验证公众的识别、可读性或归属感结果。"
+    },
+    {
+      "url": "https://www.ktd.gov.hk/publiccreatives/en/creatives_in_action.html",
+      "source_role": "启德发展署列出的分期公共创意项目目录，用来核对围挡、医院、车站及公园指示牌等项目类别。",
+      "images_checked": [],
+      "access_limits": "阅读了项目文字目录；未独立检查页面图像。官方将项目列为完成或进行中，本文据此不推断单个PDF提案均已施工。"
+    },
+    {
+      "url": "https://www.digitaling.com/articles/986320.html",
+      "source_role": "NX 念相品牌咨询团队于2023-09-27发表的东边野兽项目复盘；核对共同项目身份、包装设计意图（耐用外壳+替换内芯）与试管形内芯的表达逻辑。",
+      "images_checked": [],
+      "access_limits": "已读取作者文章文字，未逐张查看嵌入项目图；只用于作者/意图核对，不视为实际包材BOM、循环回收效果或产品认证。"
+    },
+    {
+      "url": "https://koto.com/projects/bolt",
+      "role": "Original design team project identity/year and declared scope; text read, image fetches failed, no animation/audio inspection",
+      "pixels_checked": false
+    },
+    {
+      "url": "https://www.pentagram.com/work/paypal/story",
+      "role": "Original team description of separate later PayPal identity; not source for2013 manual authorship",
+      "pixels_checked": false
+    }
+  ],
+  "topic_evidence": {
+    "information": {
+      "title": "Round 4 information breadth: public information hierarchies",
+      "date": "2026-10-11",
+      "selection_method": "从 .tmp/commercial-art-library/scout/index.json 与逐文件JSON抽样文本选出8份资料，先检查标题、目录和抽样页结构，再渲染关键页。选样前核对 meta/brand-vi-research/library-coverage.assets/coverage.json；这8个条目状态均为 awaiting_content_and_visual_review，原登记 visual_checks 为空。与 sensorial 组交换并避开对方样本；随后与 round3_audit 组同步本组固定编号，防止组间重复。",
+      "visual_review_limits": "每份仅5个物理页的联系表缩略图目视，并逐份放大2到3页；不将机器文字抽样、缩略观察或指南示意图记作现场可读性、用户测试或记忆实测。源PDF与PNG仅保存在本地临时目录，没有复制到永久稿。",
+      "unresolved": "CUNY、TFE、北京大学、FIFA及UCCA资料未逐页追溯完整的作者、更新和现行版本链。CUNY、FIFA与UCCA中出现的统计或规范文字未全部外部复核。节庆/机构版式未做现场寻路或读者任务测试。Kai Tak官方项目清单能佐证实施范围，不等于可读性或社区效果评估。"
+    },
+    "sensorial": {
+      "schema_version": 1,
+      "round": "round4-sensorial-breadth",
+      "date": "2026-10-11",
+      "method": "Text screening extracted all pages for each distinct PDF; selected 3–5 original physical pages were viewed in contact sheets and named full-page PNG pages were individually opened at high detail. Textual statements and visible-image findings are separated. Prepared renders are evidence aids, not additional source files; no inference of actual tactile feel, smell, building completion, or user response."
+    },
+    "typography": {
+      "schema_version": 1,
+      "round": 4,
+      "group": "typography-breadth",
+      "reading_scope": "八份此前未登记视觉检查的字体、编辑、插画与数字身份资料；仅核看逐份登记的代表页，未通读全本。",
+      "selection_method": "从 coverage 中筛出 awaiting_content_and_visual_review、scout 仅为 text_scout_preparation_only 的候选；按章节身份/结构选择，避开本轮 information、sensorial 与 root 已选样本。八份完整 SHA-256 不同，表示不同字节流，不等于内容独立性判断。"
+    },
+    "payments": {
+      "report": "meta/brand-vi-research/round4-payments-interface.md",
+      "web_image_access_limits": [
+        "Koto page image links19/20 returned internal fetch errors; images were not observed."
+      ]
+    },
+    "recovered": {
+      "schema_version": 1,
+      "round": "round3-sensorial-observation-recovery",
+      "date": "2026-10-11",
+      "method": "Earlier reported page observations recovered, with new root actual contact-sheet inspections and listed enlargements. Resolution split in old notes remains unknown.",
+      "report": "meta/brand-vi-research/round4-recovered-observations.md"
+    }
+  },
+  "independent_audits": [
+    {
+      "report": "meta/brand-vi-research/round4-audit.md",
+      "evidence": {
+        "schema_version": 1,
+        "round": "round4-independent-cross-group-audit",
+        "date": "2026-10-11",
+        "method": "本审计逐项实际打开本地原PDF的指定物理页整页渲染图；PDF首页/页内身份线索及元数据另外以pypdf文本提取核对。图像渲染与文字层分开记录。源组联系表与本审计实际重新打开的单页范围不混为一谈。只复核已登记来源，不新增样本、不更改覆盖计数。外网页面只记录文字核验及图像访问边界。",
+        "independent_visual_scope": "23个独立复核来源记录：3份支付专题PDF、8份sensorial PDF、8份typography PDF、3份恢复材料PDF，以及信息组已选样本Kai Tak #884 p138的一页证据边界复核。Kai Tak及其他资料均已计入第四轮原有来源，不新增样本。",
+        "local_sources": [
+          {
+            "source_id_from_path": null,
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 537】PayPal 企业主品牌指南.pdf",
+            "total_pages": 44,
+            "visually_checked_pages": [
+              28,
+              33,
+              39
+            ],
+            "inspection_method": "本审计人逐页打开由原始PDF物理页渲染的整页PNG（detail=original）；所列仅为本审计实际目视页。来源身份另以原PDF首页/相关页面文本层及文件元数据核对，不表示通读全册。",
+            "findings": "p28将动作文字/标志位置写成规则并明确标注 VISUAL EXAMPLES COMING SOON，没有可见按钮成图；p33展示窗面受理标记与另一个收银贴纸样张；p39分列Mac、PC邮件签名样式。图片是文件中的示例，未证明真实安装或客户端测试。",
+            "source_identity": "物理p1写PayPal Corporate master brand guidelines / August 2013；PDF属性题名为PayPal Corporate Master Brand Guidelines，创建/修改2013。",
+            "content_screening": {
+              "scope": "本次独立审查只核所列物理页与身份线索；不将来源稿作者的其他联系表页或全文文本侦察并入本审计目视范围。",
+              "round_sample_count_changed": false
+            },
+            "visual_artifact_paths": [
+              ".tmp\\commercial-art-round4\\root\\537\\page-028.png",
+              ".tmp\\commercial-art-round4\\root\\537\\page-033.png",
+              ".tmp\\commercial-art-round4\\root\\537\\page-039.png"
+            ]
+          },
+          {
+            "source_id_from_path": null,
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 814】支付宝视觉规范2.pdf",
+            "total_pages": 52,
+            "visually_checked_pages": [
+              26,
+              46
+            ],
+            "inspection_method": "本审计人逐页打开由原始PDF物理页渲染的整页PNG（detail=original）；所列仅为本审计实际目视页。来源身份另以原PDF首页/相关页面文本层及文件元数据核对，不表示通读全册。",
+            "findings": "p26同一副按钮轮廓分正常、按下、不可用三态；p46分别示空白页、进入页和提交页网络异常提示，后者仍有底部提交按钮。静态规范不等于可操作行为或线上错误记录。",
+            "source_identity": "物理p1 ALIPAY USER EXPERIENCE；p2 ALIPAY DESIGN GUIDELINE V1.0；PDF元数据题名为支付宝钱包设计规范9.9。稿件保留三个不同线索，未称V2。",
+            "content_screening": {
+              "scope": "本次独立审查只核所列物理页与身份线索；不将来源稿作者的其他联系表页或全文文本侦察并入本审计目视范围。",
+              "round_sample_count_changed": false
+            },
+            "visual_artifact_paths": [
+              ".tmp\\commercial-art-round4\\root\\814\\page-026.png",
+              ".tmp\\commercial-art-round4\\root\\814\\page-046.png"
+            ]
+          },
+          {
+            "source_id_from_path": null,
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 910】美国金融科技企业Bolt品牌VI手册.pdf",
+            "total_pages": 59,
+            "visually_checked_pages": [
+              3,
+              21,
+              52
+            ],
+            "inspection_method": "本审计人逐页打开由原始PDF物理页渲染的整页PNG（detail=original）；所列仅为本审计实际目视页。来源身份另以原PDF首页/相关页面文本层及文件元数据核对，不表示通读全册。",
+            "findings": "p3为策略、语调等章节名列页码，但其他条目无页码；p21粗重BOLT字标的L/T间白色斜形构成闪电负形；p52用重复/放大词演示表达排字。",
+            "source_identity": "物理p1标 Brand Guidelines January 2023；p2概述11部分，p3只给部分页码；元数据为空，59页PDF止于字体特殊字符。",
+            "content_screening": {
+              "scope": "本次独立审查只核所列物理页与身份线索；不将来源稿作者的其他联系表页或全文文本侦察并入本审计目视范围。",
+              "round_sample_count_changed": false
+            },
+            "visual_artifact_paths": [
+              ".tmp\\commercial-art-round4\\root\\910\\page-003.png",
+              ".tmp\\commercial-art-round4\\root\\910\\page-021.png",
+              ".tmp\\commercial-art-round4\\root\\910\\page-052.png"
+            ]
+          },
+          {
+            "source_id_from_path": "16a110494627eeaa",
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【必看085】2025观夏香氛产品手册.pdf",
+            "total_pages": 16,
+            "visually_checked_pages": [
+              8
+            ],
+            "inspection_method": "本审计人逐页重开从原始PDF渲染的感官样本单页图（原作者证据目录标注为1400px全页渲染，并单独打开整页）；所列为本审计实际目视页。身份线索另核PDF物理页文字与元数据。",
+            "findings": "单只扩香瓶居中，灰绿半透明上部与白色下座在连续冷灰背景中分开；页下另列包含物、200ml和价格。图像不证明香气。",
+            "source_identity": "封面为 IMMERSED in PURE SUMMER / 夏日凝结成冰；文件名带2025但封面无公开发行年；元数据2024年创建/修改。",
+            "content_screening": {
+              "scope": "本次独立审查只核所列物理页与身份线索；不将来源稿作者的其他联系表页或全文文本侦察并入本审计目视范围。",
+              "round_sample_count_changed": false
+            },
+            "visual_artifact_paths": [
+              ".tmp\\commercial-art-round4\\sensorial\\观夏香氛产品手册\\page-008.png"
+            ]
+          },
+          {
+            "source_id_from_path": "fe9d605e5fd61049",
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 993】桔子酒店品牌手册 标准手册.pdf",
+            "total_pages": 90,
+            "visually_checked_pages": [
+              57
+            ],
+            "inspection_method": "本审计人逐页重开从原始PDF渲染的感官样本单页图（原作者证据目录标注为1400px全页渲染，并单独打开整页）；所列为本审计实际目视页。身份线索另核PDF物理页文字与元数据。",
+            "findings": "洗衣房渲染以红色编号把空间中的位置接到右侧饰面/材料样片。第1页标2023年7月，次页明示 Conceptual Scheme；不是建成照片。",
+            "source_identity": "物理p1标品牌方案手册、桔子事业部及2023年7月；p2为 Orange Hotel Conceptual Scheme；属性创建2024。",
+            "content_screening": {
+              "scope": "本次独立审查只核所列物理页与身份线索；不将来源稿作者的其他联系表页或全文文本侦察并入本审计目视范围。",
+              "round_sample_count_changed": false
+            },
+            "visual_artifact_paths": [
+              ".tmp\\commercial-art-round4\\sensorial\\桔子酒店概念方案\\page-057.png"
+            ]
+          },
+          {
+            "source_id_from_path": "fa8d45e723c7bb24",
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【必看090】野兽生活品牌手册.pdf",
+            "total_pages": 13,
+            "visually_checked_pages": [
+              6
+            ],
+            "inspection_method": "本审计人逐页重开从原始PDF渲染的感官样本单页图（原作者证据目录标注为1400px全页渲染，并单独打开整页）；所列为本审计实际目视页。身份线索另核PDF物理页文字与元数据。",
+            "findings": "瓶子置于橙子近摄之前，旁列手持产品与阶梯式套装图；产品摄影与组合/尺度说明分工。页中健康、销量等不由图片核实。",
+            "source_identity": "内页署 Beast Life Food Technology Co., Ltd.；第2—4页自述2016成立并列理想燃料、丢糖、丢糖营养学院；无可确认的手册版次。",
+            "content_screening": {
+              "scope": "本次独立审查只核所列物理页与身份线索；不将来源稿作者的其他联系表页或全文文本侦察并入本审计目视范围。",
+              "round_sample_count_changed": false
+            },
+            "visual_artifact_paths": [
+              ".tmp\\commercial-art-round4\\sensorial\\野兽生活食品品牌\\page-006.png"
+            ]
+          },
+          {
+            "source_id_from_path": "1ae38f1d2630057b",
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【必看037】TWO PIECE 内衣品牌手册【服饰服装】.pdf",
+            "total_pages": 26,
+            "visually_checked_pages": [
+              20
+            ],
+            "inspection_method": "本审计人逐页重开从原始PDF渲染的感官样本单页图（原作者证据目录标注为1400px全页渲染，并单独打开整页）；所列为本审计实际目视页。身份线索另核PDF物理页文字与元数据。",
+            "findings": "黑色款模特主图与赛事文字、较小后台记录照分开；表现款式外轮廓与活动版面，不显示可验证的纤维、厚度或弹性。",
+            "source_identity": "封面为 TWO PIECE brand book；文字自述2020年创立，p20标2021赛事；PDF属性作者为广告方案采集账号，不代表设计作者。",
+            "content_screening": {
+              "scope": "本次独立审查只核所列物理页与身份线索；不将来源稿作者的其他联系表页或全文文本侦察并入本审计目视范围。",
+              "round_sample_count_changed": false
+            },
+            "visual_artifact_paths": [
+              ".tmp\\commercial-art-round4\\sensorial\\TWO PIECE内衣手册\\page-020.png"
+            ]
+          },
+          {
+            "source_id_from_path": "206d366af4d73d12",
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【必看068】品牌手册丨新茶饮品牌T9介绍.pdf",
+            "total_pages": 43,
+            "visually_checked_pages": [
+              27
+            ],
+            "inspection_method": "本审计人逐页重开从原始PDF渲染的感官样本单页图（原作者证据目录标注为1400px全页渲染，并单独打开整页）；所列为本审计实际目视页。身份线索另核PDF物理页文字与元数据。",
+            "findings": "皇家系列茶礼盒、黑色内托、茶袋与金色茶具道具在白底静物中分层；阴影呈现体块，但不构成材料规格。",
+            "source_identity": "内页标 T9 Premium Tea / T9 Brand Introduction；物理p38自述北京国贸店2021年5月开业；PDF元数据题名T9Brand20212、创建2021，无明确作者/版本。",
+            "content_screening": {
+              "scope": "本次独立审查只核所列物理页与身份线索；不将来源稿作者的其他联系表页或全文文本侦察并入本审计目视范围。",
+              "round_sample_count_changed": false
+            },
+            "visual_artifact_paths": [
+              ".tmp\\commercial-art-round4\\sensorial\\T9茶品牌\\page-027.png"
+            ]
+          },
+          {
+            "source_id_from_path": "c404aff01eae143e",
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【必看061】东边野兽品牌手册1.0版-护肤品牌.pdf",
+            "total_pages": 23,
+            "visually_checked_pages": [
+              18
+            ],
+            "inspection_method": "本审计人逐页重开从原始PDF渲染的感官样本单页图（原作者证据目录标注为1400px全页渲染，并单独打开整页）；所列为本审计实际目视页。身份线索另核PDF物理页文字与元数据。",
+            "findings": "两支红色半透明试管形替换芯及可再生/可降解/二次利用等文字并列；页面支持包装方向说明，不能验证材料或回收体系。",
+            "source_identity": "文件名标品牌手册1.0；末页见Shanghai / since 2020 / 2021.11；PDF属性作者是采集账号，不能当作设计团队。",
+            "content_screening": {
+              "scope": "本次独立审查只核所列物理页与身份线索；不将来源稿作者的其他联系表页或全文文本侦察并入本审计目视范围。",
+              "round_sample_count_changed": false
+            },
+            "visual_artifact_paths": [
+              ".tmp\\commercial-art-round4\\sensorial\\东边野兽护肤品牌\\page-018.png"
+            ]
+          },
+          {
+            "source_id_from_path": "ae095deffb0b5c94",
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 889】who.116880 W Hotels Communication Toolkit.pdf",
+            "total_pages": 64,
+            "visually_checked_pages": [
+              40
+            ],
+            "inspection_method": "本审计人逐页重开从原始PDF渲染的感官样本单页图（原作者证据目录标注为1400px全页渲染，并单独打开整页）；所列为本审计实际目视页。身份线索另核PDF物理页文字与元数据。",
+            "findings": "五行图像缩略图逐项标SAL编号，多为彩色光线、纤维、褶皱或结构微距；页面指向Starwood Asset Library。图库索引页不是客房现场图。",
+            "source_identity": "物理p1标W Hotels Worldwide Communication Guidelines / February 29, 2012；p2有©2012及internal/confidential/proprietary文字；其他内页部分页脚标©2011。",
+            "content_screening": {
+              "scope": "本次独立审查只核所列物理页与身份线索；不将来源稿作者的其他联系表页或全文文本侦察并入本审计目视范围。",
+              "round_sample_count_changed": false
+            },
+            "visual_artifact_paths": [
+              ".tmp\\commercial-art-round4\\sensorial\\W Hotels传播指南\\page-040.png"
+            ]
+          },
+          {
+            "source_id_from_path": "55242b8fd9d1bdea",
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1127】西班牙Roca卫浴品牌VI手册.pdf",
+            "total_pages": 52,
+            "visually_checked_pages": [
+              26
+            ],
+            "inspection_method": "本审计人逐页重开从原始PDF渲染的感官样本单页图（原作者证据目录标注为1400px全页渲染，并单独打开整页）；所列为本审计实际目视页。身份线索另核PDF物理页文字与元数据。",
+            "findings": "浴缸线描主图旁列九类小型线性品类图标；页面以轮廓/类别而非表面材质区分对象。",
+            "source_identity": "物理p1为Marketing Communications Manuals / Visual Identity；p2限用于商业传播并排除机构、内部和其他品牌传播；PDF创建时间2019非发行日。",
+            "content_screening": {
+              "scope": "本次独立审查只核所列物理页与身份线索；不将来源稿作者的其他联系表页或全文文本侦察并入本审计目视范围。",
+              "round_sample_count_changed": false
+            },
+            "visual_artifact_paths": [
+              ".tmp\\commercial-art-round4\\sensorial\\Roca卫浴识别指南\\page-026.png"
+            ]
+          },
+          {
+            "source_id_from_path": null,
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【必看131】TikTok_guidelines LOGO规范.pdf",
+            "total_pages": 70,
+            "visually_checked_pages": [
+              36
+            ],
+            "inspection_method": "本审计人逐页查看原PDF物理页对应的整页渲染PNG（detail=original）；所列页面为独立实际目视范围。身份与日期另由本审计对PDF首页文本层、元数据核对，不将抽字当作目视。",
+            "findings": "左栏原文称Splash不符合其可访问性标准并禁止用于文字高亮；示例同时展示单一品牌背景色、文字高亮和Do/Don’t。是指南自身判断，未作对比度/受众测量。",
+            "source_identity": "物理p1仅标TikTok For Business Brand Guidelines，未见日期/版次；PDF元数据仅Creator=Google、2021时间属性。",
+            "content_screening": {
+              "scope": "本次独立审查只核所列物理页与身份线索；不将来源稿作者的其他联系表页或全文文本侦察并入本审计目视范围。",
+              "round_sample_count_changed": false
+            },
+            "visual_artifact_paths": [
+              ".tmp\\commercial-art-round4\\audit\\source-pages\\tiktok-p036.png"
+            ]
+          },
+          {
+            "source_id_from_path": null,
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 702】EDP.pdf",
+            "total_pages": 133,
+            "visually_checked_pages": [
+              86
+            ],
+            "inspection_method": "本审计人逐页查看原PDF物理页对应的整页渲染PNG（detail=original）；所列页面为独立实际目视范围。身份与日期另由本审计对PDF首页文本层、元数据核对，不将抽字当作目视。",
+            "findings": "插画页署名Nata Schepy；页文写单一高亮色、适度使用并由Brand Global Unit核准。版面例子不证明插画已发布或授权状态。",
+            "source_identity": "物理p1标Brand Guidelines June 2022；p64/67与p86为相应字族及插画页；元数据为2022，无作者字段。",
+            "content_screening": {
+              "scope": "本次独立审查只核所列物理页与身份线索；不将来源稿作者的其他联系表页或全文文本侦察并入本审计目视范围。",
+              "round_sample_count_changed": false
+            },
+            "visual_artifact_paths": [
+              ".tmp\\commercial-art-round4\\typography\\edp\\enlarged\\p086.png"
+            ]
+          },
+          {
+            "source_id_from_path": null,
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 258】casebrandbookHP.pdf",
+            "total_pages": 83,
+            "visually_checked_pages": [
+              11
+            ],
+            "inspection_method": "本审计人逐页查看原PDF物理页对应的整页渲染PNG（detail=original）；所列页面为独立实际目视范围。身份与日期另由本审计对PDF首页文本层、元数据核对，不将抽字当作目视。",
+            "findings": "五列模板以边界/沟槽切开图片、色块与文字；规则允许出血及留空，并在底部保留视觉休息位。属于网格规范，不是实际读者测试。",
+            "source_identity": "物理p1标HP brand identity standards / How we look and how we talk / May 2006；元数据创建2006、修改2006。",
+            "content_screening": {
+              "scope": "本次独立审查只核所列物理页与身份线索；不将来源稿作者的其他联系表页或全文文本侦察并入本审计目视范围。",
+              "round_sample_count_changed": false
+            },
+            "visual_artifact_paths": [
+              ".tmp\\commercial-art-round4\\typography\\hp\\enlarged\\p011.png"
+            ]
+          },
+          {
+            "source_id_from_path": null,
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【必看157】世界500强美国GEVI品牌系统..pdf",
+            "total_pages": 636,
+            "visually_checked_pages": [
+              318
+            ],
+            "inspection_method": "本审计人逐页查看原PDF物理页对应的整页渲染PNG（detail=original）；所列页面为独立实际目视范围。身份与日期另由本审计对PDF首页文本层、元数据核对，不将抽字当作目视。",
+            "findings": "幻灯片表格页说明可重组、改写或拆成多页，并明确示例不是规定方法；不同百分比是页内演示数据，不作GE实际统计。",
+            "source_identity": "物理p1标Revised 2001.11；PDF metadata version 3.0，创建1995/修改2002，作者字段按材料类型列机构。",
+            "content_screening": {
+              "scope": "本次独立审查只核所列物理页与身份线索；不将来源稿作者的其他联系表页或全文文本侦察并入本审计目视范围。",
+              "round_sample_count_changed": false
+            },
+            "visual_artifact_paths": [
+              ".tmp\\commercial-art-round4\\typography\\ge\\enlarged\\p318.png"
+            ]
+          },
+          {
+            "source_id_from_path": null,
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【必看187】F1-Master-品牌指南.pdf",
+            "total_pages": 205,
+            "visually_checked_pages": [
+              154
+            ],
+            "inspection_method": "本审计人逐页查看原PDF物理页对应的整页渲染PNG（detail=original）；所列页面为独立实际目视范围。身份与日期另由本审计对PDF首页文本层、元数据核对，不将抽字当作目视。",
+            "findings": "“Extreme forces / precision / control”标题配红白黑、网格和高密度块，正文自称purposefully extreme；属于品牌表现原则，不是正文可读性建议。",
+            "source_identity": "物理p1标Version 1 / December 2017 Formula 1 Brand Guidelines；metadata日期2017。",
+            "content_screening": {
+              "scope": "本次独立审查只核所列物理页与身份线索；不将来源稿作者的其他联系表页或全文文本侦察并入本审计目视范围。",
+              "round_sample_count_changed": false
+            },
+            "visual_artifact_paths": [
+              ".tmp\\commercial-art-round4\\typography\\f1\\enlarged\\p154.png"
+            ]
+          },
+          {
+            "source_id_from_path": null,
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【必看175】华为Huawei视觉识别手册2.0（134p）.pdf",
+            "total_pages": 134,
+            "visually_checked_pages": [
+              51
+            ],
+            "inspection_method": "本审计人逐页查看原PDF物理页对应的整页渲染PNG（detail=original）；所列页面为独立实际目视范围。身份与日期另由本审计对PDF首页文本层、元数据核对，不将抽字当作目视。",
+            "findings": "页面按Artificial Intelligence、E-commerce、Gaming、Smart Manufacturing标出红色线描插画；文字说明可按需求开发、送Brand Management System审批、获批后入插画库。是手册流程，现行状态未核。",
+            "source_identity": "物理p1标Huawei Visual Identity Guidelines V2.0；p2称本版替换2006指南；PDF元数据创建/修改2019。",
+            "content_screening": {
+              "scope": "本次独立审查只核所列物理页与身份线索；不将来源稿作者的其他联系表页或全文文本侦察并入本审计目视范围。",
+              "round_sample_count_changed": false
+            },
+            "visual_artifact_paths": [
+              ".tmp\\commercial-art-round4\\typography\\huawei\\enlarged\\p051.png"
+            ]
+          },
+          {
+            "source_id_from_path": null,
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【必看170】volvo沃尔沃-VIS规范.pdf",
+            "total_pages": 76,
+            "visually_checked_pages": [
+              29
+            ],
+            "inspection_method": "本审计人逐页查看原PDF物理页对应的整页渲染PNG（detail=original）；所列页面为独立实际目视范围。身份与日期另由本审计对PDF首页文本层、元数据核对，不将抽字当作目视。",
+            "findings": "四屏并列比较网页/应用以及浅色/深色主题；这是静态设备样张而非上线、兼容或可访问性测试。",
+            "source_identity": "物理p1标Experience and Identity Guideline / November 2021；PDF元数据创建/修改2021。",
+            "content_screening": {
+              "scope": "本次独立审查只核所列物理页与身份线索；不将来源稿作者的其他联系表页或全文文本侦察并入本审计目视范围。",
+              "round_sample_count_changed": false
+            },
+            "visual_artifact_paths": [
+              ".tmp\\commercial-art-round4\\typography\\volvo\\enlarged\\p029.png"
+            ]
+          },
+          {
+            "source_id_from_path": null,
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【必看200】万事达Mastercard-Foundation-Brand-2024.pdf",
+            "total_pages": 89,
+            "visually_checked_pages": [
+              61
+            ],
+            "inspection_method": "本审计人逐页查看原PDF物理页对应的整页渲染PNG（detail=original）；所列页面为独立实际目视范围。身份与日期另由本审计对PDF首页文本层、元数据核对，不将抽字当作目视。",
+            "findings": "页文建议适当委托African and/or Indigenous illustrators，避免fictional/childish/cartoonlike/caricature及图库插画；样例不能证明作者身份或表征结果。",
+            "source_identity": "物理p1标Version 4.3 / June 2023；PDF元数据创建/修改2023。",
+            "content_screening": {
+              "scope": "本次独立审查只核所列物理页与身份线索；不将来源稿作者的其他联系表页或全文文本侦察并入本审计目视范围。",
+              "round_sample_count_changed": false
+            },
+            "visual_artifact_paths": [
+              ".tmp\\commercial-art-round4\\typography\\mastercard-foundation\\enlarged\\p061.png"
+            ]
+          },
+          {
+            "source_id_from_path": "f75dee81e373145a",
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1109】始祖鸟.pdf",
+            "total_pages": 32,
+            "visually_checked_pages": [
+              13
+            ],
+            "inspection_method": "本审计人直接从原始PDF渲染指定物理页（Poppler 180dpi），打开整页PNG并实际目视；本组只记录该页，不把恢复稿的既有页面和未区分缩略/放大级别的旧笔记计入独立检查。身份页文字/元数据另用pypdf核对。",
+            "findings": "两款夹克的正面产品照各自配颜色、型号规格、特性文字及色板；商品照与性能文字并置，但非材料性能试验。",
+            "source_identity": "页脚写Corporate Sales Spring/Fall 2020；PDF元数据创建2019、修改2020。",
+            "content_screening": {
+              "scope": "本次独立审查只核所列物理页与身份线索；不将来源稿作者的其他联系表页或全文文本侦察并入本审计目视范围。",
+              "round_sample_count_changed": false
+            },
+            "visual_artifact_paths": [
+              ".tmp\\commercial-art-round4\\audit\\source-pages\\arcteryx-p013.png"
+            ]
+          },
+          {
+            "source_id_from_path": "0d97ad06360520bb",
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 652】柏林艺术大学-VI基础版.pdf",
+            "total_pages": 20,
+            "visually_checked_pages": [
+              18
+            ],
+            "inspection_method": "本审计人直接从原始PDF渲染指定物理页（Poppler 180dpi），打开整页PNG并实际目视；本组只记录该页，不把恢复稿的既有页面和未区分缩略/放大级别的旧笔记计入独立检查。身份页文字/元数据另用pypdf核对。",
+            "findings": "四张开放日海报在人物插画、蓝色几何、大型曲线和暗底彩色形体间各自变化；下方保留设计者和课程教师署名。",
+            "source_identity": "封面及内页为Universität der Künste Berlin Corporate Design Manual/Kurzversion；p2说明自2018年11月起使用展开式校标。",
+            "content_screening": {
+              "scope": "本次独立审查只核所列物理页与身份线索；不将来源稿作者的其他联系表页或全文文本侦察并入本审计目视范围。",
+              "round_sample_count_changed": false
+            },
+            "visual_artifact_paths": [
+              ".tmp\\commercial-art-round4\\audit\\source-pages\\udk-p018.png"
+            ]
+          },
+          {
+            "source_id_from_path": "7490a8530dd0e2ad",
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 853】雅高酒店accor-hotels-VI手册.pdf",
+            "total_pages": 25,
+            "visually_checked_pages": [
+              16
+            ],
+            "inspection_method": "本审计人直接从原始PDF渲染指定物理页（Poppler 180dpi），打开整页PNG并实际目视；本组只记录该页，不把恢复稿的既有页面和未区分缩略/放大级别的旧笔记计入独立检查。身份页文字/元数据另用pypdf核对。",
+            "findings": "“Feel Welcome”文本把人物使用电脑的照片解释为员工/客人之间的小型日常情境；同页写摄影者Alexis Armanet及至2018-06-02的历史使用期限。",
+            "source_identity": "物理p1标Graphic Guidelines / June 2015；身份/权利在第16页直接出现；期限只作历史条款转述。",
+            "content_screening": {
+              "scope": "本次独立审查只核所列物理页与身份线索；不将来源稿作者的其他联系表页或全文文本侦察并入本审计目视范围。",
+              "round_sample_count_changed": false
+            },
+            "visual_artifact_paths": [
+              ".tmp\\commercial-art-round4\\audit\\source-pages\\accor-p016.png"
+            ]
+          },
+          {
+            "source_id_from_path": "f1a80504b3e6fcb0",
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 884】启德品牌识别VI手册和公共创意指南.pdf",
+            "total_pages": 157,
+            "visually_checked_pages": [
+              138
+            ],
+            "inspection_method": "本审计人从原始PDF独立以Poppler 180dpi渲染物理p138并目视；随后以pypdf直接提取该物理页文字，分开记录页面像素和文字层。",
+            "findings": "独立渲染页图只显示两种紫色顶部的Hongkong Post邮筒展示稿（一个住宅楼摄影包面、一个书法图案包面）；图像本身未见Design Proposal标题。另用pypdf从同一PDF物理第138页提取到“Design Proposal | Package 2 / Post Box”和“could ... act as a platform”等文字；该标题是可提取文字层证据，不是页面像素中的可见标题。",
+            "source_identity": "PDF标题页识别为Kai Tak Brand Identity Manual and Public Creatives Guideline；第138页text layer标题为Design Proposal | Package 2，图面仅见邮筒效果图。",
+            "content_screening": {
+              "scope": "本次独立审查只核所列物理页与身份线索；不将来源稿作者的其他联系表页或全文文本侦察并入本审计目视范围。",
+              "round_sample_count_changed": false
+            },
+            "visual_artifact_paths": [
+              ".tmp\\commercial-art-round4\\audit\\source-pages\\kaitak-p138.png"
+            ]
+          }
+        ],
+        "web_sources": [
+          {
+            "url": "https://koto.com/projects/bolt",
+            "source_role": "Bolt项目年份和Koto自述工作范围；本审计只采用网页文字核身份，不作为本地指南作者身份或实现效果证据。",
+            "images_checked": [],
+            "access_limits": "文字已查；页面图像读取失败，未看外网页面像素、动画或声音。"
+          },
+          {
+            "url": "https://www.pentagram.com/work/paypal/story",
+            "source_role": "另一个较晚PayPal识别项目的团队/项目文字；与2013本地指南作者无关。",
+            "images_checked": [],
+            "access_limits": "仅查项目文字；未逐张检查外网页面图片或动画。"
+          },
+          {
+            "url": "https://www.digitaling.com/articles/986320.html",
+            "source_role": "NX念相的东边野兽项目复盘文字，用于核共同项目身份和设计意图。",
+            "images_checked": [],
+            "access_limits": "仅查文章文字，未检查嵌入项目图；不作包材清单、循环回收或认证依据。"
+          },
+          {
+            "url": "https://www.ktd.gov.hk/publiccreatives/en/what_is.html",
+            "source_role": "启德发展署对Public Creatives作为地方品牌概念及公共空间触点的官方说明。",
+            "images_checked": [],
+            "access_limits": "独立浏览网页文字；图像未核。该页描述意图/目标，不提供可读性或归属感测量。"
+          },
+          {
+            "url": "https://www.ktd.gov.hk/publiccreatives/en/creatives_in_action.html",
+            "source_role": "启德发展署列示分期公共创意项目的官方目录，用于核对围挡、医院、车站、公园目录牌等项目类型。",
+            "images_checked": [],
+            "access_limits": "独立浏览网页文字；图像未核。官方项目列表不是使用者结果评估。"
+          }
+        ],
+        "overview_manifest_review": {
+          "report": "meta/brand-vi-research/round4-investigation.md",
+          "manifest": "meta/brand-vi-research/round4-investigation.assets/source-manifest.json",
+          "manifest_local_source_count": 37,
+          "role_counts": {
+            "new_source_sample": 29,
+            "recovered_and_root_rechecked": 8
+          },
+          "duplicate_absolute_paths": [],
+          "unique_web_urls": 5,
+          "verified_alignment": "总览所写37份PDF/29份新样本/8份恢复，与来源manifest记录数量和round_role分布相符；manifest内绝对路径无重复。官方KTD网页文字已独立阅读，支持Public Creatives作为公共空间地方品牌概念以及目录中的项目类别，但图像未检查，网页仅为项目自述。",
+          "kaitak_page_138_evidence_boundary": "Physical p138 PNG shows only two mailbox mockups, no visible heading. Direct extraction from physical page 138 text layer reads “Design Proposal | Package 2”. Thus source-manifest “第138页标题为Design Proposal” should be attributed to extracted text rather than page pixels. The information article wording “第138页则是‘设计提案’” is also potentially ambiguous; clarify the evidence channel. The investigation overview itself does not repeat this title claim.",
+          "article_scope_limit": "本审计未将信息稿整体计入本人的独立审查；只为总览/来源清单交叉核对项目计数、外部KTD文字与Kai Tak p138证据通道。Root仍可独立复核信息稿其余内容。"
+        },
+        "open_limits": [
+          "本次没有测试实际导视寻路/内容理解、按钮行为/交易耗时、客户邮件客户端一致性、对比度与受众可读性、数字界面部署、产品触感/气味/性能、材料回收或酒店建成状态。",
+          "网页图片像素、视频动画与声音均未在本审计中检查。",
+          "各样本只核列出的页和身份线索；长册未通读全本。"
+        ]
+      }
+    }
+  ],
+  "totals": {
+    "local_source_files": 37,
+    "new_source_files": 29,
+    "recovered_and_rechecked_files": 8,
+    "unique_cited_web_urls": 5
+  }
+}

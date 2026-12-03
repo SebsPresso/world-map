@@ -1,0 +1,128 @@
+{
+  "cases": [
+    {
+      "width": 1440,
+      "long": false,
+      "overflow": false,
+      "outside_text": [],
+      "copy_nav_overlap": false,
+      "images_loaded": true,
+      "title_lines": [
+        1,
+        1
+      ],
+      "low_contrast_regions": [
+        {
+          "text": "World Map",
+          "minimum_ratio": 4.05,
+          "threshold": 4.5
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "long": true,
+      "overflow": false,
+      "outside_text": [],
+      "copy_nav_overlap": false,
+      "images_loaded": true,
+      "title_lines": [
+        1,
+        1
+      ],
+      "low_contrast_regions": [
+        {
+          "text": "World Map",
+          "minimum_ratio": 4.05,
+          "threshold": 4.5
+        }
+      ]
+    },
+    {
+      "width": 736,
+      "long": false,
+      "overflow": false,
+      "outside_text": [],
+      "copy_nav_overlap": false,
+      "images_loaded": true,
+      "title_lines": [
+        1,
+        1
+      ],
+      "low_contrast_regions": []
+    },
+    {
+      "width": 736,
+      "long": true,
+      "overflow": false,
+      "outside_text": [],
+      "copy_nav_overlap": false,
+      "images_loaded": true,
+      "title_lines": [
+        1,
+        1
+      ],
+      "low_contrast_regions": [
+        {
+          "text": "建立自己的理解。",
+          "minimum_ratio": 2.42,
+          "threshold": 3
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "long": false,
+      "overflow": false,
+      "outside_text": [],
+      "copy_nav_overlap": false,
+      "images_loaded": true,
+      "title_lines": [
+        1,
+        1
+      ],
+      "low_contrast_regions": []
+    },
+    {
+      "width": 390,
+      "long": true,
+      "overflow": false,
+      "outside_text": [],
+      "copy_nav_overlap": false,
+      "images_loaded": true,
+      "title_lines": [
+        1,
+        1
+      ],
+      "low_contrast_regions": []
+    },
+    {
+      "width": 320,
+      "long": false,
+      "overflow": false,
+      "outside_text": [],
+      "copy_nav_overlap": false,
+      "images_loaded": true,
+      "title_lines": [
+        1,
+        1
+      ],
+      "low_contrast_regions": []
+    },
+    {
+      "width": 320,
+      "long": true,
+      "overflow": false,
+      "outside_text": [],
+      "copy_nav_overlap": false,
+      "images_loaded": true,
+      "title_lines": [
+        1,
+        1
+      ],
+      "low_contrast_regions": []
+    }
+  ],
+  "page_errors": [],
+  "contrast_method": "Approximate: sampled background under text range rectangles; independent of antialiasing and actual glyph outlines."
+}

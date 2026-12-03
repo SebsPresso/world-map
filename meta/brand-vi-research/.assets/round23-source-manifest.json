@@ -1,0 +1,767 @@
+{
+  "schema_version": 1,
+  "date": "2026-10-12",
+  "round": 23,
+  "status": "draft",
+  "completion_status": "stage_results_library_in_progress",
+  "method": "Whole-document page-separated extraction is preparation; only the explicitly opened distributed contact sheets and individual page PNGs are registered as visual inspection. Local and historical paths remain distinct; originals and full-page cache images are not published.",
+  "reports": [
+    "meta/brand-vi-research/round23-information-breadth.md"
+  ],
+  "local_sources": [
+    {
+      "source_id_from_path": "fad2ff2e7591b36e",
+      "catalog_id": "手册VI 918",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 918】Paris-Press_Kit_Celebration_sites_04.pdf",
+      "local_absolute_path": "/Users/lisonghao/Downloads/【刘sir】1000+品牌手册阅览室/1.【总包】1000+品牌手册合集/【手册VI 918】Paris-Press_Kit_Celebration_sites_04.pdf",
+      "relative_library_path": "【手册VI 918】Paris-Press_Kit_Celebration_sites_04.pdf",
+      "total_pages": 34,
+      "local_sha256": "c0a4795d18191b1a8c3605e5d034fe97b076ed92a6272f581894f79296a2a419",
+      "byte_size": 19847386,
+      "byte_size_matches_legacy": true,
+      "page_count_matches_legacy": true,
+      "historical_hash_matches": null,
+      "role": "main_sample",
+      "review_status_before_selection": "reserved_preparation_only_not_registered_as_visual_review",
+      "round_role": "new_source_sample",
+      "round": 23,
+      "status": "draft",
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          1,
+          2,
+          3,
+          8,
+          14,
+          21,
+          27,
+          34
+        ],
+        "individually_opened_pages": [
+          17,
+          30
+        ]
+      },
+      "contact_sheet_image_path": ".tmp/commercial-art-resume/round23/fad2ff2e7591b36e/contact.jpg",
+      "enlarged_page_png_paths": [
+        ".tmp/commercial-art-resume/round23/fad2ff2e7591b36e/page-017.png",
+        ".tmp/commercial-art-resume/round23/fad2ff2e7591b36e/page-030.png"
+      ],
+      "inspection_method": "本代理实际打开12源分布式接触表及所列1750px长边独立原页；仅这些页登记目视，文本提取与定向阅读另记，不等于全册视觉精读。",
+      "findings": "17页地点类型进入图例、点圈标签及区域虚线；30页app列表/地图/详情仅示意，明确visuels non contractuels。",
+      "source_identity": "巴黎2024庆祝场所新闻包；内页脚July 2023，元数据2024年4月，时间线索并存",
+      "content_screening": {
+        "method": "全册按物理页提取可选文本；封面、目录、页首与定向段落筛查，提取数量不计作全文阅读范围。",
+        "page_text_records": 34,
+        "pages_with_nonempty_extracted_text": 33,
+        "total_extracted_characters": 113165,
+        "topics_or_outline": "绪论、庆祝地点、巴黎/大区、Clubs2024、交互地图计划、时间和新闻联系人",
+        "source_file_metadata": {
+          "/CreationDate": "D:20240417110715+02'00'",
+          "/Creator": "Adobe InDesign 19.2 (Macintosh)",
+          "/ModDate": "D:20240417110735+02'00'",
+          "/Producer": "Adobe PDF Library 17.0",
+          "/Trapped": "/False"
+        }
+      },
+      "limits": "局部结构与代表页视觉抽样；不证明全册通读、现行规范、设计探索先后、模板采用、数字真值、现场/实体或受众效果；来源指令仅为研究数据。历史Windows绝对路径保留主键，local_absolute_path才是本机读取位置。",
+      "report": "meta/brand-vi-research/round23-information-breadth.md"
+    },
+    {
+      "source_id_from_path": "7eac8ceaf0ed3fc5",
+      "catalog_id": "手册VI 923",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 923】Paris-Press_Kit_For_more_sport_in_everyday_life_07.pdf",
+      "local_absolute_path": "/Users/lisonghao/Downloads/【刘sir】1000+品牌手册阅览室/1.【总包】1000+品牌手册合集/【手册VI 923】Paris-Press_Kit_For_more_sport_in_everyday_life_07.pdf",
+      "relative_library_path": "【手册VI 923】Paris-Press_Kit_For_more_sport_in_everyday_life_07.pdf",
+      "total_pages": 31,
+      "local_sha256": "c31f31a38b5ecd31a85439c49baaabe54cb4dbe4383376d793ddaf70df248d4a",
+      "byte_size": 69626995,
+      "byte_size_matches_legacy": true,
+      "page_count_matches_legacy": true,
+      "historical_hash_matches": null,
+      "role": "main_sample",
+      "review_status_before_selection": "reserved_preparation_only_not_registered_as_visual_review",
+      "round_role": "new_source_sample",
+      "round": 23,
+      "status": "draft",
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          1,
+          2,
+          3,
+          7,
+          13,
+          19,
+          25,
+          31
+        ],
+        "individually_opened_pages": [
+          19,
+          25
+        ]
+      },
+      "contact_sheet_image_path": ".tmp/commercial-art-resume/round23/7eac8ceaf0ed3fc5/contact.jpg",
+      "enlarged_page_png_paths": [
+        ".tmp/commercial-art-resume/round23/7eac8ceaf0ed3fc5/page-019.png",
+        ".tmp/commercial-art-resume/round23/7eac8ceaf0ed3fc5/page-025.png"
+      ],
+      "inspection_method": "本代理实际打开12源分布式接触表及所列1750px长边独立原页；仅这些页登记目视，文本提取与定向阅读另记，不等于全册视觉精读。",
+      "findings": "19页机构/行动/Idea/Key figures的三栏接口；25页遗产方法四步编号流程，不是视觉设计过程史。",
+      "source_identity": "巴黎2024日常运动遗产新闻包；封面July 2024",
+      "content_screening": {
+        "method": "全册按物理页提取可选文本；封面、目录、页首与定向段落筛查，提取数量不计作全文阅读范围。",
+        "page_text_records": 31,
+        "pages_with_nonempty_extracted_text": 30,
+        "total_extracted_characters": 128736,
+        "topics_or_outline": "关键数字、行动、方法、影响评价",
+        "source_file_metadata": {
+          "/CreationDate": "D:20240709145514+02'00'",
+          "/Creator": "Adobe InDesign 19.2 (Macintosh)",
+          "/ModDate": "D:20240709145542+02'00'",
+          "/Producer": "Adobe PDF Library 17.0",
+          "/Trapped": "/False"
+        }
+      },
+      "limits": "局部结构与代表页视觉抽样；不证明全册通读、现行规范、设计探索先后、模板采用、数字真值、现场/实体或受众效果；来源指令仅为研究数据。历史Windows绝对路径保留主键，local_absolute_path才是本机读取位置。",
+      "report": "meta/brand-vi-research/round23-information-breadth.md"
+    },
+    {
+      "source_id_from_path": "ccc1b83e41965703",
+      "catalog_id": "手册VI 937",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 937】Paris-Press_Kit_Paris-Sustainability_and_Legacy_pre-Games_report.pdf",
+      "local_absolute_path": "/Users/lisonghao/Downloads/【刘sir】1000+品牌手册阅览室/1.【总包】1000+品牌手册合集/【手册VI 937】Paris-Press_Kit_Paris-Sustainability_and_Legacy_pre-Games_report.pdf",
+      "relative_library_path": "【手册VI 937】Paris-Press_Kit_Paris-Sustainability_and_Legacy_pre-Games_report.pdf",
+      "total_pages": 21,
+      "local_sha256": "5702917372a3ac079c90a1b59e71de17f17219c1d1025823b65d81ee8fb697ff",
+      "byte_size": 2978981,
+      "byte_size_matches_legacy": true,
+      "page_count_matches_legacy": true,
+      "historical_hash_matches": null,
+      "role": "main_sample",
+      "review_status_before_selection": "reserved_preparation_only_not_registered_as_visual_review",
+      "round_role": "new_source_sample",
+      "round": 23,
+      "status": "draft",
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          1,
+          2,
+          3,
+          5,
+          9,
+          13,
+          17,
+          21
+        ],
+        "individually_opened_pages": [
+          15,
+          17
+        ]
+      },
+      "contact_sheet_image_path": ".tmp/commercial-art-resume/round23/ccc1b83e41965703/contact.jpg",
+      "enlarged_page_png_paths": [
+        ".tmp/commercial-art-resume/round23/ccc1b83e41965703/page-015.png",
+        ".tmp/commercial-art-resume/round23/ccc1b83e41965703/page-017.png"
+      ],
+      "inspection_method": "本代理实际打开12源分布式接触表及所列1750px长边独立原页；仅这些页登记目视，文本提取与定向阅读另记，不等于全册视觉精读。",
+      "findings": "15页工具列表/日期标注数字/场景照片分区；17页领域饼图与经济情景、区域和时间说明分开，未核验研究数据。",
+      "source_identity": "巴黎2024可持续与遗产赛前报告摘要；封面May 2024，元数据2024年6月",
+      "content_screening": {
+        "method": "全册按物理页提取可选文本；封面、目录、页首与定向段落筛查，提取数量不计作全文阅读范围。",
+        "page_text_records": 21,
+        "pages_with_nonempty_extracted_text": 20,
+        "total_extracted_characters": 224384,
+        "topics_or_outline": "责任、方法、减少使用、改进、共享遗产和伙伴",
+        "source_file_metadata": {
+          "/CreationDate": "D:20240614115302+02'00'",
+          "/Creator": "Adobe InDesign 19.4 (Macintosh)",
+          "/Trapped": "/False",
+          "/Producer": "iLovePDF",
+          "/ModDate": "D:20240614130624Z"
+        }
+      },
+      "limits": "局部结构与代表页视觉抽样；不证明全册通读、现行规范、设计探索先后、模板采用、数字真值、现场/实体或受众效果；来源指令仅为研究数据。历史Windows绝对路径保留主键，local_absolute_path才是本机读取位置。",
+      "report": "meta/brand-vi-research/round23-information-breadth.md"
+    },
+    {
+      "source_id_from_path": "54eb6282969b0bed",
+      "catalog_id": "手册VI 467",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 467】Paris Olympic.pdf",
+      "local_absolute_path": "/Users/lisonghao/Downloads/【刘sir】1000+品牌手册阅览室/1.【总包】1000+品牌手册合集/【手册VI 467】Paris Olympic.pdf",
+      "relative_library_path": "【手册VI 467】Paris Olympic.pdf",
+      "total_pages": 28,
+      "local_sha256": "8a33391645f468e7acd5308bd16236c5d91d98acd3525c54a999beb7f98a7002",
+      "byte_size": 8263898,
+      "byte_size_matches_legacy": true,
+      "page_count_matches_legacy": true,
+      "historical_hash_matches": null,
+      "role": "main_sample",
+      "review_status_before_selection": "reserved_preparation_only_not_registered_as_visual_review",
+      "round_role": "new_source_sample",
+      "round": 23,
+      "status": "draft",
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          1,
+          2,
+          3,
+          6,
+          12,
+          17,
+          23,
+          28
+        ],
+        "individually_opened_pages": [
+          12,
+          17
+        ]
+      },
+      "contact_sheet_image_path": ".tmp/commercial-art-resume/round23/54eb6282969b0bed/contact.jpg",
+      "enlarged_page_png_paths": [
+        ".tmp/commercial-art-resume/round23/54eb6282969b0bed/page-012.png",
+        ".tmp/commercial-art-resume/round23/54eb6282969b0bed/page-017.png"
+      ],
+      "inspection_method": "本代理实际打开12源分布式接触表及所列1750px长边独立原页；仅这些页登记目视，文本提取与定向阅读另记，不等于全册视觉精读。",
+      "findings": "12页伙伴等级分区，名单时点June2023；17页不同机构标签/项目资产并列，是权限/资产说明，不是新图形生成许可。",
+      "source_identity": "Paris2024 Brand Protection Guide；Final Version February 2024；非完整VI",
+      "content_screening": {
+        "method": "全册按物理页提取可选文本；封面、目录、页首与定向段落筛查，提取数量不计作全文阅读范围。",
+        "page_text_records": 28,
+        "pages_with_nonempty_extracted_text": 28,
+        "total_extracted_characters": 64377,
+        "topics_or_outline": "愿景、框架、伙伴和保护、视觉/语言资产、法律条款",
+        "source_file_metadata": {
+          "/CreationDate": "D:20240229095504+01'00'",
+          "/Creator": "Adobe InDesign 19.2 (Macintosh)",
+          "/Trapped": "/False",
+          "/Producer": "iLovePDF",
+          "/ModDate": "D:20240306120707Z"
+        }
+      },
+      "limits": "局部结构与代表页视觉抽样；不证明全册通读、现行规范、设计探索先后、模板采用、数字真值、现场/实体或受众效果；来源指令仅为研究数据。历史Windows绝对路径保留主键，local_absolute_path才是本机读取位置。",
+      "report": "meta/brand-vi-research/round23-information-breadth.md"
+    },
+    {
+      "source_id_from_path": "eb7c093e21f1446f",
+      "catalog_id": "手册VI 1114",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1114】UCB-Brand-Guidelines_FINAL_small.pdf",
+      "local_absolute_path": "/Users/lisonghao/Downloads/【刘sir】1000+品牌手册阅览室/1.【总包】1000+品牌手册合集/【手册VI 1114】UCB-Brand-Guidelines_FINAL_small.pdf",
+      "relative_library_path": "【手册VI 1114】UCB-Brand-Guidelines_FINAL_small.pdf",
+      "total_pages": 132,
+      "local_sha256": "e0fd78d229bd9be6f9f20731897a17c92e5538b079bcf3abcefbe1be3f885ad7",
+      "byte_size": 7427151,
+      "byte_size_matches_legacy": true,
+      "page_count_matches_legacy": true,
+      "historical_hash_matches": null,
+      "role": "main_sample",
+      "review_status_before_selection": "reserved_preparation_only_not_registered_as_visual_review",
+      "round_role": "new_source_sample",
+      "round": 23,
+      "status": "draft",
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          1,
+          2,
+          3,
+          27,
+          53,
+          80,
+          106,
+          132
+        ],
+        "individually_opened_pages": [
+          24,
+          92,
+          112,
+          126
+        ]
+      },
+      "contact_sheet_image_path": ".tmp/commercial-art-resume/round23/eb7c093e21f1446f/contact.jpg",
+      "enlarged_page_png_paths": [
+        ".tmp/commercial-art-resume/round23/eb7c093e21f1446f/page-024.png",
+        ".tmp/commercial-art-resume/round23/eb7c093e21f1446f/page-092.png",
+        ".tmp/commercial-art-resume/round23/eb7c093e21f1446f/page-112.png",
+        ".tmp/commercial-art-resume/round23/eb7c093e21f1446f/page-126.png"
+      ],
+      "inspection_method": "本代理实际打开12源分布式接触表及所列1750px长边独立原页；仅这些页登记目视，文本提取与定向阅读另记，不等于全册视觉精读。",
+      "findings": "24页简报连接受众/证据/行动与表达光谱；92页技能等级和单件图形许可；112/126页Sample assignment及Before，只支持局部改造示范。",
+      "source_identity": "UC Berkeley Brand Guidelines；校传播办公室出版；January2013开篇信，PDF元数据2016年",
+      "content_screening": {
+        "method": "全册按物理页提取可选文本；封面、目录、页首与定向段落筛查，提取数量不计作全文阅读范围。",
+        "page_text_records": 132,
+        "pages_with_nonempty_extracted_text": 131,
+        "total_extracted_characters": 143092,
+        "topics_or_outline": "战略/简报、标志/印章/Cal、色彩、字体、摄影、图形及出版/数字样稿",
+        "source_file_metadata": {
+          "/CreationDate": "D:20160401142105-07'00'",
+          "/Creator": "Adobe InDesign CC 2014 (Macintosh)",
+          "/ModDate": "D:20160401142200-07'00'",
+          "/Producer": "Adobe PDF Library 11.0",
+          "/Trapped": "/False"
+        }
+      },
+      "limits": "局部结构与代表页视觉抽样；不证明全册通读、现行规范、设计探索先后、模板采用、数字真值、现场/实体或受众效果；来源指令仅为研究数据。历史Windows绝对路径保留主键，local_absolute_path才是本机读取位置。",
+      "report": "meta/brand-vi-research/round23-information-breadth.md"
+    },
+    {
+      "source_id_from_path": "d9193cadce88c8c1",
+      "catalog_id": "手册VI 559",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 559】Creighton_BrandGuidelines_V10.pdf",
+      "local_absolute_path": "/Users/lisonghao/Downloads/【刘sir】1000+品牌手册阅览室/1.【总包】1000+品牌手册合集/【手册VI 559】Creighton_BrandGuidelines_V10.pdf",
+      "relative_library_path": "【手册VI 559】Creighton_BrandGuidelines_V10.pdf",
+      "total_pages": 44,
+      "local_sha256": "ee5bfa705fc5d785cc242a36d57e66937fdd21f8abf6a935a581b0ed553aae96",
+      "byte_size": 6086978,
+      "byte_size_matches_legacy": true,
+      "page_count_matches_legacy": true,
+      "historical_hash_matches": null,
+      "role": "main_sample",
+      "review_status_before_selection": "reserved_preparation_only_not_registered_as_visual_review",
+      "round_role": "new_source_sample",
+      "round": 23,
+      "status": "draft",
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          1,
+          2,
+          3,
+          10,
+          18,
+          27,
+          35,
+          44
+        ],
+        "individually_opened_pages": [
+          13,
+          37
+        ]
+      },
+      "contact_sheet_image_path": ".tmp/commercial-art-resume/round23/d9193cadce88c8c1/contact.jpg",
+      "enlarged_page_png_paths": [
+        ".tmp/commercial-art-resume/round23/d9193cadce88c8c1/page-013.png",
+        ".tmp/commercial-art-resume/round23/d9193cadce88c8c1/page-037.png"
+      ],
+      "inspection_method": "本代理实际打开12源分布式接触表及所列1750px长边独立原页；仅这些页登记目视，文本提取与定向阅读另记，不等于全册视觉精读。",
+      "findings": "13页照片有无改变标题人称；37页底色/渐变/旋转/Multiply20–30%及避标题切线，支持可操作规范，不是探索日志。",
+      "source_identity": "Creighton Brand Guidelines Version10；元数据2015年，有sucaifu水印，原始发布链未核",
+      "content_screening": {
+        "method": "全册按物理页提取可选文本；封面、目录、页首与定向段落筛查，提取数量不计作全文阅读范围。",
+        "page_text_records": 44,
+        "pages_with_nonempty_extracted_text": 44,
+        "total_extracted_characters": 57231,
+        "topics_or_outline": "受众、Promise/性格、MoreThan语气、标题、识别、摄影、facet及应用",
+        "source_file_metadata": {
+          "/CreationDate": "D:20150610152252-05'00'",
+          "/Creator": "Adobe InDesign CC 2014 (Macintosh)",
+          "/ModDate": "D:20150722225710+08'00'",
+          "/Producer": "Adobe PDF Library 11.0",
+          "/Trapped": "/False"
+        }
+      },
+      "limits": "局部结构与代表页视觉抽样；不证明全册通读、现行规范、设计探索先后、模板采用、数字真值、现场/实体或受众效果；来源指令仅为研究数据。历史Windows绝对路径保留主键，local_absolute_path才是本机读取位置。",
+      "report": "meta/brand-vi-research/round23-information-breadth.md"
+    },
+    {
+      "source_id_from_path": "8cff6b2549fe93c0",
+      "catalog_id": "手册VI 463",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 463】Mustangs_StyleGuide_FNL_REV_June.pdf",
+      "local_absolute_path": "/Users/lisonghao/Downloads/【刘sir】1000+品牌手册阅览室/1.【总包】1000+品牌手册合集/【手册VI 463】Mustangs_StyleGuide_FNL_REV_June.pdf",
+      "relative_library_path": "【手册VI 463】Mustangs_StyleGuide_FNL_REV_June.pdf",
+      "total_pages": 24,
+      "local_sha256": "048d30f6a8bb67d2ae5647a86bc3d4a02e6a0a17b786b625e1c051c0b5c62813",
+      "byte_size": 10215751,
+      "byte_size_matches_legacy": true,
+      "page_count_matches_legacy": true,
+      "historical_hash_matches": null,
+      "role": "main_sample",
+      "review_status_before_selection": "reserved_preparation_only_not_registered_as_visual_review",
+      "round_role": "new_source_sample",
+      "round": 23,
+      "status": "draft",
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          1,
+          2,
+          3,
+          6,
+          10,
+          15,
+          19,
+          24
+        ],
+        "individually_opened_pages": [
+          14,
+          20
+        ]
+      },
+      "contact_sheet_image_path": ".tmp/commercial-art-resume/round23/8cff6b2549fe93c0/contact.jpg",
+      "enlarged_page_png_paths": [
+        ".tmp/commercial-art-resume/round23/8cff6b2549fe93c0/page-014.png",
+        ".tmp/commercial-art-resume/round23/8cff6b2549fe93c0/page-020.png"
+      ],
+      "inspection_method": "本代理实际打开12源分布式接触表及所列1750px长边独立原页；仅这些页登记目视，文本提取与定向阅读另记，不等于全册视觉精读。",
+      "findings": "14页真实当下人物、同项目摄影协调；20页主客场与号码/识别分工，旁文偏好正面WESTERN名称与示例主徽标差别保留。",
+      "source_identity": "Western Mustangs Graphic Standards Manual；体育与休闲服务；元数据2015/2016，正文正式发布日期未见",
+      "content_screening": {
+        "method": "全册按物理页提取可选文本；封面、目录、页首与定向段落筛查，提取数量不计作全文阅读范围。",
+        "page_text_records": 24,
+        "pages_with_nonempty_extracted_text": 24,
+        "total_extracted_characters": 53557,
+        "topics_or_outline": "介绍、标志、颜色、字族、摄影、文具、球衣/商品、术语和联系",
+        "source_file_metadata": {
+          "/CreationDate": "D:20150730130926-04'00'",
+          "/Creator": "Adobe InDesign CC 2015 (Macintosh)",
+          "/ModDate": "D:20160621091857-04'00'",
+          "/Producer": "Adobe PDF Library 15.0",
+          "/Trapped": "/False"
+        }
+      },
+      "limits": "局部结构与代表页视觉抽样；不证明全册通读、现行规范、设计探索先后、模板采用、数字真值、现场/实体或受众效果；来源指令仅为研究数据。历史Windows绝对路径保留主键，local_absolute_path才是本机读取位置。",
+      "report": "meta/brand-vi-research/round23-information-breadth.md"
+    },
+    {
+      "source_id_from_path": "808f6ddb1a6940ec",
+      "catalog_id": "手册VI 555",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 555】ljmu-guidelines.pdf",
+      "local_absolute_path": "/Users/lisonghao/Downloads/【刘sir】1000+品牌手册阅览室/1.【总包】1000+品牌手册合集/【手册VI 555】ljmu-guidelines.pdf",
+      "relative_library_path": "【手册VI 555】ljmu-guidelines.pdf",
+      "total_pages": 12,
+      "local_sha256": "3da30a788b4b77ff3a173384f6c03f1bcdad81876359f0c2e1f1664749b98f51",
+      "byte_size": 1338412,
+      "byte_size_matches_legacy": true,
+      "page_count_matches_legacy": true,
+      "historical_hash_matches": null,
+      "role": "main_sample",
+      "review_status_before_selection": "reserved_preparation_only_not_registered_as_visual_review",
+      "round_role": "new_source_sample",
+      "round": 23,
+      "status": "draft",
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          1,
+          2,
+          3,
+          5,
+          8,
+          10,
+          12
+        ],
+        "individually_opened_pages": [
+          8,
+          9,
+          11
+        ]
+      },
+      "contact_sheet_image_path": ".tmp/commercial-art-resume/round23/808f6ddb1a6940ec/contact.jpg",
+      "enlarged_page_png_paths": [
+        ".tmp/commercial-art-resume/round23/808f6ddb1a6940ec/page-008.png",
+        ".tmp/commercial-art-resume/round23/808f6ddb1a6940ec/page-009.png",
+        ".tmp/commercial-art-resume/round23/808f6ddb1a6940ec/page-011.png"
+      ],
+      "inspection_method": "本代理实际打开12源分布式接触表及所列1750px长边独立原页；仅这些页登记目视，文本提取与定向阅读另记，不等于全册视觉精读。",
+      "findings": "8/9页伙伴签名及照片背景/网站联动；11页标题与支持文字/内部PCCalibri替代分工；设备样图不是响应算法。",
+      "source_identity": "LJMU Brand Guidelines for Partner Institutions；Oct2020；伙伴局部指南",
+      "content_screening": {
+        "method": "全册按物理页提取可选文本；封面、目录、页首与定向段落筛查，提取数量不计作全文阅读范围。",
+        "page_text_records": 12,
+        "pages_with_nonempty_extracted_text": 12,
+        "total_extracted_characters": 9412,
+        "topics_or_outline": "品牌主张、签名/留白/尺寸、伙伴、印刷/网页、颜色、文字和联系人",
+        "source_file_metadata": {
+          "/CreationDate": "D:20200617095232+01'00'",
+          "/Creator": "Adobe InDesign 15.0 (Macintosh)",
+          "/ModDate": "D:20201020123158+01'00'",
+          "/Producer": "Adobe PDF Library 15.0",
+          "/Trapped": "/False"
+        }
+      },
+      "limits": "局部结构与代表页视觉抽样；不证明全册通读、现行规范、设计探索先后、模板采用、数字真值、现场/实体或受众效果；来源指令仅为研究数据。历史Windows绝对路径保留主键，local_absolute_path才是本机读取位置。",
+      "report": "meta/brand-vi-research/round23-information-breadth.md"
+    },
+    {
+      "source_id_from_path": "a8c7b92b04cb0a42",
+      "catalog_id": "手册VI 546",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 546】G20 印度尼西亚Indonesia_VI手册.pdf",
+      "local_absolute_path": "/Users/lisonghao/Downloads/【刘sir】1000+品牌手册阅览室/1.【总包】1000+品牌手册合集/【手册VI 546】G20 印度尼西亚Indonesia_VI手册.pdf",
+      "relative_library_path": "【手册VI 546】G20 印度尼西亚Indonesia_VI手册.pdf",
+      "total_pages": 173,
+      "local_sha256": "c0c1f7d35cda908c090f4e783f168c42856f8b3c3f01be6dc4d118b92b4a97cb",
+      "byte_size": 28636582,
+      "byte_size_matches_legacy": true,
+      "page_count_matches_legacy": true,
+      "historical_hash_matches": null,
+      "role": "main_sample",
+      "review_status_before_selection": "reserved_preparation_only_not_registered_as_visual_review",
+      "round_role": "new_source_sample",
+      "round": 23,
+      "status": "draft",
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          1,
+          2,
+          3,
+          35,
+          70,
+          104,
+          139,
+          173
+        ],
+        "individually_opened_pages": [
+          47,
+          61,
+          62,
+          131
+        ]
+      },
+      "contact_sheet_image_path": ".tmp/commercial-art-resume/round23/a8c7b92b04cb0a42/contact.jpg",
+      "enlarged_page_png_paths": [
+        ".tmp/commercial-art-resume/round23/a8c7b92b04cb0a42/page-047.png",
+        ".tmp/commercial-art-resume/round23/a8c7b92b04cb0a42/page-061.png",
+        ".tmp/commercial-art-resume/round23/a8c7b92b04cb0a42/page-062.png",
+        ".tmp/commercial-art-resume/round23/a8c7b92b04cb0a42/page-131.png"
+      ],
+      "inspection_method": "本代理实际打开12源分布式接触表及所列1750px长边独立原页；仅这些页登记目视，文本提取与定向阅读另记，不等于全册视觉精读。",
+      "findings": "47页标志红蓝与日出渐变解释；61/62页单标和山背景分支；131页四组别人物模板含JohnDoe/LoremIpsum，非采用名单。",
+      "source_identity": "G20 Indonesia2022 Graphic Standard Manual；封面署ADGI；元数据2022年3月",
+      "content_screening": {
+        "method": "全册按物理页提取可选文本；封面、目录、页首与定向段落筛查，提取数量不计作全文阅读范围。",
+        "page_text_records": 173,
+        "pages_with_nonempty_extracted_text": 171,
+        "total_extracted_characters": 162177,
+        "topics_or_outline": "主题/文化解释、标志、视觉、子品牌/伙伴、背景和glyph、模板、数字/事件/商品/车辆",
+        "source_file_metadata": {
+          "/CreationDate": "D:20220302163247+07'00'",
+          "/Creator": "Adobe InDesign 16.4 (Macintosh)",
+          "/Trapped": "/False",
+          "/Producer": "iLovePDF",
+          "/ModDate": "D:20220321204533Z"
+        }
+      },
+      "limits": "局部结构与代表页视觉抽样；不证明全册通读、现行规范、设计探索先后、模板采用、数字真值、现场/实体或受众效果；来源指令仅为研究数据。历史Windows绝对路径保留主键，local_absolute_path才是本机读取位置。",
+      "report": "meta/brand-vi-research/round23-information-breadth.md"
+    },
+    {
+      "source_id_from_path": "b39166459a4886e2",
+      "catalog_id": "手册VI 685",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 685】卡塔尔航空Qatar AIRWAYS品牌VI手册.pdf",
+      "local_absolute_path": "/Users/lisonghao/Downloads/【刘sir】1000+品牌手册阅览室/1.【总包】1000+品牌手册合集/【手册VI 685】卡塔尔航空Qatar AIRWAYS品牌VI手册.pdf",
+      "relative_library_path": "【手册VI 685】卡塔尔航空Qatar AIRWAYS品牌VI手册.pdf",
+      "total_pages": 45,
+      "local_sha256": "c758a0aa4e1ec81a71cfdc73eefc45cad3ad5d9dac513f230db47a2aff3265bb",
+      "byte_size": 3384115,
+      "byte_size_matches_legacy": true,
+      "page_count_matches_legacy": true,
+      "historical_hash_matches": null,
+      "role": "main_sample",
+      "review_status_before_selection": "reserved_preparation_only_not_registered_as_visual_review",
+      "round_role": "new_source_sample",
+      "round": 23,
+      "status": "draft",
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          1,
+          2,
+          3,
+          10,
+          19,
+          27,
+          36,
+          45
+        ],
+        "individually_opened_pages": [
+          13,
+          43
+        ]
+      },
+      "contact_sheet_image_path": ".tmp/commercial-art-resume/round23/b39166459a4886e2/contact.jpg",
+      "enlarged_page_png_paths": [
+        ".tmp/commercial-art-resume/round23/b39166459a4886e2/page-013.png",
+        ".tmp/commercial-art-resume/round23/b39166459a4886e2/page-043.png"
+      ],
+      "inspection_method": "本代理实际打开12源分布式接触表及所列1750px长边独立原页；仅这些页登记目视，文本提取与定向阅读另记，不等于全册视觉精读。",
+      "findings": "13页联盟共线与极窄竖幅条件；43页模块拼接避免双线粗缝；片段未覆盖完整广告/户外或航空体验规则。",
+      "source_identity": "Qatar Airways Visual Style Guide第1章Brand elements；Updated June2016，修改元数据2021年",
+      "content_screening": {
+        "method": "全册按物理页提取可选文本；封面、目录、页首与定向段落筛查，提取数量不计作全文阅读范围。",
+        "page_text_records": 45,
+        "pages_with_nonempty_extracted_text": 45,
+        "total_extracted_characters": 48665,
+        "topics_or_outline": "公司标志/oneworld/口号/数字签名、色彩/字体、motif/ribbon/wave",
+        "source_file_metadata": {
+          "/CreationDate": "D:20160621095440+03'00'",
+          "/Creator": "Adobe InDesign CC 2015 (Macintosh)",
+          "/ModDate": "D:20210107131044+03'00'",
+          "/Producer": "Adobe PDF Library 15.0",
+          "/Trapped": "/False"
+        }
+      },
+      "limits": "局部结构与代表页视觉抽样；不证明全册通读、现行规范、设计探索先后、模板采用、数字真值、现场/实体或受众效果；来源指令仅为研究数据。历史Windows绝对路径保留主键，local_absolute_path才是本机读取位置。",
+      "report": "meta/brand-vi-research/round23-information-breadth.md"
+    },
+    {
+      "source_id_from_path": "46a836a66d1a314f",
+      "catalog_id": "手册VI 713",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 713】Volvo-Dealer_Edition-CN.pdf",
+      "local_absolute_path": "/Users/lisonghao/Downloads/【刘sir】1000+品牌手册阅览室/1.【总包】1000+品牌手册合集/【手册VI 713】Volvo-Dealer_Edition-CN.pdf",
+      "relative_library_path": "【手册VI 713】Volvo-Dealer_Edition-CN.pdf",
+      "total_pages": 95,
+      "local_sha256": "396b63af8ec283cca25e06d8823d9476597ff670d3df8340bcacb0c1e35c16ec",
+      "byte_size": 33322391,
+      "byte_size_matches_legacy": true,
+      "page_count_matches_legacy": true,
+      "historical_hash_matches": null,
+      "role": "main_sample",
+      "review_status_before_selection": "reserved_preparation_only_not_registered_as_visual_review",
+      "round_role": "new_source_sample",
+      "round": 23,
+      "status": "draft",
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          1,
+          2,
+          3,
+          20,
+          39,
+          57,
+          76,
+          95
+        ],
+        "individually_opened_pages": [
+          44,
+          78
+        ]
+      },
+      "contact_sheet_image_path": ".tmp/commercial-art-resume/round23/46a836a66d1a314f/contact.jpg",
+      "enlarged_page_png_paths": [
+        ".tmp/commercial-art-resume/round23/46a836a66d1a314f/page-044.png",
+        ".tmp/commercial-art-resume/round23/46a836a66d1a314f/page-078.png"
+      ],
+      "inspection_method": "本代理实际打开12源分布式接触表及所列1750px长边独立原页；仅这些页登记目视，文本提取与定向阅读另记，不等于全册视觉精读。",
+      "findings": "44页经销商专用区/身份说明与统一产品内容责任；78页业务实体/空间决定子牌、塔架、方向牌与互塞标志禁用。",
+      "source_identity": "沃尔沃品牌体验与标识指南；2021年9月经销商版，集团业务语境",
+      "content_screening": {
+        "method": "全册按物理页提取可选文本；封面、目录、页首与定向段落筛查，提取数量不计作全文阅读范围。",
+        "page_text_records": 95,
+        "pages_with_nonempty_extracted_text": 95,
+        "total_extracted_characters": 488936,
+        "topics_or_outline": "核心/探索、资产、影像/语言/UX、营销/文具、活动、室内/外部标牌、数字渠道",
+        "source_file_metadata": {
+          "/CreationDate": "D:20211101171444+05'30'",
+          "/Creator": "Adobe InDesign 16.4 (Windows)",
+          "/ModDate": "D:20211103110354+01'00'",
+          "/Producer": "Adobe PDF Library 16.0",
+          "/Trapped": "/False"
+        }
+      },
+      "limits": "局部结构与代表页视觉抽样；不证明全册通读、现行规范、设计探索先后、模板采用、数字真值、现场/实体或受众效果；来源指令仅为研究数据。历史Windows绝对路径保留主键，local_absolute_path才是本机读取位置。",
+      "report": "meta/brand-vi-research/round23-information-breadth.md"
+    },
+    {
+      "source_id_from_path": "a2e835ef1e7d7d5c",
+      "catalog_id": "手册VI 1113",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1113】品牌手册丨大唐不夜城.pdf",
+      "local_absolute_path": "/Users/lisonghao/Downloads/【刘sir】1000+品牌手册阅览室/1.【总包】1000+品牌手册合集/【手册VI 1113】品牌手册丨大唐不夜城.pdf",
+      "relative_library_path": "【手册VI 1113】品牌手册丨大唐不夜城.pdf",
+      "total_pages": 119,
+      "local_sha256": "d03c648bc2f0f51012e472ea53d6307260aecafa85a12ef099de47192314f37b",
+      "byte_size": 50076768,
+      "byte_size_matches_legacy": true,
+      "page_count_matches_legacy": true,
+      "historical_hash_matches": null,
+      "role": "main_sample",
+      "review_status_before_selection": "reserved_preparation_only_not_registered_as_visual_review",
+      "round_role": "new_source_sample",
+      "round": 23,
+      "status": "draft",
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          1,
+          2,
+          3,
+          25,
+          48,
+          72,
+          95,
+          119
+        ],
+        "individually_opened_pages": [
+          14,
+          15,
+          19
+        ]
+      },
+      "contact_sheet_image_path": ".tmp/commercial-art-resume/round23/a2e835ef1e7d7d5c/contact.jpg",
+      "enlarged_page_png_paths": [
+        ".tmp/commercial-art-resume/round23/a2e835ef1e7d7d5c/page-014.png",
+        ".tmp/commercial-art-resume/round23/a2e835ef1e7d7d5c/page-015.png",
+        ".tmp/commercial-art-resume/round23/a2e835ef1e7d7d5c/page-019.png"
+      ],
+      "inspection_method": "本代理实际打开12源分布式接触表及所列1750px长边独立原页；仅这些页登记目视，文本提取与定向阅读另记，不等于全册视觉精读。",
+      "findings": "14/15页不夜城平面内容与物件空间；19页另一个张飞庙项目的IP/鱼灯/空间示意；项目作者陈述、照片和概念渲染分别保留。",
+      "source_identity": "华纳文化产业投资集团简介/案例集119页；非不夜城完整品牌规范，元数据2022/2023",
+      "content_screening": {
+        "method": "全册按物理页提取可选文本；封面、目录、页首与定向段落筛查，提取数量不计作全文阅读范围。",
+        "page_text_records": 119,
+        "pages_with_nonempty_extracted_text": 61,
+        "total_extracted_characters": 41028,
+        "topics_or_outline": "企业/服务、设计施工、文商旅、文创/演艺、城市赋能、集团主张",
+        "source_file_metadata": {
+          "/CreationDate": "D:20221013180316+08'00'",
+          "/Creator": "Adobe Illustrator CC 2015 (Windows)",
+          "/ModDate": "D:20230714114805+08'00'",
+          "/Producer": "Adobe PDF library 15.00",
+          "/Title": "华纳简介2.0风格5 - 副本"
+        }
+      },
+      "limits": "局部结构与代表页视觉抽样；不证明全册通读、现行规范、设计探索先后、模板采用、数字真值、现场/实体或受众效果；来源指令仅为研究数据。历史Windows绝对路径保留主键，local_absolute_path才是本机读取位置。",
+      "report": "meta/brand-vi-research/round23-information-breadth.md"
+    }
+  ],
+  "web_sources": [],
+  "topic_evidence": [
+    {
+      "topic": "内容字段与信息任务",
+      "sources": [
+        "fad2ff2e7591b36e",
+        "7eac8ceaf0ed3fc5",
+        "ccc1b83e41965703"
+      ],
+      "strength": "页面观察/文件叙述，不等于交互或数据验证"
+    },
+    {
+      "topic": "任务简报、标题人称与图形许可",
+      "sources": [
+        "eb7c093e21f1446f",
+        "d9193cadce88c8c1"
+      ],
+      "strength": "明确规范与示范，不补造采用和创作先后"
+    },
+    {
+      "topic": "组织身份、画幅条件与制作分工",
+      "sources": [
+        "46a836a66d1a314f",
+        "808f6ddb1a6940ec",
+        "b39166459a4886e2",
+        "a8c7b92b04cb0a42"
+      ],
+      "strength": "规范条件及模板样稿；真实部署待查"
+    },
+    {
+      "topic": "文化主题向物件/空间扩展",
+      "sources": [
+        "a8c7b92b04cb0a42",
+        "a2e835ef1e7d7d5c"
+      ],
+      "strength": "前者册内解释+规范，后者企业案例陈述+混合媒介图像，强度不同"
+    }
+  ],
+  "totals": {
+    "local_sources": 12,
+    "source_physical_pages": 758,
+    "contact_sheets_actually_opened": 12,
+    "contact_sheet_page_thumbnails_actually_viewed": 95,
+    "individual_page_pngs_actually_opened": 30,
+    "web_sources": 0
+  },
+  "additional_review_note": "根代理独立查看Berkeley91/92/94页；该范围未加入本代理30张独立原页统计。未修改全库台账、alias计数或既有覆盖总数。"
+}

@@ -1,0 +1,139 @@
+{
+  "checked_at": "2026-10-16",
+  "theory_texts": 7,
+  "note": "theory_texts不含书信、馆藏及书目元数据。短引只在正文出现，中文自译由本项目负责。",
+  "sources": [
+    {
+      "id": "wertheimer",
+      "author": "Max Wertheimer",
+      "title": "Laws of Organization in Perceptual Forms",
+      "edition_or_date": "1923；所读英译1938",
+      "url": "https://psychclassics.yorku.ca/Wertheimer/Forms/forms.htm",
+      "read_scope": "第I—III、VII节及相邻段落",
+      "adopted": "接近、相似、方向与因素竞争；整体简洁",
+      "boundary": "知觉组织的分析不独自给出审美排名或品牌辨认效果",
+      "main_location": "aesthetics/form-organization-expression.md"
+    },
+    {
+      "id": "arnheim",
+      "author": "Rudolf Arnheim",
+      "title": "Gestalt and Art",
+      "edition_or_date": "1943",
+      "url": "https://web.sbu.edu/theology/bychkov/arnheim.pdf",
+      "read_scope": "五页扫描全部逐页目视；印页71—75",
+      "adopted": "整体处境、活动中的平衡、曲线与形状的表现特征",
+      "boundary": "取为历史理论立场；原文身心同形与生理解释未升级为现代已确证机制；未称已读艺术与视知觉全书",
+      "main_location": "aesthetics/form-organization-expression.md"
+    },
+    {
+      "id": "arnheim-bibliography",
+      "author": "Oxford Academic",
+      "title": "Gestalt and Art 期刊元数据",
+      "edition_or_date": "1943",
+      "url": "https://academic.oup.com/jaac/article-abstract/2/8/71/6322512",
+      "read_scope": "题名、作者、卷期、日期及页码",
+      "adopted": "The Journal of Aesthetics and Art Criticism 2(8), 71—75；1943-09-01",
+      "boundary": "页面访问限制未用于获取全文，正文来自上一项公开教学扫描",
+      "main_location": "aesthetics/form-organization-expression.md"
+    },
+    {
+      "id": "kandinsky",
+      "author": "Wassily Kandinsky",
+      "title": "Concerning the Spiritual in Art",
+      "edition_or_date": "1914英译本",
+      "url": "https://www.gutenberg.org/cache/epub/5321/pg5321-images.html",
+      "read_scope": "第VI章整体与各形式构成、关系变化的相关段落；译者注与作者正文分开",
+      "adopted": "局部和整体的构成问题；相反关系可进入整体表现",
+      "boundary": "艺术家精神性论述不是固定品牌情感映射；未完成全书精读",
+      "main_location": "aesthetics/form-organization-expression.md"
+    },
+    {
+      "id": "bell",
+      "author": "Clive Bell",
+      "title": "Art",
+      "edition_or_date": "1914",
+      "url": "https://www.gutenberg.org/files/16917/16917-h/16917-h.htm",
+      "read_scope": "第一章第一节The Aesthetic Hypothesis核心段落",
+      "adopted": "线色组合、审美情感、批评指向可见关系",
+      "boundary": "形式主义的强立场保留争议；significant不等于品牌故事含义",
+      "main_location": "aesthetics/aesthetic-judgment.md"
+    },
+    {
+      "id": "peirce",
+      "author": "Charles Sanders Peirce",
+      "title": "What Is a Sign?",
+      "edition_or_date": "1894",
+      "url": "https://www.marxists.org/reference/subject/philosophy/works/us/peirce1.htm",
+      "read_scope": "第3—6节；相似、指示、象征及混合功能",
+      "adopted": "符号作用的区分，帮助解释模拟与实际痕迹",
+      "boundary": "符号理论提供解释区分，不独自决定美感；不把每个资产贴为排他的符号种类",
+      "main_location": "aesthetics/form-meaning.md"
+    },
+    {
+      "id": "hume",
+      "author": "David Hume",
+      "title": "Of the Standard of Taste",
+      "edition_or_date": "1757",
+      "url": "https://davidhume.org/texts/empl1/st",
+      "read_scope": "ST9—10、14—30及邻近段落",
+      "adopted": "训练、反复观看、比较、细腻辨别、处境与部分合理分歧",
+      "boundary": "普遍人性及文化等级评价保留批判；不能用批评者身份代替作品理由",
+      "main_location": "aesthetics/aesthetic-judgment.md"
+    },
+    {
+      "id": "dewey",
+      "author": "John Dewey",
+      "title": "Having an Experience",
+      "edition_or_date": "1934",
+      "url": "https://www.marxists.org/reference/subject/philosophy/works/us/an-experience.htm",
+      "read_scope": "经验整体、积累与停顿、技术和艺术、行动与承受的相关段落",
+      "adopted": "完整经验与机械接续、局部技术完善区别",
+      "boundary": "使用相关节选；未完成全书精读，也未证明网站流畅就是审美完成",
+      "main_location": "aesthetics/aesthetic-judgment.md"
+    },
+    {
+      "id": "vangogh-letter",
+      "author": "Vincent van Gogh",
+      "title": "Letter 705 to Theo van Gogh",
+      "edition_or_date": "1888-10-16",
+      "url": "https://vangoghletters.org/vg/letters/let705/letter.html",
+      "read_scope": "官方书信版的正文英译及编校信息；原手稿书目信息",
+      "adopted": "休息意图、家具坚实、简化色面与减少阴影",
+      "boundary": "采用官网英译，不冒称完成法文手稿逐字校勘；意图不等于全部观者感受",
+      "main_location": "aesthetics/form-organization-expression.md"
+    },
+    {
+      "id": "bedroom",
+      "author": "Van Gogh Museum",
+      "title": "The Bedroom s0047V1962",
+      "edition_or_date": "作品1888",
+      "url": "https://www.vangoghmuseum.nl/en/collection/s0047V1962",
+      "read_scope": "馆藏身份与正常网页所示图像；通过浏览器查看",
+      "adopted": "具体作品的构图对读对象",
+      "boundary": "屏幕观看不是原作现场；未复制、重绘或改变原作图像为新作品",
+      "main_location": "aesthetics/form-organization-expression.md"
+    },
+    {
+      "id": "bedroom-color",
+      "author": "Van Gogh Museum",
+      "title": "The colour has to do the job here",
+      "edition_or_date": "查阅2026-10-16",
+      "url": "https://ontrafel.vangogh.nl/en/story/37/the-colour-has-to-do-the-job-here/",
+      "read_scope": "馆方关于书信、原色和褪色的正文",
+      "adopted": "限制按今天图像推断原作颜色；未以低对比定义休息",
+      "boundary": "馆方对宁静效果的叙述未作为新受众实验结论",
+      "main_location": "aesthetics/form-organization-expression.md"
+    },
+    {
+      "id": "dusasa",
+      "author": "The Metropolitan Museum of Art",
+      "title": "Dusasa II 2008.121",
+      "edition_or_date": "作品2007",
+      "url": "https://www.metmuseum.org/art/collection/search/495553",
+      "read_scope": "馆藏正文、材料与尺寸；普通页面图像目视",
+      "adopted": "起伏与单元、瓶盖封口与铜线、题名及馆方文化联系",
+      "boundary": "没有下载或扩大受限图像；材料事实、馆方解释与本项目分析分开",
+      "main_location": "aesthetics/form-meaning.md"
+    }
+  ]
+}

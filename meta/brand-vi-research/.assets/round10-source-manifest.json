@@ -1,0 +1,1387 @@
+{
+  "schema_version": 1,
+  "date": "2026-10-11",
+  "round": 10,
+  "completion_status": "stage_results_library_in_progress",
+  "method": "Preserves explicit agent/root actual visual scope declarations. Preparation, source extraction, and validation are not visual reading. Contact-sheet and enlarged scopes remain distinct. Publication of these records does not prove full-document reading or independent outcomes.",
+  "reports": [
+    "meta/brand-vi-research/round10-sensorial-breadth.md"
+  ],
+  "local_sources": [
+    {
+      "role": "main_sample",
+      "source_id": "69847ec8e4f8e5a4",
+      "name": "【必看003】蕉下Beneunder-刘sir品牌库独家-户外服装服饰",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【必看003】蕉下Beneunder-刘sir品牌库独家-户外服装服饰.pdf",
+      "total_pages": 90,
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          1,
+          3,
+          34,
+          68,
+          90
+        ],
+        "individually_opened_pages": [
+          34,
+          68
+        ]
+      },
+      "inspection_method": "对原PDF使用 .tmp/commercial-art-scan/pdf_scan.py 按页提取文字以筛查目录和页面身份；五个物理页以原件渲染为约1400px长边的联系表，另将两页各自渲染为约1400px长边PNG。联系表及两张整页图均实际用 view_image 打开核看。抽取/渲染只用于定位和查看，不能代替阅读；记录仅代表明确列出的抽样页。",
+      "render_artifact_directory": ".tmp/commercial-art-round10/sensorial/sources/69847ec8e4f8e5a4/scan",
+      "findings": [
+        "PDF物理p.34把上海街头肖像铺满画面，以超大白字“探城”和深绿“CityWalk”交叠其上；中英文地点标记较小，人的帽衫、围巾与街景承担户外生活氛围，标志留在标题层级之外。",
+        "PDF物理p.68把黑绿营地摊位、几何图案、B形大字和二维码组成可远读的活动墙；游客与货架说明现场尺度，也使这册资料从服饰品类转向户外活动体验。"
+      ],
+      "source_identity": {
+        "file_title": "未标题-2",
+        "metadata_creation_date_raw": "D:20260505022350+08'00'",
+        "metadata_modified_date_raw": "D:20260505022352+08'00'",
+        "metadata_author": "蕉下Beneunder-品牌方案库独家出品-会员私享严禁外传",
+        "creator": "Adobe Illustrator 26.4 (Macintosh)",
+        "document_type": "品牌资料库编排的户外生活与活动传播汇编；不是可确认的服装产品技术规范。",
+        "identity_note": "封面写“2026 SS 户外故事”；PDF题名为“未标题-2”，元数据创建于2026-05-05，作者字段为“蕉下Beneunder-品牌方案库独家出品-会员私享严禁外传”，未列可识别的设计者或版本号。不同内页含城市漫步和2023-12-30至2024-01-01的营地活动，表现为跨活动编辑集。p.68 booth collateral carries the separate BLACKPOOL name, so its project relationship is not assumed.",
+        "pdf_metadata_raw": {
+          "/Author": "蕉下Beneunder-品牌方案库独家出品-会员私享严禁外传",
+          "/CreationDate": "D:20260505022350+08'00'",
+          "/Creator": "Adobe Illustrator 26.4 (Macintosh)",
+          "/Keywords": "蕉下Beneunder-品牌方案库独家出品-会员私享严禁外传",
+          "/ModDate": "D:20260505022352+08'00'",
+          "/Producer": "Adobe PDF library 16.07",
+          "/Subject": "蕉下Beneunder-品牌方案库独家出品-会员私享严禁外传",
+          "/Title": "未标题-2"
+        }
+      },
+      "content_screening": {
+        "coverage_status_before_review": "awaiting_content_and_visual_review",
+        "canonical_self": true,
+        "method": "全文物理页逐页文字提取（单页最长6500字符），再以标题页、可见页眉/页脚、元数据、目录和用途文字筛查身份。图像型页面可能没有可抽文本；任何视觉结论只基于明确登记的联系表和单页PNG。抽取不计阅读。",
+        "total_pages_text_scanned": 90,
+        "pages_with_nonempty_extracted_text": 0,
+        "extracted_characters_total": 0,
+        "summary": "90页全文逐页文本抽取未检出可用文本，表明文件以图像为主；实际抽查封面、章节、上海CityWalk与营地活动页。取样显示它主要编辑活动/生活方式传播图像，不提供服装规格或材料说明。"
+      },
+      "open_questions": [
+        "作者、素材来源及各活动与蕉下的正式合作关系未核验；p.68清楚出现BLACKPOOL品牌名，不能自动认作蕉下自有产品或独立门店。",
+        "封面2026 SS与内页2023至2024活动的编辑关系、是否为当前正式手册及版面是否已实际发布，尚待原始项目文件确认。"
+      ],
+      "report": "meta/brand-vi-research/round10-sensorial-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "role": "main_sample",
+      "source_id": "8b12ede4c342b96b",
+      "name": "【手册VI 1075】蕉内品牌手册【新消费】【服装】【内衣】【品牌定位】",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1075】蕉内品牌手册【新消费】【服装】【内衣】【品牌定位】.pdf",
+      "total_pages": 54,
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          1,
+          3,
+          21,
+          41,
+          54
+        ],
+        "individually_opened_pages": [
+          21,
+          41
+        ]
+      },
+      "inspection_method": "对原PDF使用 .tmp/commercial-art-scan/pdf_scan.py 按页提取文字以筛查目录和页面身份；五个物理页以原件渲染为约1400px长边的联系表，另将两页各自渲染为约1400px长边PNG。联系表及两张整页图均实际用 view_image 打开核看。抽取/渲染只用于定位和查看，不能代替阅读；记录仅代表明确列出的抽样页。",
+      "render_artifact_directory": ".tmp/commercial-art-round10/sensorial/sources/8b12ede4c342b96b/scan",
+      "findings": [
+        "PDF物理p.21标题“材质｜3类体感基础”，左侧以3、5、7圆圈分组，右侧把圆、方、切角长框印到一张灰色衣物标签上；编号系统让身体感觉和材料分组有了可重复识别的接口，留白也把标签当成产品本身看。",
+        "PDF物理p.41将镜面门店照片叠上“着陆计划 / 城市首店计划”，地址指向上海淮海中路860号；黑色中心牌、反光墙面和黄银色购物袋形成统一入口提示，冷硬空间反衬贴身衣物的触感主题。"
+      ],
+      "source_identity": {
+        "file_title": null,
+        "metadata_creation_date_raw": "D:20211216003037+16'30'",
+        "metadata_modified_date_raw": "D:20220518032511Z00'00'",
+        "metadata_author": null,
+        "creator": "WPS 演示",
+        "document_type": "蕉内品牌手册，含品牌态度、产品、符号、朋友和门店计划。",
+        "identity_note": "PDF为54页，元数据创建2021-12-16、修改2022-05-18；标题和作者字段空白，Creator为WPS演示。馆藏另有蕉内92页手册、21页文件和156页24SS画册；本轮只审这份54页文件，不把同品牌其他资料合并成同一版本。",
+        "pdf_metadata_raw": {
+          "/SourceModified": "D:20211216003037+16'30'",
+          "/CreationDate": "D:20211216003037+16'30'",
+          "/Creator": "WPS 演示",
+          "/Title": "",
+          "/Comments": "",
+          "/Trapped": "/False",
+          "/Company": "",
+          "/Subject": "",
+          "/Keywords": "",
+          "/ModDate": "D:20220518032511Z00'00'",
+          "/Author": "",
+          "/Producer": "macOS 版本12.3.1（版号21E258） Quartz PDFContext, AppendMode 1.1"
+        }
+      },
+      "content_screening": {
+        "coverage_status_before_review": "awaiting_content_and_visual_review",
+        "canonical_self": true,
+        "method": "全文物理页逐页文字提取（单页最长6500字符），再以标题页、可见页眉/页脚、元数据、目录和用途文字筛查身份。图像型页面可能没有可抽文本；任何视觉结论只基于明确登记的联系表和单页PNG。抽取不计阅读。",
+        "total_pages_text_scanned": 54,
+        "pages_with_nonempty_extracted_text": 52,
+        "extracted_characters_total": 1472,
+        "summary": "54页全文文字提取；文本稀疏但能定位目录中的态度、产品、符号、材质及上海首店章节。图像核看集中在材料标签与首店计划。"
+      },
+      "open_questions": [
+        "p.41标注“计划”，照片能显示门店方案/现场但不足以证明当时已正式营业或仍为现状。",
+        "“3类体感基础”的名称、材料参数与验证方法不在所抽页上；元数据无作者和版号。"
+      ],
+      "report": "meta/brand-vi-research/round10-sensorial-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "role": "main_sample",
+      "source_id": "1c702db2d689b1a8",
+      "name": "【手册VI 1020】印度奢华女装品牌 Kresha Bajaj 品牌VI手册",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1020】印度奢华女装品牌 Kresha Bajaj 品牌VI手册.pdf",
+      "total_pages": 55,
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          1,
+          3,
+          21,
+          42,
+          55
+        ],
+        "individually_opened_pages": [
+          3,
+          42
+        ]
+      },
+      "inspection_method": "对原PDF使用 .tmp/commercial-art-scan/pdf_scan.py 按页提取文字以筛查目录和页面身份；五个物理页以原件渲染为约1400px长边的联系表，另将两页各自渲染为约1400px长边PNG。联系表及两张整页图均实际用 view_image 打开核看。抽取/渲染只用于定位和查看，不能代替阅读；记录仅代表明确列出的抽样页。",
+      "render_artifact_directory": ".tmp/commercial-art-round10/sensorial/sources/1c702db2d689b1a8/scan",
+      "findings": [
+        "PDF物理p.3把超大两行“Brand Foundation”压在模特和浅色岩石背景前；银白蕾丝服装、粗粝石壁与克制的暖白版心构成材质对照，时装影像既展示服饰，也建立编辑尺度和品牌气质。",
+        "PDF物理p.42把品牌感谢卡放在蓝调影像与女装肖像之间，正文将同一视觉系统延展到包装盒内卡、展厅墙框、新系列手册、网页横幅和数字广告。摄影、卡片与展厅图像由此串成一套消费者接触路径。"
+      ],
+      "source_identity": {
+        "file_title": null,
+        "metadata_creation_date_raw": "D:20210826155913+05'30'",
+        "metadata_modified_date_raw": "D:20210826155945+05'30'",
+        "metadata_author": null,
+        "creator": "Adobe InDesign 16.4 (Macintosh)",
+        "document_type": "Krésha Bajaj品牌标准与传播指南，含品牌基础、标志和通信应用。",
+        "identity_note": "PDF55页，文件名称“印度奢华女装品牌Kresha Bajaj品牌VI手册”；元数据创建2021-08-26，Creator为Adobe InDesign 16.4，作者、题名和版号字段未列。p.3正文称其为Brand Foundation，p.42为Brand Communication。",
+        "pdf_metadata_raw": {
+          "/CreationDate": "D:20210826155913+05'30'",
+          "/Creator": "Adobe InDesign 16.4 (Macintosh)",
+          "/ModDate": "D:20210826155945+05'30'",
+          "/Producer": "Adobe PDF Library 16.0",
+          "/Trapped": "/False"
+        }
+      },
+      "content_screening": {
+        "coverage_status_before_review": "awaiting_content_and_visual_review",
+        "canonical_self": true,
+        "method": "全文物理页逐页文字提取（单页最长6500字符），再以标题页、可见页眉/页脚、元数据、目录和用途文字筛查身份。图像型页面可能没有可抽文本；任何视觉结论只基于明确登记的联系表和单页PNG。抽取不计阅读。",
+        "total_pages_text_scanned": 55,
+        "pages_with_nonempty_extracted_text": 55,
+        "extracted_characters_total": 22393,
+        "summary": "55页全文文本提取；识别Brand Foundation、Brand Communication及应用章节，再实际核看品牌图像、感谢卡与应用说明页。"
+      },
+      "open_questions": [
+        "这是含明确应用指令的品牌指南，但作者、品牌方审批和版次未列；图片是规范示例、发布稿或实际包装仍需原件确认。",
+        "页面未给服装面料来源或工艺信息，视觉中的蕾丝与景观只支持图像层面的赏析。"
+      ],
+      "report": "meta/brand-vi-research/round10-sensorial-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "role": "main_sample",
+      "source_id": "e9c91556cd33fd9b",
+      "name": "【手册VI 367】Leaf-footwear",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 367】Leaf-footwear.pdf",
+      "total_pages": 32,
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          1,
+          3,
+          13,
+          24,
+          32
+        ],
+        "individually_opened_pages": [
+          13,
+          24
+        ]
+      },
+      "inspection_method": "对原PDF使用 .tmp/commercial-art-scan/pdf_scan.py 按页提取文字以筛查目录和页面身份；五个物理页以原件渲染为约1400px长边的联系表，另将两页各自渲染为约1400px长边PNG。联系表及两张整页图均实际用 view_image 打开核看。抽取/渲染只用于定位和查看，不能代替阅读；记录仅代表明确列出的抽样页。",
+      "render_artifact_directory": ".tmp/commercial-art-round10/sensorial/sources/e9c91556cd33fd9b/scan",
+      "findings": [
+        "PDF物理p.13把一只深绿色人字拖、浅绿“Open Comfort”鞋盒和同色社媒卡片并列为产品、包装、单独标志三个使用场景；标志大小和位置随物件改变，但绿色、圆润字形与浅绿花边保持连贯。",
+        "PDF物理p.24把“flat feet experts推荐”“Only recycled materials”“Sustainable Products”“Long Last Comfort”等承诺做成不同轮廓的彩色徽章；圆边让它们像可快速识别的产品证据标签，底部再用一条长花瓣形口号将可持续性收束成品牌主张。"
+      ],
+      "source_identity": {
+        "file_title": null,
+        "metadata_creation_date_raw": null,
+        "metadata_modified_date_raw": null,
+        "metadata_author": null,
+        "creator": null,
+        "document_type": "Leaf Footwear英文Brand Guide，涵盖标志、品牌元素、信任标记与应用。",
+        "identity_note": "PDF32页；元数据未含可用标题、作者、创作日期或Creator。封面自称“leaf BRAND GUIDE”，页脚将章节标为LOGO和BRAND ELEMENTS。",
+        "pdf_metadata_raw": {}
+      },
+      "content_screening": {
+        "coverage_status_before_review": "awaiting_content_and_visual_review",
+        "canonical_self": true,
+        "method": "全文物理页逐页文字提取（单页最长6500字符），再以标题页、可见页眉/页脚、元数据、目录和用途文字筛查身份。图像型页面可能没有可抽文本；任何视觉结论只基于明确登记的联系表和单页PNG。抽取不计阅读。",
+        "total_pages_text_scanned": 32,
+        "pages_with_nonempty_extracted_text": 32,
+        "extracted_characters_total": 11891,
+        "summary": "32页全文文本抽取；英文页面定位到产品/包装/社媒应用与信任标记章节，实际目视确认两类应用。"
+      },
+      "open_questions": [
+        "文件未显示作者、时间、材料来源或认证凭据；“100%推荐”“仅回收材料”等为页内声明，不能据图像证明。",
+        "未见实拍门店或产品穿着状态；所示鞋盒和社媒卡片属于规范展示还是已发布样件尚不清楚。"
+      ],
+      "report": "meta/brand-vi-research/round10-sensorial-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "role": "main_sample",
+      "source_id": "b15b4d6690ba1d6d",
+      "name": "【手册VI 674】惠而浦品牌手册【电器】【品牌定位】【品牌手册】",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 674】惠而浦品牌手册【电器】【品牌定位】【品牌手册】.pdf",
+      "total_pages": 138,
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          1,
+          3,
+          52,
+          104,
+          138
+        ],
+        "individually_opened_pages": [
+          52,
+          104
+        ]
+      },
+      "inspection_method": "对原PDF使用 .tmp/commercial-art-scan/pdf_scan.py 按页提取文字以筛查目录和页面身份；五个物理页以原件渲染为约1400px长边的联系表，另将两页各自渲染为约1400px长边PNG。联系表及两张整页图均实际用 view_image 打开核看。抽取/渲染只用于定位和查看，不能代替阅读；记录仅代表明确列出的抽样页。",
+      "render_artifact_directory": ".tmp/commercial-art-round10/sensorial/sources/b15b4d6690ba1d6d/scan",
+      "findings": [
+        "PDF物理p.52（页脚印p.51）以近景展示洗衣机黑色控制面板和“6th sense”圆形标记，手指点触叠在环形蓝色波纹上；图形把功能从抽象术语变成一个手势与设备反馈的可见场景。",
+        "PDF物理p.104（页脚印p.103）将KV拆成大幅品牌/产品图像区与固定深蓝信息栏，并给出比例网格、底栏和明度切换规则；审美图像仍可变化，品牌标识和说明区保持稳定，体现产品广告从单张作品到可复用规范的转译。"
+      ],
+      "source_identity": {
+        "file_title": null,
+        "metadata_creation_date_raw": "D:20170413145623+08'00'",
+        "metadata_modified_date_raw": "D:20170413145646+08'00'",
+        "metadata_author": "Icecream PDF Split&Merge",
+        "creator": "Icecream PDF Split&Merge",
+        "document_type": "惠而浦中国品牌手册，覆盖家电品牌叙述、产品KV与办公用品规范。",
+        "identity_note": "PDF138页，封面标题为“百年品质 创易生活 / 惠而浦中国品牌手册”；元数据创建与修改2017-04-13，Title为空，Author/Creator均记录Icecream PDF Split&Merge，属于处理软件名而非具名作者。书中同时有家电生活图片、办公用品规范和品牌/产品KV布局，不能视为单一产品目录。",
+        "pdf_metadata_raw": {
+          "/Producer": "Icecream PDF Split&Merge",
+          "/Creator": "Icecream PDF Split&Merge",
+          "/CreationDate": "D:20170413145623+08'00'",
+          "/ModDate": "D:20170413145646+08'00'",
+          "/Author": "Icecream PDF Split&Merge",
+          "/Title": ""
+        }
+      },
+      "content_screening": {
+        "coverage_status_before_review": "awaiting_content_and_visual_review",
+        "canonical_self": true,
+        "method": "全文物理页逐页文字提取（单页最长6500字符），再以标题页、可见页眉/页脚、元数据、目录和用途文字筛查身份。图像型页面可能没有可抽文本；任何视觉结论只基于明确登记的联系表和单页PNG。抽取不计阅读。",
+        "total_pages_text_scanned": 138,
+        "pages_with_nonempty_extracted_text": 138,
+        "extracted_characters_total": 22123,
+        "summary": "138页逐页文本提取；可定位品牌叙述、产品/家务场景、办公用品规范和产品KV说明，实际视觉核看分别选产品交互照片和KV网格规则。"
+      },
+      "open_questions": [
+        "文件页码138、软件作者字段与元数据日期并不能确定正式发行版本；产品型号/“6th sense”功能是否仍在售未核验。",
+        "目录中办公用品、企业识别和家电产品传播共存，未见完整的审批来源或适用市场清单。"
+      ],
+      "report": "meta/brand-vi-research/round10-sensorial-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "role": "main_sample",
+      "source_id": "79b0d45e69581040",
+      "name": "【手册VI 364】IKEA宜家家居",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 364】IKEA宜家家居.pdf",
+      "total_pages": 64,
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          1,
+          3,
+          25,
+          48,
+          64
+        ],
+        "individually_opened_pages": [
+          25,
+          48
+        ]
+      },
+      "inspection_method": "对原PDF使用 .tmp/commercial-art-scan/pdf_scan.py 按页提取文字以筛查目录和页面身份；五个物理页以原件渲染为约1400px长边的联系表，另将两页各自渲染为约1400px长边PNG。联系表及两张整页图均实际用 view_image 打开核看。抽取/渲染只用于定位和查看，不能代替阅读；记录仅代表明确列出的抽样页。",
+      "render_artifact_directory": ".tmp/commercial-art-round10/sensorial/sources/79b0d45e69581040/scan",
+      "findings": [
+        "PDF物理p.25页内标题为“Logo Development”；白底上呈现桌形黑色椭圆轮廓、单独深色圆形和角落的小圆/方形符号，属于标志图形的构成探索，但该页没有说明这些形体之间的确切转换关系。p.48再将简单几何元素转到三种白色包装盒的盖面和侧边。",
+        "PDF物理p.48把圆/方元素转为三种白色包装盒：盖面、盒侧和立体盒型各有不同位置，形体变化给包装增加节奏，却保留小型黑色图形作为统一签名。",
+        "p21 rebirth; p28 original blue/yellow oval mark is dissected to circle/square in a stated rebranding; p29 Fibonacci/golden-ratio narrative is designer rationale, not tested eye movement. p25 round tabletop and four legs above filled circle; p48 white box mockups. Retain as IKEA-themed identity redesign concept; commission, approval, adoption and designer not confirmed. Jeremy Ng is the matched FlipHTML5 publication uploader, not established author."
+      ],
+      "source_identity": {
+        "file_title": null,
+        "metadata_creation_date_raw": "D:20200219154633+00'00'",
+        "metadata_modified_date_raw": "D:20200219154633+00'00'",
+        "metadata_author": null,
+        "creator": "Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/63.0.3239.132 Safari/537.36 QIHU 360SE/10.0.2410.0",
+        "document_type": "以IKEA为题的身份重塑构想指南；委托、审批与实际采用关系未证。",
+        "identity_note": "PDF64页，封面为蓝底“Brand Guideline”，p.3称手册包含组装IKEA品牌的基础元素；Title与Author字段为空，Creator记录360浏览器、Producer为Skia，创建/修改于2020-02-19，未见版号。馆藏中先前已有一份不同路径、63页《手册VI 363 IKEA.pdf》，见本轮对照说明。 根代理实际核看p21、28、29，明确自称rebranding并将原标拆为圆方。FlipHTML5的Jeremy Ng上传件（2020-06-10）有对应文本，未验证字节同一性或上传者即原作者。IKEA Museum官方标志史的2018调整仍保留蓝黄椭圆/矩形体系，不能把这份圆方构想登记成官方更新。",
+        "pdf_metadata_raw": {
+          "/Creator": "Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/63.0.3239.132 Safari/537.36 QIHU 360SE/10.0.2410.0",
+          "/Producer": "Skia/PDF m63",
+          "/CreationDate": "D:20200219154633+00'00'",
+          "/ModDate": "D:20200219154633+00'00'"
+        }
+      },
+      "content_screening": {
+        "coverage_status_before_review": "awaiting_content_and_visual_review",
+        "canonical_self": true,
+        "method": "全文物理页逐页文字提取（单页最长6500字符），再以标题页、可见页眉/页脚、元数据、目录和用途文字筛查身份。图像型页面可能没有可抽文本；任何视觉结论只基于明确登记的联系表和单页PNG。抽取不计阅读。",
+        "total_pages_text_scanned": 64,
+        "pages_with_nonempty_extracted_text": 0,
+        "extracted_characters_total": 64,
+        "summary": "64页文字提取几乎为空，仅用于页段定位；标题页和图像核看显示为基础品牌元素指南，所选范围聚焦标志发展与包装。与早期63页IKEA.pdf的已核页逐项比对，未看到相同页面，且具体应用重点不同。"
+      },
+      "open_questions": [
+        "同品牌题材第二份文件，不能认定官方版本、先后替代或采用关系；既有63页样本的发布/授权身份亦须分别核验。",
+        "本地与在线对应文字、结构支持作品类型辨认，不证明文件字节同一；Jeremy Ng仅确认上传者身份，具名设计者与委托关系未查实。"
+      ],
+      "root_followup_visual_checks": [
+        {
+          "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 364】IKEA宜家家居.pdf",
+          "total_pages": 64,
+          "visually_checked_pages": [
+            1,
+            3,
+            21,
+            25,
+            28,
+            29,
+            48,
+            64
+          ],
+          "rendered_files": [
+            ".tmp/commercial-art-round10/sensorial/sources/79b0d45e69581040/scan/page-001.png",
+            ".tmp/commercial-art-round10/sensorial/sources/79b0d45e69581040/scan/page-003.png",
+            ".tmp/commercial-art-round10/root-audit/ikea/page-021.png",
+            ".tmp/commercial-art-round10/sensorial/sources/79b0d45e69581040/scan/page-025.png",
+            ".tmp/commercial-art-round10/root-audit/ikea/page-028.png",
+            ".tmp/commercial-art-round10/root-audit/ikea/page-029.png",
+            ".tmp/commercial-art-round10/sensorial/sources/79b0d45e69581040/scan/page-048.png",
+            ".tmp/commercial-art-round10/sensorial/sources/79b0d45e69581040/scan/page-064.png"
+          ],
+          "inspection_method": "Actually opened eight original-PDF single-page images: five previously inspected at1400px and three added at1600px. Online page text inspected only, no online pixels or byte-identity comparison.",
+          "findings": "p21 rebirth; p28 original blue/yellow oval mark is dissected to circle/square in a stated rebranding; p29 Fibonacci/golden-ratio narrative is designer rationale, not tested eye movement. p25 round tabletop and four legs above filled circle; p48 white box mockups. Retain as IKEA-themed identity redesign concept; commission, approval, adoption and designer not confirmed. Jeremy Ng is the matched FlipHTML5 publication uploader, not established author."
+        }
+      ],
+      "report": "meta/brand-vi-research/round10-sensorial-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "role": "main_sample",
+      "source_id": "a72f3b4e3e8f7b25",
+      "name": "【手册VI 841】方太品牌管理手册【品牌手册】【厨房电器】【品牌定位】【品牌营销】",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 841】方太品牌管理手册【品牌手册】【厨房电器】【品牌定位】【品牌营销】.pdf",
+      "total_pages": 35,
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          1,
+          3,
+          14,
+          26,
+          35
+        ],
+        "individually_opened_pages": [
+          14,
+          26
+        ]
+      },
+      "inspection_method": "对原PDF使用 .tmp/commercial-art-scan/pdf_scan.py 按页提取文字以筛查目录和页面身份；五个物理页以原件渲染为约1400px长边的联系表，另将两页各自渲染为约1400px长边PNG。联系表及两张整页图均实际用 view_image 打开核看。抽取/渲染只用于定位和查看，不能代替阅读；记录仅代表明确列出的抽样页。",
+      "render_artifact_directory": ".tmp/commercial-art-round10/sensorial/sources/a72f3b4e3e8f7b25/scan",
+      "findings": [
+        "PDF物理p.14（印刷页23–24）用构造网格说明方太标志与合作标志的距离、尺寸和深浅背景版本，左页延伸到组合横幅与网媒应用；同页成组的规则把品牌联名从随手拼字变成可控的共署名。",
+        "PDF物理p.26（印刷页49–50）将“母妈”家庭沟通和厨电行业沟通放在左右两栏：左侧用家务/家庭叙事与两张轻色调影像，右侧用展会摊位和新品发布场景回应技术/行业身份，并留二维码通往视频。对象不同，话语和图像证据随之改写。"
+      ],
+      "source_identity": {
+        "file_title": null,
+        "metadata_creation_date_raw": "D:20220126090944+08'00'",
+        "metadata_modified_date_raw": "D:20220126090945+08'00'",
+        "metadata_author": null,
+        "creator": "Aspose Ltd.",
+        "document_type": "方太品牌管理手册，含图形识别规范与品牌传播案例。",
+        "identity_note": "PDF35页，封面/页眉显示“FOTILE BRAND MANAGEMENT MANUAL / 方太品牌管理手册”；元数据创建2022-01-26、作者和标题空白、Creator为Aspose Ltd.。物理p.14内页标印刷页23–24，物理p.26标印刷页49–50；p.26提及2017年中国家电消费电子博览会，说明例图跨越不同时间。馆藏另有一份同页数的方太同品牌文件，本轮未审它。",
+        "pdf_metadata_raw": {
+          "/Author": "",
+          "/CreationDate": "D:20220126090944+08'00'",
+          "/ModDate": "D:20220126090945+08'00'",
+          "/Producer": "Aspose.PDF for .NET 20.3",
+          "/Subject": "",
+          "/Title": "",
+          "/Creator": "Aspose Ltd."
+        }
+      },
+      "content_screening": {
+        "coverage_status_before_review": "awaiting_content_and_visual_review",
+        "canonical_self": true,
+        "method": "全文物理页逐页文字提取（单页最长6500字符），再以标题页、可见页眉/页脚、元数据、目录和用途文字筛查身份。图像型页面可能没有可抽文本；任何视觉结论只基于明确登记的联系表和单页PNG。抽取不计阅读。",
+        "total_pages_text_scanned": 35,
+        "pages_with_nonempty_extracted_text": 1,
+        "extracted_characters_total": 71,
+        "summary": "35页全文文本抽取可定位方太/品牌传播章节；实际目视确认合作标志规范与带展会图片的双受众传播示例。"
+      },
+      "open_questions": [
+        "元数据日期为2022，而传播案例明确指向2017展会；手册是否为持续更新或历史案例汇编未标明。",
+        "页内出现组合标志使用期限提示，但没有可识别的具名作者、修订号或现行生效清单；二维码视频未打开。"
+      ],
+      "report": "meta/brand-vi-research/round10-sensorial-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "role": "main_sample",
+      "source_id": "640d82d629de418f",
+      "name": "【必看169】家居品牌快装定制新品上市-时光语系列【家居】【品牌定位】【品牌手册】",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【必看169】家居品牌快装定制新品上市-时光语系列【家居】【品牌定位】【品牌手册】.pdf",
+      "total_pages": 35,
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          1,
+          3,
+          14,
+          26,
+          35
+        ],
+        "individually_opened_pages": [
+          14,
+          26
+        ]
+      },
+      "inspection_method": "对原PDF使用 .tmp/commercial-art-scan/pdf_scan.py 按页提取文字以筛查目录和页面身份；五个物理页以原件渲染为约1400px长边的联系表，另将两页各自渲染为约1400px长边PNG。联系表及两张整页图均实际用 view_image 打开核看。抽取/渲染只用于定位和查看，不能代替阅读；记录仅代表明确列出的抽样页。",
+      "render_artifact_directory": ".tmp/commercial-art-round10/sensorial/sources/640d82d629de418f/scan",
+      "findings": [
+        "PDF物理p.14是“产品物料规范介绍”分章页，副标题点出门板尺寸与五金；灰色走廊透视线把后续尺寸信息预设为可在空间内比选的产品组件。",
+        "PDF物理p.26以客厅渲染图标注“系统板-玛雅浅灰”“TF明装条形灯”“隐形门”等选项；冷灰石纹板、木色窄条、暖色座椅共同构成一间可想象的房间，标签同时指向采购和施工对象，令审美方案与部件表相接。"
+      ],
+      "source_identity": {
+        "file_title": "时光语.cdr",
+        "metadata_creation_date_raw": "D:20220907150510+08'00'",
+        "metadata_modified_date_raw": "D:20220907150510+08'00'",
+        "metadata_author": "Administrator",
+        "creator": "CorelDRAW 2020",
+        "document_type": "时光语定制家居新品系列方案/产品管理部2022规划，不是一般品牌识别手册。",
+        "identity_note": "PDF35页，源件Title为“时光语.cdr”，Creator为CorelDRAW 2020，Author字段为Administrator，创建/修改2022-09-07。封面标“产品管理部 / 2022新品规划”，目录含产品定位、设计理念、物料运用和产品物料规范；Administrator不能作为实际作者。馆藏另一条【手册VI 728】记录为本源件精确重复别名，本轮只按canonical源计一次。",
+        "pdf_metadata_raw": {
+          "/CreationDate": "D:20220907150510+08'00'",
+          "/ModDate": "D:20220907150510+08'00'",
+          "/Producer": "Corel PDF Engine Version 22.0.0.412",
+          "/Author": "Administrator",
+          "/Creator": "CorelDRAW 2020",
+          "/Title": "时光语.cdr"
+        }
+      },
+      "content_screening": {
+        "coverage_status_before_review": "awaiting_content_and_visual_review",
+        "canonical_self": true,
+        "method": "全文物理页逐页文字提取（单页最长6500字符），再以标题页、可见页眉/页脚、元数据、目录和用途文字筛查身份。图像型页面可能没有可抽文本；任何视觉结论只基于明确登记的联系表和单页PNG。抽取不计阅读。",
+        "total_pages_text_scanned": 35,
+        "pages_with_nonempty_extracted_text": 34,
+        "extracted_characters_total": 2998,
+        "summary": "35页全文文本提取；标题、目录和物料规范页将文件识别为新品规划/产品展示，实际目视确认饰面、五金/灯具标签和客厅渲染。"
+      },
+      "open_questions": [
+        "这是一份2022新品规划/方案，效果图不能证明该组合已批量生产、落地安装或与实物色样一致。",
+        "需补看纸样、饰面板与五金实物并核对配置、工程版次；署名Administrator不是设计者身份。"
+      ],
+      "report": "meta/brand-vi-research/round10-sensorial-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "role": "main_sample",
+      "source_id": "666187c1b6548c6f",
+      "name": "【手册VI 368】Lebazar乐巴扎超市品牌手册【品牌手册】【品牌定位】【营销手册】 122825 1",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 368】Lebazar乐巴扎超市品牌手册【品牌手册】【品牌定位】【营销手册】 122825 1.pdf",
+      "total_pages": 43,
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          1,
+          3,
+          17,
+          32,
+          43
+        ],
+        "individually_opened_pages": [
+          17,
+          32
+        ]
+      },
+      "inspection_method": "对原PDF使用 .tmp/commercial-art-scan/pdf_scan.py 按页提取文字以筛查目录和页面身份；五个物理页以原件渲染为约1400px长边的联系表，另将两页各自渲染为约1400px长边PNG。联系表及两张整页图均实际用 view_image 打开核看。抽取/渲染只用于定位和查看，不能代替阅读；记录仅代表明确列出的抽样页。",
+      "render_artifact_directory": ".tmp/commercial-art-round10/sensorial/sources/666187c1b6548c6f/scan",
+      "findings": [
+        "PDF物理p.17以“优鲜计划/Fresh Project”组织农场直供、全程冷链、闪送全城三步，左侧用带翅膀的小猪、拒绝不新鲜标语与绿/玫红两色重复品牌名；运营承诺被翻译成可复用的货架/运输识别章。",
+        "PDF物理p.32并排展示四个UTOPA小程序页面，将首页入口、分类、跨品类选购和促销分别用箭头连到解释文字；零售品牌从超市货架继续伸入平台导航和优惠信息。"
+      ],
+      "source_identity": {
+        "file_title": null,
+        "metadata_creation_date_raw": "D:20210328090717+01'00'",
+        "metadata_modified_date_raw": "D:20220225163025+08'00'",
+        "metadata_author": null,
+        "creator": "WPS 演示",
+        "document_type": "LeBazar乐巴扎超市2021年品牌手册初定稿，兼具品牌主张、零售运营与招商/合作介绍。",
+        "identity_note": "PDF43页，封面写“2021年品牌手册-初定版”；元数据创建2021-03-28、修改2022-02-25，Creator为WPS演示，作者/Title字段空白。末页为“期待与您合作”，不应当作已执行的现状手册。",
+        "pdf_metadata_raw": {
+          "/Author": "",
+          "/Comments": "",
+          "/Company": "",
+          "/CreationDate": "D:20210328090717+01'00'",
+          "/Creator": "WPS 演示",
+          "/Keywords": "",
+          "/ModDate": "D:20220225163025+08'00'",
+          "/Producer": "",
+          "/SourceModified": "D:20210328090717+01'07'",
+          "/Subject": "",
+          "/Title": "",
+          "/Trapped": "/False"
+        }
+      },
+      "content_screening": {
+        "coverage_status_before_review": "awaiting_content_and_visual_review",
+        "canonical_self": true,
+        "method": "全文物理页逐页文字提取（单页最长6500字符），再以标题页、可见页眉/页脚、元数据、目录和用途文字筛查身份。图像型页面可能没有可抽文本；任何视觉结论只基于明确登记的联系表和单页PNG。抽取不计阅读。",
+        "total_pages_text_scanned": 43,
+        "pages_with_nonempty_extracted_text": 38,
+        "extracted_characters_total": 4620,
+        "summary": "43页全文文字提取；内容涵盖高频零售问题、UTOPA/LeBazar关系、鲜品供应链、线上APP及合作邀约，实际目视确认供应承诺版面与移动端应用。"
+      },
+      "open_questions": [
+        "封面明示“初定版”、末页邀请合作，材料更像平台或门店合作提案；所列冷链、时效、APP资源和业态未作实地核验。",
+        "文件不标具名作者和正式发布版号；是否有落地门店、页面是否为真实线上界面仍待核对。"
+      ],
+      "report": "meta/brand-vi-research/round10-sensorial-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "role": "main_sample",
+      "source_id": "97d5ff6f423672ca",
+      "name": "【手册VI 1163】钱大妈 社区生鲜连锁品牌线上_线下介绍【品牌手册】",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1163】钱大妈 社区生鲜连锁品牌线上_线下介绍【品牌手册】.pdf",
+      "total_pages": 13,
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          1,
+          3,
+          7,
+          12,
+          2
+        ],
+        "individually_opened_pages": [
+          2,
+          7
+        ]
+      },
+      "inspection_method": "对原PDF使用 .tmp/commercial-art-scan/pdf_scan.py 按页提取文字以筛查目录和页面身份；五个物理页以原件渲染为约1400px长边的联系表，另将两页各自渲染为约1400px长边PNG。联系表及两张整页图均实际用 view_image 打开核看。抽取/渲染只用于定位和查看，不能代替阅读；记录仅代表明确列出的抽样页。",
+      "render_artifact_directory": ".tmp/commercial-art-round10/sensorial/sources/97d5ff6f423672ca/scan",
+      "findings": [
+        "PDF物理p.2（内页标02/03）把一块带“钱大妈”字样的猪肉切面放大，红色加盟标题与右侧产地/批发市场—配送中心—门店—消费者的ERP链路并排；食材近照负责制造商品欲望，流程图解释其商业承诺。",
+        "PDF物理p.7（内页标12/13）将60平方米标准店启动投资、装修设备和开业支持逐行列出；这是面向加盟决策的交易信息，不是消费者促销页。"
+      ],
+      "source_identity": {
+        "file_title": null,
+        "metadata_creation_date_raw": "D:20080602144500+08'00'",
+        "metadata_modified_date_raw": "D:20221207134802+08'00'",
+        "metadata_author": null,
+        "creator": "Aspose Ltd.",
+        "document_type": "钱大妈连锁生鲜招商/投资介绍，偏加盟说明与业务链路展示，而非单纯VI手册。",
+        "identity_note": "PDF13页，内页页眉标“钱大妈 QIANDAMA INVESTMENT GUIDE”；文件名另称线上/线下介绍。元数据CreationDate为2008-06-02、ModDate为2022-12-07，Creator为Aspose Ltd.，作者和题名空白。p.3引用的门店数字注明“截至2019年11月”。",
+        "pdf_metadata_raw": {
+          "/CreationDate": "D:20080602144500+08'00'",
+          "/Creator": "Aspose Ltd.",
+          "/Keywords": "微信：baozangnvhai0（添加每日分享方案）",
+          "/ModDate": "D:20221207134802+08'00'",
+          "/Producer": "Aspose.PDF for .NET 19.2",
+          "/Subject": "",
+          "/Title": ""
+        }
+      },
+      "content_screening": {
+        "coverage_status_before_review": "awaiting_content_and_visual_review",
+        "canonical_self": true,
+        "method": "全文物理页逐页文字提取（单页最长6500字符），再以标题页、可见页眉/页脚、元数据、目录和用途文字筛查身份。图像型页面可能没有可抽文本；任何视觉结论只基于明确登记的联系表和单页PNG。抽取不计阅读。",
+        "total_pages_text_scanned": 13,
+        "pages_with_nonempty_extracted_text": 3,
+        "extracted_characters_total": 108,
+        "summary": "13页全文文本提取稀疏；页面标题、印刷页码、门店数据和投资表显示为加盟投资说明。目视核看聚焦商品主图/供应链及投资预算。"
+      },
+      "open_questions": [
+        "metadata 2008年与页内2019数据、2022修改时间相隔多年，无法由这些字段确定版本日；页内“1600+家”等宣传数字仅按原件主张记录。",
+        "需核查投资预算和运营支持是否适用于当前门店；页面未署个人作者或具体审批版。"
+      ],
+      "report": "meta/brand-vi-research/round10-sensorial-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "role": "main_sample",
+      "source_id": "30871f084bcd89b8",
+      "name": "【必看197】有机棉卫生巾品牌手册【快消零售】【个人护理】【品牌定位】【品牌手册】",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【必看197】有机棉卫生巾品牌手册【快消零售】【个人护理】【品牌定位】【品牌手册】.pdf",
+      "total_pages": 33,
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          1,
+          3,
+          13,
+          25,
+          33
+        ],
+        "individually_opened_pages": [
+          13,
+          25
+        ]
+      },
+      "inspection_method": "对原PDF使用 .tmp/commercial-art-scan/pdf_scan.py 按页提取文字以筛查目录和页面身份；五个物理页以原件渲染为约1400px长边的联系表，另将两页各自渲染为约1400px长边PNG。联系表及两张整页图均实际用 view_image 打开核看。抽取/渲染只用于定位和查看，不能代替阅读；记录仅代表明确列出的抽样页。",
+      "render_artifact_directory": ".tmp/commercial-art-round10/sensorial/sources/30871f084bcd89b8/scan",
+      "findings": [
+        "PDF物理p.13把撕标签、打破束缚、为自己发声、自我表达等词语连接成品牌构成元素；粉紫到浅蓝的渐层、音乐符号与对话卡片把“发声”直接转译成内容和包装方向。",
+        "PDF物理p.25将多位达人直播/短视频截图与手持包装拼成推荐墙，画面从抽象的女性表达转到具体的试用/传播场景；不同人物和界面叠排，展示社交电商可以复用的内容形式。"
+      ],
+      "source_identity": {
+        "file_title": null,
+        "metadata_creation_date_raw": "D:20210831051042Z",
+        "metadata_modified_date_raw": "D:20221208141845+08'00'",
+        "metadata_author": null,
+        "creator": null,
+        "document_type": "有机棉卫生用品品牌手册/品牌提案，包含自我表达主张、包装方向和达人传播。",
+        "identity_note": "PDF33页，文件名称有机棉卫生巾品牌手册；画面识别名为PMIAN。元数据创建2021-08-31、修改2022-12-08，标题/作者字段未列。馆藏另有【手册VI 1091】精确重复别名，本轮只按canonical源计一次。",
+        "pdf_metadata_raw": {
+          "/CreationDate": "D:20210831051042Z",
+          "/ModDate": "D:20221208141845+08'00'",
+          "/Producer": "macOS 版本11.5.2（版号20G95） Quartz PDFContext"
+        }
+      },
+      "content_screening": {
+        "coverage_status_before_review": "awaiting_content_and_visual_review",
+        "canonical_self": true,
+        "method": "全文物理页逐页文字提取（单页最长6500字符），再以标题页、可见页眉/页脚、元数据、目录和用途文字筛查身份。图像型页面可能没有可抽文本；任何视觉结论只基于明确登记的联系表和单页PNG。抽取不计阅读。",
+        "total_pages_text_scanned": 33,
+        "pages_with_nonempty_extracted_text": 5,
+        "extracted_characters_total": 160,
+        "summary": "33页全文文字提取大多为空；根据封面、章节标题和实际图像确认其个人护理品牌叙述、包装主张与达人传播页。"
+      },
+      "open_questions": [
+        "作者、品牌方、实物产品线与审批/上架情况没有显示；包装和达人素材可能是规划样例或历史传播。",
+        "页上有粉丝数和产品传播主张，不能据此确认实际影响、认证或卫生用品性能。"
+      ],
+      "report": "meta/brand-vi-research/round10-sensorial-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "role": "main_sample",
+      "source_id": "efb85cd941abd440",
+      "name": "【必看047】M Stand-刘Sir品牌库独家-咖啡茶饮甜品下午茶",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【必看047】M Stand-刘Sir品牌库独家-咖啡茶饮甜品下午茶.pdf",
+      "total_pages": 120,
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          1,
+          3,
+          46,
+          90,
+          120
+        ],
+        "individually_opened_pages": [
+          90,
+          120
+        ]
+      },
+      "inspection_method": "对原PDF使用 .tmp/commercial-art-scan/pdf_scan.py 按页提取文字以筛查目录和页面身份；五个物理页以原件渲染为约1400px长边的联系表，另将两页各自渲染为约1400px长边PNG。联系表及两张整页图均实际用 view_image 打开核看。抽取/渲染只用于定位和查看，不能代替阅读；记录仅代表明确列出的抽样页。",
+      "render_artifact_directory": ".tmp/commercial-art-round10/sensorial/sources/efb85cd941abd440/scan",
+      "findings": [
+        "PDF物理p.90把M Stand杯与“Film Calendar”圆形包装盒同置于暗色桌面，胶片孔纹包装带印有日程文字；一只手正在揭开封带，直接把包装的开启动作和日历式赠品叙事拍进品牌内容。",
+        "PDF物理p.120呈现深灰咖啡店长桌、线性灯和设备吧台，左侧窄景植栽让硬质表面有自然参照；座位和冲煮设备同入画，空间图像强调可停留和制作而非只做杯子陈列。"
+      ],
+      "source_identity": {
+        "file_title": "未标题-2",
+        "metadata_creation_date_raw": "D:20260517202457+08'00'",
+        "metadata_modified_date_raw": "D:20260517202459+08'00'",
+        "metadata_author": "M Stand品牌资料全收录-品牌方案库独家出品-会员私享严禁外传",
+        "creator": "Adobe Illustrator 26.4 (Macintosh)",
+        "document_type": "M Stand品牌资料库编排件，混合品牌物料、季节传播、产品包装与门店照片。",
+        "identity_note": "PDF120页，封面展示M Stand杯具，p.3说明“品牌物料/极简主义美学、统一性”。元数据创建/修改2026-05-17，Creator为Adobe Illustrator 26.4；Author字段写“品牌方案库独家出品、会员私享”，没有具名作者/品牌官方版号，不能当作官方完整规范。",
+        "pdf_metadata_raw": {
+          "/Author": "M Stand品牌资料全收录-品牌方案库独家出品-会员私享严禁外传",
+          "/CreationDate": "D:20260517202457+08'00'",
+          "/Creator": "Adobe Illustrator 26.4 (Macintosh)",
+          "/Keywords": "M Stand品牌资料全收录-品牌方案库独家出品-会员私享严禁外传",
+          "/ModDate": "D:20260517202459+08'00'",
+          "/Producer": "Adobe PDF library 16.07",
+          "/Subject": "M Stand品牌资料全收录-品牌方案库独家出品-会员私享严禁外传",
+          "/Title": "未标题-2"
+        }
+      },
+      "content_screening": {
+        "coverage_status_before_review": "awaiting_content_and_visual_review",
+        "canonical_self": true,
+        "method": "全文物理页逐页文字提取（单页最长6500字符），再以标题页、可见页眉/页脚、元数据、目录和用途文字筛查身份。图像型页面可能没有可抽文本；任何视觉结论只基于明确登记的联系表和单页PNG。抽取不计阅读。",
+        "total_pages_text_scanned": 120,
+        "pages_with_nonempty_extracted_text": 0,
+        "extracted_characters_total": 0,
+        "summary": "120页逐页文本提取稀疏；文件名、元数据作者字段和p.3品牌物料说明表明是第三方资料库编辑件。实际目视集中在包装交互与门店空间。"
+      },
+      "open_questions": [
+        "文件标注“品牌方案库”，没有品牌方出具的版本、摄影师、门店地址或使用授权信息；不能假设照片均为已批准的正式规范或仍在营业的门店。",
+        "p.90薄膜日历标记2021，PDF汇编日期2026；各商品/店面图的拍摄与传播年份需要原始活动资料确认。"
+      ],
+      "report": "meta/brand-vi-research/round10-sensorial-breadth.md",
+      "round_role": "new_source_sample"
+    }
+  ],
+  "web_sources": [
+    {
+      "url": "https://fliphtml5.com/zbamb/mcre/IKEA/",
+      "scope": "Matched uploader publication text and sequence: posted2020-06-10 by Jeremy Ng, rebranding narrative at21/28/29. Uploader not established designer; no byte-identity comparison.",
+      "pixels_checked": false
+    },
+    {
+      "url": "https://www.ikeamuseum.com/en/explore/the-story-of-ikea/history-of-the-logotype/",
+      "scope": "Official museum text describes2018 blue/yellow oval/frame update and long-term fundamental form. Read as independent identity context only; no online pixels viewed.",
+      "pixels_checked": false
+    }
+  ],
+  "topic_evidence": {
+    "sensorial": {
+      "round": 10,
+      "scope": "12份此前未做内容与视觉核看的独立PDF源件，覆盖服饰、家电/家居制造、个人护理与日常零售；IKEA一份与早期已核过的不同文件作同品牌互补比较。",
+      "selection_method": "本轮在既有round selection/evidence、既有研究稿和9份source-manifest中先做品牌/源件排查，再依coverage选取12个review_status=awaiting_content_and_visual_review且exact_duplicate_canonical_path等于自身路径的源件。此前IKEA品牌已有一份63页《IKEA.pdf》经视觉抽样；本轮保留64页《IKEA宜家家居.pdf》是有意识的同品牌不同文件比较，旧样本偏标志/颜色/价格传播，新样本的已核页转向标志发展与包装。不把它描述成新品牌。其余选取品牌未发现既有报告/manifest登记过的同品牌目视样本；馆藏中有尚未审阅的蕉内、方太同品牌其他源件，或相同文件的精确别名，均未重复纳入。本轮从scout/index与各source JSON只作页段定位；文字提取和页面渲染均不计阅读。",
+      "method_summary": "读取coverage并对全部既有round selection/evidence与9份旧source-manifest、相关品牌研究稿进行排重。每份PDF均做逐物理页文字提取用于筛查和页定位，再实际查看5个物理页的联系表及2个单独整页PNG。12份共60个联系表页和24个单页PNG均使用view_image目视。没有网页搜索。全文提取、渲染和抽样都不代表通读；原件只留在馆藏路径，渲染和临时证据均在.tmp。",
+      "brand_overlap_audit": {
+        "prior_round_selection_and_evidence_json_files_parsed": 37,
+        "prior_source_manifests_parsed": 9,
+        "prior_reports_and_manifests_searched_for_selected_brand_names": true,
+        "previously_visually_reviewed_same_brand_source": {
+          "brand": "IKEA",
+          "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 363】IKEA.pdf",
+          "total_pages": 63,
+          "previous_report": "meta/brand-vi-research/broad-scan-retail.md",
+          "previously_viewed_pages": [
+            39,
+            62
+          ],
+          "previous_scope": "p.39 brand colours/store entrance/shopping bags; p.62 price communication in a living-room product image.",
+          "current_comparison": "本轮【手册VI 364】IKEA宜家家居.pdf 64页，元数据由360浏览器与Skia生成于2020-02-19，无作者/版号。只在可见范围内对照：新件p.25 Logo Development演示圆/方符号组合，p.48将其变成三种白色包装盒；旧件p.39/p.62展示颜色、入口/购物袋与有价商品室内广告。主题同属IKEA视觉指南，但抽查内容互补，无法由现有元数据确定先后/替代关系。"
+        },
+        "round10_same_brand_duplicate": [],
+        "additional_unreviewed_same_brand_records_not_selected": [
+          "蕉内其他源件（馆藏中另有92页品牌手册、21页文件和156页24SS画册；本轮只审54页来源）",
+          "方太另有一份35页同品牌手册候选，本轮未审",
+          "时光语与卫生用品所选canonical源均各有精确重复别名，别名未单独计作来源或查看"
+        ],
+        "not_new_brands_claimed": true,
+        "reserved_round9_source_ids_excluded": [
+          "272ff5ea63f2c792",
+          "281918e6c9affb46",
+          "05e83b78f74cba51",
+          "2a2f2423300544d4",
+          "8d4d1070fc84ea11",
+          "8e1b0fc6bd375d2a",
+          "dcb9151905aa4c19",
+          "dcfe172880b6c0a6"
+        ],
+        "prior_round_11_12_new_json_files_checked_for_overlap": true
+      }
+    }
+  },
+  "independent_audits": [
+    {
+      "report": "meta/brand-vi-research/round10-root-audit.md",
+      "evidence": {
+        "schema_version": 1,
+        "date": "2026-10-11",
+        "round": 10,
+        "new_source_files": 0,
+        "reviewer": "root identity follow-up",
+        "scope": "Eight actual single-page views of one already sampled source plus online text-only identity investigation. Other eleven sources independent audit pending.",
+        "local_sources": [
+          {
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 364】IKEA宜家家居.pdf",
+            "total_pages": 64,
+            "visually_checked_pages": [
+              1,
+              3,
+              21,
+              25,
+              28,
+              29,
+              48,
+              64
+            ],
+            "rendered_files": [
+              ".tmp/commercial-art-round10/sensorial/sources/79b0d45e69581040/scan/page-001.png",
+              ".tmp/commercial-art-round10/sensorial/sources/79b0d45e69581040/scan/page-003.png",
+              ".tmp/commercial-art-round10/root-audit/ikea/page-021.png",
+              ".tmp/commercial-art-round10/sensorial/sources/79b0d45e69581040/scan/page-025.png",
+              ".tmp/commercial-art-round10/root-audit/ikea/page-028.png",
+              ".tmp/commercial-art-round10/root-audit/ikea/page-029.png",
+              ".tmp/commercial-art-round10/sensorial/sources/79b0d45e69581040/scan/page-048.png",
+              ".tmp/commercial-art-round10/sensorial/sources/79b0d45e69581040/scan/page-064.png"
+            ],
+            "inspection_method": "Actually opened eight original-PDF single-page images: five previously inspected at1400px and three added at1600px. Online page text inspected only, no online pixels or byte-identity comparison.",
+            "findings": "p21 rebirth; p28 original blue/yellow oval mark is dissected to circle/square in a stated rebranding; p29 Fibonacci/golden-ratio narrative is designer rationale, not tested eye movement. p25 round tabletop and four legs above filled circle; p48 white box mockups. Retain as IKEA-themed identity redesign concept; commission, approval, adoption and designer not confirmed. Jeremy Ng is the matched FlipHTML5 publication uploader, not established author."
+          }
+        ],
+        "web_sources": [
+          {
+            "url": "https://fliphtml5.com/zbamb/mcre/IKEA/",
+            "scope": "Matched uploader publication text and sequence: posted2020-06-10 by Jeremy Ng, rebranding narrative at21/28/29. Uploader not established designer; no byte-identity comparison.",
+            "pixels_checked": false
+          },
+          {
+            "url": "https://www.ikeamuseum.com/en/explore/the-story-of-ikea/history-of-the-logotype/",
+            "scope": "Official museum text describes2018 blue/yellow oval/frame update and long-term fundamental form. Read as independent identity context only; no online pixels viewed.",
+            "pixels_checked": false
+          }
+        ]
+      }
+    },
+    {
+      "report": "meta/brand-vi-research/round10-audit.md",
+      "evidence": {
+        "round": 10,
+        "audit": "independent_visual_sample",
+        "date": "2026-10-11",
+        "purpose": "独立复核第10轮12份样本中由根代理指定的IKEA来源之外其余11份来源；每份另开一张单页PNG，用于核对报告中对应页的图像描述。",
+        "report_under_review": "meta/brand-vi-research/round10-sensorial-breadth.md",
+        "ikea_excluded_from_this_audit": {
+          "source_id": "79b0d45e69581040",
+          "reason": "根代理已通过round10-root-audit.md独立核看并处理；本次只复核其他11份。"
+        },
+        "local_sources": [
+          {
+            "role": "independent_single_page_audit",
+            "source_id": "69847ec8e4f8e5a4",
+            "name": "【必看003】蕉下Beneunder-刘sir品牌库独家-户外服装服饰",
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【必看003】蕉下Beneunder-刘sir品牌库独家-户外服装服饰.pdf",
+            "total_pages": 90,
+            "visually_checked_pages": {
+              "contact_sheet_pages": [],
+              "individually_opened_pages": [
+                34
+              ]
+            },
+            "inspection_method": "独立复核时将既有全页渲染PNG（非联系表）通过view_image单独打开；此记录只覆盖列出的一个PDF物理页。原件文字抽取和之前的多页抽样仅用于与round10-sensorial-breadth.md对照，未在本次重复。",
+            "render_artifact_directory": ".tmp/commercial-art-round10/sensorial/sources/69847ec8e4f8e5a4/scan",
+            "independently_opened_page_image": ".tmp\\commercial-art-round10\\sensorial\\sources\\69847ec8e4f8e5a4\\scan\\page-034.png",
+            "findings": [
+              "p.34把上海CityWalk人像与超大中英文标题叠印；画面能支持城市户外生活的编辑式传播，不证明面料性能或实际活动效果。"
+            ],
+            "source_identity": {
+              "file_title": "未标题-2",
+              "metadata_creation_date_raw": "D:20260505022350+08'00'",
+              "metadata_modified_date_raw": "D:20260505022352+08'00'",
+              "metadata_author": "蕉下Beneunder-品牌方案库独家出品-会员私享严禁外传",
+              "creator": "Adobe Illustrator 26.4 (Macintosh)",
+              "document_type": "品牌资料库编排的户外生活与活动传播汇编；不是可确认的服装产品技术规范。",
+              "identity_note": "封面写“2026 SS 户外故事”；PDF题名为“未标题-2”，元数据创建于2026-05-05，作者字段为“蕉下Beneunder-品牌方案库独家出品-会员私享严禁外传”，未列可识别的设计者或版本号。不同内页含城市漫步和2023-12-30至2024-01-01的营地活动，表现为跨活动编辑集。p.68 booth collateral carries the separate BLACKPOOL name, so its project relationship is not assumed.",
+              "pdf_metadata_raw": {
+                "/Author": "蕉下Beneunder-品牌方案库独家出品-会员私享严禁外传",
+                "/CreationDate": "D:20260505022350+08'00'",
+                "/Creator": "Adobe Illustrator 26.4 (Macintosh)",
+                "/Keywords": "蕉下Beneunder-品牌方案库独家出品-会员私享严禁外传",
+                "/ModDate": "D:20260505022352+08'00'",
+                "/Producer": "Adobe PDF library 16.07",
+                "/Subject": "蕉下Beneunder-品牌方案库独家出品-会员私享严禁外传",
+                "/Title": "未标题-2"
+              }
+            },
+            "content_screening": {
+              "coverage_status_before_review": "awaiting_content_and_visual_review",
+              "canonical_self": true,
+              "method": "全文物理页逐页文字提取（单页最长6500字符），再以标题页、可见页眉/页脚、元数据、目录和用途文字筛查身份。图像型页面可能没有可抽文本；任何视觉结论只基于明确登记的联系表和单页PNG。抽取不计阅读。",
+              "total_pages_text_scanned": 90,
+              "pages_with_nonempty_extracted_text": 0,
+              "extracted_characters_total": 0,
+              "summary": "90页全文逐页文本抽取未检出可用文本，表明文件以图像为主；实际抽查封面、章节、上海CityWalk与营地活动页。取样显示它主要编辑活动/生活方式传播图像，不提供服装规格或材料说明。"
+            },
+            "audit_comparison": "所打开物理页与第10轮稿件对应的页面观察相符；不扩展到未打开页、整本身份或外部效果。"
+          },
+          {
+            "role": "independent_single_page_audit",
+            "source_id": "8b12ede4c342b96b",
+            "name": "【手册VI 1075】蕉内品牌手册【新消费】【服装】【内衣】【品牌定位】",
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1075】蕉内品牌手册【新消费】【服装】【内衣】【品牌定位】.pdf",
+            "total_pages": 54,
+            "visually_checked_pages": {
+              "contact_sheet_pages": [],
+              "individually_opened_pages": [
+                21
+              ]
+            },
+            "inspection_method": "独立复核时将既有全页渲染PNG（非联系表）通过view_image单独打开；此记录只覆盖列出的一个PDF物理页。原件文字抽取和之前的多页抽样仅用于与round10-sensorial-breadth.md对照，未在本次重复。",
+            "render_artifact_directory": ".tmp/commercial-art-round10/sensorial/sources/8b12ede4c342b96b/scan",
+            "independently_opened_page_image": ".tmp\\commercial-art-round10\\sensorial\\sources\\8b12ede4c342b96b\\scan\\page-021.png",
+            "findings": [
+              "p.21“材质｜3类体感基础”页显示3、5、7编号和相异轮廓的织物标签；它是概念分类图，页面本身未给材料实测方法。"
+            ],
+            "source_identity": {
+              "file_title": null,
+              "metadata_creation_date_raw": "D:20211216003037+16'30'",
+              "metadata_modified_date_raw": "D:20220518032511Z00'00'",
+              "metadata_author": null,
+              "creator": "WPS 演示",
+              "document_type": "蕉内品牌手册，含品牌态度、产品、符号、朋友和门店计划。",
+              "identity_note": "PDF为54页，元数据创建2021-12-16、修改2022-05-18；标题和作者字段空白，Creator为WPS演示。馆藏另有蕉内92页手册、21页文件和156页24SS画册；本轮只审这份54页文件，不把同品牌其他资料合并成同一版本。",
+              "pdf_metadata_raw": {
+                "/SourceModified": "D:20211216003037+16'30'",
+                "/CreationDate": "D:20211216003037+16'30'",
+                "/Creator": "WPS 演示",
+                "/Title": "",
+                "/Comments": "",
+                "/Trapped": "/False",
+                "/Company": "",
+                "/Subject": "",
+                "/Keywords": "",
+                "/ModDate": "D:20220518032511Z00'00'",
+                "/Author": "",
+                "/Producer": "macOS 版本12.3.1（版号21E258） Quartz PDFContext, AppendMode 1.1"
+              }
+            },
+            "content_screening": {
+              "coverage_status_before_review": "awaiting_content_and_visual_review",
+              "canonical_self": true,
+              "method": "全文物理页逐页文字提取（单页最长6500字符），再以标题页、可见页眉/页脚、元数据、目录和用途文字筛查身份。图像型页面可能没有可抽文本；任何视觉结论只基于明确登记的联系表和单页PNG。抽取不计阅读。",
+              "total_pages_text_scanned": 54,
+              "pages_with_nonempty_extracted_text": 52,
+              "extracted_characters_total": 1472,
+              "summary": "54页全文文字提取；文本稀疏但能定位目录中的态度、产品、符号、材质及上海首店章节。图像核看集中在材料标签与首店计划。"
+            },
+            "audit_comparison": "所打开物理页与第10轮稿件对应的页面观察相符；不扩展到未打开页、整本身份或外部效果。"
+          },
+          {
+            "role": "independent_single_page_audit",
+            "source_id": "1c702db2d689b1a8",
+            "name": "【手册VI 1020】印度奢华女装品牌 Kresha Bajaj 品牌VI手册",
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1020】印度奢华女装品牌 Kresha Bajaj 品牌VI手册.pdf",
+            "total_pages": 55,
+            "visually_checked_pages": {
+              "contact_sheet_pages": [],
+              "individually_opened_pages": [
+                3
+              ]
+            },
+            "inspection_method": "独立复核时将既有全页渲染PNG（非联系表）通过view_image单独打开；此记录只覆盖列出的一个PDF物理页。原件文字抽取和之前的多页抽样仅用于与round10-sensorial-breadth.md对照，未在本次重复。",
+            "render_artifact_directory": ".tmp/commercial-art-round10/sensorial/sources/1c702db2d689b1a8/scan",
+            "independently_opened_page_image": ".tmp\\commercial-art-round10\\sensorial\\sources\\1c702db2d689b1a8\\scan\\page-003.png",
+            "findings": [
+              "p.3以大字号“Brand Foundation”覆盖礼服模特与浅色岩壁照片；可见的是时装编辑式图文层级，不能据单页判定画面为已投放广告。"
+            ],
+            "source_identity": {
+              "file_title": null,
+              "metadata_creation_date_raw": "D:20210826155913+05'30'",
+              "metadata_modified_date_raw": "D:20210826155945+05'30'",
+              "metadata_author": null,
+              "creator": "Adobe InDesign 16.4 (Macintosh)",
+              "document_type": "Krésha Bajaj品牌标准与传播指南，含品牌基础、标志和通信应用。",
+              "identity_note": "PDF55页，文件名称“印度奢华女装品牌Kresha Bajaj品牌VI手册”；元数据创建2021-08-26，Creator为Adobe InDesign 16.4，作者、题名和版号字段未列。p.3正文称其为Brand Foundation，p.42为Brand Communication。",
+              "pdf_metadata_raw": {
+                "/CreationDate": "D:20210826155913+05'30'",
+                "/Creator": "Adobe InDesign 16.4 (Macintosh)",
+                "/ModDate": "D:20210826155945+05'30'",
+                "/Producer": "Adobe PDF Library 16.0",
+                "/Trapped": "/False"
+              }
+            },
+            "content_screening": {
+              "coverage_status_before_review": "awaiting_content_and_visual_review",
+              "canonical_self": true,
+              "method": "全文物理页逐页文字提取（单页最长6500字符），再以标题页、可见页眉/页脚、元数据、目录和用途文字筛查身份。图像型页面可能没有可抽文本；任何视觉结论只基于明确登记的联系表和单页PNG。抽取不计阅读。",
+              "total_pages_text_scanned": 55,
+              "pages_with_nonempty_extracted_text": 55,
+              "extracted_characters_total": 22393,
+              "summary": "55页全文文本提取；识别Brand Foundation、Brand Communication及应用章节，再实际核看品牌图像、感谢卡与应用说明页。"
+            },
+            "audit_comparison": "所打开物理页与第10轮稿件对应的页面观察相符；不扩展到未打开页、整本身份或外部效果。"
+          },
+          {
+            "role": "independent_single_page_audit",
+            "source_id": "e9c91556cd33fd9b",
+            "name": "【手册VI 367】Leaf-footwear",
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 367】Leaf-footwear.pdf",
+            "total_pages": 32,
+            "visually_checked_pages": {
+              "contact_sheet_pages": [],
+              "individually_opened_pages": [
+                13
+              ]
+            },
+            "inspection_method": "独立复核时将既有全页渲染PNG（非联系表）通过view_image单独打开；此记录只覆盖列出的一个PDF物理页。原件文字抽取和之前的多页抽样仅用于与round10-sensorial-breadth.md对照，未在本次重复。",
+            "render_artifact_directory": ".tmp/commercial-art-round10/sensorial/sources/e9c91556cd33fd9b/scan",
+            "independently_opened_page_image": ".tmp\\commercial-art-round10\\sensorial\\sources\\e9c91556cd33fd9b\\scan\\page-013.png",
+            "findings": [
+              "p.13并列实体人字拖、鞋盒和社媒卡片，标题分别标“On product / On packaging / In Isolation”；图示支持多触点logo用法的报告判断。"
+            ],
+            "source_identity": {
+              "file_title": null,
+              "metadata_creation_date_raw": null,
+              "metadata_modified_date_raw": null,
+              "metadata_author": null,
+              "creator": null,
+              "document_type": "Leaf Footwear英文Brand Guide，涵盖标志、品牌元素、信任标记与应用。",
+              "identity_note": "PDF32页；元数据未含可用标题、作者、创作日期或Creator。封面自称“leaf BRAND GUIDE”，页脚将章节标为LOGO和BRAND ELEMENTS。",
+              "pdf_metadata_raw": {}
+            },
+            "content_screening": {
+              "coverage_status_before_review": "awaiting_content_and_visual_review",
+              "canonical_self": true,
+              "method": "全文物理页逐页文字提取（单页最长6500字符），再以标题页、可见页眉/页脚、元数据、目录和用途文字筛查身份。图像型页面可能没有可抽文本；任何视觉结论只基于明确登记的联系表和单页PNG。抽取不计阅读。",
+              "total_pages_text_scanned": 32,
+              "pages_with_nonempty_extracted_text": 32,
+              "extracted_characters_total": 11891,
+              "summary": "32页全文文本抽取；英文页面定位到产品/包装/社媒应用与信任标记章节，实际目视确认两类应用。"
+            },
+            "audit_comparison": "所打开物理页与第10轮稿件对应的页面观察相符；不扩展到未打开页、整本身份或外部效果。"
+          },
+          {
+            "role": "independent_single_page_audit",
+            "source_id": "b15b4d6690ba1d6d",
+            "name": "【手册VI 674】惠而浦品牌手册【电器】【品牌定位】【品牌手册】",
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 674】惠而浦品牌手册【电器】【品牌定位】【品牌手册】.pdf",
+            "total_pages": 138,
+            "visually_checked_pages": {
+              "contact_sheet_pages": [],
+              "individually_opened_pages": [
+                52
+              ]
+            },
+            "inspection_method": "独立复核时将既有全页渲染PNG（非联系表）通过view_image单独打开；此记录只覆盖列出的一个PDF物理页。原件文字抽取和之前的多页抽样仅用于与round10-sensorial-breadth.md对照，未在本次重复。",
+            "render_artifact_directory": ".tmp/commercial-art-round10/sensorial/sources/b15b4d6690ba1d6d/scan",
+            "independently_opened_page_image": ".tmp\\commercial-art-round10\\sensorial\\sources\\b15b4d6690ba1d6d\\scan\\page-052.png",
+            "findings": [
+              "p.52以手指触控“6th sense”圆形界面、洗衣机控制面板和蓝色波纹构成产品功能演示式近景；不据此核验功能效果或当前型号。"
+            ],
+            "source_identity": {
+              "file_title": null,
+              "metadata_creation_date_raw": "D:20170413145623+08'00'",
+              "metadata_modified_date_raw": "D:20170413145646+08'00'",
+              "metadata_author": "Icecream PDF Split&Merge",
+              "creator": "Icecream PDF Split&Merge",
+              "document_type": "惠而浦中国品牌手册，覆盖家电品牌叙述、产品KV与办公用品规范。",
+              "identity_note": "PDF138页，封面标题为“百年品质 创易生活 / 惠而浦中国品牌手册”；元数据创建与修改2017-04-13，Title为空，Author/Creator均记录Icecream PDF Split&Merge，属于处理软件名而非具名作者。书中同时有家电生活图片、办公用品规范和品牌/产品KV布局，不能视为单一产品目录。",
+              "pdf_metadata_raw": {
+                "/Producer": "Icecream PDF Split&Merge",
+                "/Creator": "Icecream PDF Split&Merge",
+                "/CreationDate": "D:20170413145623+08'00'",
+                "/ModDate": "D:20170413145646+08'00'",
+                "/Author": "Icecream PDF Split&Merge",
+                "/Title": ""
+              }
+            },
+            "content_screening": {
+              "coverage_status_before_review": "awaiting_content_and_visual_review",
+              "canonical_self": true,
+              "method": "全文物理页逐页文字提取（单页最长6500字符），再以标题页、可见页眉/页脚、元数据、目录和用途文字筛查身份。图像型页面可能没有可抽文本；任何视觉结论只基于明确登记的联系表和单页PNG。抽取不计阅读。",
+              "total_pages_text_scanned": 138,
+              "pages_with_nonempty_extracted_text": 138,
+              "extracted_characters_total": 22123,
+              "summary": "138页逐页文本提取；可定位品牌叙述、产品/家务场景、办公用品规范和产品KV说明，实际视觉核看分别选产品交互照片和KV网格规则。"
+            },
+            "audit_comparison": "所打开物理页与第10轮稿件对应的页面观察相符；不扩展到未打开页、整本身份或外部效果。"
+          },
+          {
+            "role": "independent_single_page_audit",
+            "source_id": "a72f3b4e3e8f7b25",
+            "name": "【手册VI 841】方太品牌管理手册【品牌手册】【厨房电器】【品牌定位】【品牌营销】",
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 841】方太品牌管理手册【品牌手册】【厨房电器】【品牌定位】【品牌营销】.pdf",
+            "total_pages": 35,
+            "visually_checked_pages": {
+              "contact_sheet_pages": [],
+              "individually_opened_pages": [
+                14
+              ]
+            },
+            "inspection_method": "独立复核时将既有全页渲染PNG（非联系表）通过view_image单独打开；此记录只覆盖列出的一个PDF物理页。原件文字抽取和之前的多页抽样仅用于与round10-sensorial-breadth.md对照，未在本次重复。",
+            "render_artifact_directory": ".tmp/commercial-art-round10/sensorial/sources/a72f3b4e3e8f7b25/scan",
+            "independently_opened_page_image": ".tmp\\commercial-art-round10\\sensorial\\sources\\a72f3b4e3e8f7b25\\scan\\page-014.png",
+            "findings": [
+              "p.14（跨物理双页）包含FOTILE与“因爱伟大”标志的构造网格、间距尺寸及图文应用示例；与报告所述共品牌排版规范一致。"
+            ],
+            "source_identity": {
+              "file_title": null,
+              "metadata_creation_date_raw": "D:20220126090944+08'00'",
+              "metadata_modified_date_raw": "D:20220126090945+08'00'",
+              "metadata_author": null,
+              "creator": "Aspose Ltd.",
+              "document_type": "方太品牌管理手册，含图形识别规范与品牌传播案例。",
+              "identity_note": "PDF35页，封面/页眉显示“FOTILE BRAND MANAGEMENT MANUAL / 方太品牌管理手册”；元数据创建2022-01-26、作者和标题空白、Creator为Aspose Ltd.。物理p.14内页标印刷页23–24，物理p.26标印刷页49–50；p.26提及2017年中国家电消费电子博览会，说明例图跨越不同时间。馆藏另有一份同页数的方太同品牌文件，本轮未审它。",
+              "pdf_metadata_raw": {
+                "/Author": "",
+                "/CreationDate": "D:20220126090944+08'00'",
+                "/ModDate": "D:20220126090945+08'00'",
+                "/Producer": "Aspose.PDF for .NET 20.3",
+                "/Subject": "",
+                "/Title": "",
+                "/Creator": "Aspose Ltd."
+              }
+            },
+            "content_screening": {
+              "coverage_status_before_review": "awaiting_content_and_visual_review",
+              "canonical_self": true,
+              "method": "全文物理页逐页文字提取（单页最长6500字符），再以标题页、可见页眉/页脚、元数据、目录和用途文字筛查身份。图像型页面可能没有可抽文本；任何视觉结论只基于明确登记的联系表和单页PNG。抽取不计阅读。",
+              "total_pages_text_scanned": 35,
+              "pages_with_nonempty_extracted_text": 1,
+              "extracted_characters_total": 71,
+              "summary": "35页全文文本抽取可定位方太/品牌传播章节；实际目视确认合作标志规范与带展会图片的双受众传播示例。"
+            },
+            "audit_comparison": "所打开物理页与第10轮稿件对应的页面观察相符；不扩展到未打开页、整本身份或外部效果。"
+          },
+          {
+            "role": "independent_single_page_audit",
+            "source_id": "640d82d629de418f",
+            "name": "【必看169】家居品牌快装定制新品上市-时光语系列【家居】【品牌定位】【品牌手册】",
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【必看169】家居品牌快装定制新品上市-时光语系列【家居】【品牌定位】【品牌手册】.pdf",
+            "total_pages": 35,
+            "visually_checked_pages": {
+              "contact_sheet_pages": [],
+              "individually_opened_pages": [
+                14
+              ]
+            },
+            "inspection_method": "独立复核时将既有全页渲染PNG（非联系表）通过view_image单独打开；此记录只覆盖列出的一个PDF物理页。原件文字抽取和之前的多页抽样仅用于与round10-sensorial-breadth.md对照，未在本次重复。",
+            "render_artifact_directory": ".tmp/commercial-art-round10/sensorial/sources/640d82d629de418f/scan",
+            "independently_opened_page_image": ".tmp\\commercial-art-round10\\sensorial\\sources\\640d82d629de418f\\scan\\page-014.png",
+            "findings": [
+              "p.14是“产品物料规范介绍”章节页，副标题明确列“门板尺寸、各类五金”；与报告对章节身份的概述相符。"
+            ],
+            "source_identity": {
+              "file_title": "时光语.cdr",
+              "metadata_creation_date_raw": "D:20220907150510+08'00'",
+              "metadata_modified_date_raw": "D:20220907150510+08'00'",
+              "metadata_author": "Administrator",
+              "creator": "CorelDRAW 2020",
+              "document_type": "时光语定制家居新品系列方案/产品管理部2022规划，不是一般品牌识别手册。",
+              "identity_note": "PDF35页，源件Title为“时光语.cdr”，Creator为CorelDRAW 2020，Author字段为Administrator，创建/修改2022-09-07。封面标“产品管理部 / 2022新品规划”，目录含产品定位、设计理念、物料运用和产品物料规范；Administrator不能作为实际作者。馆藏另一条【手册VI 728】记录为本源件精确重复别名，本轮只按canonical源计一次。",
+              "pdf_metadata_raw": {
+                "/CreationDate": "D:20220907150510+08'00'",
+                "/ModDate": "D:20220907150510+08'00'",
+                "/Producer": "Corel PDF Engine Version 22.0.0.412",
+                "/Author": "Administrator",
+                "/Creator": "CorelDRAW 2020",
+                "/Title": "时光语.cdr"
+              }
+            },
+            "content_screening": {
+              "coverage_status_before_review": "awaiting_content_and_visual_review",
+              "canonical_self": true,
+              "method": "全文物理页逐页文字提取（单页最长6500字符），再以标题页、可见页眉/页脚、元数据、目录和用途文字筛查身份。图像型页面可能没有可抽文本；任何视觉结论只基于明确登记的联系表和单页PNG。抽取不计阅读。",
+              "total_pages_text_scanned": 35,
+              "pages_with_nonempty_extracted_text": 34,
+              "extracted_characters_total": 2998,
+              "summary": "35页全文文本提取；标题、目录和物料规范页将文件识别为新品规划/产品展示，实际目视确认饰面、五金/灯具标签和客厅渲染。"
+            },
+            "audit_comparison": "所打开物理页与第10轮稿件对应的页面观察相符；不扩展到未打开页、整本身份或外部效果。"
+          },
+          {
+            "role": "independent_single_page_audit",
+            "source_id": "666187c1b6548c6f",
+            "name": "【手册VI 368】Lebazar乐巴扎超市品牌手册【品牌手册】【品牌定位】【营销手册】 122825 1",
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 368】Lebazar乐巴扎超市品牌手册【品牌手册】【品牌定位】【营销手册】 122825 1.pdf",
+            "total_pages": 43,
+            "visually_checked_pages": {
+              "contact_sheet_pages": [],
+              "individually_opened_pages": [
+                17
+              ]
+            },
+            "inspection_method": "独立复核时将既有全页渲染PNG（非联系表）通过view_image单独打开；此记录只覆盖列出的一个PDF物理页。原件文字抽取和之前的多页抽样仅用于与round10-sensorial-breadth.md对照，未在本次重复。",
+            "render_artifact_directory": ".tmp/commercial-art-round10/sensorial/sources/666187c1b6548c6f/scan",
+            "independently_opened_page_image": ".tmp\\commercial-art-round10\\sensorial\\sources\\666187c1b6548c6f\\scan\\page-017.png",
+            "findings": [
+              "p.17将“拒绝不新鲜 / Fresh Project”与农场直供、全程冷链、闪送三步并列；是供应承诺图示，不构成履约证明。"
+            ],
+            "source_identity": {
+              "file_title": null,
+              "metadata_creation_date_raw": "D:20210328090717+01'00'",
+              "metadata_modified_date_raw": "D:20220225163025+08'00'",
+              "metadata_author": null,
+              "creator": "WPS 演示",
+              "document_type": "LeBazar乐巴扎超市2021年品牌手册初定稿，兼具品牌主张、零售运营与招商/合作介绍。",
+              "identity_note": "PDF43页，封面写“2021年品牌手册-初定版”；元数据创建2021-03-28、修改2022-02-25，Creator为WPS演示，作者/Title字段空白。末页为“期待与您合作”，不应当作已执行的现状手册。",
+              "pdf_metadata_raw": {
+                "/Author": "",
+                "/Comments": "",
+                "/Company": "",
+                "/CreationDate": "D:20210328090717+01'00'",
+                "/Creator": "WPS 演示",
+                "/Keywords": "",
+                "/ModDate": "D:20220225163025+08'00'",
+                "/Producer": "",
+                "/SourceModified": "D:20210328090717+01'07'",
+                "/Subject": "",
+                "/Title": "",
+                "/Trapped": "/False"
+              }
+            },
+            "content_screening": {
+              "coverage_status_before_review": "awaiting_content_and_visual_review",
+              "canonical_self": true,
+              "method": "全文物理页逐页文字提取（单页最长6500字符），再以标题页、可见页眉/页脚、元数据、目录和用途文字筛查身份。图像型页面可能没有可抽文本；任何视觉结论只基于明确登记的联系表和单页PNG。抽取不计阅读。",
+              "total_pages_text_scanned": 43,
+              "pages_with_nonempty_extracted_text": 38,
+              "extracted_characters_total": 4620,
+              "summary": "43页全文文字提取；内容涵盖高频零售问题、UTOPA/LeBazar关系、鲜品供应链、线上APP及合作邀约，实际目视确认供应承诺版面与移动端应用。"
+            },
+            "audit_comparison": "所打开物理页与第10轮稿件对应的页面观察相符；不扩展到未打开页、整本身份或外部效果。"
+          },
+          {
+            "role": "independent_single_page_audit",
+            "source_id": "97d5ff6f423672ca",
+            "name": "【手册VI 1163】钱大妈 社区生鲜连锁品牌线上_线下介绍【品牌手册】",
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1163】钱大妈 社区生鲜连锁品牌线上_线下介绍【品牌手册】.pdf",
+            "total_pages": 13,
+            "visually_checked_pages": {
+              "contact_sheet_pages": [],
+              "individually_opened_pages": [
+                2
+              ]
+            },
+            "inspection_method": "独立复核时将既有全页渲染PNG（非联系表）通过view_image单独打开；此记录只覆盖列出的一个PDF物理页。原件文字抽取和之前的多页抽样仅用于与round10-sensorial-breadth.md对照，未在本次重复。",
+            "render_artifact_directory": ".tmp/commercial-art-round10/sensorial/sources/97d5ff6f423672ca/scan",
+            "independently_opened_page_image": ".tmp\\commercial-art-round10\\sensorial\\sources\\97d5ff6f423672ca\\scan\\page-002.png",
+            "findings": [
+              "p.2以带钱大妈字样的猪肉近景配“加盟”标题，另一栏说明ERP供应链；页面也清楚标“Investment Guide”，符合招商材料身份。"
+            ],
+            "source_identity": {
+              "file_title": null,
+              "metadata_creation_date_raw": "D:20080602144500+08'00'",
+              "metadata_modified_date_raw": "D:20221207134802+08'00'",
+              "metadata_author": null,
+              "creator": "Aspose Ltd.",
+              "document_type": "钱大妈连锁生鲜招商/投资介绍，偏加盟说明与业务链路展示，而非单纯VI手册。",
+              "identity_note": "PDF13页，内页页眉标“钱大妈 QIANDAMA INVESTMENT GUIDE”；文件名另称线上/线下介绍。元数据CreationDate为2008-06-02、ModDate为2022-12-07，Creator为Aspose Ltd.，作者和题名空白。p.3引用的门店数字注明“截至2019年11月”。",
+              "pdf_metadata_raw": {
+                "/CreationDate": "D:20080602144500+08'00'",
+                "/Creator": "Aspose Ltd.",
+                "/Keywords": "微信：baozangnvhai0（添加每日分享方案）",
+                "/ModDate": "D:20221207134802+08'00'",
+                "/Producer": "Aspose.PDF for .NET 19.2",
+                "/Subject": "",
+                "/Title": ""
+              }
+            },
+            "content_screening": {
+              "coverage_status_before_review": "awaiting_content_and_visual_review",
+              "canonical_self": true,
+              "method": "全文物理页逐页文字提取（单页最长6500字符），再以标题页、可见页眉/页脚、元数据、目录和用途文字筛查身份。图像型页面可能没有可抽文本；任何视觉结论只基于明确登记的联系表和单页PNG。抽取不计阅读。",
+              "total_pages_text_scanned": 13,
+              "pages_with_nonempty_extracted_text": 3,
+              "extracted_characters_total": 108,
+              "summary": "13页全文文本提取稀疏；页面标题、印刷页码、门店数据和投资表显示为加盟投资说明。目视核看聚焦商品主图/供应链及投资预算。"
+            },
+            "audit_comparison": "所打开物理页与第10轮稿件对应的页面观察相符；不扩展到未打开页、整本身份或外部效果。"
+          },
+          {
+            "role": "independent_single_page_audit",
+            "source_id": "30871f084bcd89b8",
+            "name": "【必看197】有机棉卫生巾品牌手册【快消零售】【个人护理】【品牌定位】【品牌手册】",
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【必看197】有机棉卫生巾品牌手册【快消零售】【个人护理】【品牌定位】【品牌手册】.pdf",
+            "total_pages": 33,
+            "visually_checked_pages": {
+              "contact_sheet_pages": [],
+              "individually_opened_pages": [
+                13
+              ]
+            },
+            "inspection_method": "独立复核时将既有全页渲染PNG（非联系表）通过view_image单独打开；此记录只覆盖列出的一个PDF物理页。原件文字抽取和之前的多页抽样仅用于与round10-sensorial-breadth.md对照，未在本次重复。",
+            "render_artifact_directory": ".tmp/commercial-art-round10/sensorial/sources/30871f084bcd89b8/scan",
+            "independently_opened_page_image": ".tmp\\commercial-art-round10\\sensorial\\sources\\30871f084bcd89b8\\scan\\page-013.png",
+            "findings": [
+              "p.13以“撕掉标签、打破束缚、为自己发声”和音乐符号组成品牌构成页，画面没有卫生用品性能数据。"
+            ],
+            "source_identity": {
+              "file_title": null,
+              "metadata_creation_date_raw": "D:20210831051042Z",
+              "metadata_modified_date_raw": "D:20221208141845+08'00'",
+              "metadata_author": null,
+              "creator": null,
+              "document_type": "有机棉卫生用品品牌手册/品牌提案，包含自我表达主张、包装方向和达人传播。",
+              "identity_note": "PDF33页，文件名称有机棉卫生巾品牌手册；画面识别名为PMIAN。元数据创建2021-08-31、修改2022-12-08，标题/作者字段未列。馆藏另有【手册VI 1091】精确重复别名，本轮只按canonical源计一次。",
+              "pdf_metadata_raw": {
+                "/CreationDate": "D:20210831051042Z",
+                "/ModDate": "D:20221208141845+08'00'",
+                "/Producer": "macOS 版本11.5.2（版号20G95） Quartz PDFContext"
+              }
+            },
+            "content_screening": {
+              "coverage_status_before_review": "awaiting_content_and_visual_review",
+              "canonical_self": true,
+              "method": "全文物理页逐页文字提取（单页最长6500字符），再以标题页、可见页眉/页脚、元数据、目录和用途文字筛查身份。图像型页面可能没有可抽文本；任何视觉结论只基于明确登记的联系表和单页PNG。抽取不计阅读。",
+              "total_pages_text_scanned": 33,
+              "pages_with_nonempty_extracted_text": 5,
+              "extracted_characters_total": 160,
+              "summary": "33页全文文字提取大多为空；根据封面、章节标题和实际图像确认其个人护理品牌叙述、包装主张与达人传播页。"
+            },
+            "audit_comparison": "所打开物理页与第10轮稿件对应的页面观察相符；不扩展到未打开页、整本身份或外部效果。"
+          },
+          {
+            "role": "independent_single_page_audit",
+            "source_id": "efb85cd941abd440",
+            "name": "【必看047】M Stand-刘Sir品牌库独家-咖啡茶饮甜品下午茶",
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【必看047】M Stand-刘Sir品牌库独家-咖啡茶饮甜品下午茶.pdf",
+            "total_pages": 120,
+            "visually_checked_pages": {
+              "contact_sheet_pages": [],
+              "individually_opened_pages": [
+                90
+              ]
+            },
+            "inspection_method": "独立复核时将既有全页渲染PNG（非联系表）通过view_image单独打开；此记录只覆盖列出的一个PDF物理页。原件文字抽取和之前的多页抽样仅用于与round10-sensorial-breadth.md对照，未在本次重复。",
+            "render_artifact_directory": ".tmp/commercial-art-round10/sensorial/sources/efb85cd941abd440/scan",
+            "independently_opened_page_image": ".tmp\\commercial-art-round10\\sensorial\\sources\\efb85cd941abd440\\scan\\page-090.png",
+            "findings": [
+              "p.90中手部正揭开印有M Stand字样的胶片孔纹包装带，杯具与Film Calendar同框；支持包装开启动作的观察，不证明物料现行或官方发布。"
+            ],
+            "source_identity": {
+              "file_title": "未标题-2",
+              "metadata_creation_date_raw": "D:20260517202457+08'00'",
+              "metadata_modified_date_raw": "D:20260517202459+08'00'",
+              "metadata_author": "M Stand品牌资料全收录-品牌方案库独家出品-会员私享严禁外传",
+              "creator": "Adobe Illustrator 26.4 (Macintosh)",
+              "document_type": "M Stand品牌资料库编排件，混合品牌物料、季节传播、产品包装与门店照片。",
+              "identity_note": "PDF120页，封面展示M Stand杯具，p.3说明“品牌物料/极简主义美学、统一性”。元数据创建/修改2026-05-17，Creator为Adobe Illustrator 26.4；Author字段写“品牌方案库独家出品、会员私享”，没有具名作者/品牌官方版号，不能当作官方完整规范。",
+              "pdf_metadata_raw": {
+                "/Author": "M Stand品牌资料全收录-品牌方案库独家出品-会员私享严禁外传",
+                "/CreationDate": "D:20260517202457+08'00'",
+                "/Creator": "Adobe Illustrator 26.4 (Macintosh)",
+                "/Keywords": "M Stand品牌资料全收录-品牌方案库独家出品-会员私享严禁外传",
+                "/ModDate": "D:20260517202459+08'00'",
+                "/Producer": "Adobe PDF library 16.07",
+                "/Subject": "M Stand品牌资料全收录-品牌方案库独家出品-会员私享严禁外传",
+                "/Title": "未标题-2"
+              }
+            },
+            "content_screening": {
+              "coverage_status_before_review": "awaiting_content_and_visual_review",
+              "canonical_self": true,
+              "method": "全文物理页逐页文字提取（单页最长6500字符），再以标题页、可见页眉/页脚、元数据、目录和用途文字筛查身份。图像型页面可能没有可抽文本；任何视觉结论只基于明确登记的联系表和单页PNG。抽取不计阅读。",
+              "total_pages_text_scanned": 120,
+              "pages_with_nonempty_extracted_text": 0,
+              "extracted_characters_total": 0,
+              "summary": "120页逐页文本提取稀疏；文件名、元数据作者字段和p.3品牌物料说明表明是第三方资料库编辑件。实际目视集中在包装交互与门店空间。"
+            },
+            "audit_comparison": "所打开物理页与第10轮稿件对应的页面观察相符；不扩展到未打开页、整本身份或外部效果。"
+          }
+        ],
+        "audit_conclusion": "11份来源各单独打开一张整页图；在该视觉范围内，未发现与第10轮稿件对应页描述冲突的内容。此结论不代表重读全文，也不对元数据、未打开页、实施状态或商业效果背书。",
+        "required_report_corrections": []
+      }
+    }
+  ],
+  "totals": {
+    "local_source_files": 12,
+    "new_source_files": 12,
+    "recovered_and_rechecked_files": 0,
+    "unique_cited_web_urls": 2
+  }
+}

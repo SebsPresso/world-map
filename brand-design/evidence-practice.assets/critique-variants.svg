@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="690" viewBox="0 0 1200 690" role="img" aria-labelledby="title desc">
+<title id="title">相同内容中改变图形尺寸与位置的三份形式修订稿</title>
+<desc id="desc">三份邻修静态教学稿保持名称、标题、说明和预约位置，改变同一开放单元的面积与位置。各稿没有预设品质排名，也未取得观看者结果。</desc>
+<rect width="1200" height="690" fill="#f3efe7"/>
+<g font-family="Microsoft YaHei, PingFang SC, sans-serif" fill="#263a35">
+<text x="28" y="40" font-size="25" font-weight="700">同内容的三份修订：保留什么，得到与失去什么？</text>
+<text x="28" y="72" font-size="16">虚构品牌 · 名称、文字与动作位置固定 · 图形尺寸与位置联动改变 · 无预设优劣</text>
+<rect x="28" y="103" width="370" height="555" rx="10" fill="#fffdf7" stroke="#bac5bd"/>
+<text x="50" y="140" font-size="17" fill="#657168">甲 / 形式修订候选</text>
+<text x="50" y="187" font-size="29" font-weight="700">邻修</text>
+<text x="50" y="234" font-size="23" font-weight="700">先说清楚，再动手。</text>
+<text x="50" y="275" font-size="16">到店检查后，您确认报价再维修。</text>
+<text x="50" y="303" font-size="16">预约不代表同意维修。</text>
+<path d="M 251.5 335 H 313 V 540 H 108 V 335 H 169.5" fill="none" stroke="#527662" stroke-width="11.275" stroke-linecap="butt"/>
+<rect x="50" y="578" width="326" height="48" rx="5" fill="#355f4b"/>
+<text x="213" y="609" font-size="18" text-anchor="middle" font-weight="700" fill="#fffdf7">预约到店</text>
+<rect x="423" y="103" width="370" height="555" rx="10" fill="#fffdf7" stroke="#bac5bd"/>
+<text x="445" y="140" font-size="17" fill="#657168">乙 / 形式修订候选</text>
+<text x="445" y="187" font-size="29" font-weight="700">邻修</text>
+<text x="445" y="234" font-size="23" font-weight="700">先说清楚，再动手。</text>
+<text x="445" y="275" font-size="16">到店检查后，您确认报价再维修。</text>
+<text x="445" y="303" font-size="16">预约不代表同意维修。</text>
+<path d="M 688.4 385 H 728 V 517 H 596 V 385 H 635.6" fill="none" stroke="#527662" stroke-width="7.26" stroke-linecap="butt"/>
+<rect x="445" y="578" width="326" height="48" rx="5" fill="#355f4b"/>
+<text x="608" y="609" font-size="18" text-anchor="middle" font-weight="700" fill="#fffdf7">预约到店</text>
+<rect x="818" y="103" width="370" height="555" rx="10" fill="#fffdf7" stroke="#bac5bd"/>
+<text x="840" y="140" font-size="17" fill="#657168">丙 / 形式修订候选</text>
+<text x="840" y="187" font-size="29" font-weight="700">邻修</text>
+<text x="840" y="234" font-size="23" font-weight="700">先说清楚，再动手。</text>
+<text x="840" y="275" font-size="16">到店检查后，您确认报价再维修。</text>
+<text x="840" y="303" font-size="16">预约不代表同意维修。</text>
+<path d="M 1130.6 449 H 1151 V 517 H 1083 V 449 H 1103.4" fill="none" stroke="#527662" stroke-width="3.74" stroke-linecap="butt"/>
+<rect x="840" y="578" width="326" height="48" rx="5" fill="#355f4b"/>
+<text x="1003" y="609" font-size="18" text-anchor="middle" font-weight="700" fill="#fffdf7">预约到店</text>
+</g></svg>

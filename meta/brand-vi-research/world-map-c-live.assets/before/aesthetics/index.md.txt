@@ -1,0 +1,65 @@
+---
+title: 美学
+type: overview
+layer: aesthetics
+group: aesthetics
+status: mature
+last_updated: 2026-10-15
+related:
+  - /aesthetics/00-structures/
+  - /aesthetics/00-structures/learning-path
+  - /aesthetics/00-structures/content-map
+  - /aesthetics/01-learning/relations-to-expression
+  - /worldview/
+  - /thought/
+  - /engineering/
+---
+
+# 美学
+
+从一处使你在意的细节开始，学会观看、尝试、解释与修改，让知识成为自己的判断和表达能力。
+
+## 先看见一个差别
+
+![同一组颜色在不同面积与排列中承担不同角色](./color-relations-perception.assets/area-and-role.svg)
+
+*本项目教学示意。先看哪片像环境，哪片像强调，哪组让视线反复停留。*
+
+颜色没有换，面积和排列改变了。这个小差别会引出我们的第一个问题：**改变了什么关系？你看见的主次或停留位置有没有变化，能指出在哪里吗？**
+
+## 选择你的入口
+
+| 现在的状态 | 先做什么 | 从这里进入 |
+|---|---|---|
+| 感到有意思，还说不清 | 指一处细节，做一次变化与比较 | [第一轮观察练习](/aesthetics/01-learning/relations-to-expression#第一轮-先完成一次观察与改变) |
+| 想动手探索材料或表达 | 保留原样，改变一种作用，寻找新问题 | [艺术工作台](/aesthetics/03-applications/art-practice#先选本轮要承担的决定) |
+| 已有设计任务或作品 | 定位当前困难，带着原稿取用方法 | [六类认知问题](/aesthetics/00-structures/#六类认知问题) |
+
+第一次学习先完成一轮。已有经验可以直接带问题进入，在实际困难出现时补相应基础。
+
+想先展开较大的问题范围，可以读[研究领域与认知路径](/aesthetics/00-structures/research-fields)：从空间与栖居走到生命环境、身体、记忆、感知和共同生活，再选择一个具体处境深入。六类认知工作、生成方法与媒介由课题联系起来。
+
+## 知识会怎样逐层展开
+
+先有一份自己的观察或样本，再深入解释它。能指出区域、边缘和间隔，就补明暗与色彩；发现作用或观看条件改变外观，就补媒介与肌理；开始问为什么这样做，再查过程、语境与意味。
+
+读懂关系以后，可以选择两个方向：用材料、行动与呈现发展[艺术课题](/aesthetics/03-applications/art-practice)，或把关系变成资产、内容与应用的[品牌VI](/aesthetics/03-applications/brand-vi)。每轮留下取舍和下一动作，沿[渐进学习路径](/aesthetics/00-structures/learning-path)逐渐增加自己承担的决定。
+
+| 需要深入哪一层 | 它帮助你得到什么 | 阅读入口 |
+|---|---|---|
+| 知道问题怎样连接 | 当前缺口与下一入口 | [认知骨架](/aesthetics/00-structures/) |
+| 解释具体经验与关系 | 有细节和资料依据的理解 | [基础与解释专题](/aesthetics/00-structures/content-map#基础专题与解释专题) |
+| 选择下一项操作 | 一份可比较的产物 | [方法与武器库](/aesthetics/02-methods/) |
+| 组织自己的持续课题 | 作品、过程档案与下一问题 | [自主课题](/aesthetics/01-learning/independent-project) |
+
+已有样稿，想研究关系怎样写成能继续使用的规定，可以进入[图文品读方法](/aesthetics/brand-vi-appreciating-method)。先按场景看字体配置，再看禁例怎样说明约束；遇到冲突和误判，回到条件与实际比较。
+
+专题保留完整图文分析，工作台负责当前任务，原资料与失败稿支持回查。需要查范围、来源或尚未解决的问题时，进入[知识维护](/meta/aesthetics-research/)；完整位置由[内容地图](/aesthetics/00-structures/content-map)维护。
+
+理解身体、劳动与环境的联系，可以沿[感知中介](/aesthetics/perception-body-mediation)、[持续维护](/aesthetics/maintenance-labor)、[生命环境](/aesthetics/life-environment)深入。三篇专题展开作用、反馈、分工与时间范围，再回到[领域图](/aesthetics/00-structures/research-fields)选择新课题。
+
+## 相关链接
+
+- [认知骨架](/aesthetics/00-structures/)——理解这几层如何一起工作
+- [渐进学习路径](/aesthetics/00-structures/learning-path)——根据当前产物安排下一轮
+- [基石 · 世界观](/worldview/)、[思想](/thought/)、[工程](/engineering/)——相邻模块的思考工具

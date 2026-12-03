@@ -1,0 +1,7 @@
+2026-10-16 Independent code review — review_c_site
+
+Scope: C live homepage, three topic headers, article reading, navigation and responsiveness; exact before snapshots, not all unrelated workspace diffs.
+
+Observed P2: catch-all /meta/ breadcrumb sent Git, writing and evolution pages to brand research. Fixed by specific actual subtree mappings and non-link fallback. Reviewer verified all three correct hubs in live browser and found no further blockers.
+
+Additional independent checks: 30 page/viewport combinations at320/390/768/1024/1440; contained tables/code; three topic variants; native dark switch retained across navigation; Thought SPA context; all first-round hashes preserved. No human reader study.

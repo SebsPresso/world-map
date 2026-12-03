@@ -1,0 +1,82 @@
+---
+title: AI agent的品牌创作执行接口
+type: concept
+layer: aesthetics
+group: aesthetics
+status: draft
+source: 品牌能力盘点 灵感地图本轮转化与本项目综合
+confidence: ★★★☆☆
+last_updated: 2026-10-15
+related:
+  - /aesthetics/brand-capabilities/
+  - /aesthetics/03-applications/brand-vi
+  - /aesthetics/brand-vi-exploration-process
+---
+
+# AI agent的品牌创作执行接口
+
+**部分补充，待实践验证。**本轮加入由飞书文档转化的方法，后续继续完善知识、操作与实际记录。补充安排：优先补充。
+
+## 已有基础
+
+已有六模块、工作台、路由与操作卡；从阅读知识到自主选择、调用工具和持续推进的完整执行接口待补充。
+
+> **判据挂载**：**[`B-4` 管到哪一层执行者]**（触发组数 4（含 1 例无法判定））
+> 🔴 [`C-2` 给末端执行者派活] **触发组数 0，禁挂——而本页标题几乎就是这句话**
+> 登记处：[能力接线登记表](/meta/brand-vi-research/capability-wiring)。**未经检验的判据不挂载**——两处分母为 0 的缺口如实留空。
+
+## 本轮补入 把创意动作接到任务条件
+
+飞书的六种工具可以作为创造候选的动作词典，卡牌提示也能帮助卡住的探索换一个角度。真正进入agent工作时，要让动作由当前未知触发，并带着品牌依据、资源和功能条件返回任务。
+
+例如“跨界拼”先说明借用的是外形、动作、组合还是叙事；“变属性”先说明哪项变量可以改；“改规则”说明改动的是作者设置还是现有任务要求。动作名因此接上实际产物，而不是给所有项目套同一种风格。
+
+| 当前状态 | 可调用的动作 | 下一步要接住的产物 |
+|---|---|---|
+| 只有感受词 | 展开角色、使用与竞争解释 | 有待查依据的关系路线 |
+| 来源有趣但候选雷同 | 改属性、迁移关系、换叙事或限制 | 差别进入动作的候选 |
+| 单件成立但变化散 | 定构件、操作、角色与条件 | 新内容下的联合稿和失效 |
+| 解释自洽但效果不明 | 为主要未知安排比较 | 实际所得与下一决定 |
+
+这些是接口草案，由既有[H1—H8路由](/aesthetics/brand-vi-thinking-routes)和[操作卡](/aesthetics/brand-vi-operation-library)继续承担选择与制作。本轮补来源关系和记录示例，尚未实现新的执行器。
+
+## 一份推导怎样交给下一步
+
+<a :href="exampleUrl" download>下载输入与候选记录样例</a>。样例使用虚构的社区工具借用服务，分开练习假设、待查依据、两条竞争解释、拟用动作、目标产物与下一检查；它保存推导接口，工具调用和实际结果留给执行阶段。
+
+接续者应能看见上一轮为什么提出候选、还缺什么事实、哪些条件需要保留，以及下一项动作预期产出什么。如果必须重新猜这些内容，就回到接口补缺。
+
+**当前进度：已补任务条件、动作选择与记录示例。**工具执行、状态推进、预算、版本依赖与新agent接续仍待补充。
+
+## 从概念方法接到选择记录
+
+<a :href="conceptMethodsUrl" download>下载八项概念与比较方法调用记录</a>，按触发条件选择：命题、张力、机制、联合稿四项接候选形成；比较框架、困难输入、分项依据、下一动作四项接选择。每项包含输入、步骤、输出、回返与已有路由入口。
+
+<a :href="selectionExampleUrl" download>下载共餐概念与选择演练</a>。该示例保留假设、规格、作者图示检查、实现修订及待查资料；整体赢家为空，受众结果未填写。它与上一轮工具借用记录是不同教学设定。
+
+这些记录供agent解释和调用，尚未成为自动评分器或独立执行结果。调用以后把实际输入、产物和所得写回对应环节；关键事实缺失时补依据，尚无区分机会时改比较问题，具体实现可修时带着命题继续。
+
+## 仍待补充
+
+- 任务输入、必需依据、当前状态和中间产物之间的接口。
+- 方法选择、工具调用、文件格式、可编辑源稿与预览的实际衔接。
+- 候选版本、选中基准、依赖与反馈的保存和更新。
+- 继续、回退、请求缺失信息与结束本轮的条件及工作预算。
+
+## 补充完成条件
+
+让新的agent依据接口和已有产物接续一个未展示输入的任务，记录临场猜测、缺项和失败，再修订接口。
+
+本轮来源与采纳范围见[飞书扩读记录](/meta/aesthetics-research/mindmap-brand-capabilities)。
+
+## 相关链接
+
+- [品牌推导能力补充计划](./)
+- [VI设计工作台](/aesthetics/03-applications/brand-vi)
+- [探索与迭代流程](/aesthetics/brand-vi-exploration-process)
+
+<script setup>
+import exampleUrl from './agent-execution.assets/candidate-contract.example.json?url&no-inline'
+import conceptMethodsUrl from './concept-selection.assets/method-calls.json?url&no-inline'
+import selectionExampleUrl from './concept-selection.assets/worked-example.json?url&no-inline'
+</script>

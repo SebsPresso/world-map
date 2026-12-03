@@ -1,0 +1,318 @@
+{
+  "scope": "第四批六篇；19条去重记录包含2条不可读入口，非19件作品；未完成全量调查",
+  "sources": [
+    {
+      "id": "M01",
+      "url": "https://publicart.xafa.edu.cn/info/1013/7193.htm",
+      "title": "西美2025工艺美术毕业作品获奖报道",
+      "read_scope": "直接正文；图片链接定位，未完成视觉核查",
+      "supports": "李雯萱向桃山金奖、陈诗敏翼螺灵姿铜奖；材料及校方刊载阐述",
+      "limits": "获奖年不等于已确认毕业届别；数量与算法不是独立验证；未核制作与观看",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "url": "https://graduation.kabk.nl/2024/tingyi-jiang",
+      "kind": "institution_hosted_artist_statement",
+      "read_status": "正文已读",
+      "summary": "KABK 2024 Bachelor ArtScience；表演的口语、现场乐器、编排、重复及毕业展场次与协作署名。",
+      "limitations": "没有完整表演录像；没有可靠检视本作现场图片。",
+      "original_id": "kabk-tingyi-2024",
+      "id": "M02",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "url": "https://graduation.kabk.nl/2024/cecilie-fang-jensen",
+      "kind": "institution_hosted_artist_statement",
+      "read_status": "正文已读",
+      "summary": "KABK 2024 Bachelor Photography；语言失落与母语、迁移、锈与腐烂、论文摘要。",
+      "limitations": "目录称104页论文；实际PDF58页且含跨页，不能混用文件页与印刷页。",
+      "original_id": "kabk-cecilie-2024",
+      "id": "M03",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "url": "https://www.kabk.nl/en/news/encouragement-opportunities-and-grants-to-graduates-of-2024",
+      "kind": "institution_award_notice",
+      "read_status": "正文已读",
+      "summary": "Tingyi：iii Encouragement Opportunity 2024，4周驻留、2250欧元酬金与1100欧元制作预算。Cecilie：Stichting tot Steun奖学金及Pulchri Tuingalerie展览机会。",
+      "limitations": "机会、奖学金与单件大奖不同；Cecilie条目未列奖学金金额。网页日期为2024-06-17，正文含毕业展评审回顾；本研究不凭页头日期推断评审具体发生时间。",
+      "original_id": "kabk-encouragement-2024",
+      "id": "M04",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "url": "https://tingyijiang.art/Works",
+      "kind": "artist_website",
+      "read_status": "正文已读",
+      "summary": "列2024 A Speech Act、2024论文项目，及2025 A Life Script、2026装置。",
+      "limitations": "当前官网包含后续版本，不将2025/2026配置倒填2024。",
+      "original_id": "tingyi-works",
+      "id": "M05",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "url": "https://tingyijiang.art/Make-It-Fit-A-Speech-Act",
+      "kind": "artist_website",
+      "read_status": "正文已读",
+      "summary": "2024、25分钟；针对毕业展及Gipsenzaal；含文本、发音拆分与署名。",
+      "limitations": "同页还含其他展演照片区域；未看完整视频，不按文本编造现场队列、装置结构或观众效果。",
+      "original_id": "tingyi-speech-act",
+      "id": "M06",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "url": "https://tingyijiang.art/Make-It-Fit-Performing-in-the-Form-of-a-Thesis",
+      "kind": "artist_website",
+      "read_status": "正文已读",
+      "summary": "七个月论文项目；公开记录、阶段交稿、书册及执行谱。",
+      "limitations": "作者过程说明不能替代修订历史读取或规则执行验证。",
+      "original_id": "tingyi-thesis-description",
+      "id": "M07",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "url": "https://drive.google.com/file/d/1xLQvWNB0shvYst_8XoeFu9vQv4OJMzix/view?usp=sharing",
+      "kind": "primary_thesis",
+      "read_status": "公开PDF已取得，定点抽读",
+      "summary": "60页PDF。第3页执行谱已渲染并检视：原始在线记录不编辑，观众可评论不可编辑；阶段交稿受字数、指导与截止日期约束。项目说明可抽取正文已读；第47—48页表演性致总统书信已读，揭示预设英语艺术语境读者及自我牵连。",
+      "limitations": "大量其他页缺少可抽取文字；没有逐页OCR或全文通读。书信的虚构与表演性质不能写成实际发送或获对方授权合作。",
+      "pdf_pages": 60,
+      "bytes": 25055454,
+      "read_pages": {
+        "pdf": [
+          3,
+          47,
+          48
+        ],
+        "other": "项目说明抽取文本；非全篇通读"
+      },
+      "pdf_metadata": {
+        "created": "2024-07-24",
+        "modified": "2024-08-05",
+        "note": "PDF文件元数据日期晚于毕业展，不能据此保证是展前原始未改版。"
+      },
+      "original_id": "tingyi-thesis-pdf",
+      "id": "M08",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "url": "https://docs.google.com/document/d/1KkflylD_INnu3h4qMkDKPBbqv_H3HsVBK-faBb5W7cc/edit",
+      "kind": "primary_process_document",
+      "read_status": "仅加载壳，未读取正文",
+      "summary": "标题可见。",
+      "limitations": "JavaScript界面；未读条目、修订历史或评论，不能说已验证实际执行。",
+      "original_id": "tingyi-live-document",
+      "id": "M09",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "url": "https://ceciliefang.com/projects/at-the-end-of-the-sentence-it-rotted-installation",
+      "kind": "artist_website",
+      "read_status": "正文已读",
+      "summary": "标2024的表演性声音装置，写水泵及每四小时反向、锈与生物材料变化、笔画声化。",
+      "limitations": "当前页无逐项版本历史；四小时等参数只能称当前作者说明，未证实毕业展开幕版配置。无程序与日志，不能断言生物传感实时闭环。",
+      "original_id": "cecilie-current-project",
+      "id": "M10",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "url": "https://drive.google.com/file/d/1i_pFVhRrJZU40zyfUH_bwQoQN406rAto/view?usp=sharing",
+      "kind": "primary_thesis",
+      "read_status": "公开PDF已取得，定点抽读",
+      "summary": "58个文件页含跨页排版；导言、目录、印刷页84—88腐烂章节及结尾诗作抽读。PDF第43页已渲染，核对印刷84—85：作者回顾未预期霉变，并选择接受变化。",
+      "limitations": "未全文通读；目录页码与实际印刷页存在偏移，按实际页码定位。腐烂回顾未给足展览身份，不能称为2024毕业展第二周。理论与生物叙述属于作者论证，本研究没有独立验证生物学主张。",
+      "pdf_pages": 58,
+      "bytes": 23521523,
+      "read_pages": {
+        "pdf_rendered": [
+          43
+        ],
+        "printed_close_read": [
+          84,
+          85,
+          86,
+          87,
+          88
+        ],
+        "other": "导言、目录与部分结尾诗作；非全文通读"
+      },
+      "pdf_metadata": {
+        "created": "2024-06-10",
+        "modified": "2024-06-10"
+      },
+      "original_id": "cecilie-thesis-pdf",
+      "id": "M11",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "url": "https://graduation.kabk.nl/media/pages/2024/cecilie-fang-jensen/71272f7567-1718481241/dscf9838-enhanced-nr-1600x-q80-sharpen10.jpg",
+      "kind": "graduation_catalogue_image",
+      "read_status": "图片下载并实际检视",
+      "summary": "局部：浅盘边框、反光底面、白色凸起曲线、橙褐不均匀表层与褶皱纹理。",
+      "limitations": "单张静态近景不支持化学材料鉴定、生长速度、装置全貌、声音或触摸权限；没有把褐色一律称锈。",
+      "original_id": "cecilie-installation-detail",
+      "id": "M12",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "url": "https://itrotted.com/",
+      "kind": "artist_project_site",
+      "read_status": "读取失败",
+      "summary": "无内容采用。",
+      "limitations": "web读取返回502。",
+      "original_id": "cecilie-old-project-site",
+      "id": "M13",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "url": "https://www.cafa.edu.cn/st/2025/90133128.htm",
+      "read": "搜索索引；正文超时",
+      "supports": "作者、作品、提名奖层级和大奖空缺",
+      "work": "樊令超《响风山》",
+      "id": "M14",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "url": "https://news.cafa.edu.cn/MobileNews/independenWeixinContent?contentId=225465093",
+      "read": "搜索索引；正文超时；urllib 503",
+      "supports": "第一人称陈述片段：虚构山川、总览、拟续志书和地标绘画、雨景与更新计划",
+      "work": "樊令超《响风山》",
+      "id": "M15",
+      "checked_date": "2026-11-11",
+      "review_addendum": "审查阶段精确官方索引补得樊令超条目：绢本水墨、240×169cm、2025；非正文直读或视觉核验"
+    },
+    {
+      "url": "https://cafamuseum.org/exhibit/newsdetail/3791",
+      "read": "直接读取目录题头与前段；作者条目索引匹配；后续定位超时",
+      "supports": "2025中国画学院研究生毕业展收录；索引列绢本水墨240×169cm，原件与视觉未核",
+      "work": "樊令超《响风山》",
+      "id": "M16",
+      "checked_date": "2026-11-11",
+      "review_addendum": "审查阶段精确官方索引补得樊令超条目：绢本水墨、240×169cm、2025；非正文直读或视觉核验"
+    },
+    {
+      "url": "https://www.thepaper.cn/newsDetail_forward_18808115",
+      "read": "直接正文2022-06-30报道，相关作品与奖项段落",
+      "type": "澎湃号政务转载校方作品公布内容",
+      "supports": "单作一等奖、30x45cm、作者第一人称阐述",
+      "work": "李劲弈《穹顶之下》",
+      "id": "M17",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "url": "https://iapa.cafa.edu.cn/iapa/c/?s=3314536",
+      "read": "搜索索引；正文超时；urllib 503",
+      "type": "央美域名IAPA官方毕业作品推介",
+      "supports": "2022本科毕业身份、黑白木刻、30x45cm及15x22cm、作者陈述",
+      "work": "李劲弈《穹顶之下》",
+      "id": "M18",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "url": "https://iapa.cafa.edu.cn/iapa/c/?s=3314586",
+      "read": "搜索索引；正文超时；urllib 503",
+      "type": "央美域名IAPA获奖推介",
+      "supports": "同题作品与尺寸出现；姓名一处李劲奕，索引邻接下一奖级，未以此单独确认奖级",
+      "work": "李劲弈《穹顶之下》",
+      "id": "M19",
+      "checked_date": "2026-11-11"
+    }
+  ],
+  "case_evidence": [
+    {
+      "work": "樊令超《响风山》",
+      "case_path": "aesthetics/graduate-studies/xiangfeng-mountain.md",
+      "institution": "中央美术学院",
+      "graduation_year": 2025,
+      "degree": "中国画学院研究生",
+      "selection": "2025千里行奖提名层级；大奖空缺",
+      "selection_scope": "作者列于提名奖名单并对应本毕业作品，不延伸到其他作品",
+      "sources": [
+        {
+          "url": "https://www.cafa.edu.cn/st/2025/90133128.htm",
+          "read": "搜索索引；正文超时",
+          "supports": "作者、作品、提名奖层级和大奖空缺",
+          "work": "樊令超《响风山》",
+          "id": "M14",
+          "checked_date": "2026-11-11"
+        },
+        {
+          "url": "https://news.cafa.edu.cn/MobileNews/independenWeixinContent?contentId=225465093",
+          "read": "搜索索引；正文超时；urllib 503",
+          "supports": "第一人称陈述片段：虚构山川、总览、拟续志书和地标绘画、雨景与更新计划",
+          "work": "樊令超《响风山》",
+          "id": "M15",
+          "checked_date": "2026-11-11"
+        },
+        {
+          "url": "https://cafamuseum.org/exhibit/newsdetail/3791",
+          "read": "直接读取目录题头与前段；作者条目索引匹配；后续定位超时",
+          "supports": "2025中国画学院研究生毕业展收录；审查索引补得绢本水墨240×169cm",
+          "work": "樊令超《响风山》",
+          "id": "M16",
+          "checked_date": "2026-11-11"
+        }
+      ],
+      "depth": "D3_indexed_only",
+      "visual_reviewed": false,
+      "process_verified": false,
+      "limitations": [
+        "无完整作者陈述",
+        "无原图视觉核查",
+        "材质尺寸仅为索引元数据，原件及工艺未知",
+        "更新与志书只作为未来计划",
+        "不得称千里行大奖获奖"
+      ],
+      "medium": "绢本水墨；官方索引",
+      "dimensions": "240×169cm；官方索引"
+    },
+    {
+      "work": "李劲弈《穹顶之下》",
+      "case_path": "aesthetics/graduate-studies/beneath-the-dome.md",
+      "institution": "中央美术学院",
+      "graduation_year": 2022,
+      "degree": "版画系本科",
+      "medium": "黑白木刻",
+      "selection": "中央美术学院2022届本科优秀毕业作品一等奖",
+      "selection_scope": "单件毕业创作；校级",
+      "sources": [
+        {
+          "url": "https://www.thepaper.cn/newsDetail_forward_18808115",
+          "read": "直接正文2022-06-30报道，相关作品与奖项段落",
+          "type": "澎湃号政务转载校方作品公布内容",
+          "supports": "单作一等奖、30x45cm、作者第一人称阐述",
+          "work": "李劲弈《穹顶之下》",
+          "id": "M17",
+          "checked_date": "2026-11-11"
+        },
+        {
+          "url": "https://iapa.cafa.edu.cn/iapa/c/?s=3314536",
+          "read": "搜索索引；正文超时；urllib 503",
+          "type": "央美域名IAPA官方毕业作品推介",
+          "supports": "2022本科毕业身份、黑白木刻、30x45cm及15x22cm、作者陈述",
+          "work": "李劲弈《穹顶之下》",
+          "id": "M18",
+          "checked_date": "2026-11-11"
+        },
+        {
+          "url": "https://iapa.cafa.edu.cn/iapa/c/?s=3314586",
+          "read": "搜索索引；正文超时；urllib 503",
+          "type": "央美域名IAPA获奖推介",
+          "supports": "同题作品与尺寸出现；姓名一处李劲奕，索引邻接下一奖级，未以此单独确认奖级",
+          "work": "李劲弈《穹顶之下》",
+          "id": "M19",
+          "checked_date": "2026-11-11"
+        }
+      ],
+      "depth": "D3_text_statement_not_process_verification",
+      "visual_reviewed": false,
+      "process_verified": false,
+      "limitations": [
+        "两尺寸数量及对应未知",
+        "IAPA索引与转载可能同源，非独立访谈",
+        "无原印或木版视觉检查",
+        "无刻印过程或受众证据"
+      ]
+    }
+  ]
+}

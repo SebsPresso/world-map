@@ -1,0 +1,38 @@
+---
+title: 品牌方案评价与选优
+type: stub
+layer: aesthetics
+group: aesthetics
+status: stub
+source: 本项目品牌推导能力盘点与用户确认的待补计划
+last_updated: 2026-10-15
+related:
+  - /aesthetics/brand-capabilities/
+  - /aesthetics/02-methods/critique-transfer
+  - /meta/brand-vi-research/conclusion-evidence
+---
+
+# 品牌方案评价与选优
+
+**待补充。**后续完善本项能力的知识、操作与实际验证。补充安排：优先补充。
+
+## 已有基础
+
+已有反馈定位、竞争解释和批评方法；品牌相关性、独特归属、受众理解与任务效果仍需分别取得依据。
+
+## 待补内容
+
+- 按真实简报确定评价目标，比较相关性、区别、表达、阅读与使用。
+- 组织候选比较和受众任务，保存误解、分歧及条件。
+- 把形式检查、作者判断、客户反馈和使用结果分别用于对应决定。
+- 明确继续、修改、回退与放弃方向的依据。
+
+## 补充完成条件
+
+形成一次候选比较及独立观看或使用记录，能说明哪些发现改变了选优结果，以及仍有哪些未知。
+
+## 相关链接
+
+- [品牌推导能力补充计划](./)
+- [批评与迁移方法](/aesthetics/02-methods/critique-transfer)
+- [结论依据与待验证项](/meta/brand-vi-research/conclusion-evidence)

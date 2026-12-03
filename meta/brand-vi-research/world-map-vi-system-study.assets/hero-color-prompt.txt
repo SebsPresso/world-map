@@ -1,0 +1,13 @@
+Mode: built-in image_gen; edit with one local target image.
+Target: hero-depth-background.png.
+Output: hero-color-background.png.
+Stage: color and surface study, 2026-10-12.
+
+Use case: style-transfer
+Asset type: full-bleed abstract digital brand Hero background, color and surface study.
+Input image 1: edit target, the approved grayscale spatial draft. Preserve its exact composition, S-curving aperture, opening width, edge thickness, camera angle, continuous planes beyond the frame, and quiet left reading region.
+Primary request: develop the same surface into a tactile ultramarine and yellow-green material system. Change color, surface finish and their response to the existing light. Retain the geometry and major aperture relationship. No lettering or UI.
+Color roles: both outer planes are deep rich ultramarine-indigo, centered around #293ccf with quieter deep blue #2635a8 in the left reading region. The exposed inner plane inside the aperture is muted luminous yellow-green around #c8d68a, naturally shaded into olive #7d854c at depth. Dark contact shadows remain at the aperture's left inner boundary. Blue edges stay blue, a lit edge may become pale periwinkle. Avoid turning the lime into a flat cutout or glowing strip.
+Material roles: outer field is dense matte-satin with very fine restrained granular roughness; stronger subtle microstructure where the wide light grazes the curved lips, calm fine grain across the broad left region. Narrow beveled lips have tiny directional striations following the curve. The inner layer is a finer, smoother satin surface, with soft broad reflective modulation that reveals its curvature. Clear difference in roughness between outer field and inner layer. No new cracks, ribs, seams or wrinkles.
+Lighting: keep the single soft light from upper left. Color and surface finish must preserve coherent thickness, occlusion and depth. Broad, restrained highlights, no hard white specular streaks, no chrome or glossy plastic. The left 45 percent should remain dark blue and quiet enough for ivory live typography without a covering panel. Avoid bright blooms or busy texture there.
+Constraints: maintain the same 3:2 composition and exact curving opening. This is abstract digital VI art, not a photographed real-world scene or physical material demonstration. No text, UI, logos, watermark, icons, landscape, book, paper fibers, ribbon, separate object, rainbow iridescence, neon glow, decorative noise or external frame. Deliver one image only.

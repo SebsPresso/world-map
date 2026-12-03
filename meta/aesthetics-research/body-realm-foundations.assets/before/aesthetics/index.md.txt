@@ -1,0 +1,73 @@
+---
+title: 美学
+type: overview
+layer: aesthetics
+group: aesthetics
+status: mature
+last_updated: 2026-10-16
+related:
+  - /aesthetics/00-structures/
+  - /aesthetics/00-structures/learning-path
+  - /aesthetics/00-structures/content-map
+  - /aesthetics/01-learning/relations-to-expression
+  - /worldview/
+  - /thought/
+  - /engineering/
+revisionTopic:
+  label: 感知与判断 / AESTHETICS
+  statement: "从一处细节，\n长出自己的表达。"
+  variant: aesthetics
+---
+
+# 美学
+
+从一处使你在意的细节开始，学会观看、尝试、解释与修改，让知识成为自己的判断和表达能力。
+
+## 先看见一个差别
+
+![同一组颜色在不同面积与排列中承担不同角色](./color-relations-perception.assets/area-and-role.svg)
+
+*本项目教学示意。先看哪片像环境，哪片像强调，哪组让视线反复停留。*
+
+颜色没有换，面积和排列改变了。这个小差别会引出我们的第一个问题：**改变了什么关系？你看见的主次或停留位置有没有变化，能指出在哪里吗？**
+
+## 选择你的入口
+
+| 现在的状态 | 先做什么 | 从这里进入 |
+|---|---|---|
+| 感到有意思，还说不清 | 指一处细节，做一次变化与比较 | [第一轮观察练习](/aesthetics/01-learning/relations-to-expression#第一轮-先完成一次观察与改变) |
+| 想动手探索材料或表达 | 保留原样，改变一种作用，寻找新问题 | [艺术工作台](/aesthetics/03-applications/art-practice#先选本轮要承担的决定) |
+| 已有设计任务或作品 | 定位当前困难，带着原稿取用方法 | [六类认知问题](/aesthetics/00-structures/#六类认知问题) |
+
+第一次学习先完成一轮。已有经验可以直接带问题进入，在实际困难出现时补相应基础。
+
+想先展开较大的问题范围，可以读[研究领域与认知路径](/aesthetics/00-structures/research-fields)：从空间与栖居走到生命环境、身体、记忆、感知和共同生活，再选择一个具体处境深入。六类认知工作、生成方法与媒介由课题联系起来。
+
+<span id="知识会怎样逐层展开"></span>
+
+## 知识怎样共同参与创作
+
+经验提供值得追问的细节，形式理论解释组织与表现，媒介研究考察生成条件，语境使解释获得来处，审美判断讨论哪些所得值得发展。它们在同一件作品中相互支撑：可以从材料进入，也可以从历史、问题或形式兴趣进入，按实际困难往返。
+
+| 知识分工 | 需要理解与处理什么 | 阅读入口 |
+|---|---|---|
+| 认知骨架 | 经验、关系、生成、解释、构想与批评怎样联系 | [六类认知工作](/aesthetics/00-structures/) |
+| 研究领域 | 空间、生命、时间、身体、记忆与共同生活怎样成为课题 | [研究领域地图](/aesthetics/00-structures/research-fields) |
+| 形式与感知 | 明暗、色彩、肌理怎样组织具体观看 | [基础专题](/aesthetics/00-structures/content-map#基础专题与解释专题) |
+| 理论与作品解释 | 整体、表现、意味与审美理由怎样在作品中成立 | [形式组织与表现性](/aesthetics/form-organization-expression)、[形式与意味](/aesthetics/form-meaning)、[审美判断](/aesthetics/aesthetic-judgment) |
+| 身体与持续过程 | 行动反馈、劳动分工与环境条件怎样参与作品 | [感知与身体](/aesthetics/perception-body-mediation)、[维护与劳动](/aesthetics/maintenance-labor)、[生命与环境](/aesthetics/life-environment) |
+| 方法与武器库 | 怎样观察、转译、制作、比较与修订 | [方法地图](/aesthetics/02-methods/) |
+| 品牌设计 | 研究、概念、形式、语言、体验与交付怎样共同承担品牌任务 | [品牌知识与能力地图](/aesthetics/brand-capabilities/) |
+| 学习与自主创作 | 怎样通过作品逐渐承担选题、媒介与评价的决定 | [学习路径](/aesthetics/00-structures/learning-path)、[自主课题](/aesthetics/01-learning/independent-project) |
+
+[艺术工作台](/aesthetics/03-applications/art-practice)组织材料、行动与呈现，[品牌VI工作台](/aesthetics/03-applications/brand-vi)联合资产、内容与应用。带着实际作品进入，方法为当前选择服务，制作所得也可以改变理论解释与课题。
+
+想沿同一对象读出篇章之间的关系，可以从[三条阅读路线](/aesthetics/00-structures/content-map#文章之间怎样保持推导关系)进入：解释一件作品、把材料变成表达、推导公共品牌。每条都说明读完以后带什么认识返回作品。
+
+[图文品读](/aesthetics/brand-vi-appreciating-method)研究怎样取得有条件的认识，[研究档案](/meta/aesthetics-research/)保存来源、过程与未决问题；完整文档的职责与位置由[内容地图](/aesthetics/00-structures/content-map)维护。
+
+## 相关链接
+
+- [认知骨架](/aesthetics/00-structures/)——理解这几层如何一起工作
+- [渐进学习路径](/aesthetics/00-structures/learning-path)——根据当前产物安排下一轮
+- [基石 · 世界观](/worldview/)、[思想](/thought/)、[工程](/engineering/)——相邻模块的思考工具

@@ -1,0 +1,836 @@
+# 「做对了的手册」赏析报告（正面样本）
+
+> 任务：赏析正面样本——「正确的做法长什么样」。本项目 56 个模式共同结构是「哪里不对」，
+> 正面样本基本为���。本报告只研究「做对了什么」，不提名新变量，不造新模式。
+> 引用格式：`【库内编号】品牌·短名 页数p MD5前12 偏移 ★跨页`
+
+---
+
+## 0. 阅读记录与方法纪律
+
+（占位）
+
+## 1. 候选清单：从已有记录里先列出正面证据
+
+（占位）
+
+## 2. 样本 01
+（占位）
+
+## 3. 样本 02
+（占位）
+
+## 4. 样本 03
+（占位）
+
+## 5. 样本 04
+（占位）
+
+## 6. 样本 05
+（占位）
+
+## 7. 样本 06
+（占位）
+
+## 8. 样本 07
+（占位）
+
+## 9. 样本 08
+（占位）
+
+## 10. 样本 09
+（占位）
+
+## 11. 样本 10
+（占位）
+
+## 12. 样本 11
+（占位）
+
+## 13. 样本 12
+（占位）
+
+## 14. 专门章 ·「以错避错」：有没有手册故意设计成不容易被抄错
+
+（占位）
+
+## 15. 正面样本的反例：写得对但不可执行／不可维护
+
+（占位）
+
+## 16. 共同结构：有没有一个可以抄进方法文档的骨架
+
+（占位）
+
+## 17. 零命中台账（含有效分母与可打印率）
+
+（占位）
+
+## 18. 交付摘要
+（占位）
+
+### 0.1 必读件与行数核对（读取前 `wc -l`，读取后复核）
+
+| 件 | `wc -l` 读前 | 读完核对 |
+|---|---:|---|
+| `/tmp/vi-agents/PITFALLS.md` | **1176** | 读到第 1176 行（末条＝77 · 文本层跨栏拼接），**行数一致** |
+| `/tmp/vi-agents/REPORT-ACCEPTANCE.md` | 440 | 读到 440 行末 |
+| `/tmp/vi-agents/SITUATION-INDEX.md` | 595 | 见 §1 检索 |
+| `meta/brand-vi-research/situation-entries.md` | 6024 | 重点读 41／48／49／54／57 五节 |
+| `aesthetics/brand-vi-appreciating-method.md` | 883 | 12 条答案全文读毕 |
+
+**先落盘纪律的执行**：读完 PITFALLS 后、读任何其他文件**之前**，已把本文件 18 个章节标题与占位行写入磁盘（首次 `wc -l` = **70 行**），随后每完成一节 `cat >> ` 追加一次。
+
+### 0.2 本轮不重复报的东西（先读 REPORT-ACCEPTANCE 的结果）
+
+| 已被占用 | 出处 | 本轮处理 |
+|---|---|---|
+| **F-Secure 连续五页免责**（p20–24，每页指 Pantone 色卡实物）＋ p21 `Always consult your printer…` | REPORT-ACCEPTANCE §2.6/§2.7/§4② | **不再作为正面样本报**；仅在 §14 讨论「连续五页」这一动作被别处复用与否时引用，不重复取证 |
+| Now·品牌手册 p20 屏幕/打印色差免责 ＋ Pantone 指向 | 同上 | 同上 |
+| ESA 版权页「产权给角色、作者落人名」 | REPORT-ACCEPTANCE §2.1 | 已报告。§4 只补它**未做**的部分（具名模板 30+ 个但 0 条给日期），不算重复正面样本 |
+| Harrods p93 的 mm/gsm/finish | REPORT-ACCEPTANCE §2.4 | 该件已被用作**方法裁决错的反证**；本轮若采信，只作「采购层给绝对值」的动作证据，并明确标注它此前用途不同 |
+| 雅迪 p22 `错误使用中文斜体` | REPORT-ACCEPTANCE §3.2 | 🔴 **本行原判「假阳性／跨栏假句」已被父会话 600dpi 推翻：它不是拼接产物，是真实存在的禁例标签。** 证据：`-bbox` `x=117.6,y=518.7` 为独立 token，另一条在 `x=826.3,y=616.7`，相距 708×98，物理上不可能拼接。**PITFALLS 77 整条作废。** 现在它是**正面样本**——44 页的 VIS 手册就把「汉字无斜体」写成了禁例 |
+
+### 0.3 本轮的工作口径
+
+- **只找「做对了什么」，不提名新变量，不造新模式**（任务书首行）。
+- 每份样本三栏固定：**做了什么（逐字引文）／代价（不许写「无代价」）／别人为什么没这么做（答不出写「未查明」）／是否变得不可执行**。
+- 排版元素（页脚、版权栏、章节标题、版本栏、法务小字、色卡、稿件标注）**一律 400–600dpi**；中文条文 200dpi。**禁止 OCR**。
+- 页码偏移**分段实测**，不套用全局式。
+
+---
+
+## 1. 候选清单：从已有记录里先列出正面证据，再按「做到了什么」去找同类
+
+### 1.1 任务书给的 6 个已知候选，本轮的处置
+
+| 候选 | 已知正面点 | 本轮处置 |
+|---|---|---|
+| 星巴克 | `always match to Pantone® solid-coated swatches` | **未采信为新增样本**：模式四十一已定为「唯一做对的颜色指认」，且 F-Secure／Now 已在 REPORT-ACCEPTANCE 报过。**本轮实测发现该结论需要收窄**，见 §2.1 的三行对照。 |
+| F-Secure | 连续五页免责，每页指实物色卡 | **不重复报**（REPORT-ACCEPTANCE §2.6/§4② 已完整取证）。仅在 §14 引用它作为「同一动作在全库的分母」 |
+| VOLVO | 逐语言兜底表＋具名获取途径；字距 +50~60%、行距 85–90% | **降级为仅转述**：本轮未开图，不作为高置信正面样本 |
+| 联想 | 同章英文 10 字重含 5 斜体 | **降级为仅转述**：同上 |
+| UL | 法条五项齐备 | **本轮无法复核——见下方红字** |
+| 创维 | 合同法写在 p97 合同书模板里 | **采信，本轮 400dpi 重新目视确认** → §2.6 |
+
+> ⚠️ **UL 这一条必须说清楚**：任务书说「UL 的法条五项齐备」。
+> 本轮在可读语料（1,132 份）里 grep `S.I. No. 391`／`HSE`／`Health Service Executive` —— **全部 0 命中**。
+> 库内编号 `【手册VI 591】UL 医院集团品牌VI手册.pdf`（37p）实测 `法` 0 次、`条例` 0 次、`规定` 0 次、`标准` 0 次、`商标` 0 次，`pdftotext` 前 200 字符为 `Brand Identity Guidelines August 2016 We are UL Hospitals Group…`（**全英文，27,939 字符**）。
+> REPORT-JURISDICTION 记的那份（物 17、`S.I. No. 391 of 2008`）**不在本轮可读语料内**。
+> **判定：本轮无法复核，记「未发现」，不作为正面样本引用。** 不脑补。
+
+### 1.2 按「做到了什么」去找，新增 12 份
+
+方法是**先定动作类型，再全库检索动作的措辞**，而不是按品牌名去找：
+
+| 动作类型 | 检索形态（12 条正则） | 命中文件数（分母 1,132） |
+|---|---|---:|
+| 把易混值做成不可混的（指活权威源） | `must/should appear exactly as shown on the …` | **1** |
+| 禁止「抄/重建」这个动作本身 | `do not attempt to recreate` / `never recreate` / `do not create your own` | **22** |
+| 只用供件，不许自己造 | `use (only) the supplied file/artwork/template` | **4** |
+| 给具名主体 + 可打开目标 | 邮箱正则 / `contact the … team` | 259 / 4 |
+| 把「量」写成相对式 | `% of the (font size\|cap height\|logo)` / `× the logo` | 47 |
+| 把失败模式提前设计掉 | `do not attempt to copy and paste` / `will stretch and distort` | 19 |
+| 给一个可计算的检验动作 | `until the ratio passes` / `into a calculator` | **2** |
+
+**产出量自检**：扫 1,132 份 → 读入 **24,418,781 字符**，**零字节 1 份**（已单列，不计入分母）。
+**文本层有效性自检**：任取三份打印前 200 字符，Ogilvy／3M／Subway **可打印率 1.000／1.000／0.999**，内容为正常英文正文——**不是符号密文**。
+
+### 1.3 有效分母（每一个零命中都要挂这个数）
+
+| 项 | 数 |
+|---|---:|
+| 全库 PDF | **1,561** |
+| 本轮有文本层 | **1,132**（429 份不在抽取范围） |
+| 零字节 | **1** |
+| 页面伪影（<50 字符/页） | **302** |
+| 符号密文（可打印率 <0.60） | **0** |
+| **有效分母** | **829** |
+| 语料可打印率均值 | **0.9950** |
+
+
+---
+
+## 2. 样本 01 · Ogilvy —— **全库唯一一条「我给的值和权威色卡不一致，以我为准」**
+
+**它具体做了什么**（物 27 @500dpi 目视逐字，左栏正文 ＋ 右栏色值栏）
+
+> `In the spirit of our refounding we are introducing a new Ogilvy Red which replaces the old Ogilvy Red (Pantone 485).`
+> `The new Ogilvy Red Pantone numbers are shown on the right, with CMYK and RGB equivalent. **Note that the CMYK and RGB values have been adjusted manually and do not match the Pantone Color Bridge's color builds. Use the color builds shown here, not Pantone's.**`
+> `Accurate, color-consistent swatches have been created by Pantone specifically for this ink formulation, found in various Pantone color swatch books. **It is the responsibility of individual Ogilvy offices to ensure current Pantone color books are available for production.**`
+
+右栏色值逐字（500dpi 目视）：`Pantone / Uncoated 1788 / Coated 1785`；`CMYK (nearest match) C 5 / M 85 / Y 53 / K 0`；`RGB (nearest match) R 235 / G 63 / B 67`；`HTML / Hex EB3F43`。
+
+【手册VI 577】Ogilvy·奥美印刷 74p `539a4d67a1fe` 偏移 0（物27 页脚印 `27`）★否（17×11in 单页，非跨页）
+
+**这一条的分量**：模式四十一说全库 111 份四单位齐备，但「每一份的 CMYK 栏都换算不出同一行的 RGB/HEX 栏，且无一写出配置文件或容差」。
+**Ogilvy 是唯一一份把这个矛盾说出来并指定权威方的**——它没有假装四栏互相印证，它写「对不上，以手册为准」。
+**不可核的根因（四栏换算不出）被它从「缺陷」改写成了「声明」**。
+
+**代价**：
+1. **它把「Pantone 是权威」这条行业默认打破了**。执行者拿到 Pantone 书与手册冲突时，按行业直觉会信 Pantone；Ogilvy 明写相反，**每一次执行都要有人重新读这一段**。
+2. **「adjusted manually」意味着维护成本**：这两个值是手工调的，改色时必须同时重调 CMYK/RGB/Hex 三栏，且**没有任何机制保证下次还一致**。
+3. **责任被下放给「各个办公室」**（「It is the responsibility of individual Ogilvy offices」）——这是一个**没有具名主体、没有可打开目标**的责任分配，`current` 这个词还带一个永续维护义务。
+
+**为什么别的品牌没这么做**：**未查明**。不能因为「少见」就推断成本是原因。
+
+**有没有变得不可执行**：**没有，反而更可执行**——因为冲突时有了唯一裁决方。
+**有没有变得不可维护**：**有**。手工调整的三个值没有校验机制；且「current Pantone color books」是一个会随 Pantone 改版而失效的义务。
+
+---
+
+## 3. 样本 02 · Apple —— **不印易混清单，指一个活的权威源**
+
+**它具体做了什么**（物 59 @400dpi 目视逐字）
+
+> 章节标题 `Using Apple Product Names`
+> `Apple product names must appear exactly as shown on the **Apple Trademark List** at http://www.apple.com/legal/intellectual-property/trademark/appletmlist.html.`
+> `For example, when using the name iPhone, iPad, or iPod touch in headlines or text, always typeset iPhone, iPad, or iPod touch with a lowercase i and an uppercase P followed by lowercase letters. Always set touch with a lowercase t.`
+> 页脚：`Apple Identity Guidelines for Channel Affiliates and Apple-Certified Individuals / August 2016 / 59`
+
+物 61 与物 62 重复同一动作（文本层定位，**未目视 → 低置信**）：p61 `always spell and capitalize them as shown on the Apple Trademark List at …`；p62 `Refer to the Apple Trademark List at … for the correct trademark symbol.`
+
+【无库内编号】Apple·品牌识别系统指南2016 64p `236f8262a94b` 偏移 0（物59 页脚印 `59`）★否
+
+**这一条的分量**：这是本任务「以错避错」最干净的一例。
+**手册页面上没有任何一份产品名清单**——页面上只有 3 个示例（iPhone/iPad/iPod touch）用来解释大小写规则，**权威清单在 URL 那头**。
+**它把「照抄」这个动作的前提取消了**：手册自己不需要校对一份会过期的清单。
+
+**代价**：
+1. **规则的一半搬到了手册外**。离线状态下执行者只剩示例，无法验证 `Mac mini`、`iPod touch` 之类边角条目。
+2. **URL 是单点故障**。苹果改路径，这条即失效，而手册不会知道自己失效。
+3. **手册因此不能自证完整**——它无法回答「我是否覆盖了全部产品名」。
+
+**为什么别的品牌没这么做**：**未查明**。
+
+**有没有变得不可执行**：**在有网时完全可执行，且比印清单更不容易错**。
+**有没有变得不可维护**：**手册侧维护成本几乎为零**（不用跟着产品线更新清单），**代价转移给了那个 URL 的维护方**。
+
+---
+
+## 4. 样本 03 · Turkey —— **把「最小单位」做成图上已经存在的一块，而不是一个数**
+
+**它具体做了什么**（物 19 @400dpi 目视逐字）
+
+> `The Turkey DTP logo has been designed with a specific set of relationships between its elements. It is important to use the supplied artwork files that have these relationships set up. **Never try to recreate the logo using separate artwork files.**`
+> 图上标注（逐字）：顶部 `2 X` ／ `18 X` ／ `2 X`；左侧 `2 X` ／ `X =` ／ `5 X` ／ `1/2 X` ／ `2 X`；底部两个 `aligned`
+> `X =` 后面接的是**一块被红框圈住的、logo 里已经存在的最小花纹块**
+
+页眉：`Turkey DTP Guidelines / Logotype / Version 2.0`；页脚印 `19`
+
+【无库内编号】Turkey·土耳其国家旅游VI 76p `10538c40770f` 偏移 0（物19 页脚印 `19`）★否
+
+**这一条的分量**：任务书要找的「把易混值做成不可混的」，这里是**最强形态**——
+**全页没有一个绝对尺寸**，全部是 X 的倍数；**而 X 本身不是一个数字，是指向 logo 上那块已经印着的花纹**。
+执行者不需要测量任何东西，**只需要指认一个已经在那儿的物件**。
+**这正好是模式四十八（中粮把 `Bold` 写成 `Blod`）的反面教材：错字之所以产生，是因为名字是「抄」出来的；这里取消了抄的对象。**
+
+同页还做了第二件事：**禁止重建这个动作本身**（`Never try to recreate…`），
+且给了**理由**（`has been designed with a specific set of relationships`）——不是命令，是解释。
+
+**代价**：
+1. **只能在有母版文件时使用**。没有母版的人无法从这页还原任何尺寸——这是刻意的，但也是真实的依赖。
+2. **`X` 的定义依赖视觉**。红框里那块花纹在缩小到实际应用尺寸时可能糊成一团，**「指认 X」在低倍率下会失效**。手册没有给 X 的下限。
+3. **整页信息密度极高**（横向 2X/18X/2X ＋ 纵向 2X/5X/1⁄2X/2X ＋ 两个 aligned），**没有训练成本就无法正确套用**。
+
+**为什么别的品牌没这么做**：**未查明**。
+
+**有没有变得不可执行**：**对有母版的专业执行者完全可执行；对没有母版的人完全不可执行**。
+**有没有变得不可维护**：**相对式本身不随介质变，是本轮唯一一条「介质变了规则也不用改」的样本。**
+
+> 附带一条本轮确认的正面点：同书目录 3.11 为 `Türkiye version`——
+> **它为一次尚未发生的国名变更预留了章节**（与 REPORT-CATEGORY 已记的「Turkey 是全库唯一为未发生的国名变更预留章节」一致，本轮在目录上目视复核）。
+
+
+---
+
+## 5. 样本 04 · Lenovo —— **相对式 ＋ 禁止重建 ＋ 下载入口，三件事印在同一页**
+
+**它具体做了什么**（物 11 @400dpi 目视逐字）
+
+> `The dimensions and spacing of the Lenovo Logo shape has been carefully designed to look optically right. The spacing shown here is a unit of measure derived from the cap height of the "L" i.e., **L = 11 unit squares. All other measurements are defined by this unit square measure.**`
+> `NOTE: **You should never recreate the Lenovo Logo. Always use the logo files that are available from the provided link.** The measurements shown here can be helpful for large scale three-dimentional applications (i.e. signage).`
+> 页面左上角有一个可点击的入口图块：`DOWNLOAD LENOVO LOGOS`
+> 标注图上的数字（逐字）：左右各 `6`／`5`／`11`／`6`；右侧另有一个 `1M`
+> 页脚：`Lenovo WW Visual Identity Guidelines v1.8 January 2016 / 11`
+
+【手册VI 393】联想·VIS 识别系统 54p `0ff74360bff9` 偏移 0（物11 页脚印 `11`）★否（横向单页）
+
+**这一条的分量**：同一页把三件事做完，而且**三件事互相加固**：
+1. **相对式给了理由**（`carefully designed to look optically right`）——不是「因为规范是这样」，是「因为这样看起来对」。
+2. **紧接着声明你不需要重建**（`never recreate`），并**把获取入口画在这一页上**（`DOWNLOAD LENOVO LOGOS`）。
+   → **这是「获取路径」的正确形态：路径与规则同页，而不是在附录或封底。**
+3. **`1M`** 这一个孤立标注本轮未能确认含义，**不做解释**（不做语义补全，PITFALLS 34）。
+
+**代价**：
+1. **尺寸图依赖「看起来」**。`unit square measure` 的锚点是 cap height 的 1/11，**cap height 本身没有给绝对值**——没有母版的人无法把 X 还原成毫米。
+2. **明确降级了大部分场景**：原文自己写 `can be helpful for large scale three-dimentional applications (i.e. signage)`——**它承认自己是补充，不是主路径**。
+3. **原文拼写错误 `three-dimentional`**（应为 `three-dimensional`）——**转录保留原样**（PITFALLS 69）。**这再次证明「某一页写得很规范」不能推出「这一页被读过」。**
+
+**为什么别的品牌没这么做**：**未查明**。
+
+**有没有变得不可执行**：**对拿得到 logo 文件的人完全可执行**；对拿不到的人，页面明说了「你不需要做这个」。
+**有没有变得不可维护**：**未查明**——`v1.8` 说明它被维护过至少 8 次，但**本轮没有拿到 v1.7，无法验证相对式在改版中是否被改动**。
+
+---
+
+## 6. 样本 05 · Skype —— **三个版式变体全部写成相对式**
+
+**它具体做了什么**（物 14 @400dpi 目视逐字，三栏各自独立）
+
+> 左栏 `01 Strapline – align right`
+> 中栏 `02 Strapline – align below`
+> 右栏 `03 / 04 Strapline`
+> 三栏共有：`House font – Chaletbook Bold.` ／ `"Skype.com" – 50% of Skype blue.` ／ **`Never recreate this line in another font.`**
+> 三个**不同**的字号写法：`Font size – 1/3 cap height of logo.`（左）／`Font size – 1/4 cap height of logo.`（中）／`Font size – Cap height of logo.`（右）
+> 另起一段：`Spacing of the strapline — The strapline always sits the height or the width of a cap 'X' for consistency throughout.`
+> 页脚印 `14`（左下）
+
+【手册VI 478】Skype·品牌识别VI手册 93p `7cc44e5ec9d0` 偏移 0（物14 页脚印 `14`）★否
+
+**这一条的分量**：**它证明相对式不是为了「显得专业」，而是被迫的**——
+同一页有三个变体，如果是绝对值就要给三组数字，而**三组数字必须互相同比例演进**；写成 1/3、1/4、Cap height 之后，**三者的关系被写成了定义，而不是巧合**。
+**并且三栏各自重复了同一句禁止重建的话**——**规则与禁令被绑在每一个变体上，不是集中写一次**。
+
+> ⚠️ 本页是三栏并置版面（**PITFALLS 77 的跨栏拼接高风险区**）。本条已按纪律处理：
+> 文本层给出的是 `01 Strapline – align right House font – Chaletbook Bold. Font size – 1/3 cap height of logo. "Skype.com" – 50% of Skype blue. Never recreate this line in another font.`，
+> **逐句与 400dpi 渲染图对齐，三栏标签各自独立、句子完整，未发现拼接**。判定：非假句。
+
+**代价**：
+1. **`cap height` 与 `cap 'X'` 是两个不同的东西**（一个指 logo 字母高度，一个指字体大写高度），**在同一页里并置而未加区分**。这是一个真实的歧义点。
+2. **`Never recreate this line in another font` 重复三次**——改一次要改三处。
+3. **`50% of Skype blue` 是屏幕色的相对式**；若执行在印刷品上，50% 的叠印结果没有对应规定。
+
+**为什么别的品牌没这么做**：**未查明**。
+
+**有没有变得不可执行**：**可执行**——前提是手边有 logo 可量 cap height。
+**有没有变得不可维护**：**未查明**。
+
+---
+
+## 7. 样本 06 · BMW —— **把「够不够对比」变成一个四步动作 ＋ 两个可打开的外部工具**
+
+**它具体做了什么**（物 44 @400dpi 目视逐字）
+
+> 页眉：`BMW GUIDELINES / HOW TO CHECK CONTRAST RATIO`
+> `Step 1: Open your choice of contrast ratio calculator:` ／ `Easy Contrast Ratio Check (Only tests for AA):` ／ **`contrast-ratio.com`** ／ `Advanced Contrast Ratio Check (Tests for AA and AAA):` ／ **`webaim.org/resources/contrastchecker`**
+> `Step 2: Acquire the hex code of a foreground element to check` ／ `For example: "MAKE EVERY DAY" is set in #FFFFFF (white)`
+> `Step 3: Acquire the hex code of lightest shade in the immediate background` ／ `For example: the sky is approximately #696968`
+> `Step 4: Enter the hex codes into a calculator` ／ **`and edit your artwork or design until the ratio passes the required minimum.`**
+> 页脚印 `44`
+
+【手册VI 297】BMW·宝马手册 47p `0cb75a3db18c` 偏移 0（物44 页脚印 `44`）★否
+
+**这一条的分量**：**这是「把抽象规定落到可指认实物」的完整形态**——
+抽象规定是「标志与背景必须有足够对比」，这句话本身不可执行；
+BMW **没有给对比度阈值**，而是给了**工具 ＋ 取值动作 ＋ 通过条件 ＋ 两个已算好的例子**。
+**这同时是「相对式」：手册完全不写死数，而是写「算，直到通过」。**
+
+**代价**：
+1. **阈值本身不在这一页**——`the required minimum` 指向 WCAG AA/AAA，由那个外部工具承载。**手册自己不完整，完整性押在第三方网站上**。
+2. **要求执行者能取到背景 hex 值**。`the sky is approximately #696968` 里那个 `approximately` 说明**背景取色本身是估计**——这一步无法自动化，**仍要人眼判断「最亮的那一块」是哪一块**。
+3. **要求上网**。离线或内网环境失效。
+
+**为什么别的品牌没这么做**：**未查明**。
+
+**有没有变得不可执行**：**有网时比给一个绝对阈值更可执行**（阈值会随法规与实践变，指向工具就更耐改）。
+**有没有变得不可维护**：**手册侧维护成本低**；**但它把维护责任转移给了两个第三方网站**——这两个域名失效，规则即空。
+
+---
+
+## 8. 样本 07 · BigW —— **同一句禁止句在 31 个版式页上重复，每页都带获取主体**
+
+**它具体做了什么**（物 10 @400dpi 目视逐字）
+
+> 页眉栏：`BIG W – Brand Guidelines / 03.1 Overview / **Version 3 — July 2021**`
+> 正文：`Our logo should be used for everything from now on – including all external and internal communications.`
+> **蓝色加粗**：`Please never recreate these layouts, MASTER TEMPLATES including packaged logo files are available via the Marketing Design team.`
+> 页脚印 `08`
+
+文本层全库计数：**同一句在该文件出现 31 次**，分布在物 10、物 11 等版式页上；物 11 同页另有 `Minimum size Digital: 90px Print: 25mm` 与 `Minimum distance to margin & safe zone`
+
+【手册VI 323】BigW·澳大利亚连锁折扣百货 144p `b5b8a02e2ab4` 偏移 **+2**（物10 页脚印 `08`，单锚点目视实测）★否
+
+**这一条的分量**：任务书问「把规则下沉到执行者真正会看到的地方（而不是放在读者方便的地方）」。
+**这一页就是答案：禁止句不是放在某一章的末尾，而是印在每一个会展示某个具体版式的页面上，用蓝色加粗与正文区分。**
+**而且禁令与获取路径在同一句里**——读到「不许重建」的人，紧接着就看到「去哪拿」。
+
+**代价**：
+1. **31 处重复 ＝ 31 个维护点**。团队名或流程一改，要改 31 页；**漏改就会产生自相矛盾**（这一条与模式五十二「变更单写了不等于改了」同源，但这里是**排版重复**导致的）。
+2. **这是一本 144 页的手册**，页数本身就是成本。
+3. **`+2` 偏移只取到 1 个锚点**——按 PITFALLS 五十二，**本轮不把 +2 当定案值**。
+
+**为什么别的品牌没这么做**：**未查明**。
+
+**有没有变得不可执行**：**不会**——重复只增加被读到的概率。
+**有没有变得不可维护**：**会**——31 处同步是这一份样本最实在的成本。
+
+
+---
+
+## 9. 样本 08 · Ford —— **把「取代了谁」和新地址写在同一页**
+
+**它具体做了什么**（物 4 @500dpi 目视逐字）
+
+> `Access and Files` ／ `This document and corresponding assets, logos, fonts and templates are available for download on the Ford Dealer Toolbox at **https://www.fdaftoolbox.com**.`
+> `File names for assets shown in this document are listed under the asset images.`
+> `Questions` ／ `Please contact the brand team at **FordBrand@makerhouseww.com**.`
+> **`Please note: FordBrand@makerhouseww.com replaces the previous Ford Global Look + Style email inbox (gls@gtb.com).`**
+> 页脚：`CONFIDENTIAL © 2021 Ford Motor Company. All Rights Reserved.`
+> **页面无印刷页码**
+
+【手册VI 388】Ford·Ford 30p `d544f8dbc40b` 偏移**未实测（无印刷页码）** ★否（16:9 单页）
+
+**这一条的分量**：模式五十七穷举 1,561 份后，**「态 1 库内可追」连续两轮为 0**，并被降级为「未经检验」。
+**这一页是那项检索的一个新形态**——它给出的不是「本文件取代 XX 文件」，
+而是**「本文件取代的那条通道（原收件箱）在哪里，现在在哪」**：
+**旧地址和新地址被写在同一页上**。
+**持有旧地址的人（旧手册的读者）打开这一页就知道自己该去哪**——**这正是断链态 3 最缺的那一环**。
+
+**代价**：
+1. **旧地址 `gls@gtb.com` 一旦被搜索引擎或旧邮件客户端缓存，这句话反而会把人引向死信箱**。
+2. **渠道责任压在一个 inbox 上**。inbox 一旦无人维护，**这一页的权威就归零**，而手册不会知道。
+3. **这是 PowerPoint 导出的 deck（16:9）**，不是印刷品——**「打开这一页」这个动作本身就要求对方有电子版**。
+
+**为什么别的品牌没这么做**：**未查明**。
+
+**有没有变得不可执行**：**不会**。
+**有没有变得不可维护**：**会**——整份手册的权威挂在 `makerhouseww.com` 这一个第三方域上（`Makerhouse` 是外部供应商，不是 ford.com）。
+
+---
+
+## 10. 样本 09 · Heineken —— **兜底给了具名主体，但只给了城市，没给可打开的入口**
+
+**它具体做了什么**（物 3 @400dpi 目视逐字）
+
+> `It is of utmost importance that the Heineken® brand is always represented by the correct logos. It is one of the most valuable assets of our company, and world-famous, anchored in millions, or even billions, consumer minds. **Always adhere to these guidelines, and in case of doubt, contact the Global Heineken® brand design team in Amsterdam.**`
+> `NOTE: Never use logo elements in isolation. For example: never use a smiling 'e' in isolation, never use the red star in isolation, never use other coloured stars in isolation. It weakens our trade mark protection significantly.`
+> 另一处转交：`See the separate packaging design guidelines for more label details.`
+> 页眉右上角有导航块 `Content | Contact`；页脚印 `3`
+
+【手册VI 774】喜力·Heineken Brand Guidelines 30p `7806860c79e4` 偏移 0（物3 页脚印 `3`）★否
+
+**这一条的分量**：兜底写在了**前言的最后一段**，而且**给了主体（Global Heineken® brand design team）＋ 地点（Amsterdam）**。
+**对比本项目已记的形态**（NatGeo 点名 2 人 0 审批权、假日点名 4 人 0 审批权）：
+**Heineken 点的是「团队」而不是「个人」，且与「trade mark protection」这条真实后果绑在一起。**
+
+**代价**：
+1. **没有邮箱、没有 URL、没有响应时限**——`contact … in Amsterdam` **不是一个可打开的目标**，执行者拿到这句话仍然不知道往哪发。**这是「具名主体」与「可打开目标」之间最常见的那道缝。**
+2. `in case of doubt` **没有定义什么算 doubt**，这给了执行者极大的裁量。
+3. `See the separate packaging design guidelines` 是一句**无版本号的转交**——按模式三十七的标准属于**断链态 1**。
+
+**为什么别的品牌没这么做**：**未查明**。
+
+**有没有变得不可执行**：**部分**——知道找谁，但不知道怎么找。
+**有没有变得不可维护**：**主体是团队而不是个人，这在人事变动上是优点**（不会像 Motorola 那样立刻过期，见 §14.3）。
+
+---
+
+## 11. 样本 10 · adidas Runtastic —— **「不许自己造」＋ 相对构造 ＋ 只给两个许可变体**
+
+**它具体做了什么**（物 3 @400dpi 目视逐字）
+
+> 页眉：`ADIDAS RUNTASTIC / Brand Manual / June 2022`，右侧整幅目录（1A Overview … 6C References）
+> 章节号 `1B` ／ 大标题 `PERFORMANCE BADGE`
+> 小标题 `CONSTRUCTION & OUTLINE`
+> `**Do not create your own artwork but use the provided files instead.**`
+> `Do not alter line-weight or integrity.` ／ `Do not fill outline with pattern or text.` ／ `Partially outlined versions are not permitted.` ／ `Do not rotate, distort or warp the logo in any way.`
+> 图上逐字：`MAIN VERSION` ／ `ALTERNATIVE OUTLINED VERSION`；构造图标注 `1/3`（三处）与 `30°`
+> **页面无印刷页码**
+
+【手册VI 1238】adidas·Runtastic Identity Guidance 41p `eaf671a61c72` 偏移**未实测（无印刷页码）** ★否
+
+**这一条的分量**：`Do not create your own artwork` 是**全库 22 份命中最标准的一例**（见 §14.2）。
+它的特别之处是**三条禁令按「操作步骤」排序而不是按「错误类型」排序**：
+造自己的 → 改线重 → 填纹样 → 部分轮廓化 → 旋转扭曲。
+**顺序就是施工顺序**，照着念不会漏。
+
+**代价**：
+1. **`1/3` 与 `30°` 没有锚定在任何绝对尺寸上**，也没有说是相对于什么的三分之一（未在本页找到定义，**不做推测**）。
+2. **只给两个变体 ＝ 放弃了绝大部分表达自由**。任何第三种用法都要走审批。
+3. **「provided files」是全书唯一一次提及文件来源，本页没有下载入口**——获取路径要翻到别处（未取证）。
+
+**为什么别的品牌没这么做**：**未查明**。
+
+**有没有变得不可执行**：**对有 provided files 的人完全可执行**。
+**有没有变得不可维护**：**本页低**（不含易变值），**但整本的成本在 `provided files` 的维护上**。
+
+---
+
+## 12. 样本 11 · 创维 —— **把法条写进稿件本身，而不是写进规范章节**
+
+**它具体做了什么**（物 97 @400dpi 目视逐字）
+
+> 页眉三段：`SKYWORTH Brand Guidelines` ／ `5._OFFICE SYSTEM 办公系统` ／ **`5.09 CONTRACT 合同书`**
+> 左栏稿件标注：`5.09` ／ `合同书` ／ **`尺寸：210x297mm`** ／ `单位：毫米(mm)` ／ **`比例：40%`** ／ `颜色` ／ `Pantone Black 7c` ／ `Pantone 2175c`
+> 右侧为合同书样张（内页 ＋ 封底）。样张内页正文逐字：
+> `本合同签约各方就本合同书中所描述项目各条款以及与之相关的技术和法律问题，经过平等协商，在真实、充分地表达各自意愿的基础上，根据**《中华人民共和国合同法》**之规定，达成如下协议，由签约各方共同恪守。`
+> 样张页脚印：`创维集团品牌中心 www.Skyworth.com / 联系人：何 xx 深圳市创维-RGB 有限公司 工业设计部 0755-2518-658707`（500dpi 下小字**未逐字转写，标低置信**）
+> 手册页脚：`2018 © SKYWORTH Brand Center. More info please visit：brand.skyworth.com. Designed by 2M2DESIGN.`
+
+【手册VI 660】创维·集团品牌新版VI手册 186p `310fbcf61b06` 偏移**未实测（无印刷页码，章节号式导航）** ★否
+
+**这一条的分量**：任务书把它列为已知正面证据，本轮 400dpi 重新目视确认成立。
+**它的价值恰恰在于「放错了地方」才显得特别**：
+法条不在治理章节，**在应用稿件的正文里**——
+执行者是拿着这张合同书去签的人，**规则就写在他手里那张纸上**。
+（对照：中粮 200p 同样把兜底写在 p176 稿件层；**只读条款层的读法会把两份都误判成零义务**。）
+
+**代价**：
+1. **可检索性归零**。任何按章节找义务的读法（包括本项目自己的）都找不到它。
+2. **`《中华人民共和国合同法》` 本身是一个会失效的引用**——它已于 2020-12-28 被民法典取代，**这份 2018 版手册印的是一个已经被废止的法名**。**这是「把规则锚定在外部实物」的反面：锚错了不会自己报警。**
+3. **样张小字联系人（姓名、电话）在 400dpi 下不足以逐字确认**，本轮**不引用其具体值**。
+
+**为什么别的品牌没这么做**：**未查明**。
+
+**有没有变得不可执行**：**对拿到这张样张的人可执行；对没拿到样张的人等于没有**。
+**有没有变得不可维护**：**会**——法名会过期，而过期的法名看起来和有效的一模一样。
+
+---
+
+## 13. 样本 12 · Motorola —— **按区域点名 7 个人（这份样本的反例在 §14.3）**
+
+**它具体做了什么**（物 64 @500dpi 目视逐字）
+
+> 章节标题 `Brand team`
+> `For further information regarding using the Motorola toolkit please contact the brand team.`
+> 七组「姓名／区域／邮箱」逐字：
+> `Erin Cochran / North America / ecochran@motorola.com`
+> `Renata Silva / LATAM / resilva@motorola.com`
+> `Thibaut du Roure / EMEA / **troure@lenovo.com**`
+> `Bridget Wu / PRC / **wuyun2@lenovo.com**`
+> `Anna Ho / APAC / **annaho@lenovo.com**`
+> `Nathalie Padilla / npadilla@motorola.com`
+> `Roberto Gomez Reyes / **rogomez@lenovo.com**`
+> 页脚：`02.06.2017`
+
+【手册VI 403】Motorola·摩托罗拉风格指南 64p `f4356a35bf6e` 偏移 0（物64 页眉右 `64`）★否
+
+**它具体做对了什么**：**兜底被切成了 6 个区域并各配一个可打开的邮箱**。
+按本项目已记的标准，**具名个人一律 0 审批权**（模式四十二「点名个人＝零授权」），所以**它给的不是处置权，是可达性**。
+**这一点必须说清楚，否则会把这一页误读成「授权给了个人」。**
+
+**代价**：见 §14.3——**这份样本自身已经出错了，而且是本轮最有价值的反例之一**。
+
+
+---
+
+## 14 · 专门章 ·「以错避错」：**不是全库 0 例；三族里两族有规模化实证，一族接近空白**
+
+任务书问：**有没有手册是「因为知道会被抄错，所以故意设计成不容易抄错」的？**
+**答案：有，而且其中一族是全库 55 份／829 的行业通行做法。**
+以下每一族都给有效分母（**829 份**：1,132 有文本层 − 1 零字节 − 302 页面伪影 − 0 密文；语料可打印率均值 **0.9950**）。
+
+### 14.1 第一族 · 把易混值做成不可混的 —— **有实证，但极稀（最强 1/829）**
+
+| 做法 | 份数／分母 | 实证 |
+|---|---:|---|
+| **不印清单，指一个活的权威源** | **1 / 829** | Apple【无编号】64p `236f8262a94b` ★否：物 59@400dpi `must appear exactly as shown on the Apple Trademark List at http://www.apple.com/legal/intellectual-property/trademark/appletmlist.html` |
+| **把「最小单位」做成图上已存在的一块，不是数字** | 1 / 829 | Turkey【无编号】76p `10538c40770f` ★否：物 19@400dpi，`X =` 后面是 logo 里一块**被红框圈住的现有花纹**；全页只有 `2X/18X/2X`、`2X/5X/1/2X/2X`，**零绝对尺寸** |
+| **声明自己给的值与权威不一致，并指定权威方** | 2 / 829 | Ogilvy【手册VI 577】74p `539a4d67a1fe` 偏移0 ★否：物 27@500dpi `Note that the CMYK and RGB values have been adjusted manually and do not match the Pantone Color Bridge's color builds. Use the color builds shown here, not Pantone's.` |
+| **禁止「猜/近似」** | **0 / 829** | —— |
+
+> **关于最后一行这个 0**：这是**有效分母上的零命中**（829 份，均 ≥50 字符/页，可打印率均值 0.9950），不是「没找到」。
+> **但它不是「逐页目视确认没有」**——本轮目视 12 页／10 份。
+> **正确的说法是：在 829 份可读文本层上，没有一份写出「不许猜／不许近似」这类条款。**
+> 与项目已知的分布一致：`For example: the sky is approximately #696968`（BMW 物 44@400dpi）里**「approximately」这个词本身就在正面样本里**——
+> **行业不但没禁「近似」，还在正面样本里示范了「近似」。**
+
+### 14.2 第二族 · 把抄错的后果提前设计掉 —— **有实证，且是本轮规模最大的一族**
+
+**核心动作是禁止「重建／自己造」这个动作本身**：
+检索 `never|do not|don’t` + `recreate|redraw|rebuild|create your own|rekey|retype`（断行已归一化）
+
+> **55 / 829 份（6.6%）明写禁止重建**
+> —— 戴尔×3、adidas、3M、Carleton、ESPN、BigW、BenQ、Alberta、Klarna、联想、MPN、Honda×3、Mercedes-Benz、Metro/T-Mobile、Skype、Pepsi、Sands、Samsung Pay、Subway、PayPal、Toyota×2、US Army、VOLVO、通用电气、抖音×2、汇丰、Walmart、Zebra、PBS、吉百利、Oxford SU、NFL、万事达×3、Holiday Inn、lululemon、星巴克、Apple、Sams Club、YouTube 系、微软…
+
+**这一族之所以能成立，是因为它把「抄错」这个动作从流程里删掉了**——
+不是告诉执行者「抄的时候小心」，而是**根本不给可抄的对象**。
+
+三个最强形态：
+
+| 形态 | 实证 | 逐字 |
+|---|---|---|
+| **禁止重建 ＋ 给理由** | Turkey 物 19@400dpi | `Never try to recreate the logo using separate artwork files.` 前一句是 `The Turkey DTP logo has been designed with a specific set of relationships between its elements.` |
+| **禁止重建 ＋ 把入口画在同一页** | 联想【手册VI 393】54p 物 11@400dpi | `NOTE: You should never recreate the Lenovo Logo. Always use the logo files that are available from the provided link.`（同页左上角有 `DOWNLOAD LENOVO LOGOS` 图块） |
+| **禁止重建 ＋ 变体全覆盖** | Skype【手册VI 478】93p 物 14@400dpi | 三栏各自结尾都写 `Never recreate this line in another font.` |
+| **禁止「拷贝」这个具体操作** | Philips【无编号】174p `4a9431da0a3c` ★否（**仅文本层，低置信·未目视**） | `Do not attempt to copy and paste this content bar.` |
+| **把已知的失败模式写掉** | MAG【手册VI 394】25p `dd50cff3cb48` ★否（**仅文本层，低置信·未目视**） | `Changing the size of a presentation in "Page Setup" will stretch and distort graphics. Copy and paste graphics into a pre sized document to avoid any distortion.` |
+| **把可计算判据写成动作** | BMW【手册VI 297】47p 物 44@400dpi | `Step 4: Enter the hex codes into a calculator / and edit your artwork or design until the ratio passes the required minimum.` |
+
+> ⚠️ **面不改色的一条纪律**：`ERR:locklayout` 检出 96 份，但**其中绝大多数是 `Do not alter the logo` 这类普通使用禁例**——
+> **那是「对产物的禁止」，不是「为防抄错而做的设计」**，本轮**不把它们计入正面样本**，也不拿它们充数。
+> 本节只保留**取消了抄的对象 / 取消了重建的动作 / 给出了替代算法**这三类。
+
+### 14.3 第三族 · 把「不许改」写成版面而非文字 —— **接近空白，而空白有结构性原因**
+
+任务书的三类里，**这一类是真正的零命中**：
+
+| 做法 | 份数／分母 |
+|---|---:|
+| 锁版／锁图层／只读模板（`locked template/layer/file`、`read-only`） | **2 / 829** |
+| 预置页面尺寸以免拉伸（`pre-sized document`） | 同上 2 份内 |
+| 母版模板作为唯一路径（`master template`） | 同上 2 份内（BigW【手册VI 323】144p `b5b8a02e2ab4` 偏移+2 ★否 物 10@400dpi；Oxford SU【手册VI 788】65p `84da76e7d0e1`） |
+
+> **BigW 那一例值得单独说**：它是**把禁令做成了版面**的——
+> `Please never recreate these layouts, MASTER TEMPLATES including packaged logo files are available via the Marketing Design team.`
+> 这一句在物 10 上是**蓝色加粗**，与正文区分；**文本层全库计数：同一句在全书出现 31 次**，钉在每一个展示具体版式的页上。
+> **但它仍然是一条「文字」，不是版面。**
+
+**为什么这一族是空的——一个可以核的说法，不是一个猜测**：
+**VI 手册本身管不了执行者手里的源文件。** 锁版、只读、锁图层都是**制作那份文件时**的属性；
+手册交付的是一个 **PDF**（本轮 12 份渲染件全是 PDF 容器），
+**PDF 里不存在「可锁的源文件」**。
+→ **这一族的空不是因为没人想到，是因为它的作用域在交付容器之外，而 VI 手册的交付形式恰好排除了它。**
+（这一条与模式十八「约束的缺失可能是交付容器问题」同族，但**方向相反**：那一类是**容器装不下**，这一类是**容器的类型不对**。）
+
+### 14.4 「以错避错」三族的总账
+
+| 族 | 份数／829 | 比率 | 状态 |
+|---|---:|---:|---|
+| 把抄错的后果提前设计掉（禁重建／禁拷贝／给算法） | **55** | **6.6%** | **规模化实证** |
+| 把易混值做成不可混的（活权威源／图示单位／指定权威方） | **1–2** | 0.12–0.24% | **单点实证，行业罕见** |
+| 把「不许改」写成版面而非文字 | **2** | 0.24% | **接近空白，有结构性解释** |
+
+> **一句话答案**：**不是全库 0 例。**
+> **「因为知道会被抄错，所以禁止重建」在全库有效分母 829 上命中 55 份，是行业通行做法。**
+> **「把易混值做成不可混的」全库只有 1 份做到了极致形态（Apple 不印清单，只给活权威源），2 份做到了强形态（Turkey 图示单位、Ogilvy 指定权威方）。**
+> **「把不许改写成版面」全库 2 份，且它为空的机制已被定位到交付容器（PDF）上。**
+
+
+---
+
+## 15 · 正面样本的反例：**写得对，但不可执行／不可维护**
+
+任务书要求「正面样本也要查错」。**查到 4 处，其中 2 处是真的不可执行，1 处已实际出错，1 处是维护陷阱。**
+
+### 15.1 ⚠️ 已实际出错：Motorola 的「具名兜底页」有 7 个人里 4 个邮箱不在本品牌域
+
+【手册VI 403】Motorola·64p `f4356a35bf6e` 偏移 0 ★否，**物 64 @500dpi 目视逐字**：
+
+| 人 | 区域 | 邮箱 | 域 |
+|---|---|---|---|
+| Erin Cochran | North America | `ecochran@motorola.com` | ✅ motorola |
+| Renata Silva | LATAM | `resilva@motorola.com` | ✅ motorola |
+| Thibaut du Roure | EMEA | **`troure@lenovo.com`** | ❌ lenovo |
+| Bridget Wu | PRC | **`wuyun2@lenovo.com`** | ❌ lenovo |
+| Anna Ho | APAC | **`annaho@lenovo.com`** | ❌ lenovo |
+| Nathalie Padilla | （无区域） | `npadilla@motorola.com` | ✅ motorola |
+| Roberto Gomez Reyes | （无区域） | **`rogomez@lenovo.com`** | ❌ lenovo |
+
+**7 个里 4 个是 `@lenovo.com`，而这本手册叫 Motorola、封面是 Motorola。**
+按 PITFALLS 32/40 的「正本判别」标准，这**不构成伪本**（有完整版权、无学号、无会过期的促销券），
+**它是一份真件里一个已经过时的字段**——企业并购（Motorola Mobility 被联想收购）之后**邮箱改了，VI 手册没跟着改**。
+
+> **这给「具名兜底」这个正面做法加了一条硬约束**：
+> **点名个人＝把手册的寿命绑在人身上。点名团队（Heineken 式）＝绑在组织上。**
+> **Motorola 选了点名个人，于是 7 个里错了 4 个；Heineken 选了点名团队，本轮无法证伪但结构上更耐用。**
+> **而且按模式四十二条已记的结论，点名的个人一律 0 审批权——所以这一页给的是可达性，不是授权。**
+
+### 15.2 不可执行：BigW 与 Skype 的禁令**没有兑现条件**
+
+- **BigW**：`MASTER TEMPLATES … are available via the Marketing Design team.`
+  ——**给了主体，没给入口**（没有链接、没有系统名、没有申请动作）。
+  一个不在该公司的人拿到这一句，**仍然不知道下一步做什么**。
+- **Skype**：`Never recreate this line in another font.`
+  ——物 14@400dpi 目视：**这一页没有给获取途径**，也没有说去问谁。
+  **禁止被写得斩钉截铁，而出路不存在。**
+
+> **这是「禁止 ＋ 出路」必须成对出现的实证反例**：
+> **本轮 55 份「禁重建」中，只有少数（联想、adidas、Turkey、Zebra）把出路印在同一页或可定位的地方。**
+> **禁令单独存在时，它不提高正确率，只提高放弃率。**
+
+### 15.3 维护陷阱：创维把一条**已废止**的法名印在了样张上
+
+【手册VI 660】创维·186p `310fbcf61b06` ★否，**物 97 @400dpi 目视**：
+样张正文写 `根据《中华人民共和国合同法》之规定`。
+**《中华人民共和国合同法》已于 2020-12-28 随《民法典》施行而废止**，而手册页脚是 `2018 © SKYWORTH Brand Center`。
+→ **把规则锚定在外部实物上，锚错了不会自己报警**——这正是 Ogilvy 那一面（`Use the color builds shown here, not Pantone's`）的反面教材。
+
+### 15.4 BMW 的「通过条件」不在手册里
+
+【手册VI 297】47p ★否 物 44@400dpi：Step 4 写 `until the ratio passes the required minimum`，
+**但 `the required minimum` 这一页没有定义**，它被推给了两个外部工具（`contrast-ratio.com`、`webaim.org/resources/contrastchecker`）。
+→ **手册把自己最关键的那个数外包给了两个第三方网站。**这不是缺陷，是**明确的代价**：手册不再自足。
+
+### 15.5 小结：**什么样的正面样本在本项目口径下仍然算「写得好」**
+
+| 判据 | 结果 |
+|---|---|
+| 做了对的动作 | 12 份全部成立（§2–§13） |
+| 有出处可追（主体＋入口） | **只有 5/12**（Ford、BigW、Heineken、Motorola、创维 给了主体；**其中只有 Ford 与创维给了可打开入口**） |
+| 不依赖会失效的第三方 | **只有 3/12**（Lenovo、Turkey、adidas 的母版在自家手里；BMW／Apple／Ford 均依赖外部 URL） |
+| 自身已无过期字段 | **10/12**（Motorola、创维 两处已实际过期） |
+
+> **正面样本并不自动是「正确的手册」。**
+> 本项目此前的 56 个模式全部是诊断，**默认了「手册是权威来源」**（模式四十八已推翻这个默认）。
+> **本轮在正面样本上再推翻一次：手册做对了某个动作，这个动作本身仍然可能因为别处过期而失效。**
+
+---
+
+## 16 · 共同结构：**有一个可以抄进方法文档的骨架**
+
+12 份样本做的是**七种不同的动作**，但其中 11 份的**版面结构**是同一个。
+**这个结构可以直接抄进方法文档——它不是新变量，是一条排版规则。**
+
+### 16.1 骨架（实测自 11 份独立样本，全部目视确认）
+
+> **一条规定旁边，紧挨着三样东西：**
+>
+> 1. **一个能指着的东西**（色卡／红框里的花纹块／下载图块／在线清单 URL／计算器）
+> 2. **一个能去的地方**（团队名／域名／门户／具名邮箱）——**与第 1 条同页**
+> 3. **一个不能做的动作**（`never recreate` / `do not create your own artwork` / `do not attempt to copy and paste`）
+
+### 16.2 逐份对照（同页三要素是否齐备）
+
+| 样本 | ① 指得着 | ② 去得了 | ③ 不能做 | 三者**同页** |
+|---|:--:|:--:|:--:|:--:|
+| Turkey 物 19 | ✅ 红框花纹块 X | ⚠️ `supplied artwork files` 无入口 | ✅ `Never try to recreate` | **✅** |
+| Lenovo 物 11 | ✅ `L = 11 unit squares` | ✅ `DOWNLOAD LENOVO LOGOS` 图块 | ✅ `never recreate` | **✅** |
+| Skype 物 14 | ✅ `1/3 cap height of logo` | ❌ 无 | ✅ `Never recreate this line` | ❌ ②缺 |
+| BMW 物 44 | ✅ 两个计算器 URL ＋ 算好的例子 | ✅ 同左 | ✅ `until the ratio passes` | **✅** |
+| adidas 物 3 | ✅ `1/3` ＋ `30°` | ⚠️ `provided files` 无入口 | ✅ `Do not create your own artwork` | **✅** |
+| Ogilvy 物 27 | ✅ Pantone color books | ⚠️ `individual Ogilvy offices` 无入口 | ✅ `Use the color builds shown here, not Pantone's` | ✅ ①②缺入口 |
+| BigW 物 10 | ✅ 31 页重复的禁令 | ⚠️ `Marketing Design team` 无入口 | ✅ `never recreate these layouts` | **✅** |
+| Ford 物 4 | ✅ `https://www.fdaftoolbox.com` | ✅ `FordBrand@makerhouseww.com` | — | **✅** |
+| Heineken 物 3 | — | ⚠️ 团队 ＋ 城市，无邮箱 | ✅ `Never use logo elements in isolation` | **✅** |
+| Motorola 物 64 | — | ⚠️ 7 邮箱，**4 个已错域** | — | ✅ **已失效** |
+| 创维 物 97 | ✅ 合同书样张本身 | ✅ 页脚 `brand.skyworth.com` | — | **✅** |
+| Apple 物 59 | ✅ Apple Trademark List URL | ✅ 同左 | — | **✅** |
+
+**同页三要素齐备：8 / 12。**
+**有「指得着的东西」且**①与③**同页：9 / 12。**
+
+### 16.3 可以抄进方法文档的那一条
+
+> **判据（建议收进方法文档的第一页）：**
+>
+> **打开任意一页规定，问三个问题——**
+> **① 这一页有没有一个我能用手指着的东西？**
+> **② 我要动手时，去哪儿？**
+> **③ 我被明确禁止做的那件事，写在哪一页？**
+>
+> **三问全部同页命中，才算这一条规定可执行。**
+> **少任何一个，这条规定的失败点是可以预测的：**
+> 缺 ① → 靠猜（本轮实测 829 份里「禁止猜」的条款 **0 份**）；
+> 缺 ② → 遇到问题就停（Skype / BigW 实测）；
+> 缺 ③ → 重做一遍而不是拿到母版（本轮 55 份禁重建条款都是③，且它们的效果是可验证的）。
+
+**这与本项目已有的结论同构，且不需要提名任何新变量**：
+- 与模式四十一同构：**颜色不可核的根因是没指认下游真有的实物** → 这里推广为「任何规定不可执行的根因是没指认下游真有的东西」。
+- 与模式四十九同构：**不可核不取决于品牌大小，只取决于有没有写成比例** → 这里推广为「可执行不取决于品牌大小，只取决于三要素是否同页」。
+- 与方法文档第 5 条同构：**转交指针能被追到** → 这里补上「**且必须与被约束的那一页同页**」。
+
+### 16.4 一条必须一起写下的反面
+
+**这个骨架是检查表，不是评级。**
+§15 已给出 3 份「三要素齐备却仍然失效」的样本（Motorola 邮箱错域、创维法名废止、BMW 阈值外包）。
+**所以方法文档里这一条必须写成「同页三问」，不能写成「同页三要素齐备＝合格」。**
+
+
+---
+
+## 17 · 零命中台账（每个零都挂分母与可打印率，并区分「零命中」与「未发现」）
+
+**共同口径**：全库 1,561 份 → 有文本层 **1,132** → **零字节 1**（工具／内容属性，单列）
+→ 页面伪影（<50 字符/页）**302** → 符号密文（可打印率<0.60）**0** → **有效分母 829**。
+**语料可打印率均值 0.9950**（打印前 200 字符抽查 Ogilvy／3M／Subway：1.000／1.000／0.999，内容为正常英文正文，非密文）。
+**本轮目视 12 页 ／ 10 份文件，渲染 12 张 PNG，零字节产出 0 张。**
+
+| # | 断言 | 性质 | 有效分母 | 可打印率 | 目视覆盖 |
+|---|---|---|---|---|---|
+| 1 | 无一份手册写「不许猜／不许近似」 | **零命中**（文本层口径） | **829** | 0.9950 | 12 页／10 份 |
+| 2 | 无一份给出锁版／只读模板的结构性禁止 | **零命中**（收紧正则后） | **829** | 0.9950 | 12 页／10 份 |
+| 3 | 把易混值做成不可混的（活权威源） | **仅 1 份**（Apple） | 829 | 0.9950 | 该份已目视 |
+| 4 | UL 法条五项齐备 | **未发现**（不是零命中） | — | — | **该文件不在本轮 1,132 份可读语料内**；`【手册VI 591】` 实测全英文、法 0／规定 0／商标 0 |
+| 5 | VOLVO 逐语言兜底表＋具名获取途径 | **未发现**（本轮未开图） | — | — | **仅转述，不作高置信正面样本** |
+| 6 | 联想同章英文 10 字重含 5 斜体 | **未发现**（本轮未开图） | — | — | **仅转述**；本轮联想样本取的是【手册VI 393】另一份 |
+| 7 | Philips `Do not attempt to copy and paste this content bar` | **低置信（仅文本层，未目视）** | — | — | 未渲染 |
+| 8 | MAG `pre-sized document` | **低置信（仅文本层，未目视）** | — | — | 未渲染 |
+
+> **零 1 与零 2 的口径说明**：这两条是**文本层口径的零命中**，
+> **不是「逐页目视确认没有」**——本轮只目视了 12 页。
+> **原注「按 PITFALLS 77（雅迪跨栏假句先例）」已作废——PITFALLS 77 本身被 600dpi 推翻，雅迪那条不是假句。**
+> **但本条的口径结论仍然成立，且理由要换成更硬的那一个**：能产出**未经 `-bbox` 坐标核对**的抽取方式，不具备证明「全库为零」的能力。
+> **雅迪真正的教训不是「文本层会造句」，是「我们没做坐标核对就断言它是造的」——错在丢弃动作，不在抽取方式。**（见 REPORT-META G-3）
+> 因此这两条的**正确写法是**：「**在 829 份有效文本层上零命中，全库口径未经逐页检验。**」
+>
+> **零 3 的反过来说法更有用**：**这不是空白，而是一个 1/829 的孤例。**
+> **Apple 那一手（不印易混清单，只给活权威源）在本轮之前从未被项目记录为一种「做法」**——
+> 它此前只以「星巴克 `always match to Pantone® solid-coated swatches`」的面目存在（模式四十一），
+> 而**那是「指向实物」，不是「不印清单、指向活的权威源」**。两者是不同的动作，代价也不同（见 §3）。
+
+### 17.1 本轮对已有正面证据的一处**收窄**
+
+模式四十一称星巴克那句是「**唯一把可核性落地的东西**」。
+本轮实测**三份手册有同类动作，且其中两份比星巴克走得更远**：
+
+| 手册 | 逐字 | 与星巴克那句的差别 |
+|---|---|---|
+| 星巴克【手册VI 520／必看152】12p | `always match to Pantone® solid-coated swatches` | 指向一本**静态的**实物色卡 |
+| **Ogilvy**【手册VI 577】74p 物 27 | `Use the color builds shown here, not Pantone's.` | **声明了冲突并指定裁决方**——走得更远 |
+| **F-Secure**【手册VI 544】30p | `The Pantone color swatch books can be purchased at www.pantone.com` | **给色卡的购买路径**——星巴克与 Ogilvy 都没有 |
+| **Now**【手册VI 633】52p | `Always refer to Pantone color swatches for color matching whenever possible.` | 与星巴克同型 |
+
+> **因此「唯一」这个词应当收窄为：「唯一在项目已记录的正面证据里出现的、指向实物色卡的那一句」。**
+> **本轮不把它改写成新模式**（任务书明令不提名新变量、不造模式），
+> **只在本报告里记录这一处需要父会话复核的范围问题。**
+
+---
+
+## 18 · 交付摘要
+
+### 18.1 12 份正面样本（一句话：做对了什么 ／ 代价是什么）
+
+| # | 样本 | 做对了什么 | 代价 |
+|---|---|---|---|
+| 01 | **Ogilvy** 74p | 承认自己给的值与 Pantone 不一致，并指定以手册为准 | 打破行业默认；三个手工值无校验机制 |
+| 02 | **Apple** 64p | 不印产品名清单，只给活的权威清单 URL | 规则的一半搬到手册外；URL 是单点故障 |
+| 03 | **Turkey** 76p | 把最小单位做成图上已存在的一块（红框花纹），全页零绝对尺寸 | 只能在有母版时用；小尺寸下 X 会糊 |
+| 04 | **Lenovo** 54p | 相对式 ＋ 禁重建 ＋ 下载入口印在同一页 | cap height 无绝对值；自认只是 signage 的补充 |
+| 05 | **Skype** 93p | 三个版式变体全部写成相对式 | 同页 `cap height` 与 `cap 'X'` 并置且未区分 |
+| 06 | **BMW** 47p | 把「够不够对比」写成 4 步 ＋ 2 个可打开的计算器 | 阈值不在手册里，押在两个第三方网站 |
+| 07 | **BigW** 144p | 禁止句钉在 31 个版式页上，每页带获取主体 | 31 个同步维护点；主体无入口 |
+| 08 | **Ford** 30p | 把「取代了哪个收件箱」和新地址写在同一页 | 权威挂在单一第三方 inbox |
+| 09 | **Heineken** 30p | 兜底点名**团队**而非个人，并绑上商标保护的理由 | 没有邮箱／URL——**不可打开** |
+| 10 | **adidas Runtastic** 41p | 禁令按施工顺序排，且不许自己造 artwork | `1/3`／`30°` 未在本页给锚；放弃表达自由 |
+| 11 | **创维** 186p | 把法条写进执行者手里那张样张上 | **法名已废止**，且按章节检索找不到 |
+| 12 | **Motorola** 64p | 兜底切 6 个区域各配邮箱 | **7 个里 4 个邮箱已错域**（§15.1） |
+
+### 18.2 「以错避错」的总账
+
+- **有实证，不是全库 0 例。**
+- **禁重建／禁拷贝／给替代算法：55 / 829 份（6.6%）** —— 行业通行做法。
+- **把易混值做成不可混的：1–2 / 829 份** —— 极稀但存在，Apple 与 Turkey 是两种不同形态。
+- **把「不许改」写成版面：2 / 829 份**，且空白有结构性解释（PDF 容器里不存在可锁的源文件）。
+- **「禁止猜／禁止近似」：0 / 829 份**（有效分母上的真零命中，非未发现）。
+
+### 18.3 最有价值的观察
+
+> **这些做对了的手册，共用的不是写法，是「同页三问」。**
+> **一条规定旁边，紧挨着「一个能指着的东西」「一个能去的地方」「一个不能做的动作」——实测 8/12 三者同页齐备。**
+> **少任何一个，失败点都是可预测的。**
+> **而且这条骨架不需要提名任何新变量**：它与模式四十一（颜色不可核＝没指认实物）、模式四十九（可核＝写成比例）、
+> 方法文档第 5 条（转交要能追到）**同源**，只是把它们统一成了同一页上的三个位置。
+>
+> **一条必须一起写下的限定**：这是**检查表，不是评级**——
+> **Motorola（邮箱错域）、创维（法名废止）、BMW（阈值外包）三份都「三要素齐备」却已经失效。**
+
+### 18.4 本轮没有做的事（边界）
+
+1. **未提名任何新变量，未新造任何模式。**§17.1 发现的「星巴克唯一」需要收窄，只作为**待父会话复核的范围问题**记录。
+2. **未修改仓库任何文件。**本报告只写 `/tmp/vi-agents/REPORT-GOOD.md`、`/tmp/vi-agents/GOOD-SAMPLES.tsv`、`/tmp/vi-good/`。
+3. **未开图的转述全部标注了来源等级**（VOLVO、联想字体、Philips、MAG 均标「仅文本层／未目视」）。
+4. **未使用 OCR**（本机无 `chi_sim`）。
+5. **未重复报 F-Secure 与 Now**——已在 REPORT-ACCEPTANCE 完整取证，本报告只在对照表中提及。
+
+### 18.5 复现材料（全部在 `/tmp/vi-good/`，均为只读产物）
+
+| 文件 | 内容 |
+|---|---|
+| `index.tsv` / `index.json` | 1,561 份的 库内编号／页数／MD5／字节数／路径（MD5 失败 0） |
+| `map.json` | `md5(path).txt` → 文件身份的映射（1,132 条，unmapped 0） |
+| `scan.py` / `scan.json` | 第一轮 24 条正则全库扫描（读入 24,418,781 字符） |
+| `scan2.py` / `scan2.json` | 第二轮 7 条收紧正则（以错避错专用） |
+| `locate.py` | 逐页定位工具（用于物理页→印刷页偏移的目视锚定） |
+| `rend/` | 12 张渲染图，**零字节 0 张** |

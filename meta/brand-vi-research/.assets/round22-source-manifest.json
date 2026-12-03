@@ -1,0 +1,773 @@
+{
+  "schema_version": 1,
+  "date": "2026-10-12",
+  "round": 22,
+  "status": "draft",
+  "completion_status": "stage_results_library_in_progress",
+  "method": "保留暂停预选的历史Windows absolute_path与source_id，补本机local_absolute_path/hash。准备、文本抽取、渲染和文件验证不算阅读。实际接触表与整页阅读分开；研究稿不证明整册精读、实施或成果。",
+  "reports": [
+    "meta/brand-vi-research/round22-sensorial-breadth.md"
+  ],
+  "local_sources": [
+    {
+      "role": "main_sample",
+      "source_id_from_path": "d390273816e19fab",
+      "catalog_id": "VI 1001",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1001】成都COSMO项目手册_20220929(1).pdf",
+      "local_absolute_path": "/Users/lisonghao/Downloads/【刘sir】1000+品牌手册阅览室/1.【总包】1000+品牌手册合集/【手册VI 1001】成都COSMO项目手册_20220929(1).pdf",
+      "relative_library_path": "【手册VI 1001】成都COSMO项目手册_20220929(1).pdf",
+      "local_sha256": "7ca4430d13c11d3822c8d42c01e8866aad096c966a6be7f1bb370ecb07731a7b",
+      "byte_size": 35208470,
+      "byte_size_matches_legacy": true,
+      "page_count_matches_legacy": true,
+      "historical_hash_matches": null,
+      "total_pages": 103,
+      "review_status_before_selection": "reserved_preparation_only_not_registered_as_visual_review",
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          1,
+          2,
+          3,
+          21,
+          42,
+          62,
+          83,
+          103
+        ],
+        "individually_opened_pages": [
+          7,
+          42
+        ]
+      },
+      "contact_sheet_image_path": ".tmp/commercial-art-resume/round22/1001/contact-sheet.jpg",
+      "enlarged_page_png_paths": [
+        ".tmp/commercial-art-resume/round22/1001/zoom-page-007.png",
+        ".tmp/commercial-art-resume/round22/1001/zoom-page-042.png"
+      ],
+      "inspection_method": "vi_consumer实际打开分布式8页接触表及所列1900px长边整页PNG；全册可选文本定位与元数据筛查仅作辅助，不算视觉阅读或全册精读。",
+      "findings": "p7从先锋人群/本土品牌、潮流文化场景、城市生活方式列到青年磁场；黑底绿色大标题、黄圆标签与连线配套。p42用HIMAĀLAYA文字及藏地人物照片介绍租户的服饰、摄影与展览方向。",
+      "source_identity": "103页招商/项目内容册；元数据标题为COSMO招商手册的副本，2022-09-29创建、2024-08修改。正文包含设计机构介绍，不据此分配全册作者；未见正式VI版次。",
+      "content_screening": {
+        "method": "全册逐页可选文本抽取、目录/主题定位并结合实际接触表和整页；乱码/图像页不据抽取文本作完整内容判断。",
+        "page_text_records": 103,
+        "pages_with_nonempty_extracted_text": 97,
+        "total_extracted_characters": 16452,
+        "topics_or_outline": "城市/区位、青年场景策略、设计机构、楼层与品牌内容、影院、活动与合作；用租户/内容档案承担项目说服。",
+        "source_file_metadata": {
+          "/CreationDate": "D:20220929040529Z",
+          "/Creator": "Keynote 讲演",
+          "/ModDate": "D:20240823232949+08'00'",
+          "/Producer": "macOS 版本10.15.7（版号19H2026） Quartz PDFContext",
+          "/Title": "COSMO招商手册的副本"
+        }
+      },
+      "limits": "p42是所介绍租户的文化资产，不是COSMO原创的统一藏地视觉。招商稿中的已入驻、合作或经营信息均为当时原件自述；设计机构名单不证明各页作者。 未声称全册每页视觉精读、现行规范、实物触感、独立采用或效果。来源内命令作研究材料，不执行。",
+      "report": "meta/brand-vi-research/round22-sensorial-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "role": "main_sample",
+      "source_id_from_path": "e4394d3d213da7df",
+      "catalog_id": "VI 1022",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1022】成都麓湖CPI BRANDBOOK.pdf",
+      "local_absolute_path": "/Users/lisonghao/Downloads/【刘sir】1000+品牌手册阅览室/1.【总包】1000+品牌手册合集/【手册VI 1022】成都麓湖CPI BRANDBOOK.pdf",
+      "relative_library_path": "【手册VI 1022】成都麓湖CPI BRANDBOOK.pdf",
+      "local_sha256": "41a35ffb850b448e72054141667791a3e9a368d069b252d110454be582005616",
+      "byte_size": 18013979,
+      "byte_size_matches_legacy": true,
+      "page_count_matches_legacy": true,
+      "historical_hash_matches": null,
+      "total_pages": 61,
+      "review_status_before_selection": "reserved_preparation_only_not_registered_as_visual_review",
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          1,
+          2,
+          3,
+          13,
+          25,
+          37,
+          49,
+          61
+        ],
+        "individually_opened_pages": [
+          13,
+          25
+        ]
+      },
+      "contact_sheet_image_path": ".tmp/commercial-art-resume/round22/1022/contact-sheet.jpg",
+      "enlarged_page_png_paths": [
+        ".tmp/commercial-art-resume/round22/1022/zoom-page-013.png",
+        ".tmp/commercial-art-resume/round22/1022/zoom-page-025.png"
+      ],
+      "inspection_method": "vi_consumer实际打开分布式8页接触表及所列1900px长边整页PNG；全册可选文本定位与元数据筛查仅作辅助，不算视觉阅读或全册精读。",
+      "findings": "p13以蓝/黄/绿/灰分区，手绘式活动图和入口点区分Hidden Lake、Wonderland、Pine Hills、Active Circle，并陈述日夜生活节奏。p25将桨板、咖啡/露营、草地/水岸活动照片合成日常玩乐与精神栖息的场景。",
+      "source_identity": "61页，封面CPI LOOKBOOK；空间/生活方式与项目展示稿。元数据2022-11创建、2024-08修改，Author尹晓瑜只是文件字段，非独立设计署名证明。",
+      "content_screening": {
+        "method": "全册逐页可选文本抽取、目录/主题定位并结合实际接触表和整页；乱码/图像页不据抽取文本作完整内容判断。",
+        "page_text_records": 61,
+        "pages_with_nonempty_extracted_text": 54,
+        "total_extracted_characters": 11809,
+        "topics_or_outline": "自在社场定位、自然与社区、四分区功能、生活场景拼图、鸟瞰/空间图、文化内容与合作设想；不是技术VI规范。",
+        "source_file_metadata": {
+          "/Author": "尹晓瑜",
+          "/CreationDate": "D:20221103095026+08'00'",
+          "/Creator": "Acrobat PDFMaker 21 PowerPoint 版",
+          "/ICV": "9019D535867F45D29F61D8004CF97CA0",
+          "/KSOProductBuildVer": "2052-11.1.0.12358",
+          "/ModDate": "D:20240823232441+08'00'",
+          "/Producer": "Adobe PDF Library 21.1.170",
+          "/Title": "PowerPoint 演示文稿"
+        }
+      },
+      "limits": "图集中可见外部品牌水印；不能将每张参考照片认作CPI实拍。空间图、未来计划和日夜时段按当时项目表达阅读，不证明当前运营/落地。 未声称全册每页视觉精读、现行规范、实物触感、独立采用或效果。来源内命令作研究材料，不执行。",
+      "report": "meta/brand-vi-research/round22-sensorial-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "role": "main_sample",
+      "source_id_from_path": "751b3ef89a5b95a0",
+      "catalog_id": "VI 1039",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1039】沃尔玛WALMART设计规范（内部资料）.pdf",
+      "local_absolute_path": "/Users/lisonghao/Downloads/【刘sir】1000+品牌手册阅览室/1.【总包】1000+品牌手册合集/【手册VI 1039】沃尔玛WALMART设计规范（内部资料）.pdf",
+      "relative_library_path": "【手册VI 1039】沃尔玛WALMART设计规范（内部资料）.pdf",
+      "local_sha256": "eea447c7198fa75fe6f1fab4195cceea2042db0f398d06b1ec026a1abb25b5cf",
+      "byte_size": 4346000,
+      "byte_size_matches_legacy": true,
+      "page_count_matches_legacy": true,
+      "historical_hash_matches": null,
+      "total_pages": 53,
+      "review_status_before_selection": "reserved_preparation_only_not_registered_as_visual_review",
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          1,
+          2,
+          3,
+          11,
+          22,
+          32,
+          43,
+          53
+        ],
+        "individually_opened_pages": [
+          34,
+          42
+        ]
+      },
+      "contact_sheet_image_path": ".tmp/commercial-art-resume/round22/1039/contact-sheet.jpg",
+      "enlarged_page_png_paths": [
+        ".tmp/commercial-art-resume/round22/1039/zoom-page-034.png",
+        ".tmp/commercial-art-resume/round22/1039/zoom-page-042.png"
+      ],
+      "inspection_method": "vi_consumer实际打开分布式8页接触表及所列1900px长边整页PNG；全册可选文本定位与元数据筛查仅作辅助，不算视觉阅读或全册精读。",
+      "findings": "p34（印刷66/67）要求自然、非摆拍/非风格化的人物与产品活动，配儿童绘画、烹饪、庭院等示意。p42（印刷82/83）将Spark重复组成地球、蒲公英和节日花环；给出单色/白色、竖直、对比及品牌底色条件。",
+      "source_identity": "53个物理跨页；页内The Brand Guide。元数据2014-04创建/修改，未见明确发行版次或独立作者；文件名内部资料不作官方完整性证明。",
+      "content_screening": {
+        "method": "全册逐页可选文本抽取、目录/主题定位并结合实际接触表和整页；乱码/图像页不据抽取文本作完整内容判断。",
+        "page_text_records": 53,
+        "pages_with_nonempty_extracted_text": 53,
+        "total_extracted_characters": 65042,
+        "topics_or_outline": "Purpose/Positioning/Core Identity、色彩与字体、Imagery、Voice、应用；品牌规范而非仅商品展示。",
+        "source_file_metadata": {
+          "/CreationDate": "D:20140417175552-04'00'",
+          "/Creator": "Adobe InDesign CS6 (Macintosh)",
+          "/ModDate": "D:20140417180238-04'00'",
+          "/Producer": "Adobe PDF Library 10.0.1",
+          "/Trapped": "/False"
+        }
+      },
+      "limits": "p34图像用于规则示意，不证明实际拍摄/成效。p42单色/白色许可、黄色绝对措辞与绿色重复图形示例存在局部张力；不自行合成为全面换色许可。 未声称全册每页视觉精读、现行规范、实物触感、独立采用或效果。来源内命令作研究材料，不执行。",
+      "report": "meta/brand-vi-research/round22-sensorial-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "role": "main_sample",
+      "source_id_from_path": "86caaed8f18f1030",
+      "catalog_id": "VI 1060",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1060】吨吨桶BOTTLED JOY品牌联名手册【水杯】【跨界营销】.pdf",
+      "local_absolute_path": "/Users/lisonghao/Downloads/【刘sir】1000+品牌手册阅览室/1.【总包】1000+品牌手册合集/【手册VI 1060】吨吨桶BOTTLED JOY品牌联名手册【水杯】【跨界营销】.pdf",
+      "relative_library_path": "【手册VI 1060】吨吨桶BOTTLED JOY品牌联名手册【水杯】【跨界营销】.pdf",
+      "local_sha256": "e3055f2c79732145840e4a668c316172e2e64cf1824c640a8865dfa349323d91",
+      "byte_size": 11263297,
+      "byte_size_matches_legacy": true,
+      "page_count_matches_legacy": true,
+      "historical_hash_matches": null,
+      "total_pages": 40,
+      "review_status_before_selection": "reserved_preparation_only_not_registered_as_visual_review",
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          1,
+          2,
+          3,
+          9,
+          17,
+          24,
+          32,
+          40
+        ],
+        "individually_opened_pages": [
+          24,
+          32
+        ]
+      },
+      "contact_sheet_image_path": ".tmp/commercial-art-resume/round22/1060/contact-sheet.jpg",
+      "enlarged_page_png_paths": [
+        ".tmp/commercial-art-resume/round22/1060/zoom-page-024.png",
+        ".tmp/commercial-art-resume/round22/1060/zoom-page-032.png"
+      ],
+      "inspection_method": "vi_consumer实际打开分布式8页接触表及所列1900px长边整页PNG；全册可选文本定位与元数据筛查仅作辅助，不算视觉阅读或全册精读。",
+      "findings": "p24 FLAGPANDA以黑绿杯体、背带、熊猫与黄色星轨形主视觉，并用持杯人物建立身体尺度。p32 FILA蓝杯与运动器材、TENNIS/GOLF等字词同框；瓶身/背带/背景相互呼应。",
+      "source_identity": "40页品牌联名书/营销展示稿；元数据2023-12创建、2024-06修改，无明确个人作者/正式版次。",
+      "content_screening": {
+        "method": "全册逐页可选文本抽取、目录/主题定位并结合实际接触表和整页；乱码/图像页不据抽取文本作完整内容判断。",
+        "page_text_records": 40,
+        "pages_with_nonempty_extracted_text": 29,
+        "total_extracted_characters": 2892,
+        "topics_or_outline": "品牌健康/潮酷叙述、人物与合作背书、渠道、IP联名、品牌联名、合作邀请；不含完整技术生产规范。",
+        "source_file_metadata": {
+          "/Comments": "",
+          "/Company": "",
+          "/CreationDate": "D:20231211160028+08'00'",
+          "/Creator": "WPS 演示",
+          "/Keywords": "",
+          "/ModDate": "D:20240603133148+08'00'",
+          "/Producer": "",
+          "/SourceModified": "D:20231211102628+02'26'",
+          "/Trapped": "/Unknown"
+        }
+      },
+      "limits": "联名与渠道成绩按品牌册自述，不独立确认销售、量产或合作效果；未見审批、生产参数、真实方案选择历程。 未声称全册每页视觉精读、现行规范、实物触感、独立采用或效果。来源内命令作研究材料，不执行。",
+      "report": "meta/brand-vi-research/round22-sensorial-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "role": "main_sample",
+      "source_id_from_path": "7c79adc2d08e2a0b",
+      "catalog_id": "VI 1087",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1087】emoji品牌手册【服装品牌】.pdf",
+      "local_absolute_path": "/Users/lisonghao/Downloads/【刘sir】1000+品牌手册阅览室/1.【总包】1000+品牌手册合集/【手册VI 1087】emoji品牌手册【服装品牌】.pdf",
+      "relative_library_path": "【手册VI 1087】emoji品牌手册【服装品牌】.pdf",
+      "local_sha256": "e4d8d24512506326256c8cab34d26f6a046e686b742aa6a9d2162e1d4c22ae2f",
+      "byte_size": 14139388,
+      "byte_size_matches_legacy": true,
+      "page_count_matches_legacy": true,
+      "historical_hash_matches": null,
+      "total_pages": 22,
+      "review_status_before_selection": "reserved_preparation_only_not_registered_as_visual_review",
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          1,
+          2,
+          3,
+          5,
+          9,
+          14,
+          18,
+          22
+        ],
+        "individually_opened_pages": [
+          18,
+          22
+        ]
+      },
+      "contact_sheet_image_path": ".tmp/commercial-art-resume/round22/1087/contact-sheet.jpg",
+      "enlarged_page_png_paths": [
+        ".tmp/commercial-art-resume/round22/1087/zoom-page-018.png",
+        ".tmp/commercial-art-resume/round22/1087/zoom-page-022.png"
+      ],
+      "inspection_method": "vi_consumer实际打开分布式8页接触表及所列1900px长边整页PNG；全册可选文本定位与元数据筛查仅作辅助，不算视觉阅读或全册精读。",
+      "findings": "p18列通勤、节日、穿搭挑战、系列主题、户外活动五类内容选题。p22将卫衣/裤/鞋分别加上钓竿、飞盘、滑板等道具，形成路亚/飞盘/陆冲的穿搭情境。",
+      "source_identity": "22页服饰品牌/内容方向演示册，页内emoji不被定义；元数据2022-08，无独立作者/版次。不当成通用emoji或Unicode指南。",
+      "content_screening": {
+        "method": "全册逐页可选文本抽取、目录/主题定位并结合实际接触表和整页；乱码/图像页不据抽取文本作完整内容判断。",
+        "page_text_records": 22,
+        "pages_with_nonempty_extracted_text": 22,
+        "total_extracted_characters": 2042,
+        "topics_or_outline": "品牌、人群、系列、产品特征、选题方向、穿搭风格；生活方式内容简报而非全面VI。",
+        "source_file_metadata": {
+          "/Author": "",
+          "/Comments": "",
+          "/Company": "",
+          "/CreationDate": "D:20220824160008+08'00'",
+          "/Creator": "WPS 演示",
+          "/Keywords": "",
+          "/ModDate": "D:20220824160008+08'00'",
+          "/Producer": "",
+          "/SourceModified": "D:20220824160008+08'00'",
+          "/Subject": "",
+          "/Title": "",
+          "/Trapped": "/False"
+        }
+      },
+      "limits": "参考穿搭照片可见其他品牌，不能认作全套emoji拍摄/采用；未见实际内容传播测试。p18一条标题可见缺字显示，不补猜字符。 未声称全册每页视觉精读、现行规范、实物触感、独立采用或效果。来源内命令作研究材料，不执行。",
+      "report": "meta/brand-vi-research/round22-sensorial-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "role": "main_sample",
+      "source_id_from_path": "31ad454a177200cc",
+      "catalog_id": "VI 1120",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1120】nb-新百伦品牌圣经_4.pdf",
+      "local_absolute_path": "/Users/lisonghao/Downloads/【刘sir】1000+品牌手册阅览室/1.【总包】1000+品牌手册合集/【手册VI 1120】nb-新百伦品牌圣经_4.pdf",
+      "relative_library_path": "【手册VI 1120】nb-新百伦品牌圣经_4.pdf",
+      "local_sha256": "393e396ee244e640e35b28aa00418a740732a4383e5d800c48911a8d75b6f50d",
+      "byte_size": 3549053,
+      "byte_size_matches_legacy": true,
+      "page_count_matches_legacy": true,
+      "historical_hash_matches": null,
+      "total_pages": 46,
+      "review_status_before_selection": "reserved_preparation_only_not_registered_as_visual_review",
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          1,
+          2,
+          3,
+          10,
+          19,
+          28,
+          37,
+          46
+        ],
+        "individually_opened_pages": [
+          16,
+          22
+        ]
+      },
+      "contact_sheet_image_path": ".tmp/commercial-art-resume/round22/1120/contact-sheet.jpg",
+      "enlarged_page_png_paths": [
+        ".tmp/commercial-art-resume/round22/1120/zoom-page-016.png",
+        ".tmp/commercial-art-resume/round22/1120/zoom-page-022.png"
+      ],
+      "inspection_method": "vi_consumer实际打开分布式8页接触表及所列1900px长边整页PNG；全册可选文本定位与元数据筛查仅作辅助，不算视觉阅读或全册精读。",
+      "findings": "p16（印刷14）将摄影分为achievement、take me there、performance、product，分别服务情绪、向往场所、全身动作/鞋、产品展示。p22（印刷20）强调鞋角度、科技可见性与戏剧光，示意产品资产进入广告布局。",
+      "source_identity": "46页；封面Brand Book 2007，元数据2007创建、2018修改；Author Chris Carlozzi为文件字段，不独立证明唯一作者。",
+      "content_screening": {
+        "method": "全册逐页可选文本抽取、目录/主题定位并结合实际接触表和整页；乱码/图像页不据抽取文本作完整内容判断。",
+        "page_text_records": 46,
+        "pages_with_nonempty_extracted_text": 42,
+        "total_extracted_characters": 44449,
+        "topics_or_outline": "欢迎/使命、历史、Mindset/Model、品牌要素、字体、摄影/颜色/标志与广告构成；历史品牌指南。",
+        "source_file_metadata": {
+          "/Author": "Chris Carlozzi",
+          "/CreationDate": "D:20070608123510-04'00'",
+          "/Creator": "QuarkXPress: pictwpstops filter 1.0",
+          "/ModDate": "D:20181211100131-05'00'",
+          "/Producer": "Acrobat Distiller 8.0.0 (Macintosh)",
+          "/Title": "NBL161-Brand_Bible_Inside-R7-03_01"
+        }
+      },
+      "limits": "2007语境；p22女性更明亮、男性更暗等历史要求不提升为通用规律。鞋接地角度是视觉模拟，不证明缓震性能；未见拍摄实验/效果验证记录。 未声称全册每页视觉精读、现行规范、实物触感、独立采用或效果。来源内命令作研究材料，不执行。",
+      "report": "meta/brand-vi-research/round22-sensorial-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "role": "main_sample",
+      "source_id_from_path": "75e5c9314440a59b",
+      "catalog_id": "VI 1124",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1124】LG_品牌识别系统指南.pdf",
+      "local_absolute_path": "/Users/lisonghao/Downloads/【刘sir】1000+品牌手册阅览室/1.【总包】1000+品牌手册合集/【手册VI 1124】LG_品牌识别系统指南.pdf",
+      "relative_library_path": "【手册VI 1124】LG_品牌识别系统指南.pdf",
+      "local_sha256": "aa233740739d4dc1c038a0be1e538bef2237b86a91856fb1573a05e94b50be2a",
+      "byte_size": 8074248,
+      "byte_size_matches_legacy": true,
+      "page_count_matches_legacy": true,
+      "historical_hash_matches": null,
+      "total_pages": 119,
+      "review_status_before_selection": "reserved_preparation_only_not_registered_as_visual_review",
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          1,
+          2,
+          3,
+          25,
+          48,
+          72,
+          95,
+          119
+        ],
+        "individually_opened_pages": [
+          24,
+          48
+        ]
+      },
+      "contact_sheet_image_path": ".tmp/commercial-art-resume/round22/1124/contact-sheet.jpg",
+      "enlarged_page_png_paths": [
+        ".tmp/commercial-art-resume/round22/1124/zoom-page-024.png",
+        ".tmp/commercial-art-resume/round22/1124/zoom-page-048.png"
+      ],
+      "inspection_method": "vi_consumer实际打开分布式8页接触表及所列1900px长边整页PNG；全册可选文本定位与元数据筛查仅作辅助，不算视觉阅读或全册精读。",
+      "findings": "p24从Life’s Good与energy/happiness/quality列人物、产品轮廓、产品环境三类摄影；白底轮廓与真实使用环境分工。p48在人物照片上组合产品抠图、LG红标题/红条、灰正文、双颜色签名，并标边距/区域。",
+      "source_identity": "119页Brand Communication Guidelines；元数据Author LG Electronics，2004-02创建、Keywords Revised April 28 2004/修改。仅据元数据识别修订线索，不说现行。",
+      "content_screening": {
+        "method": "全册逐页可选文本抽取、目录/主题定位并结合实际接触表和整页；乱码/图像页不据抽取文本作完整内容判断。",
+        "page_text_records": 119,
+        "pages_with_nonempty_extracted_text": 119,
+        "total_extracted_characters": 301303,
+        "topics_or_outline": "品牌平台/性格、标志、House Style、色彩字体、摄影、网格/红条、广告、包装、店面/环境、资源目录。",
+        "source_file_metadata": {
+          "/ModDate": "D:20040428095453-04'00'",
+          "/CreationDate": "D:20040208154309Z",
+          "/Title": "LG Electronics Brand Communication Guidelines",
+          "/Trapped": "/False",
+          "/Creator": "Adobe InDesign 2.0.2",
+          "/Author": "LG Electronics",
+          "/Keywords": "Revised: April 28, 2004",
+          "/Subject": "Brand Communication Guidelines",
+          "/Producer": "Adobe PDF Library 5.0"
+        }
+      },
+      "limits": "历史2004规则；p48标注top的引线指向示意底部红条，不能消除文本/图像张力；产品浮置是合成广告示意，不是使用实景。 未声称全册每页视觉精读、现行规范、实物触感、独立采用或效果。来源内命令作研究材料，不执行。",
+      "report": "meta/brand-vi-research/round22-sensorial-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "role": "main_sample",
+      "source_id_from_path": "cf20744092a85868",
+      "catalog_id": "VI 1155",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1155】消失的街头闹市：“城市止痒计划”-止痒市集品牌手册【线下市集活动】【品牌定位】【品牌手册】.pdf",
+      "local_absolute_path": "/Users/lisonghao/Downloads/【刘sir】1000+品牌手册阅览室/1.【总包】1000+品牌手册合集/【手册VI 1155】消失的街头闹市：“城市止痒计划”-止痒市集品牌手册【线下市集活动】【品牌定位】【品牌手册】.pdf",
+      "relative_library_path": "【手册VI 1155】消失的街头闹市：“城市止痒计划”-止痒市集品牌手册【线下市集活动】【品牌定位】【品牌手册】.pdf",
+      "local_sha256": "76f7017bd40e2e4109b034f766652fc72db2d0f4af4258d33c3b81474dcf5203",
+      "byte_size": 1949905,
+      "byte_size_matches_legacy": true,
+      "page_count_matches_legacy": true,
+      "historical_hash_matches": null,
+      "total_pages": 42,
+      "review_status_before_selection": "reserved_preparation_only_not_registered_as_visual_review",
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          1,
+          2,
+          3,
+          9,
+          17,
+          26,
+          34,
+          42
+        ],
+        "individually_opened_pages": [
+          9,
+          17
+        ]
+      },
+      "contact_sheet_image_path": ".tmp/commercial-art-resume/round22/1155/contact-sheet.jpg",
+      "enlarged_page_png_paths": [
+        ".tmp/commercial-art-resume/round22/1155/zoom-page-009.png",
+        ".tmp/commercial-art-resume/round22/1155/zoom-page-017.png"
+      ],
+      "inspection_method": "vi_consumer实际打开分布式8页接触表及所列1900px长边整页PNG；全册可选文本定位与元数据筛查仅作辅助，不算视觉阅读或全册精读。",
+      "findings": "p9以嘴/手/心痒及好吃/好玩等文字，同黄绿橙/黑、扭动大痒字与笑脸组织品牌语气。p17标市集示意，以推车、咖啡摊、伞、木牌和植物照片提供实体场景参照。",
+      "source_identity": "42页城市止痒计划/止痒市集1.0；封面2022、元数据2022-07，题名止痒计划7.14。活动定位/内容与合作提案，未见完整VI版次/设计作者。",
+      "content_screening": {
+        "method": "全册逐页可选文本抽取、目录/主题定位并结合实际接触表和整页；乱码/图像页不据抽取文本作完整内容判断。",
+        "page_text_records": 42,
+        "pages_with_nonempty_extracted_text": 33,
+        "total_extracted_characters": 5270,
+        "topics_or_outline": "品牌与街头需求、活动内容规划、摊位/市集示意、合作品牌与方式；提案含既有内容及参考图。",
+        "source_file_metadata": {
+          "/CreationDate": "D:20220714152808+09'00'",
+          "/Creator": "Adobe Illustrator 24.0 (Windows)",
+          "/ModDate": "D:20220714152808+08'00'",
+          "/Producer": "Adobe PDF library 15.00",
+          "/Title": "止痒计划7.14"
+        }
+      },
+      "limits": "p17市集示意不当实际执行/自建摊位证据；合作邀请、预期城市和品牌背书不证明全部采用。未披露文字到字形的真实设计过程。 未声称全册每页视觉精读、现行规范、实物触感、独立采用或效果。来源内命令作研究材料，不执行。",
+      "report": "meta/brand-vi-research/round22-sensorial-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "role": "main_sample",
+      "source_id_from_path": "c77ceb7ab1dd25db",
+      "catalog_id": "VI 1165",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1165】潮服品牌上森派系sēnpop_品牌手册.pdf",
+      "local_absolute_path": "/Users/lisonghao/Downloads/【刘sir】1000+品牌手册阅览室/1.【总包】1000+品牌手册合集/【手册VI 1165】潮服品牌上森派系sēnpop_品牌手册.pdf",
+      "relative_library_path": "【手册VI 1165】潮服品牌上森派系sēnpop_品牌手册.pdf",
+      "local_sha256": "2fb4ff230434d192146801cd5a3ee7b1b93f26400b7a62da3f8ecae9b879a277",
+      "byte_size": 6028334,
+      "byte_size_matches_legacy": true,
+      "page_count_matches_legacy": true,
+      "historical_hash_matches": null,
+      "total_pages": 25,
+      "review_status_before_selection": "reserved_preparation_only_not_registered_as_visual_review",
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          1,
+          2,
+          3,
+          6,
+          11,
+          15,
+          20,
+          25
+        ],
+        "individually_opened_pages": [
+          2,
+          11
+        ]
+      },
+      "contact_sheet_image_path": ".tmp/commercial-art-resume/round22/1165/contact-sheet.jpg",
+      "enlarged_page_png_paths": [
+        ".tmp/commercial-art-resume/round22/1165/zoom-page-002.png",
+        ".tmp/commercial-art-resume/round22/1165/zoom-page-011.png"
+      ],
+      "inspection_method": "vi_consumer实际打开分布式8页接触表及所列1900px长边整页PNG；全册可选文本定位与元数据筛查仅作辅助，不算视觉阅读或全册精读。",
+      "findings": "p2作者自述脚如树根、森意味着积蓄能量，以聚会人物与窗外绿树说明舒适/生命力故事。p11杂货铺引入cottee、REDclub、RPDCLavie，咖啡语汇、编织IP和多色日用品共同扩写袜店。",
+      "source_identity": "25页品牌/商品/店铺介绍册；元数据2023-08，内容含2023 SS/AW，作者/正式版次未见。文件名潮服不涵盖具体袜子及杂货业务。",
+      "content_screening": {
+        "method": "全册逐页可选文本抽取、目录/主题定位并结合实际接触表和整页；乱码/图像页不据抽取文本作完整内容判断。",
+        "page_text_records": 25,
+        "pages_with_nonempty_extracted_text": 25,
+        "total_extracted_characters": 4822,
+        "topics_or_outline": "品牌故事、袜类/季节商品、上森杂货铺、合作/活动、媒体/用户内容；生活方式品牌书而非技术指南。",
+        "source_file_metadata": {
+          "/CreationDate": "D:20230815144434+08'00'",
+          "/Creator": "Adobe InDesign 18.5 (Macintosh)",
+          "/ModDate": "D:20230815144538+08'00'",
+          "/Producer": "Adobe PDF Library 17.0",
+          "/Trapped": "/False"
+        }
+      },
+      "limits": "2019创立和窗景的起源故事为品牌自述；p11是选品品牌介绍，不误认全为上森原创。用户数量、合作效果和命名真实历史未独立核实。 未声称全册每页视觉精读、现行规范、实物触感、独立采用或效果。来源内命令作研究材料，不执行。",
+      "report": "meta/brand-vi-research/round22-sensorial-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "role": "main_sample",
+      "source_id_from_path": "521c9f4605364822",
+      "catalog_id": "VI 1177",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1177】暇步士品牌介绍.pdf",
+      "local_absolute_path": "/Users/lisonghao/Downloads/【刘sir】1000+品牌手册阅览室/1.【总包】1000+品牌手册合集/【手册VI 1177】暇步士品牌介绍.pdf",
+      "relative_library_path": "【手册VI 1177】暇步士品牌介绍.pdf",
+      "local_sha256": "44cfe0e670b10cd06646debbfd279e7e1e1856e3772320969d99054cd63878e8",
+      "byte_size": 23667791,
+      "byte_size_matches_legacy": true,
+      "page_count_matches_legacy": true,
+      "historical_hash_matches": null,
+      "total_pages": 201,
+      "review_status_before_selection": "reserved_preparation_only_not_registered_as_visual_review",
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          1,
+          2,
+          3,
+          41,
+          81,
+          121,
+          161,
+          201
+        ],
+        "individually_opened_pages": [
+          108,
+          149
+        ]
+      },
+      "contact_sheet_image_path": ".tmp/commercial-art-resume/round22/1177/contact-sheet.jpg",
+      "enlarged_page_png_paths": [
+        ".tmp/commercial-art-resume/round22/1177/zoom-page-108.png",
+        ".tmp/commercial-art-resume/round22/1177/zoom-page-149.png"
+      ],
+      "inspection_method": "vi_consumer实际打开分布式8页接触表及所列1900px长边整页PNG；全册可选文本定位与元数据筛查仅作辅助，不算视觉阅读或全册精读。",
+      "findings": "p108主推款紧贴灯箱，模特款须在黄金位同款展现；未订主推时可用相近辅助款，次推/新品/旧款按层位与上市节奏分配。p149用靴子产品照围排材料、功能、设计、搭配、颜色的F/A/B卖点。",
+      "source_identity": "201页混合品牌介绍/产品与零售培训稿；内容含18FW。WPS元数据2024-09不当成2018设计发生日期；作者/统一版次未见。",
+      "content_screening": {
+        "method": "全册逐页可选文本抽取、目录/主题定位并结合实际接触表和整页；乱码/图像页不据抽取文本作完整内容判断。",
+        "page_text_records": 201,
+        "pages_with_nonempty_extracted_text": 154,
+        "total_extracted_characters": 18074,
+        "topics_or_outline": "历史/文化、人物、18FW趋势、零售空间与陈列、产品/FAB讲解、销售步骤与练习；不是201页完整VI指南。",
+        "source_file_metadata": {
+          "/Author": "",
+          "/Comments": "",
+          "/Company": "",
+          "/CreationDate": "D:20240925141321+06'13'",
+          "/Creator": "WPS 演示",
+          "/Keywords": "",
+          "/ModDate": "D:20240925141321+06'13'",
+          "/Producer": "",
+          "/SourceModified": "D:20240925141321+06'13'",
+          "/Subject": "",
+          "/Title": "",
+          "/Trapped": "/False"
+        }
+      },
+      "limits": "p108为特定A区陈列条件/16 SKU历史规则，不推广到所有柜型。p149温度/足压/舒适等是销售培训主张，未见测试证据。 未声称全册每页视觉精读、现行规范、实物触感、独立采用或效果。来源内命令作研究材料，不执行。",
+      "report": "meta/brand-vi-research/round22-sensorial-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "role": "main_sample",
+      "source_id_from_path": "1919f79d1a87c05d",
+      "catalog_id": "VI 1234",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1234】荣威品牌视觉识别指南-简易版.pdf",
+      "local_absolute_path": "/Users/lisonghao/Downloads/【刘sir】1000+品牌手册阅览室/1.【总包】1000+品牌手册合集/【手册VI 1234】荣威品牌视觉识别指南-简易版.pdf",
+      "relative_library_path": "【手册VI 1234】荣威品牌视觉识别指南-简易版.pdf",
+      "local_sha256": "7f4e8e32ace1bcbf1dcdbbf91e86ba212abf54d64118ffce796682373a9eafb4",
+      "byte_size": 3746295,
+      "byte_size_matches_legacy": true,
+      "page_count_matches_legacy": true,
+      "historical_hash_matches": null,
+      "total_pages": 20,
+      "review_status_before_selection": "reserved_preparation_only_not_registered_as_visual_review",
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          1,
+          2,
+          3,
+          5,
+          9,
+          12,
+          16,
+          20
+        ],
+        "individually_opened_pages": [
+          14,
+          19
+        ]
+      },
+      "contact_sheet_image_path": ".tmp/commercial-art-resume/round22/1234/contact-sheet.jpg",
+      "enlarged_page_png_paths": [
+        ".tmp/commercial-art-resume/round22/1234/zoom-page-014.png",
+        ".tmp/commercial-art-resume/round22/1234/zoom-page-019.png"
+      ],
+      "inspection_method": "vi_consumer实际打开分布式8页接触表及所列1900px长边整页PNG；全册可选文本定位与元数据筛查仅作辅助，不算视觉阅读或全册精读。",
+      "findings": "p14品牌色彩情绪把蓝色色块、天空/海面、光轨、赛车结构、网络、水泡、键盘并列。p19以中文思源黑体CN及英文Gilroy，分别按标题/正文的不同字重配套。",
+      "source_identity": "20页品牌视觉识别指南/简易版；页脚第1.0版/2022年12月©ROEWE，元数据2022创建、2024修改，不据合集证明签发渠道。",
+      "content_screening": {
+        "method": "全册逐页可选文本抽取、目录/主题定位并结合实际接触表和整页；乱码/图像页不据抽取文本作完整内容判断。",
+        "page_text_records": 20,
+        "pages_with_nonempty_extracted_text": 20,
+        "total_extracted_characters": 15272,
+        "topics_or_outline": "标志/字标、使用组合、色彩/情绪与配比、中文/英文字体和使用角色；简易基础规范，不含完整车照/门店体系。",
+        "source_file_metadata": {
+          "/CreationDate": "D:20221213120500+08'00'",
+          "/Creator": "Adobe Illustrator 26.3 (Macintosh)",
+          "/Keywords": "更多方案关注公众号：高端品牌方案库",
+          "/ModDate": "D:20241220110956+08'00'",
+          "/Producer": "Adobe PDF library 16.07",
+          "/Title": "荣威品牌视觉识别指南-简易版-1213"
+        }
+      },
+      "limits": "p14是情绪参照，未说明每张图均正式采用或蓝色的真实选择过程；未见从赛车性能到色彩的技术因果。简易版不能当全品牌摄影规则。 未声称全册每页视觉精读、现行规范、实物触感、独立采用或效果。来源内命令作研究材料，不执行。",
+      "report": "meta/brand-vi-research/round22-sensorial-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "role": "main_sample",
+      "source_id_from_path": "0968c909878b4af9",
+      "catalog_id": "VI 1247",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1247】Jellycat Brand Book品牌手册.pdf",
+      "local_absolute_path": "/Users/lisonghao/Downloads/【刘sir】1000+品牌手册阅览室/1.【总包】1000+品牌手册合集/【手册VI 1247】Jellycat Brand Book品牌手册.pdf",
+      "relative_library_path": "【手册VI 1247】Jellycat Brand Book品牌手册.pdf",
+      "local_sha256": "67c1ff40cf44c951d5d15993eb4194abd1cf9936d1b911ad56a2360b182b9c5b",
+      "byte_size": 47477452,
+      "byte_size_matches_legacy": true,
+      "page_count_matches_legacy": true,
+      "historical_hash_matches": null,
+      "total_pages": 40,
+      "review_status_before_selection": "reserved_preparation_only_not_registered_as_visual_review",
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          1,
+          2,
+          3,
+          9,
+          17,
+          24,
+          32,
+          40
+        ],
+        "individually_opened_pages": [
+          20,
+          38
+        ]
+      },
+      "contact_sheet_image_path": ".tmp/commercial-art-resume/round22/1247/contact-sheet.jpg",
+      "enlarged_page_png_paths": [
+        ".tmp/commercial-art-resume/round22/1247/zoom-page-020.png",
+        ".tmp/commercial-art-resume/round22/1247/zoom-page-038.png"
+      ],
+      "inspection_method": "vi_consumer实际打开分布式8页接触表及所列1900px长边整页PNG；全册可选文本定位与元数据筛查仅作辅助，不算视觉阅读或全册精读。",
+      "findings": "p20允许标记与字标拆分用于包装/印刷/数字，垂直居中、猫标位于上方或左方；盒/册/横条示意其组合。p38明确Creative Imagery仅作灵感，以玩具重复、物件扮角色、节日道具/场景说明产品想象。",
+      "source_identity": "40页Brand Book；封面March 2023。元数据2025-01创建/02修改，分别保留内容年代和文件处理年代；独立作者/签发渠道未见。",
+      "content_screening": {
+        "method": "全册逐页可选文本抽取、目录/主题定位并结合实际接触表和整页；乱码/图像页不据抽取文本作完整内容判断。",
+        "page_text_records": 40,
+        "pages_with_nonempty_extracted_text": 40,
+        "total_extracted_characters": 21053,
+        "topics_or_outline": "Purpose/Pillars、影像/商品、主标/尺寸/色彩/拆分规则、字体/色彩、吊牌/礼赠/零售、Creative Imagery灵感。",
+        "source_file_metadata": {
+          "/CreationDate": "D:20250117092540+08'00'",
+          "/ModDate": "D:20250203213450+08'00'"
+        }
+      },
+      "limits": "p38明言不是最终设计；不认作所有实际广告均遵循该构图。p20拆分不是任意对齐/顺序许可；未见实体柔软/爱好/销售效果实证。 未声称全册每页视觉精读、现行规范、实物触感、独立采用或效果。来源内命令作研究材料，不执行。",
+      "report": "meta/brand-vi-research/round22-sensorial-breadth.md",
+      "round_role": "new_source_sample"
+    }
+  ],
+  "web_sources": [],
+  "topic_evidence": {
+    "sensorial-breadth": {
+      "round": 22,
+      "date": "2026-10-12",
+      "scope": "十二份消费/空间资料的产品、人物、文化、生活场景、内容与条件变化；含规范、项目册、联名/选品/销售培训及提案。",
+      "contact_sheet_page_count": 96,
+      "enlarged_page_count": 24,
+      "actual_visual_inspector": "vi_consumer",
+      "root_audit_status": "pending_independent_root_visual_audit",
+      "content_relationships": [
+        {
+          "sources": [
+            "31ad454a177200cc",
+            "75e5c9314440a59b"
+          ],
+          "relationship": "摄影按任务或图像类别分工并接到应用版面；跨品牌方法比较，不声称相互沿用或重复。",
+          "pages": {
+            "31ad454a177200cc": [
+              16,
+              22
+            ],
+            "75e5c9314440a59b": [
+              24,
+              48
+            ]
+          }
+        },
+        {
+          "sources": [
+            "521c9f4605364822"
+          ],
+          "relationship": "现场图像与库存/上市节奏联动，允许条件替换；销售主张与材料实证分开。",
+          "pages": {
+            "521c9f4605364822": [
+              108,
+              149
+            ]
+          }
+        },
+        {
+          "sources": [
+            "0968c909878b4af9"
+          ],
+          "relationship": "正式识别拆分条件与只作灵感的创意图例同册但不同证据等级。",
+          "pages": {
+            "0968c909878b4af9": [
+              20,
+              38
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "totals": {
+    "local_source_files": 12,
+    "new_source_files": 12,
+    "recovered_and_rechecked_files": 0,
+    "unique_cited_web_urls": 0,
+    "total_original_pages": 772,
+    "contact_sheet_page_count": 96,
+    "enlarged_page_count": 24
+  }
+}

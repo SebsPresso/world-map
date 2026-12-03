@@ -1,0 +1,207 @@
+{
+  "read_date": "2026-10-17",
+  "access": "official Lark CLI v1.0.98 docs +fetch, user identity, read-only operation",
+  "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc",
+  "document_id": "RZdQd9RAKoCRcnxIVS1cJO52nge",
+  "revision_id": 5,
+  "content_characters": 317637,
+  "content_sha256": "c71e3d06630da7629188673165e47b735775bca8b96782d7df4dc54c7b73c4a6",
+  "matches_previous_revision_and_hash": true,
+  "scope": {
+    "tools_reread": 6,
+    "chapter_introductions_reread": 16,
+    "entry_bodies_reread": 8,
+    "all_entry_bodies_read_this_round": false,
+    "original_images_visually_reviewed": false,
+    "all_theory_attributions_or_physical_claims_verified": false,
+    "new_real_brand_or_user_studies_performed": false
+  },
+  "hash_definition": "SHA-256 of UTF-8 cached Markdown from heading to next same-or-higher heading, including heading; chapter introductions end before first h3. Hashes identify cached text, not a proof of reading or validity.",
+  "full_text_storage": "Ignored local .tmp cache; full source text and image payloads are not published in the site.",
+  "tools": [
+    {
+      "title": "A 变属性",
+      "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnXhJSww2WHLMO4HX9hLUC9b",
+      "raw_section_sha256": "e4a7114ff7e783358d3afa4d335f3b34009c7919cd1e48ca6b152e2a80cdd316",
+      "body_read_this_round": true
+    },
+    {
+      "title": "B 跨界拼",
+      "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnq1LQBtDbgdVAUxGo4nm7me",
+      "raw_section_sha256": "4c2112bbe2f2d972e4d039f80ce2a9ce82c747dfcf979701e2c32b28c8950a4c",
+      "body_read_this_round": true
+    },
+    {
+      "title": "C 破常识",
+      "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnrK6HgglzCCe5s4QPXoKc9d",
+      "raw_section_sha256": "9031752a319e94334f3db103ae99bc0525d68243605053d5852e764422b37432",
+      "body_read_this_round": true
+    },
+    {
+      "title": "D 换感官",
+      "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnyn3r7A5pFUqw8zSFgD3Drh",
+      "raw_section_sha256": "edd3eadc87f221d766a10624ee5f24f6190a34a8352f21b5ea2492749cf45935",
+      "body_read_this_round": true
+    },
+    {
+      "title": "E 伴物人",
+      "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnqkenoWEK8EcUzzBYQG9aWb",
+      "raw_section_sha256": "8d9d4c971cba912a7f07b9a0869e962c45434d473d7cdb800428151fb7eee62a",
+      "body_read_this_round": true
+    },
+    {
+      "title": "F 改规则",
+      "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcno1umhqOExsMzlja0IQt8ym",
+      "raw_section_sha256": "858f4ddbf960376d6ee1e55fbbdbfb653c3096a8fc4aa2c77aa6eaeb63d6aea3",
+      "body_read_this_round": true
+    }
+  ],
+  "chapters": [
+    {
+      "title": "Chapter 1.1 | 容纳与禁锢",
+      "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnY7AGhx6eTYtlpzJkAr6xNg",
+      "introduction_sha256": "acca79df04537fc93c9c08401b30db48d4d8f71e8721e99b35e19accc92b88b5",
+      "introduction_read_this_round": true
+    },
+    {
+      "title": "Chapter 1.2 | 容器与他者",
+      "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnwkUFuqRTUl3GtqqYGscqph",
+      "introduction_sha256": "84a035fd3ab15e0c8a4c52417b272dbbb65b50ecdae05dd7aecba6efc9cae2d9",
+      "introduction_read_this_round": true
+    },
+    {
+      "title": "Chapter 1.3 | 边界与越界",
+      "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcneSJ5bKoPCBDMWUu6u8yhzb",
+      "introduction_sha256": "726500775e1ebe1804a4ca128ba3edff502d73f9a776bc6b091e70cb74ad4ea6",
+      "introduction_read_this_round": true
+    },
+    {
+      "title": "Chapter 1.4 | 遮蔽与裸露",
+      "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnCpr3NfN3sjunBu5kQWqetb",
+      "introduction_sha256": "02396d872ba66fec491cc554a523aee2fb991d133eb323832b9866b21d9fefb7",
+      "introduction_read_this_round": true
+    },
+    {
+      "title": "Chapter 1.5 | 栖居状态",
+      "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnNRTRMkVIhgBcuNHQ9zvczb",
+      "introduction_sha256": "5dcc85a4d2d1903026427ef8d37691b84b159ed4a9090525010059414f343fd7",
+      "introduction_read_this_round": true
+    },
+    {
+      "title": "Chapter 2.1 | 不可逆过程",
+      "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnLXkm26tUoCaV4x5M4KZMyb",
+      "introduction_sha256": "c8f291d1e88d4094cb86570d12897e31da3a0e9b33b7232e3b8fbf7d7e6cf5a9",
+      "introduction_read_this_round": true
+    },
+    {
+      "title": "Chapter 2.2 | 自然界转化",
+      "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnrf6OWMdfI4lPngEbwXc3Xc",
+      "introduction_sha256": "fab9e953478d9c157dff5ac59da1035efb47e822289bccc5bf5551f41d75eece",
+      "introduction_read_this_round": true
+    },
+    {
+      "title": "Chapter 2.3 | 人工循环",
+      "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnC7SeZk3XqqOz1aiAffNsHe",
+      "introduction_sha256": "1d65d786bc54ee7b64ab8b6ffeb873e609c52fa9ac061c3b2899ca1737cfad98",
+      "introduction_read_this_round": true
+    },
+    {
+      "title": "Chapter 2.4 | 铭写与信息表层",
+      "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnCvlPXw7Ifh0fh5hNPV54Hg",
+      "introduction_sha256": "aea7da63cdb34ec330c38f9bbe8b2881be2ad0a4ee77162d35150db28765de0e",
+      "introduction_read_this_round": true
+    },
+    {
+      "title": "Chapter 2.5 | 痕迹的断裂与重组",
+      "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnjB1Ve5gXf6uadjoPH9E1rg",
+      "introduction_sha256": "ef1af24b7a4c42b9cdddcaae4f925d183be7cc1d8e8a4b84fa70aa6da3c57fcc",
+      "introduction_read_this_round": true
+    },
+    {
+      "title": "Chapter 3.1 | 身体本体与生长",
+      "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnBKhChAj0HFiHaokIBXoUdh",
+      "introduction_sha256": "71b16459a289b027b6194c5d4b72de2ac350118b06ab715332d7cfda63bd0adf",
+      "introduction_read_this_round": true
+    },
+    {
+      "title": "Chapter 3.2 | 环绕、支撑与替代",
+      "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnXNk2RzIDsM8Mp08i8frb7b",
+      "introduction_sha256": "dfa9379df999674546417af003fc62ca6365e7ac5556f7ae99ccc21365e543f4",
+      "introduction_read_this_round": true
+    },
+    {
+      "title": "Chapter 3.3 | 重塑与规训",
+      "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnsJVJlHYfjgszrsAiPxtwpc",
+      "introduction_sha256": "0b66d2c9ae158f613ed3c35d7c0b32b85930c26e4fbfb0040a1043252b8b8d6e",
+      "introduction_read_this_round": true
+    },
+    {
+      "title": "Chapter 3.4 | 遮蔽与拟像",
+      "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnuNE1wo2PPqog9oHZINXRVZ",
+      "introduction_sha256": "9dabc56c98cb17c873cddd962462764e08526db3f04705d40ddf02e000c0a7b6",
+      "introduction_read_this_round": true
+    },
+    {
+      "title": "Chapter 3.5 | 感知与媒介",
+      "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnFSW8hTPebk7WlhfgJBGlLh",
+      "introduction_sha256": "3c398148094c08e6b46f988ffbb2a9d1100eae4ea21596a810bc64a895fdbaf9",
+      "introduction_read_this_round": true
+    },
+    {
+      "title": "Chapter 3.6 | 社会与连接",
+      "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnp6DF3jFTlqSH4Rb1TtbU6g",
+      "introduction_sha256": "37834ab3ced1b12a4fcc85195265b8ef6147c4e14871bc52953ea192d4dffc3f",
+      "introduction_read_this_round": true
+    }
+  ],
+  "entries": [
+    {
+      "title": "肥皂 Soap",
+      "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnWdGsXfHYlo1fc1fgHR5tqb",
+      "raw_section_sha256": "0ce89cddfad2cef723f742ef347962b1d975ee1006045c90537e4cf6d6974526",
+      "body_read_this_round": true
+    },
+    {
+      "title": "旧照 Old Photo",
+      "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnoiC9ttMt3DHWEiBoBjE9cd",
+      "raw_section_sha256": "89966cb466ff1a0ff9c000ac7ca2f88c1f602a28e16b2f30eed7c66de6b2236e",
+      "body_read_this_round": true
+    },
+    {
+      "title": "围裙 Apron",
+      "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcngcTvYXkFlsyonhRQxzJebY",
+      "raw_section_sha256": "0bed6683fa7952d765f8833e39b28da874fb30fba6399152eff9941541474eea",
+      "body_read_this_round": true
+    },
+    {
+      "title": "卡牌 Playing Card",
+      "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnydmikzHAvZwMfN9f7O2nBd",
+      "raw_section_sha256": "fd120b2cf6eab95d15c5742ec2b50fa174590676c0803c71b00981b7a1067936",
+      "body_read_this_round": true
+    },
+    {
+      "title": "日记本 Diary Notebook",
+      "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnq47G0MHVvj0NNYShnTSPpc",
+      "raw_section_sha256": "f5e895c6bc68f4375c33a8c685531f616c05518631db7f0041f79b0be79dd7e3",
+      "body_read_this_round": true
+    },
+    {
+      "title": "自动贩卖机 Vending machine",
+      "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcn9jKgcxGQmTNyAtdRIgt2gb",
+      "raw_section_sha256": "f174eb224083ab0982a91068e0861ef24db5ace077eb94a81367515bf4648324",
+      "body_read_this_round": true
+    },
+    {
+      "title": "耳机 Headphones",
+      "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnAWiJK2XBtZZ1Za6tDwgBgc",
+      "raw_section_sha256": "0635acdc9b7f65182d0c54a826590f98c9b1460eb63d0c4fec9f750ee7d2b0a7",
+      "body_read_this_round": true
+    },
+    {
+      "title": "钱 Money",
+      "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnHrU4U1CPEaJuCVTBsHKC2g",
+      "raw_section_sha256": "1b65d95e7f622820b1fd2fbee43311498810631a06b482bf506b8af7670f79ea",
+      "body_read_this_round": true
+    }
+  ]
+}

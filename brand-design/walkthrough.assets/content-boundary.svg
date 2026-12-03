@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="600" viewBox="0 0 1100 600" role="img" aria-labelledby="title desc">
+  <title id="title">长内容导致确认条件被覆盖及纵向重组示意</title>
+  <desc id="desc">左侧刻意构造固定高度容器的失败，文字越过容器并被预约区覆盖。右侧允许区段增长，将说明、确认和动作分别排列。两者是规格教学示意，未进行读者测试。</desc>
+  <rect width="1100" height="600" fill="#f3efe7"/>
+  <g font-family="Microsoft YaHei, PingFang SC, sans-serif" fill="#263a35">
+    <text x="34" y="40" font-size="23" font-weight="700">同一困难内容：定位失败，再修订规则</text>
+    <text x="34" y="68" font-size="15" fill="#5c655e">刻意构造的规格反例 · 可检查覆盖关系 · 使用效果尚待取得</text>
+    <rect x="28" y="95" width="510" height="470" rx="12" fill="#fffdf7" stroke="#b9c5bd"/>
+    <rect x="562" y="95" width="510" height="470" rx="12" fill="#fffdf7" stroke="#b9c5bd"/>
+    <text x="52" y="130" font-size="16" fill="#9a443e">失败配置 / 固定高度，动作固定位置</text>
+    <text x="586" y="130" font-size="16" fill="#355f4b">修订配置 / 内容增长，动作顺序跟随</text>
+    <text x="52" y="174" font-size="25" font-weight="700">邻修 / 报价与确认</text>
+    <text x="586" y="174" font-size="25" font-weight="700">邻修 / 报价与确认</text>
+    <rect x="52" y="202" width="462" height="107" rx="4" fill="#f6e5df" stroke="#b5685e" stroke-dasharray="6 4"/>
+    <g font-size="18">
+      <text x="70" y="235">先检查车辆情况，再说明维修项目与价格。</text>
+      <text x="70" y="274">需要更换配件时，会另行列出项目。</text>
+      <text x="70" y="313">报价由您确认；同意后才开始维修。</text>
+    </g>
+    <rect x="52" y="296" width="462" height="51" rx="4" fill="#355f4b"/>
+    <text x="283" y="329" font-size="18" font-weight="700" text-anchor="middle" fill="#fffdf7">预约到店</text>
+    <text x="52" y="380" font-size="16">预约不代表同意维修。</text>
+    <text x="52" y="425" font-size="17" font-weight="700" fill="#9a443e">直接可见：确认句被动作区覆盖。</text>
+    <text x="52" y="460" font-size="16">这支持修改布局规则；</text>
+    <text x="52" y="489" font-size="16">读者是否误解，另做任务观察。</text>
+    <rect x="586" y="202" width="462" height="216" rx="4" fill="#edf2ec" stroke="#b9c5bd"/>
+    <g font-size="18">
+      <text x="604" y="235">先检查车辆情况，再说明维修项目与价格。</text>
+      <text x="604" y="274">需要更换配件时，会另行列出项目。</text>
+      <text x="604" y="323" font-weight="700">报价由您确认；同意后才开始维修。</text>
+    </g>
+    <path d="M604 346H1030" stroke="#b9c5bd"/>
+    <text x="604" y="385" font-size="16">预约不代表同意维修。</text>
+    <rect x="586" y="438" width="462" height="51" rx="4" fill="#355f4b"/>
+    <text x="817" y="471" font-size="18" font-weight="700" text-anchor="middle" fill="#fffdf7">预约到店</text>
+    <text x="586" y="532" font-size="16">代价：区段变高；收益：必要内容完整保留。</text>
+  </g>
+</svg>

@@ -1,0 +1,283 @@
+{
+  "scope": "第九批四篇新增：来源、失败与未读范围分别记录；同一作者跨平台自述不算独立证言",
+  "completed_new_cases": 4,
+  "cumulative_cases": 39,
+  "cumulative_institutions": 21,
+  "images_visually_reviewed": 0,
+  "source_count": 23,
+  "readable_records": 16,
+  "failed_or_unread_records": 7,
+  "archive_year_distribution": {
+    "2022": 9,
+    "2023": 7,
+    "2024": 8,
+    "2025": 10,
+    "2026": 3
+  },
+  "year_limits": "以上37篇按毕业或官方目录年度归档。Noah采用校方2022目录，作者自填2023冲突保留；另两篇西美2025获奖关联样本未列入确切届别计数。",
+  "sources": [
+    {
+      "id": "N01",
+      "case": "surface-tear",
+      "url": "https://digitalcommons.risd.edu/masterstheses/1112/",
+      "kind": "official thesis metadata and author abstract",
+      "read_scope": "Full returned HTML text, lines 17–64; title, date, MFA/Textiles, abstract and links",
+      "supports": "Degree year and author premise; Date of Award means degree, not prize",
+      "limits": "Full thesis; Image appearance and installation encounter; Touch permission; Per-sample conversion steps; Audience outcomes",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "N02",
+      "case": "surface-tear",
+      "url": "https://publications.risd.edu/grad-show-2023-textiles/alexandra-soiseth",
+      "kind": "official graduate exhibition author page",
+      "read_scope": "Returned HTML lines 20–69, project statement and captions; image pixels and VR not inspected",
+      "supports": "Smocking/tucking/pleating compared with screen gestures; Surface Tear 2023; companion VR and inkjet works 2022–2023",
+      "limits": "Full thesis; Image appearance and installation encounter; Touch permission; Per-sample conversion steps; Audience outcomes",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "N03",
+      "case": "surface-tear",
+      "url": "https://arsoiseth.com/Surface-Tear",
+      "kind": "artist project page",
+      "read_scope": "Returned HTML lines 32–40; statement, materials, dimensions, date; no image/video viewing",
+      "supports": "Cotton digital print, polyester, thread, wood; 16x10x0.5 ft; 2023",
+      "limits": "Full thesis; Image appearance and installation encounter; Touch permission; Per-sample conversion steps; Audience outcomes",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "N04",
+      "case": "surface-tear",
+      "url": "https://arsoiseth.com/Caves",
+      "kind": "artist project page",
+      "read_scope": "Returned HTML lines 32–36; process and captions only",
+      "supports": "Phone-app LiDAR of fabric/foam and layered screenshots; companion project not assumed identical process for all Surface Tear fabric",
+      "limits": "Full thesis; Image appearance and installation encounter; Touch permission; Per-sample conversion steps; Audience outcomes",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "N05",
+      "case": "surface-tear",
+      "url": "https://arsoiseth.com/CV",
+      "kind": "artist CV",
+      "read_scope": "Returned HTML lines 32–66; education, exhibitions, awards and publications",
+      "supports": "2023 MFA corroboration; SPUR grant not treated as single-work prize",
+      "limits": "Full thesis; Image appearance and installation encounter; Touch permission; Per-sample conversion steps; Audience outcomes",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "N06",
+      "case": "surface-tear",
+      "url": "https://publications.risd.edu/sites/default/files/2023-06/AlexandraSoiseth_Thesis.pdf",
+      "kind": "official thesis PDF",
+      "read_scope": "Fetch failed: content too large, 267312812 bytes; zero pages read",
+      "supports": "No substantive claims based on PDF",
+      "limits": "Full thesis; Image appearance and installation encounter; Touch permission; Per-sample conversion steps; Audience outcomes",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "N07",
+      "case": "sisyphus-embodied-journey",
+      "url": "https://humanities.uct.ac.za/michaelis/graduate-profiles-2022",
+      "kind": "official school cohort archive",
+      "read_scope": "Returned HTML lines 85–173; heading, explicit 2022-graduate description and list including Noah Rudolph at 139",
+      "supports": "Archive cohort 2022; does not verify diploma ceremony date",
+      "limits": "2022/2023 graduation-field discrepancy; Independent award confirmation; Object-by-object material list; Actual actions and duration; Load-bearing structure; Environmental outcomes",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "N08",
+      "case": "sisyphus-embodied-journey",
+      "url": "https://humanities.uct.ac.za/michaelis/contacts/noah-rudolph",
+      "kind": "official school-hosted artist statement",
+      "read_scope": "Returned HTML lines 94–111; title, catalogue/exhibition links, full artist statement; embedded original quotations not reproduced",
+      "supports": "Author concern and found-object/fabric clothing/backpack intentions; not actual performance metrics",
+      "limits": "2022/2023 graduation-field discrepancy; Independent award confirmation; Object-by-object material list; Actual actions and duration; Load-bearing structure; Environmental outcomes",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "N09",
+      "case": "sisyphus-embodied-journey",
+      "url": "https://www.artsthread.com/portfolios/sisyphus-and-the-embodied-journey",
+      "kind": "artist-authored portfolio hosted by ArtsThread",
+      "read_scope": "Returned HTML lines 37–89; metadata, first-person bio, statement and competition label; no images inspected",
+      "supports": "Graduates 2023 self-field, self-reported Michaelis Prize for 2022 exhibition; general wearable sculpture practice; no additional competition award inferred",
+      "limits": "2022/2023 graduation-field discrepancy; Independent award confirmation; Object-by-object material list; Actual actions and duration; Load-bearing structure; Environmental outcomes",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "N10",
+      "case": "sisyphus-embodied-journey",
+      "url": "https://humanities.uct.ac.za/sites/default/files/media/documents/humanities_uct_ac_za/414/Noah%20Rudolph.pdf",
+      "kind": "school-linked artist catalogue PDF",
+      "read_scope": "Initial timeout and one failed retry; zero pages read",
+      "supports": "No substantive claims based on catalogue",
+      "limits": "2022/2023 graduation-field discrepancy; Independent award confirmation; Object-by-object material list; Actual actions and duration; Load-bearing structure; Environmental outcomes",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "N11",
+      "case": "sisyphus-embodied-journey",
+      "url": "https://michaelisdisplays.uct.ac.za/2022/Noahben_Rudolph/",
+      "kind": "official linked virtual exhibition",
+      "read_scope": "Open returned HTML with zero lines; no panorama viewed",
+      "supports": "Only verified destination exists as link; no visual/formal claims",
+      "limits": "2022/2023 graduation-field discrepancy; Independent award confirmation; Object-by-object material list; Actual actions and duration; Load-bearing structure; Environmental outcomes",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "N12",
+      "case": "period-drama",
+      "url": "https://www.ringling.edu/news/022223-perioddrama/",
+      "kind": "official_school_report",
+      "read_scope": "Article body lines 162–181 via web open, excluding unrelated current school boilerplate",
+      "supports": [
+        "2022 graduates",
+        "senior thesis",
+        "approximately two minutes",
+        "Student Academy Awards finalist"
+      ],
+      "limits": "No film viewing; report published 2023 does not change graduation year",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "N13",
+      "case": "period-drama",
+      "url": "https://www.ringling.edu/news/120522-siggraphawardperioddrama/",
+      "kind": "official_school_award_report",
+      "read_scope": "Article body lines 162–178 and thesis caption",
+      "supports": [
+        "2022 SIGGRAPH Asia Best Student Project",
+        "2022 graduating authors"
+      ],
+      "limits": "Other festival claims not repeated; no conflation of Cannes-related award with Cannes main competition",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "N14",
+      "case": "period-drama",
+      "url": "https://forums.autodesk.com/t5/community-blog-m-e-english/meet-the-student-duo-behind-award-winning-short-period-drama/ba-p/13902141",
+      "kind": "direct_artist_interview_on_vendor_site",
+      "read_scope": "Full main interview text lines 74–129; analysis focuses on origin 101–104 and workflow 105–120",
+      "supports": [
+        "title preceded story outline",
+        "gothic relation to missing bodily knowledge",
+        "animatic and concept art locking",
+        "blocking of 1–3 poses per shot",
+        "lighting milestone follows animation and cloth/hair simulation",
+        "school license contributed to Arnold choice"
+      ],
+      "limits": "Retrospective self-report in vendor promotional context; no production files or independent verification; factual paraphrase kept concise below 200-word-equivalent budget",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "N15",
+      "case": "period-drama",
+      "url": "https://anushkatinanair.wixsite.com/animator/period-drama",
+      "kind": "artist_project_page",
+      "read_scope": "Text lines 16–118, synopsis and process-section headings only",
+      "supports": [
+        "2022 work title",
+        "girl misinterprets blood on sheets",
+        "existence of listed animatic/concept/color-key/blend-test sections"
+      ],
+      "limits": "No embeds or gallery images viewed; broad award wording not used as proof of Student Academy win",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "N16",
+      "case": "period-drama",
+      "url": "https://static.wixstatic.com/media/f3fa57_a9fd73c818414874ae612303fc4021ea~mv2.jpg/v1/fill/w_979%2Ch_633%2Cal_c%2Cq_85%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/f3fa57_a9fd73c818414874ae612303fc4021ea~mv2.jpg",
+      "kind": "failed_or_unread_source",
+      "read_scope": "web click Internal Error",
+      "supports": [],
+      "limits": "No color-key visual description",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "N17",
+      "case": "odyssey-sari",
+      "url": "https://www.lasalle.edu.sg/news-and-stories/news/media-release-final-year-students-lasalle-college-arts-reimagine-future-fashion/",
+      "kind": "official_school_report",
+      "read_scope": "Main article lines 43–83, especially runway selection 47–48, ODYSSEY 64, award 75–77",
+      "supports": [
+        "7 May 2024 graduate runway",
+        "BA (Hons) Fashion Design and Textiles",
+        "Smart Innovative Collection award"
+      ],
+      "limits": "Award distinct from selection; not proof of sustainability or wearing effects",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "N18",
+      "case": "odyssey-sari",
+      "url": "https://www.lasallesof.com/2024-ba-hons-fashion-design-and-textiles/ponni-ashok",
+      "kind": "school_department_project_statement",
+      "read_scope": "Main project text lines 38–50 and outgoing artist portfolio links",
+      "supports": [
+        "truck-back inspiration",
+        "discarded saris repurposed through patchwork",
+        "pallu interpreted as interactive excess",
+        "intention of wearer assemblage"
+      ],
+      "limits": "Current shared header says 2026; year instead verified with dated official news. No construction photos or interaction demonstrated. Factual summary kept below 200-word-equivalent budget",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "N19",
+      "case": "odyssey-sari",
+      "url": "https://www.lasalle.edu.sg/news-and-stories/news/tamil-murasu-innovative-fusion-lifestyle-elements-fashion-design/",
+      "kind": "official_school_media_coverage_abstract",
+      "read_scope": "Dated abstract lines 41–49 only; linked Tamil newspaper not opened",
+      "supports": [
+        "graduated in BA (Hons) Fashion Design and Textiles by August 2024",
+        "graduation collection uses upcycled saris"
+      ],
+      "limits": "Abstract of newspaper coverage, not full interview and not an independent second process account",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "N20",
+      "case": "odyssey-sari",
+      "url": "https://www.behance.net/ashokponni",
+      "kind": "artist_portfolio_index",
+      "read_scope": "Profile and project title at lines 76–93",
+      "supports": [
+        "artist lists Graduation project, Odyssey'24"
+      ],
+      "limits": "No reliance on current location or general practice to reconstruct 2024 process",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "N21",
+      "case": "odyssey-sari",
+      "url": "https://cdn.prod.website-files.com/625e40d6ae13c61f909b861a/663d8d031ea83a78e80846ad_Second%20hero%20visual.jpg",
+      "kind": "failed_or_unread_source",
+      "read_scope": "web click non-retryable Internal Error",
+      "supports": [],
+      "limits": "No image pixel inspection",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "N22",
+      "case": "odyssey-sari",
+      "url": "https://ashokponni.myportfolio.com/work",
+      "kind": "failed_or_unread_source",
+      "read_scope": "403 Forbidden",
+      "supports": [],
+      "limits": "Stopped this access; no bypass",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "N23",
+      "case": "odyssey-sari",
+      "url": "https://www.behance.net/gallery/219629629/Graduation-project-Odyssey24",
+      "kind": "failed_or_unread_source",
+      "read_scope": "403 Forbidden",
+      "supports": [],
+      "limits": "Stopped this access; no bypass or detailed project claims",
+      "checked_date": "2026-11-11"
+    }
+  ]
+}

@@ -1,0 +1,920 @@
+{
+  "schema_version": 1,
+  "date": "2026-10-11",
+  "completion_status": "round_complete_library_in_progress",
+  "method": "Actual agent-declared local visual inspections preserved, with contact-sheet and enlarged scopes distinguished where provided. Web text lookup does not establish pixel inspection. Original source PDFs and page renders are excluded from publication.",
+  "local_sources": [
+    {
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【必看166】伦敦大学学院视觉识别.pdf",
+      "total_pages": 38,
+      "visually_checked_pages": [
+        10,
+        13,
+        20,
+        30,
+        38
+      ],
+      "inspection_method": "复用 .tmp/commercial-art-scan/pdf_scan.py 以 150 dpi 渲染；逐页查看接触表并放大核对 10、13、38 页 PNG；接触表页均计入目视页。",
+      "findings": "p10 banner、UCL 图像字标及标语/院系替换关系；p13 Helvetica Neue/Arial/Garamond 字样、字重与对齐规则；p38 阅读字号、行长、行距、绕图和拉伸限制。",
+      "source_identity": "本地手册《UCL Visual Identity Guidelines》；PDF 创建元数据 2013-06-26，无作者字段。#166 与 #752 SHA-256 相同，只计此副本；目录编号不是版本号。",
+      "root_followup_visual_checks": [
+        10
+      ],
+      "root_followup_findings": "Root enlarged physical10: black banner, image showing through large UCL letters, adjacent white portico, curved image lower edge; strapline/department fields.",
+      "report": "meta/brand-vi-research/round3-typography.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1051】巴黎奥运会品牌VIS手册.pdf",
+      "total_pages": 43,
+      "visually_checked_pages": [
+        10,
+        11,
+        15,
+        16,
+        29,
+        30
+      ],
+      "inspection_method": "复用 .tmp/commercial-art-scan/pdf_scan.py 以 150 dpi 渲染；查看接触表并放大核对 15、16、29 页 PNG；接触表页均计入目视页。",
+      "findings": "p15 大型空心线条 Paris 2024 展示字及限定载体说明；p16 Source Sans Pro/Arial 回退、层级和字重样张；p29 官方称谓、专用字体和颜色约束。",
+      "source_identity": "本地《巴黎奥运会品牌 VIS 手册》；PDF 创建元数据 2023-02-14、修改 2023-04-26，无作者字段。它不等于 2019 徽章发布稿或 Ecobranding 的设计项目说明。",
+      "root_followup_visual_checks": [
+        15
+      ],
+      "root_followup_findings": "Root enlarged physical15: repeated outline exhibition lettering over pink field, with restriction text; project agency credits do not establish this exact font author.",
+      "report": "meta/brand-vi-research/round3-typography.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 840】方正信产品牌视觉识别系统 VI.pdf",
+      "total_pages": 284,
+      "visually_checked_pages": [
+        18,
+        20,
+        39,
+        40,
+        90,
+        254,
+        256
+      ],
+      "inspection_method": "复用 .tmp/commercial-art-scan/pdf_scan.py 以 150 dpi 渲染；查看接触表并放大核对 39、40、256 页 PNG；接触表页均计入目视页。",
+      "findings": "p39 印刷中英文各自的标题/正文字体；p40 办公字体配对；p90 广告字体规则；p254 网站中英文样张；p256 网页字号和图中文字标注。",
+      "source_identity": "本地《方正信产品牌视觉识别系统 VI》；PDF 元数据创建 2010-01-21、修改 2010-01-28，作者字段为 ym；p254 网页样张提到 2007 年业务，不足以确定手册发行时间。机构发行身份可关联 Founder IT/方正科技，设计作者与版本仍未确认。",
+      "report": "meta/brand-vi-research/round3-typography.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 985】瑞格林艺术设计学院Core_Branding_Guidelines.pdf",
+      "total_pages": 22,
+      "visually_checked_pages": [
+        3,
+        5,
+        12,
+        18,
+        20
+      ],
+      "inspection_method": "复用 .tmp/commercial-art-scan/pdf_scan.py 以 150 dpi 渲染；查看接触表并放大核对 12、18、20 页 PNG；接触表页均计入目视页。",
+      "findings": "p12 Inter 五种字重（Light、Regular、Medium、Semibold、Bold）及斜体样字；p18 邮件签名的职位/部门/代词字段；p20 竖排标语、图像网格与信息卡片的关系。",
+      "source_identity": "本地《Core Branding Guidelines》；PDF 创建元数据 2022-03-04T06:12:48+08:00（UTC为2022-03-03T22:12:48Z），内页/文件名标示 2022，无个人作者字段。机构作者为 Ringling College of Art and Design；具体执行者未确认。",
+      "report": "meta/brand-vi-research/round3-typography.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 219】英国铁路公司形象手册.pdf",
+      "total_pages": 209,
+      "visually_checked_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        10,
+        20,
+        30,
+        40,
+        50,
+        60,
+        70,
+        80,
+        90,
+        100,
+        110,
+        120,
+        130,
+        140,
+        150,
+        160,
+        170,
+        180,
+        190,
+        200,
+        209
+      ],
+      "contact_sheet_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        10,
+        20,
+        30,
+        40,
+        50,
+        60,
+        70,
+        80,
+        90,
+        100,
+        110,
+        120,
+        130,
+        140,
+        150,
+        160,
+        170,
+        180,
+        190,
+        200,
+        209
+      ],
+      "deep_page_reviews": [
+        10,
+        140,
+        150,
+        160
+      ],
+      "inspection_method": "按PDF技能要求用提供的python.exe -X utf8运行既有pdf_scan.py，渲染所列物理页并目视contact sheet；另以原尺寸图像直接检查第10、140、150、160页。其余页未逐页阅读。",
+      "findings": [
+        "物理页160的1965年9月箭头页将左右手牌的箭头与文字顺序分别规定，并列出直行、楼梯、斜转、左右转向符号。",
+        "物理页150将黑白、蓝、红和Rail Blue分配给目的地、暗示方向、警示/禁止、站名及员工操作信息。",
+        "物理页140的图标表含行李托运、问讯、出租车、轮船、巴士与伦敦地铁等服务；页眉标1985年12月。"
+      ],
+      "unresolved": [
+        "未核对英国铁路标牌在当前铁路站点的保留比例或后续改版。",
+        "本地指南与设计档案没有本轮可用的乘客任务测试或可读性实测数据。",
+        "Physical150 bears Preliminary, subject to revision; final adoption of this colour/assembly/update proposal not verified."
+      ],
+      "source_identity": {
+        "catalog_name": "【手册VI 219】英国铁路公司形象手册.pdf",
+        "catalog_length_bytes": 110445678,
+        "document_identity": "英国铁路标识、字体、站名、导向及图标等分册扫描汇编；物理页10可见1966年4月，页160为1965年9月，页140为1985年12月，不能视为同一日期发布的一册。"
+      },
+      "root_followup_visual_checks": [
+        150
+      ],
+      "root_followup_findings": "Root enlarged physical150: May1965, Preliminary subject to revision; colour coding, individual sign assembly, isolated replacement vs area upgrade are proposed rules, adoption and cost outcome not verified.",
+      "report": "meta/brand-vi-research/round3-information.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 260】阿德莱德大学导视系统.pdf",
+      "total_pages": 109,
+      "visually_checked_pages": [
+        2,
+        3,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12,
+        21,
+        22,
+        23,
+        24,
+        25,
+        30,
+        40,
+        50,
+        60,
+        70,
+        80,
+        90,
+        100,
+        109
+      ],
+      "contact_sheet_pages": [
+        2,
+        3,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12,
+        21,
+        22,
+        23,
+        24,
+        25,
+        30,
+        40,
+        50,
+        60,
+        70,
+        80,
+        90,
+        100,
+        109
+      ],
+      "deep_page_reviews": [
+        2,
+        6,
+        8,
+        9,
+        24,
+        25
+      ],
+      "inspection_method": "按PDF技能要求用提供的python.exe -X utf8运行既有pdf_scan.py，渲染所列物理页并目视contact sheet；另以原尺寸图像直接检查第2、6、8、9、24、25页。其余页未逐页阅读。",
+      "findings": [
+        "物理页2将寻路分成校园边界、入口、地图目录、道路转向提醒、建筑入口和门厅目录六个连续判断。",
+        "物理页6至9展示信息色、箭头/图标与标牌选择规则；车辆箭头更厚，分散且有车辆交通的校区与步行校园使用不同硬件。",
+        "物理页24要求方向分组后按颜色和字母排序；物理页25地图目录使用短目的地清单及朝向观看者的You Are Here地图。"
+      ],
+      "unresolved": [
+        "未取得独立访客寻路任务或可读性评估；手册中的策略和图例只证明设计意图。",
+        "大学官方基础设施项目页重定向至员工登录页，入口照片像素未核验。",
+        "Physical24 explicitly marked UNDER REVIEW; final adoption of proposed sorting/maintenance rule not verified."
+      ],
+      "source_identity": {
+        "catalog_name": "【手册VI 260】阿德莱德大学导视系统.pdf",
+        "catalog_length_bytes": 11313576,
+        "document_identity": "The University of Adelaide’s Signage and Wayfinding Standards: Visual Reference and Shop Drawings，封面日期June 2013；PDF元数据标题另标University of Adelaide Signage Style Guide 2011，修改时间为2013年8月。"
+      },
+      "root_followup_visual_checks": [
+        24
+      ],
+      "root_followup_findings": "Root enlarged physical24: UNDER REVIEW is visibly marked. Proposed update operation removes existing vinyl and re-orders the whole panel rather than appending entries; adoption not verified.",
+      "report": "meta/brand-vi-research/round3-information.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 524】Tampere.Finland_Brandbook_for_internal_use_by_the_City_of_Tampere_2705.pdf",
+      "total_pages": 51,
+      "visually_checked_pages": [
+        2,
+        5,
+        9,
+        12,
+        14,
+        15,
+        16,
+        18,
+        21,
+        23,
+        24,
+        25,
+        29,
+        31,
+        32,
+        33,
+        34,
+        36,
+        37,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        47,
+        49,
+        50,
+        51
+      ],
+      "contact_sheet_pages": [
+        2,
+        5,
+        9,
+        12,
+        14,
+        15,
+        16,
+        18,
+        21,
+        23,
+        24,
+        25,
+        29,
+        31,
+        32,
+        33,
+        34,
+        36,
+        37,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        47,
+        49,
+        50,
+        51
+      ],
+      "deep_page_reviews": [
+        14,
+        15,
+        36,
+        37,
+        43,
+        44,
+        47
+      ],
+      "inspection_method": "按PDF技能要求用提供的python.exe -X utf8运行既有pdf_scan.py，渲染所列物理页并目视contact sheet；另以原尺寸图像直接检查第14、15、36、37、43、44、47页。其余页未逐页阅读。",
+      "findings": [
+        "物理页14至15以波窗组件承载六个关键词，并附直接、简短、有人味的语调规则。",
+        "物理页36为单色线描图标；页37展示图表和引线模板，其中图中数值为样式例，不作为真实统计引用。",
+        "物理页43至44展示芬兰语/英语名片和地图、项目符号、时间信息的演示文稿；物理页47为可编辑活动海报模板。"
+      ],
+      "unresolved": [
+        "本地样本为2019内部手册；虽然检查了2026市政府视觉网页，未对所有当前下载素材包或实际市政设施逐项核验。",
+        "未找到本轮可用的公众理解度或信息图表读取测试。"
+      ],
+      "source_identity": {
+        "catalog_name": "【手册VI 524】Tampere.Finland_Brandbook_for_internal_use_by_the_City_of_Tampere_2705.pdf",
+        "catalog_length_bytes": 11503361,
+        "document_identity": "Brand Book for internal use by the City of Tampere V1.0，封面标注25.03.2019，作者署名Alex Mazurov，PDF元数据创建于2019年5月。"
+      },
+      "report": "meta/brand-vi-research/round3-information.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 591】UL 医院集团品牌VI手册.pdf",
+      "total_pages": 37,
+      "visually_checked_pages": [
+        5,
+        8,
+        10,
+        14,
+        17,
+        18,
+        19,
+        21,
+        24,
+        27,
+        33,
+        34,
+        36,
+        37
+      ],
+      "contact_sheet_pages": [
+        5,
+        8,
+        10,
+        14,
+        17,
+        18,
+        19,
+        21,
+        24,
+        27,
+        33,
+        34,
+        36,
+        37
+      ],
+      "deep_page_reviews": [
+        5,
+        17,
+        18,
+        24,
+        27,
+        34
+      ],
+      "inspection_method": "按PDF技能要求用提供的python.exe -X utf8运行既有pdf_scan.py，渲染所列物理页并目视contact sheet；另以原尺寸图像直接检查第5、17、18、24、27、34页。其余页未逐页阅读。",
+      "findings": [
+        "物理页5列出集团下属六所医院及爱尔兰语、英语名称。",
+        "物理页17要求爱尔兰语在先，字号不少于英语、信息相同且显著度相等，并规定上下或左右的摆放顺序。",
+        "物理页18规定集团标志与医院标志的层级及外部标识的集团归属说明；物理页24、27、34展示文具、邮件签名和招聘海报应用。"
+      ],
+      "unresolved": [
+        "2016指南是历史版本；未核验每所医院现行标牌，也未取得患者、访客或员工的路线任务研究。",
+        "设计方项目页未能目视到现场图片，实施范围依据页面文字记录。"
+      ],
+      "source_identity": {
+        "catalog_name": "【手册VI 591】UL 医院集团品牌VI手册.pdf",
+        "catalog_length_bytes": 7944164,
+        "document_identity": "UL Hospitals Group Brand Identity Guidelines v1.1 August 2016。"
+      },
+      "root_followup_visual_checks": [
+        17
+      ],
+      "root_followup_findings": "Root enlarged physical17: Irish-first, equal prominence, same information, no single-language bolding; footer v1.1 August2016.",
+      "report": "meta/brand-vi-research/round3-information.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1107】Aesop伊索+品牌手册（pdf+30p）.pdf",
+      "total_pages": 30,
+      "visually_checked_pages": {
+        "contact_sheet_thumbnails": [
+          1,
+          3,
+          4,
+          7,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          25,
+          26,
+          28,
+          29,
+          30
+        ],
+        "full_page_renders": [
+          13,
+          25,
+          29
+        ]
+      },
+      "inspection_method": "复用 .tmp/commercial-art-scan/pdf_scan.py 的逐页文字抽取和指定页 Poppler 渲染；本地查看 contact-sheet.jpg 缩略页，并以 view_image 查看 page-013.png、page-025.png、page-029.png 大图。渲染目录：.tmp/commercial-art-round3/sensorial/aesop。",
+      "findings": [
+        "p13 Flinders Lane 门店：暖色掠射光显出右侧纸板层边，琥珀瓶出现局部高光，柜台及地面多数沉入暗部。",
+        "p25 六件产品近白底、近正面排列，瓶管轮廓与标签清楚，软阴影建立与背景的分离。",
+        "p29 Pleasure of Patience 展陈把布帘、瓶列、石景及人物纳入扩散光环境；图像不能说明实际气味或触感。"
+      ],
+      "source_identity": "PDF 元数据标题为 Aesop Retailer Strat March 21 Draft，作者 Mark Edington，元数据创建/修改于2022-08-04；封面写 Brand Introduction 2022 IMAGE。按零售策略草稿/汇编资料处理，不视作已验证的正式完整品牌手册。",
+      "report": "meta/brand-vi-research/round3-sensorial.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【必看186】Herman Miller家具品牌.pdf",
+      "total_pages": 33,
+      "visually_checked_pages": {
+        "contact_sheet_thumbnails": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33
+        ],
+        "full_page_renders": [
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27
+        ]
+      },
+      "inspection_method": "复用 .tmp/commercial-art-scan/pdf_scan.py；检查 contact-sheet.jpg 中全部33页缩略图，以 view_image 放大 page-021.png 至 page-027.png。渲染目录：.tmp/commercial-art-round3/sensorial/herman-miller。",
+      "findings": [
+        "p23 Setu 叠影姿态在白底上强调轮廓与变化，网面以低对比呈现。",
+        "p24 白椅白底进一步弱化表面细节；p26 黑底灰银边光提高轮廓可见度，但网面细节仍有限。",
+        "p25 色材样片与桌面参照组成配置/选材工具，不是模拟触感的产品摄影。"
+      ],
+      "source_identity": "PDF 页脚多处标注 August 2010、© Herman Miller；元数据创建时间为2020-03-05，像是图像转换/扫描日期，正文页标年份优先用于手册时间识别。",
+      "report": "meta/brand-vi-research/round3-sensorial.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【必看121】blue bottle store 蓝瓶咖啡产品手册.pdf",
+      "total_pages": 27,
+      "visually_checked_pages": {
+        "contact_sheet_thumbnails": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27
+        ],
+        "full_page_renders": [
+          2,
+          3,
+          7,
+          8,
+          9,
+          10,
+          12,
+          18,
+          19,
+          20,
+          22,
+          24
+        ]
+      },
+      "inspection_method": "复用 .tmp/commercial-art-scan/pdf_scan.py；检查 contact-sheet.jpg 全部27页缩略图，以 view_image 放大所列页面。渲染目录：.tmp/commercial-art-round3/sensorial/blue-bottle。",
+      "findings": [
+        "p2 白底咖啡罐搭配少量豆子；p3 暖桌面和条纹日照、p7 冰块包装场景改变背景与使用语境。",
+        "p10 将即溶条包与手冲器具分为两种产品/流程画面。",
+        "p19、20蓝玻璃柜台近景，p22门店宽景，p24外立面；空间照呈现表面与建筑尺度关系。"
+      ],
+      "source_identity": "PDF 内部题名 blue bottle store product manuals；元数据创建于2024-08-06、修改于2026-04-06，但没有可靠出版/版本页，不以元数据推定发行日期。",
+      "report": "meta/brand-vi-research/round3-sensorial.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 768】奢华度假酒店 One&Only 品牌VI手册.pdf",
+      "total_pages": 114,
+      "visually_checked_pages": {
+        "contact_sheet_thumbnails": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          52,
+          53,
+          60,
+          64,
+          70,
+          72,
+          84,
+          85,
+          86,
+          91,
+          97,
+          99,
+          110,
+          112,
+          114
+        ],
+        "full_page_renders": [
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          60,
+          84,
+          85
+        ]
+      },
+      "inspection_method": "复用 .tmp/commercial-art-scan/pdf_scan.py；查看所列 contact-sheet.jpg 缩略页，以 view_image 放大 p43–50、60、84–85。渲染目录：.tmp/commercial-art-round3/sensorial/one-only。",
+      "findings": [
+        "p43–50把酒店摄影分为 resort、interior/detail、water/beach、hero moments 与 campaign 等职责，以远景到人物组织观看距离。",
+        "p47重点是水面、泳池、海滩与日落的反射和色彩；p50以黑白人物影像表达 campaign 类型。",
+        "p84跨页小册布局标注 TBD，是待定样稿而非已印制成品证据。"
+      ],
+      "source_identity": "PDF running header/页眉为 RESORT STYLE GUIDE 06.26.14；文件元数据创建于2014-11-12，仅作数字文件时间记录。",
+      "report": "meta/brand-vi-research/round3-sensorial.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 445】NASA-Launch-America-Broadcast-Graphics.pdf",
+      "total_pages": 51,
+      "visually_checked_pages": [
+        14,
+        20,
+        34
+      ],
+      "prepared_pages": [
+        14,
+        20,
+        34
+      ],
+      "inspection_method": "Root actually viewed nine-page contact sheet; source445 physical20,446 physical9/16 and634 physical4 separately enlarged. Prepared page446 physical8 was not used as substantive visual evidence.",
+      "findings": [
+        "Countdown, data background and show-open contact frames checked. Enlarged physical20 specifies Crew Dragon illustration for NASA/SpaceX missions; fixed information field and contextual image have separate jobs."
+      ],
+      "source_identity": "Source identity and version limits already documented in deep-history-media.md",
+      "report": "meta/brand-vi-research/round3-image-context.md",
+      "round_role": "previous_source_recheck"
+    },
+    {
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 446】NASA_美国宇航局图形手册_v2.1.pdf",
+      "total_pages": 51,
+      "visually_checked_pages": [
+        9,
+        16,
+        21
+      ],
+      "prepared_pages": [
+        8,
+        16,
+        21
+      ],
+      "inspection_method": "Root actually viewed nine-page contact sheet; source445 physical20,446 physical9/16 and634 physical4 separately enlarged. Prepared page446 physical8 was not used as substantive visual evidence.",
+      "findings": [
+        "Insignia annotation, imagery and publication examples checked. Enlarged physical16 combines planetary, material-detail and human subjects in a3x3 grid; crop rules concern content and layout."
+      ],
+      "source_identity": "Source identity and version limits already documented in deep-history-media.md",
+      "report": "meta/brand-vi-research/round3-image-context.md",
+      "round_role": "previous_source_recheck"
+    },
+    {
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 634】nasa_graphics_manual.pdf",
+      "total_pages": 60,
+      "visually_checked_pages": [
+        4,
+        5,
+        45
+      ],
+      "prepared_pages": [
+        4,
+        5,
+        45
+      ],
+      "inspection_method": "Root actually viewed nine-page contact sheet; source445 physical20,446 physical9/16 and634 physical4 separately enlarged. Prepared page446 physical8 was not used as substantive visual evidence.",
+      "findings": [
+        "Truly signed preface, worm logotype and signage grid checked. Enlarged physical4 confirms signed later-preface identity; file cover year does not date all inserted pages."
+      ],
+      "source_identity": "Source identity and version limits already documented in deep-history-media.md",
+      "report": "meta/brand-vi-research/round3-image-context.md",
+      "round_role": "previous_source_recheck"
+    }
+  ],
+  "web_sources": [
+    {
+      "url": "https://www.ucl.ac.uk/brand-and-experience/brand/visual-guidelines/typography",
+      "source_role": "A1｜UCL 机构官方现行指南｜字体规则及回退。 UCL 当前官方字体规则；核对 UCL Sans、字重、屏幕可读性与回退字体。",
+      "images_checked": [],
+      "access_limits": "阅读页面文字；未能取得并目视核验网页图像像素。本地 PDF 的页面图像已单独实际检查。"
+    },
+    {
+      "url": "https://www.ucl.ac.uk/brand-and-experience/brand/about-our-brand",
+      "source_role": "A1｜UCL 机构官方品牌说明｜当前品牌身份与更新。 UCL 官方品牌更新说明，用于区分旧版指南与当前系统。",
+      "images_checked": [],
+      "access_limits": "读取官方文字；未查看网页图片像素，亦未据此推定精确撤换日期。"
+    },
+    {
+      "url": "https://www.ucl.ac.uk/news/2026/jan/new-look-ucl-websites-coming-week",
+      "source_role": "A1｜UCL 机构官方新闻｜2026 更新时间锚点。 UCL 官方 2026 网站更新发布信息，用于时间和品牌刷新身份。",
+      "images_checked": [],
+      "access_limits": "读取页面文字，未目视核验官方网页图像；不据此声称页面截图是规范示例。"
+    },
+    {
+      "url": "https://presse.paris2024.org/actualites/paris-2024-devoile-le-visage-de-ses-jeux-27e7-e0190.html",
+      "source_role": "A1｜Paris 2024 官方组织发布｜2019 徽章身份及 Art Deco 说明。 Paris 2024 官方 2019 发布资料；核对徽章发布身份和 Art Deco 设计来源说明。",
+      "images_checked": [],
+      "access_limits": "用于官方发布文字；本次未取得网页图片像素，故视觉分析只依据本地 2023 手册页图。"
+    },
+    {
+      "url": "https://ecobranding-design.com/paris2024/",
+      "source_role": "B1｜Ecobranding 设计者自述项目页｜作者署名和字体设计主张；生态指标非独立核验。 Ecobranding 项目页；设计者一方对 Paris 2024 徽章与定制字体的项目叙述，页脚署名 Sylvain Boyer。",
+      "images_checked": [],
+      "access_limits": "读取项目页文字；未目视核验网页图片，且属于设计方自述，不替代手册版权/合同署名。"
+    },
+    {
+      "url": "https://www.foundertech.com/",
+      "source_role": "A1｜Founder IT/方正科技机构官网｜发行主体背景。 Founder IT / 方正科技官网，用于发行主体背景识别。",
+      "images_checked": [],
+      "access_limits": "读取官网文字；未目视核验官网视觉资产，也未找到该 PDF 的作者署名。"
+    },
+    {
+      "url": "https://www.foundertech.com/history.html",
+      "source_role": "A1｜Founder IT/方正科技机构历史页｜机构沿革背景，不是手册出处。 Founder IT / 方正科技官方历史页，用于公司沿革背景。",
+      "images_checked": [],
+      "access_limits": "只用于机构身份背景，不能确认手册版本、发行时间或设计作者；未查看网页图像像素。"
+    },
+    {
+      "url": "https://www.ringling.edu/about/offices-and-departments/marketing-and-communications/brand-resources/",
+      "source_role": "A1｜Ringling College 机构官方资源页｜品牌指南与模板归属。 Ringling College 官方品牌资源页，用于指南、模板与市场传播部门管理身份。",
+      "images_checked": [],
+      "access_limits": "读取官方页面文字；未目视核验网页图像。当前 PDF 页图本身已实际检查。"
+    },
+    {
+      "url": "https://presse.paris2024.org/actualites/paris-2024-devoile-le-look-de-ses-jeux-et-les-pictogrammes-des-disciplines-olympiques-et-paralympiques-6312-e0190.html",
+      "source_role": "A1｜Paris 2024 官方组织发布｜2023 Look of the Games 项目与日期锚点。 Paris 2024 官方 2023-02-08 Look of the Games 发布页，为本地手册的视觉系统提供官方项目与日期锚点。",
+      "images_checked": [],
+      "access_limits": "读取官方发布文字；未目视核验页面图像像素。"
+    },
+    {
+      "url": "https://collection.sciencemuseumgroup.org.uk/people/ap131/british-railways-board-design-panel",
+      "source_role": "英国铁路设计委员会、系统元素与Double Arrow归属的档案信息。",
+      "images_checked": "仅查阅页面文字/档案记录；未目视页面图片像素。",
+      "access_limits": "可佐证设计团队及系统身份，不能代替对铁路标牌现场实施与公众使用效果的检查。"
+    },
+    {
+      "url": "https://designmuseum.org/designers/jock-kinneir-and-margaret-calvert",
+      "source_role": "Jock Kinneir与Margaret Calvert的铁路识别设计背景。",
+      "images_checked": "仅查阅页面文字；本轮未目视网页图片。",
+      "access_limits": "作者/项目背景资料，不提供本轮独立可读性测试。"
+    },
+    {
+      "url": "https://www.studio-pinata.com.au/adelaide-university",
+      "source_role": "阿德莱德大学导视、图书馆与场所图形项目的原设计方项目说明。",
+      "images_checked": "CUA浏览器AX页与截图；实际目视页面首屏横幅图，黄色墙面覆盖大型白色几何字形，前景有坐在墙边使用电脑的人。仅首屏图像核验；页面下方项目图片未逐张目视。",
+      "access_limits": "项目页说明含2018年Hub/Barr Smith Library工作与可移动书架条件；图片本身不能证明访客寻路表现。"
+    },
+    {
+      "url": "https://www.adelaide.edu.au/infrastructure/projects/completed-projects/exterres-analogue-facility",
+      "source_role": "阿德莱德大学基础设施官方项目页面及入口标识照片来源页。",
+      "images_checked": "未核验图片像素。CUA/浏览器直接访问重定向至校内员工登录页；搜索结果文字/缩略描述可见官方图片URL，但没有看到原图像素。",
+      "access_limits": "页面当前被登录墙重定向；稿件明确不把搜索结果照片作为已目视现场图证据。"
+    },
+    {
+      "url": "https://www.tampere.fi/tampereen-brandi/brandin-visuaalisuus",
+      "source_role": "坦佩雷市现行官方视觉指南、图标/波窗/标记规则及模板入口。",
+      "images_checked": "CUA浏览器AX与截图实际检查首屏横幅一图：女性面对色彩繁复的花卉壁画；截图确认页面视觉和图像范围，滚动后的品牌说明文本另行读取。未逐张打开素材下载包中的图标或标记。",
+      "access_limits": "网页可核对官方规则和素材入口，但下载包未展开；横幅照片不是本轮导视图例。"
+    },
+    {
+      "url": "https://southern.ie/ulhospitals/",
+      "source_role": "UL Hospitals Group品牌项目原设计方的项目范围与身份说明。",
+      "images_checked": "查阅项目页文字和图像链接/替代文字；未目视任何项目图片像素。",
+      "access_limits": "可佐证指南及设计工作范围，无法凭页面文字核验各医院现场应用。"
+    },
+    {
+      "url": "https://www.blinkdesign.ie/case-study/uhl/",
+      "source_role": "UL Hospitals后续实施/设计合作方的公开项目说明。",
+      "images_checked": "查阅项目页文字及图片链接；图片打开受超时限制，未目视项目图片像素。",
+      "access_limits": "页面文字列出病患材料、公众参与材料和院内图形等物料，不足以证明其现场分布或使用效果。"
+    },
+    {
+      "url": "https://shop.aesop.com/fr/en/r/aesop-flinders-lane/",
+      "source_role": "Aesop 官方门店页面；核对弗林德斯巷店的2015年内部设计部门修复说明及纸板、抛光混凝土、深色木、黑化钢等材料文字。",
+      "images_checked": [
+        "官方页面搜索索引中的图像替代文字/图片说明，包含右侧1,550张工业纸板墙、抛光混凝土地面及深色木服务台。",
+        "已识别页面中的图像说明和项目文字；外部图像像素未能视觉查看。"
+      ],
+      "access_limits": "网页读取工具返回401 Unauthorized；仅能核对搜索索引中的官方页面文本/图像说明。不能作为外部图片像素的实际目视记录。"
+    },
+    {
+      "url": "https://www.hermanmiller.com/en_eur/products/seating/office-chairs/setu-chair/design-story/",
+      "source_role": "Herman Miller 官方 Setu 设计故事；核对 Studio 7.5 署名、Kinematic Spine 描述与设计迭代背景。",
+      "images_checked": [
+        "页面图像替代文字含拆解椅、柔性一体座背示意、单指提椅照片；检查了文字标签及页面说明。",
+        "图像链接可解析到 JPG 地址，但此工具没有返回像素，未视作图像目视。"
+      ],
+      "access_limits": "仅有页面正文和图像替代文字，不确认当前官网照片与本地2010年PDF照片为同一影像。"
+    },
+    {
+      "url": "https://i-in.jp/projects/bbcuc/index.html",
+      "source_role": "I IN 原设计方官方项目页；核对 Blue Bottle 梅田茶屋町店项目年份、客户、设计说明和摄影署名。",
+      "images_checked": [
+        "官方项目页含主图链接；已检查页面说明并解析到项目缩略图地址。",
+        "未获得外部图片像素；实际光线/材质观察以本地产品手册 p19–24 的渲染页为主。"
+      ],
+      "access_limits": "页面文本可读取，图像链接打开后未显示像素。项目方关于不锈钢反射、蓝玻璃、暖木的文字单独标作项目陈述，不当作外部图像观察。"
+    },
+    {
+      "url": "https://store.bluebottlecoffee.jp/blogs/blog/short-movie-umeda-chayamachi-cafe-open",
+      "source_role": "Blue Bottle Coffee Japan 官方开店文章；核对2021开业信息、设计方 I IN、玻璃球装置制作与图片入口。",
+      "images_checked": [
+        "检查文章图像链接、紧邻图注文字及玻璃球等项目描述；链接图片本身未取得可视像素。"
+      ],
+      "access_limits": "页面正文可读取，图像 CDN 链接返回的内容没有可供此工具检查的像素；不能证明照片中的访客实际体验或感觉。"
+    },
+    {
+      "url": "https://www.dreamtimeaustraliadesign.com/one-and-only",
+      "source_role": "Dreamtime Australia Design 原设计方项目页；核对 One & Only Hayman Island 2014 餐饮/公共空间项目范围和照明设计服务，作为与全球 Style Guide 区分的语境参照。",
+      "images_checked": [
+        "检查页面项目图像链接的文件说明，其中标注最终海滩景观渲染、室内图和升级方案渲染。",
+        "没有取得外部图像像素；该网页图像不与本地全球品牌指南中的单张照片建立对应。"
+      ],
+      "access_limits": "原设计方页面的文字和图像文件名可读取；图片像素未检查。页面所述是 Hayman 餐饮与公共空间改造，不等同于 One&Only 全球品牌规范中的摄影图库。"
+    }
+  ],
+  "reports": [
+    "meta/brand-vi-research/round3-typography.md",
+    "meta/brand-vi-research/round3-information.md",
+    "meta/brand-vi-research/round3-sensorial.md",
+    "meta/brand-vi-research/round3-image-context.md"
+  ],
+  "topic_evidence": {
+    "typography": {},
+    "information": {},
+    "sensorial": {},
+    "root": {
+      "report": "meta/brand-vi-research/round3-image-context.md"
+    }
+  },
+  "totals": {
+    "local_source_files": 15,
+    "new_source_files": 12,
+    "previous_source_rechecks": 3,
+    "unique_cited_web_urls": 21
+  },
+  "independent_audit": {
+    "report": "meta/brand-vi-research/round3-audit.md",
+    "method": "Independent gpt-6-luna max agent actually re-viewed listed local page renders; other topic-declared scopes were not all independently re-viewed.",
+    "source_number_to_physical_pages": {
+      "840": [
+        39
+      ],
+      "166": [
+        13
+      ],
+      "1051": [
+        16
+      ],
+      "985": [
+        12
+      ],
+      "219": [
+        140,
+        150,
+        160
+      ],
+      "260": [
+        2,
+        24
+      ],
+      "524": [
+        36,
+        47
+      ],
+      "591": [
+        17,
+        18
+      ],
+      "1107": [
+        13
+      ],
+      "186": [
+        26
+      ],
+      "121": [
+        3
+      ],
+      "768": [
+        47,
+        84
+      ],
+      "445": [
+        20
+      ],
+      "446": [
+        16
+      ],
+      "634": [
+        4
+      ]
+    },
+    "corrections": [
+      "Paris joint agencies and exact font attribution scope",
+      "Dates normalized by source identity and time zone",
+      "British Rail physical150 preliminary subject to revision",
+      "Adelaide physical24 UNDER REVIEW",
+      "No measured readability, material sensation or broadcast outcome claims"
+    ]
+  }
+}

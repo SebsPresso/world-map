@@ -1,0 +1,10 @@
+import type { Theme } from 'vitepress'
+import { MermaidTheme } from '@unify-js/vitepress-mermaid'
+import '@unify-js/vitepress-mermaid/style.css'
+import Layout from './Layout.vue'
+import './home.css'
+
+export default {
+  extends: MermaidTheme,
+  Layout,
+} satisfies Theme

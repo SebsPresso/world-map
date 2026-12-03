@@ -1,0 +1,30 @@
+{
+  "name": "world-map",
+  "version": "0.4.0",
+  "description": "工程方法论蒸馏 VitePress 知识库 - 从名家方法论与工程化思路中蒸馏出自己的工程体系",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "docs:dev": "vitepress dev",
+    "docs:build": "vitepress build",
+    "docs:preview": "vitepress preview",
+    "build": "pnpm run docs:build",
+    "lint": "pnpm run lint:frontmatter && pnpm run lint:deadlinks && pnpm run lint:semantic",
+    "lint:frontmatter": "node scripts/check-frontmatter.mjs",
+    "lint:deadlinks": "node scripts/check-deadlinks.mjs",
+    "stats": "node scripts/stats.mjs",
+    "ci": "pnpm run lint && pnpm run docs:build",
+    "lint:semantic": "node scripts/check-semantic-drift.mjs",
+    "lint:selftest": "node scripts/check-semantic-drift.mjs --selftest"
+  },
+  "devDependencies": {
+    "@unify-js/vitepress-mermaid": "^1.0.2",
+    "mermaid": "^11.17.2",
+    "vitepress": "2.0.0-alpha.20",
+    "vue": "3.5.43"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "packageManager": "pnpm@10.8.0+sha512.0e82714d1b5b43c74610193cb20734897c1d00de89d0e18420aebc5977fa13d780a9cb05734624e81ebd81cc876cd464794850641c48b9544326b5622ca29971"
+}

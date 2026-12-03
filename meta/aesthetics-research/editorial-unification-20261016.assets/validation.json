@@ -1,0 +1,66 @@
+{
+  "built_html_pages": 521,
+  "local_links_checked": 67622,
+  "broken_links": [],
+  "old_heading_ids_missing": [],
+  "duplicate_aesthetics_ids": [],
+  "protected_assets_unchanged": true,
+  "identifiers": {
+    "methods": {
+      "unchanged": true,
+      "count": 15,
+      "ids": [
+        "M06",
+        "M07",
+        "M08",
+        "M09",
+        "M10",
+        "M01",
+        "M02",
+        "M03",
+        "M04",
+        "M05",
+        "M11",
+        "M12",
+        "M13",
+        "M14",
+        "M15"
+      ]
+    },
+    "routes": {
+      "unchanged": true,
+      "count": 8,
+      "ids": [
+        "H1",
+        "H2",
+        "H3",
+        "H4",
+        "H5",
+        "H6",
+        "H7",
+        "H8"
+      ]
+    },
+    "cards": {
+      "unchanged": true,
+      "count": 14,
+      "ids": [
+        "S1",
+        "S2",
+        "S3",
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5",
+        "A6",
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5"
+      ]
+    }
+  },
+  "top_navigation_unchanged": true
+}

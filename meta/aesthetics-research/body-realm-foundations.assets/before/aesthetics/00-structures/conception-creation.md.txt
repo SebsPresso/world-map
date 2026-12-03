@@ -1,0 +1,89 @@
+---
+title: A5 构想与创作
+type: concept
+layer: aesthetics
+group: aesthetics-skeleton
+status: mature
+confidence: ★★★☆☆
+source: 本项目美学认知骨架前置设计与已有VI探索实践
+last_updated: 2026-10-16
+related:
+  - /aesthetics/00-structures/
+  - /aesthetics/00-structures/medium-generation
+  - /aesthetics/00-structures/critique-development
+---
+
+# A5 构想与创作
+
+把经验、材料响应和语境资料发展成不同作品可能，说明每种可能保留什么关系、怎样实现，以及制作所得为什么值得继续。
+
+## 从发现一处变化，到提出两种表达
+
+![观看、尝试与讨论围绕问题发展作品](../03-applications/art-practice.assets/inquiry-loop.svg)
+
+*本项目教学示意。下面两种方向是待制作的练习候选。*
+
+纸片立起后，你发现“靠近才看见后方”。一种作品让人移动后发现，另一种让人留在原位、内容随时间显露。两者都从显露出发，却分别将行动与等待带入经验。小样若因纸片弯曲而出现第三种显露方式，也可以改变原题。
+
+## 节点职责
+
+构想需要建立具体连接：什么使你在意，希望研究哪种经验，哪些关系与操作可以承担它，候选各自会得到和失去什么。连接中的空白可以通过制作继续发现，强烈的形式兴趣也可以先于完整命题。
+
+| 从哪里进入 | 需要展开的可能 | 可能返回的问题 |
+|---|---|---|
+| 经验与兴趣 | 同一兴趣用不同关系、动作或呈现承担 | 实际经验是否改变原意图 |
+| 材料与意外 | 实现原目标，或发展新响应 | 是换实现，还是改课题 |
+| 语境与立场 | 不同来处、角色和叙述怎样改变题目 | 素材与解释是否仍有依据 |
+| 已有作品 | 保留有价值的关系，改变条件或让另一主体参与 | 新作与原作之间出现了什么问题 |
+
+创作可以形成物件、图像、叙事、事件或持续过程。虚构设定需要说明其内部关系，真实参与需要取得行动与相关者的描述；两者各有作品价值和判断依据。
+
+## 让一个重点生长为多个作品可能
+
+同一问题通常容许几种合理的作品。把“开放”展开为显露、允许加入或共享决定，会改变谁能做什么，不能只在三个装饰符号之间选择。它们也可能各有值得发展的经验。[物件方法](/aesthetics/02-methods/object-relations)与[三个创作练习](/aesthetics/01-learning/objects-to-inquiry)把这些差别做成小样。
+
+品牌任务还需要区分事实、重点、概念和实现：先选择优先回应什么，再提出怎样建立关系，继而用构造、内容和行为承担它。[策略到概念](/aesthetics/brand-capabilities/strategy-to-concept#从定位到作品-中间经过哪几次转换)以修理工坊展开多条路线。事实可以限制承诺，仍允许设计者提出不同的形式假设。
+
+## 构想同时接受形式与意味的检验
+
+“叠层”是一个可制作的动作。它的层间距离、轻重、偏移和开口怎样形成整体，由[组织与表现性](/aesthetics/form-organization-expression)解释；它为何使人想到修订，而非窗口或档案，由[形式与意味](/aesthetics/form-meaning)结合内容与来处解释。
+
+World Map C据此有两项相接的工作：一项组织可感的层次，一项让真实来源、内容及回查路径承担知识修订的责任。形式构造和内容安排可以相互加强，具体视觉仍有多种选择。作品的所得与概念的合理性一起进入[A6批评](./critique-development)。
+
+<span id="长出的下一步-认出材料之后-职责怎样分工"></span>
+
+## 材料表达与资产职责
+
+[纸材料案例](/aesthetics/material-vi-derivation#观察怎样变成可复用规则)展示另一种转换：观察中的交织、毛边和透叠成为曲线、轮廓与覆盖操作；进入信息页，又需让图形与文字分别承担材料联想、名称和解释。
+
+这里的创作问题是“哪些关系值得保留、怎样成为另一件作品”。具体特征、反馈和变量由案例展开，[职责配套方法](/aesthetics/02-methods/translation-generation#m09-分配职责与联合信号)负责制作联合稿。分工后仍须回看整体的节奏与表现，局部各司其职只是其中一项条件。
+
+### 把接手和输出差异提前变成候选
+
+作品交由别人、环境或持续运行接续时，创作还要选择哪些条件由作者设定、哪些允许回应。纸片随湿度改变、内容由参与者补入、模板由另一人制作，会产生不同的作品关系。
+
+[生命与环境](/aesthetics/life-environment#作者设置条件-过程继续回应)研究外部条件的参与，[维护与劳动](/aesthetics/maintenance-labor)研究维持的分工，[规则工作台](/aesthetics/03-applications/vi-rules-handoff)研究可继续使用的设计。资源与代价可以反过来改变构想。
+
+## 从已有武器库调用思考策略
+
+没有动作时，用[动词与状态](/aesthetics/02-methods/translation-generation#m07-将概念改写为动作与状态)打开变化；想借另一件作品时，用[关系转译](/aesthetics/02-methods/translation-generation#m08-迁移关系结构)明确保留和改变；多方向都有价值时，进入[比较与批评](/aesthetics/02-methods/critique-transfer)。品牌题目中的竞争解释由[启发式路由](/aesthetics/brand-vi-thinking-routes)展开，具体制作由[操作卡](/aesthetics/brand-vi-operation-library)承接。
+
+## 起步练习
+
+围绕同一问题提出两种候选，各写“谁或什么改变了什么，可能出现什么经验”。做小样，记录意外、代价与尚未确定的部分；依据实际所得选择发展、并置或重新提问。未选草稿保留自己的理由。
+
+## 进展检查
+
+候选已有实质差别，能够指出关系、形式和意味中的所得，并知道哪项未知会改变下一选择，就可以继续综合创作。暂不收敛也可以有明确的研究问题。
+
+## 与相邻节点交接
+
+缺少经验细节回[A1](./experience-question)，组织松散进[A2](./form-relations)，材料响应改变方向回[A3](./medium-generation)，来处或立场需重查进[A4](./context-interpretation)。带具体候选、条件与选择问题进[A6](./critique-development)，批评也可以重开题目。
+
+<span id="现有内容与待补充"></span>
+
+## 相关专题与研究边界
+
+[材料VI](/aesthetics/material-vi-derivation)展开转译案例，[整体经验](/aesthetics/realm-conception)研究相遇与时间，[自主课题](/aesthetics/01-learning/independent-project)保存系列作品之间的发现。
+
+> 置信度：★★★☆☆（综合归纳）。上述构想关系用于展开作品可能；具体知识和案例分别保留自己的来源与适用条件。

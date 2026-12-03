@@ -1,0 +1,1033 @@
+{
+  "schema_version": 1,
+  "date": "2026-10-11",
+  "round": 17,
+  "completion_status": "stage_results_library_in_progress",
+  "method": "Preserves explicit agent/root actual visual scope declarations. Preparation, source extraction, and validation are not visual reading. Contact-sheet and enlarged scopes remain distinct. Publication of these records does not prove full-document reading or independent outcomes.",
+  "reports": [
+    "meta/brand-vi-research/round17-sensorial-breadth.md"
+  ],
+  "local_sources": [
+    {
+      "role": "main_sample",
+      "source_id": "4d47f696ffeea8bc",
+      "name": "【手册VI 438】生鲜电商 Instacart 品牌VI手册.pdf",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 438】生鲜电商 Instacart 品牌VI手册.pdf",
+      "total_pages": 100,
+      "review_status_before_selection": "awaiting_content_and_visual_review",
+      "canonical_self": true,
+      "sha256": null,
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          1,
+          3,
+          45,
+          57,
+          94
+        ],
+        "individually_opened_pages": [
+          50,
+          94
+        ],
+        "contact_sheet": ".tmp/commercial-art-round17/sensorial/sources/4d47f696ffeea8bc/scan/contact-sheet.jpg",
+        "separately_opened_pngs": [
+          ".tmp/commercial-art-round17/sensorial/sources/4d47f696ffeea8bc/scan/zoom-p050.png",
+          ".tmp/commercial-art-round17/sensorial/sources/4d47f696ffeea8bc/scan/zoom-p094.png"
+        ]
+      },
+      "inspection_method": "原PDF文本与元数据只作身份筛查和选页。五个物理页用联系表实际目视；另将两个物理页用Poppler以1400px长边单独渲染，并通过view_image打开。抽取/渲染不计作阅读。",
+      "render_artifact_directory": ".tmp/commercial-art-round17/sensorial/sources/4d47f696ffeea8bc/scan",
+      "findings": [
+        "物理p.50用深绿说明栏加多景别食物摄影：食材平铺、烹饪过程、成盘特写和用餐动作共享暖黄桌布，提示食品图像要兼具自然情境、细节与食欲。",
+        "物理p.94并列橙底白鞋与绿裤装，胡萝卜叶符号同时落在鞋跟和绿色工牌上，把生鲜符号转成穿戴触点。"
+      ],
+      "source_identity": {
+        "file_title": "Instacart Guidelines / Brand Guidelines",
+        "author": null,
+        "version_or_date": "版本1.0，封面标注2.25.22；元数据创建2022-03-25",
+        "document_type": "品牌规范指南；摄影、插画、图标、布局、动态与应用章节",
+        "identity_note": "目录明确包含摄影与应用。物理p.94的内容为Swag，但印刷folio为100，与PDF物理页94不一致；p.100列Kevin Byrd、Adam Cote为contributors，职责未列。",
+        "metadata_creation_date_raw": "D:20220325152335-04'00'",
+        "metadata_modified_date_raw": "D:20220325160028-04'00'",
+        "metadata_author": null,
+        "creator": null,
+        "pdf_metadata_raw": {
+          "/CreationDate": "D:20220325152335-04'00'",
+          "/ModDate": "D:20220325160028-04'00'"
+        }
+      },
+      "content_screening": {
+        "method": "逐页抽取可选文本及元数据作结构筛查，结合联系表与选定整页图辨认文件身份/实际图像范围。",
+        "pages_with_extracted_text": 100,
+        "pages_without_extracted_text": 0,
+        "extracted_character_count": 37560,
+        "summary": "全文可提取文本；数值和原则为指南自述。",
+        "visual_scope_summary": "物理联系表页 1, 3, 45, 57, 94；另开整页PNG 50, 94。"
+      },
+      "report": "meta/brand-vi-research/round17-sensorial-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "role": "main_sample",
+      "source_id": "b215835ba49fc978",
+      "name": "【手册VI 1195】宠物家品牌手册（33P）.pdf",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1195】宠物家品牌手册（33P）.pdf",
+      "total_pages": 33,
+      "review_status_before_selection": "awaiting_content_and_visual_review",
+      "canonical_self": true,
+      "sha256": null,
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          1,
+          4,
+          9,
+          16,
+          24
+        ],
+        "individually_opened_pages": [
+          4,
+          16
+        ],
+        "contact_sheet": ".tmp/commercial-art-round17/sensorial/sources/b215835ba49fc978/scan/contact-sheet.jpg",
+        "separately_opened_pngs": [
+          ".tmp/commercial-art-round17/sensorial/sources/b215835ba49fc978/scan/zoom-p004.png",
+          ".tmp/commercial-art-round17/sensorial/sources/b215835ba49fc978/scan/zoom-p016.png"
+        ]
+      },
+      "inspection_method": "原PDF文本与元数据只作身份筛查和选页。五个物理页用联系表实际目视；另将两个物理页用Poppler以1400px长边单独渲染，并通过view_image打开。抽取/渲染不计作阅读。",
+      "render_artifact_directory": ".tmp/commercial-art-round17/sensorial/sources/b215835ba49fc978/scan",
+      "findings": [
+        "物理p.4高饱和红底将宠物吹毛图、预约手机与家长手部叠合，服务意象直接连到一键预约按钮。",
+        "物理p.16以深蓝星球探索概念串联门店影像、宠物宇航员形象、环形灯和商品陈列，把服务空间设想成可游逛的主题零售场景；实际落地未确认。"
+      ],
+      "source_identity": {
+        "file_title": "宠物家简介 / PET EM",
+        "author": null,
+        "version_or_date": "PDF创建2022-07-25，修改2024-03-09；未见正式版号",
+        "document_type": "宠物家全服务平台品牌介绍与服务渠道演示",
+        "identity_note": "内页识别PET EM/宠物家，展示宠物洗护、周边零售、门店与App；门店数和团队规模为文件自述。",
+        "metadata_creation_date_raw": "D:20220725152215+08'00'",
+        "metadata_modified_date_raw": "D:20240309224426+08'00'",
+        "metadata_author": null,
+        "creator": "Adobe Illustrator 24.1 (Macintosh)",
+        "pdf_metadata_raw": {
+          "/CreationDate": "D:20220725152215+08'00'",
+          "/Creator": "Adobe Illustrator 24.1 (Macintosh)",
+          "/CreatorVersion": "21.0.0",
+          "/ModDate": "D:20240309224426+08'00'",
+          "/Producer": "Adobe PDF library 15.00",
+          "/Title": "品牌介绍0725"
+        }
+      },
+      "content_screening": {
+        "method": "逐页抽取可选文本及元数据作结构筛查，结合联系表与选定整页图辨认文件身份/实际图像范围。",
+        "pages_with_extracted_text": 33,
+        "pages_without_extracted_text": 0,
+        "extracted_character_count": 3039,
+        "summary": "全文可提取文字；门店/团队数据和服务效果未验证，空间图片实景或概念性质未标注。",
+        "visual_scope_summary": "物理联系表页 1, 4, 9, 16, 24；另开整页PNG 4, 16。"
+      },
+      "report": "meta/brand-vi-research/round17-sensorial-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "role": "main_sample",
+      "source_id": "756562817162d4b4",
+      "name": "【手册VI 1028】UTTORI香水 品牌手册+产品目录.pdf",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1028】UTTORI香水 品牌手册+产品目录.pdf",
+      "total_pages": 37,
+      "review_status_before_selection": "awaiting_content_and_visual_review",
+      "canonical_self": true,
+      "sha256": null,
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          1,
+          7,
+          18,
+          28,
+          33
+        ],
+        "individually_opened_pages": [
+          7,
+          18
+        ],
+        "contact_sheet": ".tmp/commercial-art-round17/sensorial/sources/756562817162d4b4/scan/contact-sheet.jpg",
+        "separately_opened_pngs": [
+          ".tmp/commercial-art-round17/sensorial/sources/756562817162d4b4/scan/zoom-p007.png",
+          ".tmp/commercial-art-round17/sensorial/sources/756562817162d4b4/scan/zoom-p018.png"
+        ]
+      },
+      "inspection_method": "原PDF文本与元数据只作身份筛查和选页。五个物理页用联系表实际目视；另将两个物理页用Poppler以1400px长边单独渲染，并通过view_image打开。抽取/渲染不计作阅读。",
+      "render_artifact_directory": ".tmp/commercial-art-round17/sensorial/sources/756562817162d4b4/scan",
+      "findings": [
+        "物理p.7三幅插画并列为月色、飞鸟、桂花、人物和浪潮等包装故事，旁注艺术家与色彩，盒面成为系列辨识媒介。",
+        "物理p.18檀木香型页把前中后调和意境文字置左，以暖木、散焦光斑和烟雾衬托右侧瓶身；静物让香调叙事有了视觉节奏，但不证明实际闻感。"
+      ],
+      "source_identity": {
+        "file_title": "五朵里原创艺术香水 / UTTORI",
+        "author": null,
+        "version_or_date": "PDF创建2021-03-01，修改2022-12-03；无版号",
+        "document_type": "原创香水品牌手册兼产品目录",
+        "identity_note": "内页明确五朵里原创艺术香水，商品品牌标识UTTORI；包含东方香调自述、插画包装、系列和产品价格。",
+        "metadata_creation_date_raw": "D:20210301034404Z00'00'",
+        "metadata_modified_date_raw": "D:20221203143639+08'00'",
+        "metadata_author": null,
+        "creator": null,
+        "pdf_metadata_raw": {
+          "/Producer": "macOS 版本11.2.2（版号20D80） Quartz PDFContext",
+          "/CreationDate": "D:20210301034404Z00'00'",
+          "/ModDate": "D:20221203143639+08'00'"
+        }
+      },
+      "content_screening": {
+        "method": "逐页抽取可选文本及元数据作结构筛查，结合联系表与选定整页图辨认文件身份/实际图像范围。",
+        "pages_with_extracted_text": 34,
+        "pages_without_extracted_text": 3,
+        "extracted_character_count": 9356,
+        "summary": "全文可提取文字；奖项和香调内容按册内陈述处理。",
+        "visual_scope_summary": "物理联系表页 1, 7, 18, 28, 33；另开整页PNG 7, 18。"
+      },
+      "report": "meta/brand-vi-research/round17-sensorial-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "role": "main_sample",
+      "source_id": "7cb7e767e58bc879",
+      "name": "【手册VI 424】MISTINE美妆 品牌手册.pdf",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 424】MISTINE美妆 品牌手册.pdf",
+      "total_pages": 34,
+      "review_status_before_selection": "awaiting_content_and_visual_review",
+      "canonical_self": true,
+      "sha256": null,
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          1,
+          3,
+          10,
+          20,
+          34
+        ],
+        "individually_opened_pages": [
+          3,
+          20
+        ],
+        "contact_sheet": ".tmp/commercial-art-round17/sensorial/sources/7cb7e767e58bc879/scan/contact-sheet.jpg",
+        "separately_opened_pngs": [
+          ".tmp/commercial-art-round17/sensorial/sources/7cb7e767e58bc879/scan/zoom-p003.png",
+          ".tmp/commercial-art-round17/sensorial/sources/7cb7e767e58bc879/scan/zoom-p020.png"
+        ]
+      },
+      "inspection_method": "原PDF文本与元数据只作身份筛查和选页。五个物理页用联系表实际目视；另将两个物理页用Poppler以1400px长边单独渲染，并通过view_image打开。抽取/渲染不计作阅读。",
+      "render_artifact_directory": ".tmp/commercial-art-round17/sensorial/sources/7cb7e767e58bc879/scan",
+      "findings": [
+        "物理p.3高纯度蓝色包住两位仰望的女性肖像，左侧白色字标和章节标题留出大块空场，橙色小圆是唯一暖色点，构成醒目的美妆品牌入口。",
+        "物理p.20以俯拍海面、帆船及橙白中英标题提示独特、丰富、安全，下方四栏把品牌与产品主张排成可扫描的价值清单；海景暗示涉水语境，不证明防水性能。"
+      ],
+      "source_identity": {
+        "file_title": "MISTINE品牌介绍与产品定位",
+        "author": null,
+        "version_or_date": "PDF元数据无题名/作者，创建2022-03-21；无版号",
+        "document_type": "MISTINE品牌概述与产品定位图像册，不是完整VI规范",
+        "identity_note": "封面标识MISTINE，封面自称泰国国民美妆品牌，作为册中主张保留；PDF为图像型。",
+        "metadata_creation_date_raw": "D:20220321163940+08'39'",
+        "metadata_modified_date_raw": "D:20220321164040+08'00'",
+        "metadata_author": "",
+        "creator": "",
+        "pdf_metadata_raw": {
+          "/Author": "",
+          "/Comments": "",
+          "/Company": "",
+          "/CreationDate": "D:20220321163940+08'39'",
+          "/Creator": "",
+          "/Keywords": "",
+          "/ModDate": "D:20220321164040+08'00'",
+          "/Producer": "",
+          "/SourceModified": "D:20220321163940+08'39'",
+          "/Subject": "",
+          "/Title": "",
+          "/Trapped": "/False"
+        }
+      },
+      "content_screening": {
+        "method": "逐页抽取可选文本及元数据作结构筛查，结合联系表与选定整页图辨认文件身份/实际图像范围。",
+        "pages_with_extracted_text": 0,
+        "pages_without_extracted_text": 34,
+        "extracted_character_count": 0,
+        "summary": "无可提取正文；依靠封面和图像页辨识。产品性能/品牌资历未核。",
+        "visual_scope_summary": "物理联系表页 1, 3, 10, 20, 34；另开整页PNG 3, 20。"
+      },
+      "report": "meta/brand-vi-research/round17-sensorial-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "role": "main_sample",
+      "source_id": "b7afbcc390e9e0fe",
+      "name": "【必看056】BUTTERFUL & CREAMOROUS-刘sir品牌库独家-烘培甜品下午茶 .pdf",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【必看056】BUTTERFUL & CREAMOROUS-刘sir品牌库独家-烘培甜品下午茶 .pdf",
+      "total_pages": 129,
+      "review_status_before_selection": "awaiting_content_and_visual_review",
+      "canonical_self": true,
+      "sha256": null,
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          1,
+          30,
+          64,
+          97,
+          129
+        ],
+        "individually_opened_pages": [
+          64,
+          97
+        ],
+        "contact_sheet": ".tmp/commercial-art-round17/sensorial/sources/b7afbcc390e9e0fe/scan/contact-sheet.jpg",
+        "separately_opened_pngs": [
+          ".tmp/commercial-art-round17/sensorial/sources/b7afbcc390e9e0fe/scan/zoom-p064.png",
+          ".tmp/commercial-art-round17/sensorial/sources/b7afbcc390e9e0fe/scan/zoom-p097.png"
+        ]
+      },
+      "inspection_method": "原PDF文本与元数据只作身份筛查和选页。五个物理页用联系表实际目视；另将两个物理页用Poppler以1400px长边单独渲染，并通过view_image打开。抽取/渲染不计作阅读。",
+      "render_artifact_directory": ".tmp/commercial-art-round17/sensorial/sources/b7afbcc390e9e0fe/scan",
+      "findings": [
+        "物理p.64两套黄色、橙色B&C×BEAST包装并排，巨大与号、植物插画、配套小盒和瓶装商品共用画面，颜色区分同一联名下的商品系列。",
+        "物理p.97用黑金灯光、重复花纹、皮革卡座和局部放大的品牌符号构成室内情绪图。相比round8的联名杯具和五感主张，本册扩展到包装套系与空间图像。"
+      ],
+      "source_identity": {
+        "file_title": "BUTTERFUL & CREAMOROUS品牌资料库汇编",
+        "author": null,
+        "version_or_date": "元数据题名未标题-2，创建/修改2026-05-19；无作者/版号",
+        "document_type": "第三方品牌资料库与应用案例汇编，不能确认是批准版手册",
+        "identity_note": "129页覆盖品牌、产品、联名包装、空间和营销图像。与round8已看75页品牌/集团介绍与合作案例文件为同品牌不同范围。",
+        "metadata_creation_date_raw": "D:20260519171418+08'00'",
+        "metadata_modified_date_raw": "D:20260519171423+08'00'",
+        "metadata_author": null,
+        "creator": "Adobe Illustrator 26.4 (Macintosh)",
+        "pdf_metadata_raw": {
+          "/CreationDate": "D:20260519171418+08'00'",
+          "/Creator": "Adobe Illustrator 26.4 (Macintosh)",
+          "/ModDate": "D:20260519171423+08'00'",
+          "/Producer": "Adobe PDF library 16.07",
+          "/Title": "未标题-2"
+        }
+      },
+      "content_screening": {
+        "method": "逐页抽取可选文本及元数据作结构筛查，结合联系表与选定整页图辨认文件身份/实际图像范围。",
+        "pages_with_extracted_text": 0,
+        "pages_without_extracted_text": 129,
+        "extracted_character_count": 0,
+        "summary": "图像型PDF无可提取正文；物理p.64标有2022 B&C×BEAST联名，p.97为品牌室内图。",
+        "visual_scope_summary": "物理联系表页 1, 30, 64, 97, 129；另开整页PNG 64, 97。"
+      },
+      "report": "meta/brand-vi-research/round17-sensorial-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "role": "main_sample",
+      "source_id": "48fb0d5a067a085f",
+      "name": "【必看023】茉莉奶白MollyTea-刘Sir品牌库独家-新茶饮.pdf",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【必看023】茉莉奶白MollyTea-刘Sir品牌库独家-新茶饮.pdf",
+      "total_pages": 223,
+      "review_status_before_selection": "awaiting_content_and_visual_review",
+      "canonical_self": true,
+      "sha256": null,
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          1,
+          45,
+          100,
+          160,
+          223
+        ],
+        "individually_opened_pages": [
+          45,
+          223
+        ],
+        "contact_sheet": ".tmp/commercial-art-round17/sensorial/sources/48fb0d5a067a085f/scan/contact-sheet.jpg",
+        "separately_opened_pngs": [
+          ".tmp/commercial-art-round17/sensorial/sources/48fb0d5a067a085f/scan/zoom-p045.png",
+          ".tmp/commercial-art-round17/sensorial/sources/48fb0d5a067a085f/scan/zoom-p223.png"
+        ]
+      },
+      "inspection_method": "原PDF文本与元数据只作身份筛查和选页。五个物理页用联系表实际目视；另将两个物理页用Poppler以1400px长边单独渲染，并通过view_image打开。抽取/渲染不计作阅读。",
+      "render_artifact_directory": ".tmp/commercial-art-round17/sensorial/sources/48fb0d5a067a085f/scan",
+      "findings": [
+        "物理p.45将绿色礼盒、带纹样茶杯、庭院石桌与模特近景并置，包装盒和杯身图案呼应，人物把外带饮料放回生活方式场景。",
+        "物理p.223标作Imagery，展示浅木曲面墙、蓝花植栽与发光花形标识，右侧切到黑色弧形台面，将店铺建筑细节作为品牌影像素材。"
+      ],
+      "source_identity": {
+        "file_title": "MollyTea茉莉奶白品牌资料全收录",
+        "author": "元数据署名品牌方案库独家出品",
+        "version_or_date": "PDF创建/修改2026-05-05；内页标注Molly Tea Imagery",
+        "document_type": "品牌方案库第三方资料汇编，非可确认官方手册",
+        "identity_note": "元数据说明品牌方案库独家收录；含产品、门店和形象素材。",
+        "metadata_creation_date_raw": "D:20260505132117+08'00'",
+        "metadata_modified_date_raw": "D:20260505132122+08'00'",
+        "metadata_author": "茉莉奶MollyTea品牌资料全收录-品牌方案库独家出品-会员私享严禁外传",
+        "creator": "Adobe Illustrator 26.4 (Macintosh)",
+        "pdf_metadata_raw": {
+          "/Author": "茉莉奶MollyTea品牌资料全收录-品牌方案库独家出品-会员私享严禁外传",
+          "/CreationDate": "D:20260505132117+08'00'",
+          "/Creator": "Adobe Illustrator 26.4 (Macintosh)",
+          "/Keywords": "茉莉奶MollyTea品牌资料全收录-品牌方案库独家出品-会员私享严禁外传",
+          "/ModDate": "D:20260505132122+08'00'",
+          "/Producer": "Adobe PDF library 16.07",
+          "/Subject": "茉莉奶MollyTea品牌资料全收录-品牌方案库独家出品-会员私享严禁外传",
+          "/Title": "未标题-2"
+        }
+      },
+      "content_screening": {
+        "method": "逐页抽取可选文本及元数据作结构筛查，结合联系表与选定整页图辨认文件身份/实际图像范围。",
+        "pages_with_extracted_text": 0,
+        "pages_without_extracted_text": 223,
+        "extracted_character_count": 0,
+        "summary": "无可提取正文；按封面、章节图及联系表核看。不可据此确定现行官方规则或实店状态。",
+        "visual_scope_summary": "物理联系表页 1, 45, 100, 160, 223；另开整页PNG 45, 223。"
+      },
+      "report": "meta/brand-vi-research/round17-sensorial-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "role": "main_sample",
+      "source_id": "d9c21004862665df",
+      "name": "【手册VI 1170】胖东来企业文化指导手册【餐饮】【品牌手册】.pdf",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1170】胖东来企业文化指导手册【餐饮】【品牌手册】.pdf",
+      "total_pages": 51,
+      "review_status_before_selection": "awaiting_content_and_visual_review",
+      "canonical_self": true,
+      "sha256": null,
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          1,
+          10,
+          25,
+          40,
+          51
+        ],
+        "individually_opened_pages": [
+          1,
+          25
+        ],
+        "contact_sheet": ".tmp/commercial-art-round17/sensorial/sources/d9c21004862665df/scan/contact-sheet.jpg",
+        "separately_opened_pngs": [
+          ".tmp/commercial-art-round17/sensorial/sources/d9c21004862665df/scan/zoom-p001.png",
+          ".tmp/commercial-art-round17/sensorial/sources/d9c21004862665df/scan/zoom-p025.png"
+        ]
+      },
+      "inspection_method": "原PDF文本与元数据只作身份筛查和选页。五个物理页用联系表实际目视；另将两个物理页用Poppler以1400px长边单独渲染，并通过view_image打开。抽取/渲染不计作阅读。",
+      "render_artifact_directory": ".tmp/commercial-art-round17/sensorial/sources/d9c21004862665df/scan",
+      "findings": [
+        "物理p.1以细边框、居中章名和连续段落营造员工信件语气，把顾客满意、购物环境、员工成长和快乐家园连成服务承诺。",
+        "物理p.25以中文编号、层级标题和黑方块列出岗位培训组织及课程，留白帮助扫描；这是服务文化如何落到培训制度的文字工具，不是门店VI或餐饮视觉案例。"
+      ],
+      "source_identity": {
+        "file_title": "胖东来员工手册《快乐家园》",
+        "author": "PDF元数据作者Stephan Huck，职责未说明",
+        "version_or_date": "元数据创建2009-11-25、修改2022-10-29；无版号",
+        "document_type": "企业员工文化、培训与运营指导手册，非餐饮VI",
+        "identity_note": "物理p.1明确为胖东来员工手册第一章快乐家园。馆藏文件名中的餐饮标签与内页角色不同；正文谈顾客服务、员工成长和培训。",
+        "metadata_creation_date_raw": "D:20091125100441Z",
+        "metadata_modified_date_raw": "D:20221029195143+08'00'",
+        "metadata_author": "Stephan Huck",
+        "creator": null,
+        "pdf_metadata_raw": {
+          "/Author": "Stephan Huck",
+          "/CreationDate": "D:20091125100441Z",
+          "/ModDate": "D:20221029195143+08'00'",
+          "/Producer": "PDF Editor   - Foxit Software"
+        }
+      },
+      "content_screening": {
+        "method": "逐页抽取可选文本及元数据作结构筛查，结合联系表与选定整页图辨认文件身份/实际图像范围。",
+        "pages_with_extracted_text": 0,
+        "pages_without_extracted_text": 51,
+        "extracted_character_count": 0,
+        "summary": "文字型PDF，物理p.1、10、25、40、51核看；制度描述是手册内容，不验证顾客体验效果。",
+        "visual_scope_summary": "物理联系表页 1, 10, 25, 40, 51；另开整页PNG 1, 25。"
+      },
+      "report": "meta/brand-vi-research/round17-sensorial-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "role": "main_sample",
+      "source_id": "374a25ee0a3c395f",
+      "name": "【手册VI 1121】ME+BRAND PROFILE饰品品牌手册。【女性】【品牌定位】【种草带货】.pdf",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1121】ME+BRAND PROFILE饰品品牌手册。【女性】【品牌定位】【种草带货】.pdf",
+      "total_pages": 40,
+      "review_status_before_selection": "awaiting_content_and_visual_review",
+      "canonical_self": true,
+      "sha256": null,
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          1,
+          8,
+          20,
+          32,
+          40
+        ],
+        "individually_opened_pages": [
+          8,
+          32
+        ],
+        "contact_sheet": ".tmp/commercial-art-round17/sensorial/sources/374a25ee0a3c395f/scan/contact-sheet.jpg",
+        "separately_opened_pngs": [
+          ".tmp/commercial-art-round17/sensorial/sources/374a25ee0a3c395f/scan/zoom-p008.png",
+          ".tmp/commercial-art-round17/sensorial/sources/374a25ee0a3c395f/scan/zoom-p032.png"
+        ]
+      },
+      "inspection_method": "原PDF文本与元数据只作身份筛查和选页。五个物理页用联系表实际目视；另将两个物理页用Poppler以1400px长边单独渲染，并通过view_image打开。抽取/渲染不计作阅读。",
+      "render_artifact_directory": ".tmp/commercial-art-round17/sensorial/sources/374a25ee0a3c395f/scan",
+      "findings": [
+        "物理p.8弧形白色外立面框出暖粉色陈列与珠宝柜，SHINE善子居中，地面反射淡化边缘；效果图让门店显得明亮有秩序，品牌与ME+的实际关系待核。",
+        "物理p.32横排重庆、上海、成都钟书阁三地室内照，城市标签与空心英文标题连接成案例对照；它展示商业空间视觉变化，同时说明本册更像能力/项目档案，ME+自身身份需继续核实。"
+      ],
+      "source_identity": {
+        "file_title": "ME+商务手册 / Brand Profile",
+        "author": null,
+        "version_or_date": "元数据题名ME+商务手册11.3，创建2020-11-03，修改2021-11-29",
+        "document_type": "商业能力介绍兼零售空间案例册；ME+的经营/设计角色未明确",
+        "identity_note": "p.1为ME+ Brand Profile；p.8有SHINE善子店铺，p.20有产品、物流、市场端及SKU主张，p.32称钟书阁为李想代表作，无法确定项目与ME+的委托或经营关系。",
+        "metadata_creation_date_raw": "D:20201103172828+08'00'",
+        "metadata_modified_date_raw": "D:20211129152502+08'00'",
+        "metadata_author": null,
+        "creator": "Adobe Illustrator CC 2017 (Macintosh)",
+        "pdf_metadata_raw": {
+          "/CreationDate": "D:20201103172828+08'00'",
+          "/Creator": "Adobe Illustrator CC 2017 (Macintosh)",
+          "/CreatorVersion": "21.0.0",
+          "/ModDate": "D:20211129152502+08'00'",
+          "/Producer": "Adobe PDF library 15.00",
+          "/Title": "ME+商务手册11.3"
+        }
+      },
+      "content_screening": {
+        "method": "逐页抽取可选文本及元数据作结构筛查，结合联系表与选定整页图辨认文件身份/实际图像范围。",
+        "pages_with_extracted_text": 0,
+        "pages_without_extracted_text": 40,
+        "extracted_character_count": 0,
+        "summary": "图像型PDF无可提取文字；店铺、地图和案例以目视筛查。经营数据与案例归属未独立核对。",
+        "visual_scope_summary": "物理联系表页 1, 8, 20, 32, 40；另开整页PNG 8, 32。"
+      },
+      "report": "meta/brand-vi-research/round17-sensorial-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "role": "main_sample",
+      "source_id": "966d763982f9db97",
+      "name": "【必看036】小着高级时装品牌手册【服饰服装】.pdf",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【必看036】小着高级时装品牌手册【服饰服装】.pdf",
+      "total_pages": 40,
+      "review_status_before_selection": "awaiting_content_and_visual_review",
+      "canonical_self": true,
+      "sha256": null,
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          1,
+          7,
+          20,
+          30,
+          40
+        ],
+        "individually_opened_pages": [
+          20,
+          30
+        ],
+        "contact_sheet": ".tmp/commercial-art-round17/sensorial/sources/966d763982f9db97/scan/contact-sheet.jpg",
+        "separately_opened_pngs": [
+          ".tmp/commercial-art-round17/sensorial/sources/966d763982f9db97/scan/zoom-p020.png",
+          ".tmp/commercial-art-round17/sensorial/sources/966d763982f9db97/scan/zoom-p030.png"
+        ]
+      },
+      "inspection_method": "原PDF文本与元数据只作身份筛查和选页。五个物理页用联系表实际目视；另将两个物理页用Poppler以1400px长边单独渲染，并通过view_image打开。抽取/渲染不计作阅读。",
+      "render_artifact_directory": ".tmp/commercial-art-round17/sensorial/sources/966d763982f9db97/scan",
+      "findings": [
+        "物理p.20对照黑白高腰阔腿裤，PA款号与右侧短句说明剪裁、穿着场景和排除项，竖向模特图利于颜色与版型比较。",
+        "物理p.30以同一网格并列HB4/HB8针织上衣，衣着图、款号和“不/是”短句把面料商品信息与轻盈情绪写法结合。"
+      ],
+      "source_identity": {
+        "file_title": "小着高级时装品牌介绍",
+        "author": null,
+        "version_or_date": "元数据题名小着介绍_复制，创建/修改2022-10-13；无版号",
+        "document_type": "高级时装品牌故事与服装产品目录",
+        "identity_note": "物理p.1问小着是谁，p.20及30为PA裤装和HB羊毛针织商品页。VI1011别名由coverage标作本canonical文件的精确重复待核别名，不另计。",
+        "metadata_creation_date_raw": "D:20221013155747+08'00'",
+        "metadata_modified_date_raw": "D:20221013155747+08'00'",
+        "metadata_author": null,
+        "creator": "Adobe Illustrator 25.3 (Macintosh)",
+        "pdf_metadata_raw": {
+          "/Producer": "GPL Ghostscript 9.54.0",
+          "/CreationDate": "D:20221013155747+08'00'",
+          "/ModDate": "D:20221013155747+08'00'",
+          "/Creator": "Adobe Illustrator 25.3 (Macintosh)",
+          "/Title": "小着介绍_复制"
+        }
+      },
+      "content_screening": {
+        "method": "逐页抽取可选文本及元数据作结构筛查，结合联系表与选定整页图辨认文件身份/实际图像范围。",
+        "pages_with_extracted_text": 35,
+        "pages_without_extracted_text": 5,
+        "extracted_character_count": 5915,
+        "summary": "全文可提取文字；目录涉及店铺和商品，但产品与面料主张未作外部验证。",
+        "visual_scope_summary": "物理联系表页 1, 7, 20, 30, 40；另开整页PNG 20, 30。"
+      },
+      "report": "meta/brand-vi-research/round17-sensorial-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "role": "main_sample",
+      "source_id": "009818f1be87929a",
+      "name": "【手册VI 1067】领航酒店NIG-Hotel-VI手册（基础版）.pdf",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1067】领航酒店NIG-Hotel-VI手册（基础版）.pdf",
+      "total_pages": 42,
+      "review_status_before_selection": "awaiting_content_and_visual_review",
+      "canonical_self": true,
+      "sha256": null,
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          1,
+          10,
+          21,
+          32,
+          42
+        ],
+        "individually_opened_pages": [
+          10,
+          32
+        ],
+        "contact_sheet": ".tmp/commercial-art-round17/sensorial/sources/009818f1be87929a/scan/contact-sheet.jpg",
+        "separately_opened_pngs": [
+          ".tmp/commercial-art-round17/sensorial/sources/009818f1be87929a/scan/zoom-p010.png",
+          ".tmp/commercial-art-round17/sensorial/sources/009818f1be87929a/scan/zoom-p032.png"
+        ]
+      },
+      "inspection_method": "原PDF文本与元数据只作身份筛查和选页。五个物理页用联系表实际目视；另将两个物理页用Poppler以1400px长边单独渲染，并通过view_image打开。抽取/渲染不计作阅读。",
+      "render_artifact_directory": ".tmp/commercial-art-round17/sensorial/sources/009818f1be87929a/scan",
+      "findings": [
+        "物理p.10并列炭黑、白、铜棕底色下的NIG帆形标志，旁栏强调标准色；有限色组保持不同反差中的标志权重。",
+        "物理p.32用划线六格示意中文标准字错误色彩、挤压、改变比例、倾斜和替换字体等做法；视觉化禁止项比纯文字更快定位差错。"
+      ],
+      "source_identity": {
+        "file_title": "领航酒店NIG-Hotel视觉识别基础系统",
+        "author": null,
+        "version_or_date": "创建/修改2018-06-14；无版号",
+        "document_type": "酒店集团基础VI规范，含标志、色彩、字体和错误应用",
+        "identity_note": "页眉为Navigator International Group Vision System，封面NIG Hotel/领航酒店；帆形符号和NIG字母组合，主色炭黑与铜棕。",
+        "metadata_creation_date_raw": "D:20180614174950+09'00'",
+        "metadata_modified_date_raw": "D:20180614174950+08'00'",
+        "metadata_author": null,
+        "creator": "Adobe Illustrator CC 2017 (Windows)",
+        "pdf_metadata_raw": {
+          "/CreationDate": "D:20180614174950+09'00'",
+          "/Creator": "Adobe Illustrator CC 2017 (Windows)",
+          "/CreatorVersion": "21.0.0",
+          "/ModDate": "D:20180614174950+08'00'",
+          "/Producer": "Adobe PDF library 15.00",
+          "/Title": "领航酒店VI基础部分"
+        }
+      },
+      "content_screening": {
+        "method": "逐页抽取可选文本及元数据作结构筛查，结合联系表与选定整页图辨认文件身份/实际图像范围。",
+        "pages_with_extracted_text": 0,
+        "pages_without_extracted_text": 42,
+        "extracted_character_count": 0,
+        "summary": "图像型PDF无可提取正文；所见为标准与禁用应用，没有客房或门店实景。",
+        "visual_scope_summary": "物理联系表页 1, 10, 21, 32, 42；另开整页PNG 10, 32。"
+      },
+      "report": "meta/brand-vi-research/round17-sensorial-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "role": "main_sample",
+      "source_id": "60cc0e3f8cc2dcde",
+      "name": "【手册VI 1243】水晶饰品配饰品牌手册.pdf",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1243】水晶饰品配饰品牌手册.pdf",
+      "total_pages": 53,
+      "review_status_before_selection": "awaiting_content_and_visual_review",
+      "canonical_self": true,
+      "sha256": null,
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          1,
+          5,
+          26,
+          39,
+          53
+        ],
+        "individually_opened_pages": [
+          26,
+          39
+        ],
+        "contact_sheet": ".tmp/commercial-art-round17/sensorial/sources/60cc0e3f8cc2dcde/scan/contact-sheet.jpg",
+        "separately_opened_pngs": [
+          ".tmp/commercial-art-round17/sensorial/sources/60cc0e3f8cc2dcde/scan/zoom-p026.png",
+          ".tmp/commercial-art-round17/sensorial/sources/60cc0e3f8cc2dcde/scan/zoom-p039.png"
+        ]
+      },
+      "inspection_method": "原PDF文本与元数据只作身份筛查和选页。五个物理页用联系表实际目视；另将两个物理页用Poppler以1400px长边单独渲染，并通过view_image打开。抽取/渲染不计作阅读。",
+      "render_artifact_directory": ".tmp/commercial-art-round17/sensorial/sources/60cc0e3f8cc2dcde/scan",
+      "findings": [
+        "物理p.26以深褐背景拍摄木珠、银珠、蓝绿珠点与菌菇般自然物组合，串珠弧线框住中心造型；饰品像自然微观雕塑，红与蓝绿细点从粗糙肌理中浮出。",
+        "物理p.39将透明杯、气泡与下沉的串珠造型组织成漂浮静物，强光显示半透明晶体的轮廓，与秋季粗粝暗调产品照形成轻盈对照。"
+      ],
+      "source_identity": {
+        "file_title": "无用之用 / WU YONG ZHI YONG Brand Manual",
+        "author": null,
+        "version_or_date": "元数据题名无用之用2024 SS品牌手册PR版，创建/修改2024-10-14；无署名作者",
+        "document_type": "天然首饰品牌手册与2024系列图册",
+        "identity_note": "封面品牌副题Colorful, Connect, Natural；元数据称2024 SS PR版，但p.26、39分别标Autumn与Winter，合册范围/版本待核。",
+        "metadata_creation_date_raw": "D:20241014143840+08'00'",
+        "metadata_modified_date_raw": "D:20241014143840+08'00'",
+        "metadata_author": null,
+        "creator": "TS1.6",
+        "pdf_metadata_raw": {
+          "/Producer": "TS1.6",
+          "/CreationDate": "D:20241014143840+08'00'",
+          "/ModDate": "D:20241014143840+08'00'",
+          "/Title": "「无用之用」2024 SS 品牌手册（PR版） ",
+          "/Creator": "TS1.6"
+        }
+      },
+      "content_screening": {
+        "method": "逐页抽取可选文本及元数据作结构筛查，结合联系表与选定整页图辨认文件身份/实际图像范围。",
+        "pages_with_extracted_text": 53,
+        "pages_without_extracted_text": 0,
+        "extracted_character_count": 17779,
+        "summary": "全文可提取但部分字体编码乱码；英文标题和物理p.26秋、p.39冬季标签清晰。天然材料与品牌哲学为册中自述。",
+        "visual_scope_summary": "物理联系表页 1, 5, 26, 39, 53；另开整页PNG 26, 39。"
+      },
+      "report": "meta/brand-vi-research/round17-sensorial-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "role": "main_sample",
+      "source_id": "a1f141ca76d2f6ee",
+      "name": "【手册VI 1154】美妆冰箱缤兔品牌手册.pdf",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1154】美妆冰箱缤兔品牌手册.pdf",
+      "total_pages": 33,
+      "review_status_before_selection": "awaiting_content_and_visual_review",
+      "canonical_self": true,
+      "sha256": null,
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          1,
+          5,
+          16,
+          24,
+          33
+        ],
+        "individually_opened_pages": [
+          5,
+          16
+        ],
+        "contact_sheet": ".tmp/commercial-art-round17/sensorial/sources/a1f141ca76d2f6ee/scan/contact-sheet.jpg",
+        "separately_opened_pngs": [
+          ".tmp/commercial-art-round17/sensorial/sources/a1f141ca76d2f6ee/scan/zoom-p005.png",
+          ".tmp/commercial-art-round17/sensorial/sources/a1f141ca76d2f6ee/scan/zoom-p016.png"
+        ]
+      },
+      "inspection_method": "原PDF文本与元数据只作身份筛查和选页。五个物理页用联系表实际目视；另将两个物理页用Poppler以1400px长边单独渲染，并通过view_image打开。抽取/渲染不计作阅读。",
+      "render_artifact_directory": ".tmp/commercial-art-round17/sensorial/sources/a1f141ca76d2f6ee/scan",
+      "findings": [
+        "物理p.5的极光系列以开门白色小冰箱、银色波纹背景和冷调光线塑造护肤家电主视觉，右侧按产品管理、保质期提醒、冷暖护理列功能。",
+        "物理p.16把补光镜、桌面护肤物与镜中涂唇动作排成左右双图，左栏列亮度与续航；工具形态、功能说明和日常使用动作在一页闭合。"
+      ],
+      "source_identity": {
+        "file_title": "PINKTOP缤兔 Brandbook 2023",
+        "author": null,
+        "version_or_date": "内页标2023，元数据题名缤兔品牌手册-2023.09.01，创建2024-09-11",
+        "document_type": "美妆冰箱、化妆镜等产品品牌手册",
+        "identity_note": "封面PINKTOP缤兔；章节涉及冷暖AI美妆冰箱、护肤管理和镜子系列。",
+        "metadata_creation_date_raw": "D:20240911095752+08'00'",
+        "metadata_modified_date_raw": "D:20240911100021+08'00'",
+        "metadata_author": null,
+        "creator": "Adobe Illustrator 26.0 (Windows)",
+        "pdf_metadata_raw": {
+          "/Created": "2023/9/1 8:00:00",
+          "/CreationDate": "D:20240911095752+08'00'",
+          "/Creator": "Adobe Illustrator 26.0 (Windows)",
+          "/CreatorVersion": "21.0.0",
+          "/LastSaved": "2024/9/11 8:00:00",
+          "/ModDate": "D:20240911100021+08'00'",
+          "/Producer": "Adobe PDF library 16.03",
+          "/Title": "缤兔品牌手册-2023.09.01"
+        }
+      },
+      "content_screening": {
+        "method": "逐页抽取可选文本及元数据作结构筛查，结合联系表与选定整页图辨认文件身份/实际图像范围。",
+        "pages_with_extracted_text": 32,
+        "pages_without_extracted_text": 1,
+        "extracted_character_count": 3965,
+        "summary": "大部分文字可提取；奖项、专利、销量和类别开创等为原件自述未独立验证，产品性能不可由照片证明。",
+        "visual_scope_summary": "物理联系表页 1, 5, 16, 24, 33；另开整页PNG 5, 16。"
+      },
+      "report": "meta/brand-vi-research/round17-sensorial-breadth.md",
+      "round_role": "new_source_sample"
+    }
+  ],
+  "web_sources": [],
+  "topic_evidence": {
+    "sensorial": {
+      "round": "round17-sensorial-breadth",
+      "date": "2026-10-11",
+      "scope": "消费产品摄影、包装、生活方式、零售陈列与服务空间图像机制；12份主样本，另加一份既有同品牌B&C比较来源。",
+      "method_summary": "12份主PDF共815个物理页；各看五页联系表和另开的两张完整页PNG，通过view_image目视。B&C比较源的五页联系表及两张整页图在round8查看，本轮未重开。文本抽取/渲染只作准备，不算阅读。没有网页搜索或外联。",
+      "main_sample_count": 12,
+      "comparison_source_count": 1,
+      "selection_screening": {
+        "prior_selection_json_files_parsed": 15,
+        "prior_evidence_json_files_parsed": 36,
+        "prior_source_manifests_parsed": 18,
+        "prior_selected_unique_source_ids": 157,
+        "prior_selected_unique_source_paths": 343,
+        "round15_information_and_round16_presentations_reservations_excluded": true,
+        "prior_reports_and_manifests_searched_for_selected_brand_names": true,
+        "prior_same_brand_overlap": [
+          {
+            "brand": "BUTTERFUL & CREAMOROUS / B&C",
+            "prior_source_id": "13cac252ca65a0bc",
+            "prior_source": "【手册VI 1110】B&C法式轻奢烘焙品牌手册.pdf",
+            "total_pages": 75,
+            "prior_report": "meta/brand-vi-research/round8-sensorial-breadth.md",
+            "prior_visually_reviewed_pages": {
+              "contact_sheet_pages": [
+                4,
+                19,
+                21,
+                30,
+                34
+              ],
+              "individually_opened_pages": [
+                19,
+                30
+              ]
+            },
+            "prior_scope": "2024-01-24品牌/集团介绍与合作案例编排；p.19为饮品杯具与合作商品，p.30提出五感/品牌主张。round17另选129页品牌资料库编排件，作为同品牌的补充范围，不计新品牌。"
+          }
+        ],
+        "same_brand_aliases_not_separately_counted": [
+          {
+            "brand": "小着",
+            "alias_record": "【手册VI 1011】小着品牌手册.pdf",
+            "relationship": "coverage标记为canonical source的精确重复待核别名；只选VI 036 canonical source，不另计文件或品牌。"
+          }
+        ],
+        "not_new_brands_claimed": true,
+        "all_12_canonical_sources_awaiting_visual_review": true
+      },
+      "web_search_performed": false,
+      "limitations": [
+        "影像不能证明触感、气味、味觉、商品性能、销量、实际落地或顾客效果。",
+        "奖项、门店规模、性能、品牌资历等原件内容保留为册内自述，未作外部验证。",
+        "品牌规范、商品册、第三方资料汇编、员工培训文件与空间提案分别标明；样本计数基于文件和页范围，不把同品牌材料当成新品牌。"
+      ],
+      "comparison_sources": [
+        {
+          "role": "prior_same_brand_comparison_only",
+          "source_id": "13cac252ca65a0bc",
+          "name": "【手册VI 1110】B&C法式轻奢烘焙品牌手册",
+          "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1110】B&C法式轻奢烘培品牌手册.pdf",
+          "total_pages": 75,
+          "reviewed_in_round": 8,
+          "visually_checked_pages": {
+            "contact_sheet_pages": [
+              4,
+              19,
+              21,
+              30,
+              34
+            ],
+            "individually_opened_pages": [
+              19,
+              30
+            ],
+            "contact_sheet": ".tmp/commercial-art-round8/sensorial/sources/13cac252ca65a0bc/scan/contact-sheet.jpg",
+            "separately_opened_pngs": [
+              ".tmp/commercial-art-round8/sensorial/sources/13cac252ca65a0bc/scan/zoom-p019.png",
+              ".tmp/commercial-art-round8/sensorial/sources/13cac252ca65a0bc/scan/zoom-p030.png"
+            ]
+          },
+          "inspection_method": "Original PDF text was extracted page by page with .tmp/commercial-art-scan/pdf_scan.py for document screening. Five selected physical pages were rendered from the original PDF at a 1400-pixel long edge into a contact sheet, and two selected physical pages were separately rendered at the same size. The contact sheet and both full-page PNGs were opened and visually inspected with view_image. Extraction identified candidate pages; it was not treated as visual review.",
+          "source_identity": {
+            "file_title": "品牌介绍",
+            "metadata_creation_date": "2024-01-24",
+            "metadata_modified_date": "2024-01-24",
+            "metadata_author": "未列",
+            "creator": "Adobe Illustrator 26.2 (Macintosh)",
+            "document_type": "品牌/集团介绍与合作案例汇编",
+            "identity_note": "同册涉及多个烘焙餐饮概念、合作商品、门店场景和五感主张。"
+          },
+          "content_screening": {
+            "method": "Full-document page-text extraction for all physical pages, followed by targeted review of selected pages and comparison of title, edition/date, author metadata, page headings and document purpose.",
+            "summary": "共75页全文字提取；自定义字体导致部分文本抽取乱码，因此对页名/版式重点依靠视觉核看。筛查品牌概念、联名、场景力量与五感页面。"
+          },
+          "findings": [
+            "round8已看物理p.19联名杯具与合作商品、p.30五感主张。",
+            "本轮B&C新原件p.64含另一组联名包装，p.97为室内画面；按同品牌互补材料保留，不作为第13个新读来源或新品牌。"
+          ],
+          "comparison_note": "同品牌既有比较原件。2024-01-24的75页品牌/集团介绍与合作案例编排；本轮另看129页品牌库汇编。round17未重新打开此PDF。"
+        }
+      ]
+    }
+  },
+  "independent_audits": [
+    {
+      "report": "meta/brand-vi-research/round17-root-audit.md",
+      "evidence": {
+        "round": 17,
+        "date": "2026-10-11",
+        "local_sources": [
+          {
+            "source_id": "4d47f696ffeea8bc",
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 438】生鲜电商 Instacart 品牌VI手册.pdf",
+            "total_pages": 100,
+            "visually_checked_pages": {
+              "enlarged_full_page": [
+                50
+              ]
+            },
+            "image_checked": ".tmp/commercial-art-round17/sensorial/sources/4d47f696ffeea8bc/scan/zoom-p050.png",
+            "scope": "Root actually opened this single full-page PNG; no contact sheet, remaining pages or external authorship verification attributed to this audit."
+          },
+          {
+            "source_id": "b215835ba49fc978",
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1195】宠物家品牌手册（33P）.pdf",
+            "total_pages": 33,
+            "visually_checked_pages": {
+              "enlarged_full_page": [
+                4
+              ]
+            },
+            "image_checked": ".tmp/commercial-art-round17/sensorial/sources/b215835ba49fc978/scan/zoom-p004.png",
+            "scope": "Root actually opened this single full-page PNG; no contact sheet, remaining pages or external authorship verification attributed to this audit."
+          },
+          {
+            "source_id": "756562817162d4b4",
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1028】UTTORI香水 品牌手册+产品目录.pdf",
+            "total_pages": 37,
+            "visually_checked_pages": {
+              "enlarged_full_page": [
+                7
+              ]
+            },
+            "image_checked": ".tmp/commercial-art-round17/sensorial/sources/756562817162d4b4/scan/zoom-p007.png",
+            "scope": "Root actually opened this single full-page PNG; no contact sheet, remaining pages or external authorship verification attributed to this audit."
+          },
+          {
+            "source_id": "7cb7e767e58bc879",
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 424】MISTINE美妆 品牌手册.pdf",
+            "total_pages": 34,
+            "visually_checked_pages": {
+              "enlarged_full_page": [
+                3
+              ]
+            },
+            "image_checked": ".tmp/commercial-art-round17/sensorial/sources/7cb7e767e58bc879/scan/zoom-p003.png",
+            "scope": "Root actually opened this single full-page PNG; no contact sheet, remaining pages or external authorship verification attributed to this audit."
+          },
+          {
+            "source_id": "b7afbcc390e9e0fe",
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【必看056】BUTTERFUL & CREAMOROUS-刘sir品牌库独家-烘培甜品下午茶 .pdf",
+            "total_pages": 129,
+            "visually_checked_pages": {
+              "enlarged_full_page": [
+                64
+              ]
+            },
+            "image_checked": ".tmp/commercial-art-round17/sensorial/sources/b7afbcc390e9e0fe/scan/zoom-p064.png",
+            "scope": "Root actually opened this single full-page PNG; no contact sheet, remaining pages or external authorship verification attributed to this audit."
+          },
+          {
+            "source_id": "48fb0d5a067a085f",
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【必看023】茉莉奶白MollyTea-刘Sir品牌库独家-新茶饮.pdf",
+            "total_pages": 223,
+            "visually_checked_pages": {
+              "enlarged_full_page": [
+                45
+              ]
+            },
+            "image_checked": ".tmp/commercial-art-round17/sensorial/sources/48fb0d5a067a085f/scan/zoom-p045.png",
+            "scope": "Root actually opened this single full-page PNG; no contact sheet, remaining pages or external authorship verification attributed to this audit."
+          },
+          {
+            "source_id": "d9c21004862665df",
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1170】胖东来企业文化指导手册【餐饮】【品牌手册】.pdf",
+            "total_pages": 51,
+            "visually_checked_pages": {
+              "enlarged_full_page": [
+                1
+              ]
+            },
+            "image_checked": ".tmp/commercial-art-round17/sensorial/sources/d9c21004862665df/scan/zoom-p001.png",
+            "scope": "Root actually opened this single full-page PNG; no contact sheet, remaining pages or external authorship verification attributed to this audit."
+          },
+          {
+            "source_id": "374a25ee0a3c395f",
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1121】ME+BRAND PROFILE饰品品牌手册。【女性】【品牌定位】【种草带货】.pdf",
+            "total_pages": 40,
+            "visually_checked_pages": {
+              "enlarged_full_page": [
+                8
+              ]
+            },
+            "image_checked": ".tmp/commercial-art-round17/sensorial/sources/374a25ee0a3c395f/scan/zoom-p008.png",
+            "scope": "Root actually opened this single full-page PNG; no contact sheet, remaining pages or external authorship verification attributed to this audit."
+          },
+          {
+            "source_id": "966d763982f9db97",
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【必看036】小着高级时装品牌手册【服饰服装】.pdf",
+            "total_pages": 40,
+            "visually_checked_pages": {
+              "enlarged_full_page": [
+                20
+              ]
+            },
+            "image_checked": ".tmp/commercial-art-round17/sensorial/sources/966d763982f9db97/scan/zoom-p020.png",
+            "scope": "Root actually opened this single full-page PNG; no contact sheet, remaining pages or external authorship verification attributed to this audit."
+          },
+          {
+            "source_id": "009818f1be87929a",
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1067】领航酒店NIG-Hotel-VI手册（基础版）.pdf",
+            "total_pages": 42,
+            "visually_checked_pages": {
+              "enlarged_full_page": [
+                10
+              ]
+            },
+            "image_checked": ".tmp/commercial-art-round17/sensorial/sources/009818f1be87929a/scan/zoom-p010.png",
+            "scope": "Root actually opened this single full-page PNG; no contact sheet, remaining pages or external authorship verification attributed to this audit."
+          },
+          {
+            "source_id": "60cc0e3f8cc2dcde",
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1243】水晶饰品配饰品牌手册.pdf",
+            "total_pages": 53,
+            "visually_checked_pages": {
+              "enlarged_full_page": [
+                26
+              ]
+            },
+            "image_checked": ".tmp/commercial-art-round17/sensorial/sources/60cc0e3f8cc2dcde/scan/zoom-p026.png",
+            "scope": "Root actually opened this single full-page PNG; no contact sheet, remaining pages or external authorship verification attributed to this audit."
+          },
+          {
+            "source_id": "a1f141ca76d2f6ee",
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1154】美妆冰箱缤兔品牌手册.pdf",
+            "total_pages": 33,
+            "visually_checked_pages": {
+              "enlarged_full_page": [
+                5
+              ]
+            },
+            "image_checked": ".tmp/commercial-art-round17/sensorial/sources/a1f141ca76d2f6ee/scan/zoom-p005.png",
+            "scope": "Root actually opened this single full-page PNG; no contact sheet, remaining pages or external authorship verification attributed to this audit."
+          }
+        ],
+        "conclusion": "Within these12 pages no substantive correction to described image facts. Instacart food collage, PET EM phone/service montage, UTTORI3 illustrations, B&C paired2022 packages, Molly greenbag/cup, staff manual identity, ME+store render, 小着 black/white pants, NIGcolored/reverse examples, natural-object beads and PINKTOP open fridge confirmed. No performance/implementation proof."
+      }
+    }
+  ],
+  "totals": {
+    "local_source_files": 12,
+    "new_source_files": 12,
+    "recovered_and_rechecked_files": 0,
+    "unique_cited_web_urls": 0
+  }
+}

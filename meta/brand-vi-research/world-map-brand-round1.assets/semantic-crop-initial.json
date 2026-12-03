@@ -1,0 +1,63 @@
+{
+  "viewport": 390,
+  "findings": [
+    {
+      "name": "aesthetics",
+      "left": 113.6710205078125,
+      "right": 119.30284118652344,
+      "parentWidth": 354,
+      "fullyVisible": true
+    },
+    {
+      "name": "thought",
+      "left": 254.46649169921875,
+      "right": 260.0982971191406,
+      "parentWidth": 354,
+      "fullyVisible": true
+    },
+    {
+      "name": "engineering",
+      "left": 353.0232849121094,
+      "right": 358.6551208496094,
+      "parentWidth": 354,
+      "fullyVisible": false
+    },
+    {
+      "name": "worldview",
+      "left": 161.1392059326172,
+      "right": 168.38011169433594,
+      "parentWidth": 354,
+      "fullyVisible": true
+    },
+    {
+      "name": "aesthetics",
+      "left": 124.93466186523438,
+      "right": 137.80966186523438,
+      "parentWidth": 354,
+      "fullyVisible": true
+    },
+    {
+      "name": "thought",
+      "left": 266.53466796875,
+      "right": 279.40966796875,
+      "parentWidth": 354,
+      "fullyVisible": true
+    },
+    {
+      "name": "engineering",
+      "left": 330.49603271484375,
+      "right": 343.37103271484375,
+      "parentWidth": 354,
+      "fullyVisible": true
+    },
+    {
+      "name": "worldview",
+      "left": 176.8278350830078,
+      "right": 214.85906982421875,
+      "parentWidth": 354,
+      "fullyVisible": true
+    }
+  ],
+  "basis_type": "rendered_geometry_check",
+  "audience_test_performed": false
+}

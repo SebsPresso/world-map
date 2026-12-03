@@ -1,0 +1,96 @@
+{
+  "date": "2026-10-15",
+  "local_sources": [
+    {
+      "id": "L01",
+      "path": "index.md",
+      "sha256": "1d744d19f4670d37755b96146e31a3a7ed0cf4f949a222c4746a29002c6a8858"
+    },
+    {
+      "id": "L02",
+      "path": "README.md",
+      "sha256": "5ea24c7f3b5cc42d353944a97c7c62d83a4f2a7cd189a3d10619d7ac9c0aae92"
+    },
+    {
+      "id": "L03",
+      "path": "worldview/index.md",
+      "sha256": "dde6b83d07fce65dcaa70f7eeab207dc73c781b0fdb6ef52fdca4c278dcfeb64"
+    },
+    {
+      "id": "L04",
+      "path": "aesthetics/index.md",
+      "sha256": "f23f8f3563b0e9e1595a2e1573fb015f29b52e959aaf19ed5bad17a3d31c593f"
+    },
+    {
+      "id": "L05",
+      "path": "thought/index.md",
+      "sha256": "3310ea79f3f6acedefd7fce9c7f60bb5a36d891d678cdd34a2e701272fe22294"
+    },
+    {
+      "id": "L06",
+      "path": "engineering/index.md",
+      "sha256": "cad9006115a28f6701e51500024103c062ea6b25d4adb2ef2ef1418aed1b5e5d"
+    },
+    {
+      "id": "L07",
+      "path": "meta/brand-vi-research/world-map-vi-entry-study.md",
+      "sha256": "2f4c5a88cf10d78eeee84c1cfe543b6a6a22c88d88e5df87cccefdfba4b75a6e"
+    },
+    {
+      "id": "L08",
+      "path": "meta/brand-vi-research/world-map-entry-guidance-study.md",
+      "sha256": "60bab1c78089045e559dc62c0d1082684e80d14fe6394524c1152af83c7ffb39"
+    },
+    {
+      "id": "L09",
+      "path": "meta/brand-vi-research/world-map-hero-proportion-study.md",
+      "sha256": "f2c3d5e6303f472840bbc3fb767dd27ee2fd6d334d8579c8311e4015b8426c3f"
+    },
+    {
+      "id": "L10",
+      "path": ".vitepress/theme/WorldMapHero.vue",
+      "sha256": "10480e28cf0cca17222d00f23d81043ad8cf74666c9a3f8d9d6b5ce1ae9d9c44"
+    },
+    {
+      "id": "L11",
+      "path": ".vitepress/theme/assets/world-map-hero.webp",
+      "sha256": "4f8075610a5d57590330d7dba65caeae9b1d508ed154ddd9e0017619ff2e7cc6"
+    },
+    {
+      "id": "L12",
+      "path": "aesthetics/brand-capabilities/concept-selection.assets/method-calls.json",
+      "sha256": "4121f8e44e65e8b13fca58a040a8bd949bb07f61a49a2964f57dfa9f5df1d299"
+    }
+  ],
+  "external_sources": [
+    {
+      "id": "X01",
+      "url": "https://obsidian.md/",
+      "scope": "私有笔记、链接、图谱及发布的产品自述"
+    },
+    {
+      "id": "X02",
+      "url": "https://www.are.na/about",
+      "scope": "收集、整理、连接内容及长期建构知识的产品自述"
+    },
+    {
+      "id": "X03",
+      "url": "https://www.notion.com/help/wikis-and-verified-pages",
+      "scope": "Wiki、页面责任与核验的官方说明"
+    }
+  ],
+  "source_priority": "当前首页、现有内容及使用反馈回答现行任务；README保留历史范围，冲突不以更新时间单独裁决",
+  "new_interviews": 0,
+  "new_independent_audience_observations": 0,
+  "owner_scope_answer": "用户明确选择：面向更多读者的公共知识品牌",
+  "scope_revision": {
+    "before": "个人认知体系与对外表达（工作假设）",
+    "after": "公共知识品牌（用户明确）",
+    "affected": [
+      "优先受众与承诺",
+      "首次接触内容",
+      "问题入口",
+      "选优目标与历史基准适用范围"
+    ]
+  }
+}

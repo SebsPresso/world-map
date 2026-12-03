@@ -1,0 +1,214 @@
+{
+  "read_date": "2026-10-15",
+  "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc",
+  "document_id": "RZdQd9RAKoCRcnxIVS1cJO52nge",
+  "revision_id": 5,
+  "content_sha256": "c71e3d06630da7629188673165e47b735775bca8b96782d7df4dc54c7b73c4a6",
+  "scope": {
+    "entry_bodies_read_this_round": 16,
+    "original_images_visually_reviewed": false,
+    "all_theory_and_science_claims_verified": false,
+    "real_brand_project_performed": false,
+    "audience_test_performed": false,
+    "new_agent_execution_performed": false
+  },
+  "body_hash_definition": "SHA-256 of UTF-8 lines after each h3 and before next h3 or h2, excluding the h3 line; maintains cache extraction identity only",
+  "entries": [
+    {
+      "title": "杯子 Cup",
+      "chapter": "Chapter 1.2 | 容器与他者",
+      "block_id": "doxcnKmKvXmuK6R2lYsguUHb9bd",
+      "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnKmKvXmuK6R2lYsguUHb9bd",
+      "source_body_sha256": "7b82d2cd3a18e064f75556d6fd38cc5bffa53c040a3ed8bb6cf6b86fe2692206",
+      "body_read_this_round": true,
+      "also_in_system_round_19": false,
+      "also_in_three_lines_round_23": false,
+      "also_in_brand_capabilities_round_18": false
+    },
+    {
+      "title": "瓶子 Bottle",
+      "chapter": "Chapter 1.2 | 容器与他者",
+      "block_id": "doxcnFEaIHQuFBQVeWiCCM7lOwh",
+      "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnFEaIHQuFBQVeWiCCM7lOwh",
+      "source_body_sha256": "6d374b603c9c540273c9bb1c3ff60b04bf21f57284b59731d2c0edf1e869f649",
+      "body_read_this_round": true,
+      "also_in_system_round_19": false,
+      "also_in_three_lines_round_23": false,
+      "also_in_brand_capabilities_round_18": false
+    },
+    {
+      "title": "餐具 Tableware",
+      "chapter": "Chapter 1.2 | 容器与他者",
+      "block_id": "doxcnJV79go2pezA8tTui34IeVd",
+      "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnJV79go2pezA8tTui34IeVd",
+      "source_body_sha256": "f4932bfdff4c5084c97d65b39b885881a5b54d695966888952cc874204227ede",
+      "body_read_this_round": true,
+      "also_in_system_round_19": false,
+      "also_in_three_lines_round_23": false,
+      "also_in_brand_capabilities_round_18": false
+    },
+    {
+      "title": "集装箱 Shipping Container",
+      "chapter": "Chapter 1.2 | 容器与他者",
+      "block_id": "doxcn5VeMYqSnJF3EXBYuiBVKee",
+      "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcn5VeMYqSnJF3EXBYuiBVKee",
+      "source_body_sha256": "66f8064b7442fffd8a94fc0607c0b32167e96a14758df82da0f99e345272d3ee",
+      "body_read_this_round": true,
+      "also_in_system_round_19": false,
+      "also_in_three_lines_round_23": false,
+      "also_in_brand_capabilities_round_18": false
+    },
+    {
+      "title": "玻璃 Glass",
+      "chapter": "Chapter 1.4 | 遮蔽与裸露",
+      "block_id": "doxcnPyFfEboeNzAPbvGYLlP3vu",
+      "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnPyFfEboeNzAPbvGYLlP3vu",
+      "source_body_sha256": "1a4c315b7ecbc6df70f88adb2a7e795a071e23a9ca73a236a753dce0d03f4e5a",
+      "body_read_this_round": true,
+      "also_in_system_round_19": false,
+      "also_in_three_lines_round_23": false,
+      "also_in_brand_capabilities_round_18": false
+    },
+    {
+      "title": "纱帘 Sheer Curtain",
+      "chapter": "Chapter 1.4 | 遮蔽与裸露",
+      "block_id": "doxcnoYI1KIABs6nRstCqVSU2qT",
+      "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnoYI1KIABs6nRstCqVSU2qT",
+      "source_body_sha256": "8de580145a0d2caa7f474da345d9f1d4764cc5af1fad7ca93be4fed9b0a0377e",
+      "body_read_this_round": true,
+      "also_in_system_round_19": false,
+      "also_in_three_lines_round_23": false,
+      "also_in_brand_capabilities_round_18": false
+    },
+    {
+      "title": "百叶窗 Blinds",
+      "chapter": "Chapter 1.4 | 遮蔽与裸露",
+      "block_id": "doxcnEMknscZS1Fsfe9feoGx8mP",
+      "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnEMknscZS1Fsfe9feoGx8mP",
+      "source_body_sha256": "559381bdcd14bee4eb384918be20bc1ed04b1fd5664e934912e8402218d2d619",
+      "body_read_this_round": true,
+      "also_in_system_round_19": false,
+      "also_in_three_lines_round_23": false,
+      "also_in_brand_capabilities_round_18": false
+    },
+    {
+      "title": "化妆品 Cosmetics",
+      "chapter": "Chapter 3.4 | 遮蔽与拟像",
+      "block_id": "doxcnr4gwQIaulG9byeZrE6HWkc",
+      "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnr4gwQIaulG9byeZrE6HWkc",
+      "source_body_sha256": "6358c64fbdc92761a94c079c0b94f0a9ade419023b506d42a07051f9929d419d",
+      "body_read_this_round": true,
+      "also_in_system_round_19": false,
+      "also_in_three_lines_round_23": false,
+      "also_in_brand_capabilities_round_18": false
+    },
+    {
+      "title": "假发 Wig",
+      "chapter": "Chapter 3.4 | 遮蔽与拟像",
+      "block_id": "doxcnZEG597cTT3W2sSqiHNurwg",
+      "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnZEG597cTT3W2sSqiHNurwg",
+      "source_body_sha256": "26a79ba0bebd80ea27aeee4e2205b54cceb437ff39fed55a667a151d4fe84740",
+      "body_read_this_round": true,
+      "also_in_system_round_19": false,
+      "also_in_three_lines_round_23": false,
+      "also_in_brand_capabilities_round_18": false
+    },
+    {
+      "title": "假人dummy",
+      "chapter": "Chapter 3.4 | 遮蔽与拟像",
+      "block_id": "doxcnC4AyIJCQvqlb7vHHpL5vec",
+      "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnC4AyIJCQvqlb7vHHpL5vec",
+      "source_body_sha256": "ce2844e99865992a7a0f0780a47baded5e4e9bf6078ba7b12d1223ee67b25230",
+      "body_read_this_round": true,
+      "also_in_system_round_19": false,
+      "also_in_three_lines_round_23": false,
+      "also_in_brand_capabilities_round_18": false
+    },
+    {
+      "title": "棱镜 Prism",
+      "chapter": "Chapter 3.5 | 感知与媒介",
+      "block_id": "doxcnDSRqccyqgbw4Re1RmfULfb",
+      "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnDSRqccyqgbw4Re1RmfULfb",
+      "source_body_sha256": "f4e2bd2d5ff7b9ae6cfdb5984eb30917ab93541775ff0623775b28060d722124",
+      "body_read_this_round": true,
+      "also_in_system_round_19": false,
+      "also_in_three_lines_round_23": false,
+      "also_in_brand_capabilities_round_18": false
+    },
+    {
+      "title": "万花筒 Kaleidoscope",
+      "chapter": "Chapter 3.5 | 感知与媒介",
+      "block_id": "doxcnHRb4CP55UohkaiqiA2vSsg",
+      "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnHRb4CP55UohkaiqiA2vSsg",
+      "source_body_sha256": "108a7d19a7470e2e399804d34a6d66b47aeb43604c54ef38137178233f34670a",
+      "body_read_this_round": true,
+      "also_in_system_round_19": false,
+      "also_in_three_lines_round_23": false,
+      "also_in_brand_capabilities_round_18": false
+    },
+    {
+      "title": "水面倒影 Water Reflection",
+      "chapter": "Chapter 3.5 | 感知与媒介",
+      "block_id": "doxcnbEBBQGJPxeKdpO8cwBEkud",
+      "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnbEBBQGJPxeKdpO8cwBEkud",
+      "source_body_sha256": "9127f0f5291612a3b616559847d7b7aba1e6902191a5e78481f0b203195c868b",
+      "body_read_this_round": true,
+      "also_in_system_round_19": false,
+      "also_in_three_lines_round_23": false,
+      "also_in_brand_capabilities_round_18": false
+    },
+    {
+      "title": "日历 Calendar",
+      "chapter": "Chapter 2.1 | 不可逆过程",
+      "block_id": "doxcnuaJSmE5cmV2ECRt2zm8Sth",
+      "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnuaJSmE5cmV2ECRt2zm8Sth",
+      "source_body_sha256": "96c0d7aaa5aeb60c905a9b02c872cb12cc54b1c8dc1ccdafe03a88a79be3f839",
+      "body_read_this_round": true,
+      "also_in_system_round_19": false,
+      "also_in_three_lines_round_23": false,
+      "also_in_brand_capabilities_round_18": false
+    },
+    {
+      "title": "面具 Mask",
+      "chapter": "Chapter 3.4 | 遮蔽与拟像",
+      "block_id": "doxcn2kMOQ5o1qEKSTOMJwAsnsg",
+      "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcn2kMOQ5o1qEKSTOMJwAsnsg",
+      "source_body_sha256": "d030c5e035a1e8f1ac00df671a35ec85bac2f272ddf614bf3f8e35980ddd65b1",
+      "body_read_this_round": true,
+      "also_in_system_round_19": true,
+      "also_in_three_lines_round_23": false,
+      "also_in_brand_capabilities_round_18": false
+    },
+    {
+      "title": "镜子 Mirror",
+      "chapter": "Chapter 3.5 | 感知与媒介",
+      "block_id": "doxcnvqLfPEtPkc7YuTqlIPbjsd",
+      "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnvqLfPEtPkc7YuTqlIPbjsd",
+      "source_body_sha256": "77edda5790f4c41a330afb964b5718c810aad286b55025579f1a56e0f3a31e23",
+      "body_read_this_round": true,
+      "also_in_system_round_19": true,
+      "also_in_three_lines_round_23": false,
+      "also_in_brand_capabilities_round_18": false
+    }
+  ],
+  "primary_checks": [
+    {
+      "name": "Coca-Cola contour bottle history",
+      "url": "https://www.coca-colacompany.com/about-us/history/the-history-of-the-coca-cola-contour-bottle",
+      "scope": "品牌方历史文字中的区分任务、触觉与残片识别要求；未作历史受众研究独立复核",
+      "adoption": "评价目标可以转为具体困难条件；不泛化为所有品牌的通用测试"
+    },
+    {
+      "name": "Rirkrit Tiravanija untitled (free/still)",
+      "url": "https://www.moma.org/collection/works/147206?art_term_slug=contemporary-art&sov_referrer=art_term",
+      "scope": "MoMA文字中的烹饪、食物提供、参与及不同呈现方式",
+      "adoption": "从物件主题走到相遇与行动机制；不据此证明本项目共餐活动效果"
+    },
+    {
+      "name": "Janine Antoni Loving Care",
+      "url": "https://www.janineantoni.net/loving-care/",
+      "scope": "艺术家文字中的头发、染发剂、拖地与观众空间关系",
+      "adoption": "原文假发词条可作主题关联；本作使用艺术家自己的头发，不据此证明假发拖地的实现"
+    }
+  ]
+}

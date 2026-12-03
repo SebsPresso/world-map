@@ -1,0 +1,2496 @@
+{
+  "read_date": "2026-10-15",
+  "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc",
+  "document_id": "RZdQd9RAKoCRcnxIVS1cJO52nge",
+  "revision_id": 5,
+  "content_sha256": "c71e3d06630da7629188673165e47b735775bca8b96782d7df4dc54c7b73c4a6",
+  "scope": {
+    "tools_read": 6,
+    "chapter_introductions_read": 16,
+    "h3_headings": 170,
+    "group_headings": 4,
+    "entry_indexes_browsed": 166,
+    "entry_bodies_read_this_round": 19,
+    "original_images_visually_reviewed": false,
+    "theory_attributions_verified_comprehensively": false
+  },
+  "body_hash_definition": "SHA-256 of UTF-8 lines after each h3 and before next h3 or h2, excluding the h3 line; maintains cache extraction identity only",
+  "chapters": [
+    {
+      "title": "Chapter 1.1 | 容纳与禁锢",
+      "block_id": "doxcnY7AGhx6eTYtlpzJkAr6xNg",
+      "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnY7AGhx6eTYtlpzJkAr6xNg",
+      "entries": [
+        {
+          "title": "房间/房子 Room/House",
+          "kind": "entry",
+          "block_id": "doxcnKRDLehdthEi5uyiw9Wz5qd",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnKRDLehdthEi5uyiw9Wz5qd",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "空间属性",
+            "时间属性",
+            "边界流动属性"
+          ],
+          "source_body_sha256": "aa7b55cc4250127969308107eccdb185ea366f12ea27168878f2ee6e60dedd95"
+        },
+        {
+          "title": "墙 Wall",
+          "kind": "entry",
+          "block_id": "doxcnaeott9cGxVRpmDbYl2PV6e",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnaeott9cGxVRpmDbYl2PV6e",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "光影遮蔽属性",
+            "结构承载属性",
+            "分隔属性"
+          ],
+          "source_body_sha256": "d9680477624b9a95e519b0de4ac7f16cad2f77cb77385bc4307d862f9d3dc839"
+        },
+        {
+          "title": "天花板 Ceiling",
+          "kind": "entry",
+          "block_id": "doxcnyYxQUsQW6QBWuU5mfPyy6U",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnyYxQUsQW6QBWuU5mfPyy6U",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "视觉终止属性",
+            "隔绝与遮蔽的双重属性"
+          ],
+          "source_body_sha256": "5068779abfa81872b207d669614f4c9848f29113860aba87a853a988fcde1fee"
+        },
+        {
+          "title": "床 Bed",
+          "kind": "entry",
+          "block_id": "doxcnbMugo38BaBeW3cJj0i6fko",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnbMugo38BaBeW3cJj0i6fko",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "空间属性",
+            "时间与不可逆属性",
+            "功能属性"
+          ],
+          "source_body_sha256": "f5a82a3fbb09af78235c4b27b98a4cb7726d0f37f67cc049aac9cb91a7a09226"
+        },
+        {
+          "title": "枕头 Pillow",
+          "kind": "entry",
+          "block_id": "doxcn0DxUv45lh2tcWF5UJ4ZnAe",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcn0DxUv45lh2tcWF5UJ4ZnAe",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "形态属性",
+            "时间属性",
+            "空间属性"
+          ],
+          "source_body_sha256": "953388f23a99d9d2691ace669c20079e192b027d23d2edf18d155e36bfb610fd"
+        },
+        {
+          "title": "椅子 Chair",
+          "kind": "entry",
+          "block_id": "doxcndx3puoo6rFbASolCrlAasd",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcndx3puoo6rFbASolCrlAasd",
+          "index_browsed": true,
+          "body_read_this_round": true,
+          "attribute_headings": [
+            "结构功能属性",
+            "空间社交属性",
+            "缺席属性"
+          ],
+          "source_body_sha256": "b0ef302a28911ab6ecce7f9866f5a185f0588a73245f7744d639b358aca39b3f"
+        },
+        {
+          "title": "沙发 Sofa",
+          "kind": "entry",
+          "block_id": "doxcnF0BnSoXEhsumdtCNQYUWqh",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnF0BnSoXEhsumdtCNQYUWqh",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "身体承托属性",
+            "私密领地属性",
+            "损耗属性"
+          ],
+          "source_body_sha256": "391df9f318b9fed20a4fc1f1bf743fc3023a5774cbb1622a7888c054d7edbc5d"
+        },
+        {
+          "title": "书桌 Desk",
+          "kind": "entry",
+          "block_id": "doxcnngwyckdlakiwuu3CWFfuab",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnngwyckdlakiwuu3CWFfuab",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "承载属性",
+            "磨损属性",
+            "场景绑定属性"
+          ],
+          "source_body_sha256": "3e295e7bb5c13d23c9c7b4c9018b49488f905ef0fed767db7c28da1d44efd567"
+        },
+        {
+          "title": "餐桌 Dining Table",
+          "kind": "entry",
+          "block_id": "doxcnj7rCKc1iqTIIpGtBXmCKqd",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnj7rCKc1iqTIIpGtBXmCKqd",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "围合秩序属性",
+            "承载属性",
+            "分割属性"
+          ],
+          "source_body_sha256": "71eb60817876ebc55f0cd4aca7c172b3ccff7c4732e5b69e6bab7385cc539ecf"
+        },
+        {
+          "title": "空调 Air Conditioner",
+          "kind": "entry",
+          "block_id": "doxcnUukHeCJdsb7OQbUksACx9d",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnUukHeCJdsb7OQbUksACx9d",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "体感管理属性",
+            "气候属性"
+          ],
+          "source_body_sha256": "e0ccecbadf348a0c348f9a0a5f09dca0beecf095b23139583b9ad2eacb61f81f"
+        },
+        {
+          "title": "灯具 Lamp",
+          "kind": "entry",
+          "block_id": "doxcnbkToSavZfauDmQ4cZGeD0g",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnbkToSavZfauDmQ4cZGeD0g",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "发光属性",
+            "遮蔽属性",
+            "调节属性"
+          ],
+          "source_body_sha256": "ae26bd1a2eaadc880ea00bd4a82c8feea4038b47f64815c90123b19df304c6d9"
+        }
+      ]
+    },
+    {
+      "title": "Chapter 1.2 | 容器与他者",
+      "block_id": "doxcnwkUFuqRTUl3GtqqYGscqph",
+      "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnwkUFuqRTUl3GtqqYGscqph",
+      "entries": [
+        {
+          "title": "信封 Envelope",
+          "kind": "entry",
+          "block_id": "doxcnnR2aK9OAxngKc3lVEP6r5w",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnnR2aK9OAxngKc3lVEP6r5w",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "隐私保护属性",
+            "中转属性",
+            "意图物化为地址属性"
+          ],
+          "source_body_sha256": "e50d966ddc222a266040b461fdac9cb40ea3216fbb197099dde08f03ead087c5"
+        },
+        {
+          "title": "餐具 Tableware",
+          "kind": "entry",
+          "block_id": "doxcnJV79go2pezA8tTui34IeVd",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnJV79go2pezA8tTui34IeVd",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "驯化属性",
+            "阶级符码属性",
+            "危险属性"
+          ],
+          "source_body_sha256": "f4932bfdff4c5084c97d65b39b885881a5b54d695966888952cc874204227ede"
+        },
+        {
+          "title": "盒子 Box",
+          "kind": "entry",
+          "block_id": "doxcntVDdheICTLnNEHzqTGw4Tb",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcntVDdheICTLnNEHzqTGw4Tb",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "秩序属性",
+            "神秘属性",
+            "仪式属性"
+          ],
+          "source_body_sha256": "fa145123081e6d476d12feb1c06acca5732687fc4040fe742bd0d677c2e60484"
+        },
+        {
+          "title": "杯子 Cup",
+          "kind": "entry",
+          "block_id": "doxcnKmKvXmuK6R2lYsguUHb9bd",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnKmKvXmuK6R2lYsguUHb9bd",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "形态属性",
+            "容纳属性"
+          ],
+          "source_body_sha256": "7b82d2cd3a18e064f75556d6fd38cc5bffa53c040a3ed8bb6cf6b86fe2692206"
+        },
+        {
+          "title": "瓶子 Bottle",
+          "kind": "entry",
+          "block_id": "doxcnFEaIHQuFBQVeWiCCM7lOwh",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnFEaIHQuFBQVeWiCCM7lOwh",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "边界管理属性",
+            "传播与携带属性",
+            "身份标记属性"
+          ],
+          "source_body_sha256": "6d374b603c9c540273c9bb1c3ff60b04bf21f57284b59731d2c0edf1e869f649"
+        },
+        {
+          "title": "抽屉 Drawer",
+          "kind": "entry",
+          "block_id": "doxcnyTTEMOauYHB2mVMm3hp6ec",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnyTTEMOauYHB2mVMm3hp6ec",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "遮挡属性",
+            "分层收纳属性",
+            "抽拉行程的限制属性"
+          ],
+          "source_body_sha256": "506470859cb88e5257306592d3be56adef691ab6d26af8bed6ee5b3023bed48b"
+        },
+        {
+          "title": "衣柜 Wardrobe",
+          "kind": "entry",
+          "block_id": "doxcn2UOfWKHghUnDTPg4V6ylgd",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcn2UOfWKHghUnDTPg4V6ylgd",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "身份储藏属性",
+            "气味存档属性",
+            "隐藏功能属性"
+          ],
+          "source_body_sha256": "5efaaa8e11040832c70e51318b368a8f26dc0e3adbdfd47791f2a3af59f7cdcb"
+        },
+        {
+          "title": "马桶 toilet",
+          "kind": "entry",
+          "block_id": "doxcny9cGTu8uOJy4U4zgqjBQ1f",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcny9cGTu8uOJy4U4zgqjBQ1f",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "私密属性",
+            "污秽消解属性",
+            "日常隐形驯化属性"
+          ],
+          "source_body_sha256": "72f9466fc81f7d9bb4301a5e20e9bb31e6bd78bdddd73ce6e252e4a80f8cc9e1"
+        },
+        {
+          "title": "冰箱 Refrigerator",
+          "kind": "entry",
+          "block_id": "doxcnLXZZvTNGAC77MNiStd7wAS",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnLXZZvTNGAC77MNiStd7wAS",
+          "index_browsed": true,
+          "body_read_this_round": true,
+          "attribute_headings": [
+            "保鲜属性",
+            "封闭私密属性",
+            "分层属性"
+          ],
+          "source_body_sha256": "5ef5031e6067120bbb2ae3da4cad740e77ebecb56409ddcca771cefb1ddb0947"
+        },
+        {
+          "title": "集装箱 Shipping Container",
+          "kind": "entry",
+          "block_id": "doxcn5VeMYqSnJF3EXBYuiBVKee",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcn5VeMYqSnJF3EXBYuiBVKee",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "标准化属性",
+            "不可见流通属性"
+          ],
+          "source_body_sha256": "66f8064b7442fffd8a94fc0607c0b32167e96a14758df82da0f99e345272d3ee"
+        }
+      ]
+    },
+    {
+      "title": "Chapter 1.3 | 边界与越界",
+      "block_id": "doxcneSJ5bKoPCBDMWUu6u8yhzb",
+      "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcneSJ5bKoPCBDMWUu6u8yhzb",
+      "entries": [
+        {
+          "title": "门 Door",
+          "kind": "entry",
+          "block_id": "doxcnlC9Zp1KgCn6X95Z0I4dJDe",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnlC9Zp1KgCn6X95Z0I4dJDe",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "边界属性",
+            "过渡属性",
+            "通行管控属性"
+          ],
+          "source_body_sha256": "e64642a2341df149f1e29e37d55db71cd99db070e1485dee6320f28060955d21"
+        },
+        {
+          "title": "窗 Window",
+          "kind": "entry",
+          "block_id": "doxcnHKLbbyVQU3BOqmoQszkodh",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnHKLbbyVQU3BOqmoQszkodh",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "视野筛选属性",
+            "隔绝属性",
+            "过渡属性"
+          ],
+          "source_body_sha256": "3f5c0196977a90b725dac6704e0db2c784a3aa4c2dbcda35e4410fd476d640a9"
+        },
+        {
+          "title": "钥匙 Key",
+          "kind": "entry",
+          "block_id": "doxcniOi8X246jrbNBw4FU4cBFc",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcniOi8X246jrbNBw4FU4cBFc",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "配对属性",
+            "开启属性",
+            "便携携带属性"
+          ],
+          "source_body_sha256": "acbd4de47887cb47483d095627c0a728a08999a934e3754d6390435dc1e4afdc"
+        },
+        {
+          "title": "锁 Lock",
+          "kind": "entry",
+          "block_id": "doxcnIsWa1XL5QPR8HoXfQ6H4Xc",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnIsWa1XL5QPR8HoXfQ6H4Xc",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "权限机制属性",
+            "保护边界属性"
+          ],
+          "source_body_sha256": "32704e91dc16f152a3b8efda81b8ebf78fba8e62570e9a71c7eb57a876384a5f"
+        },
+        {
+          "title": "桥 Beidge",
+          "kind": "entry",
+          "block_id": "doxcnNzOhnLdFzchEVNvceEtO0d",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnNzOhnLdFzchEVNvceEtO0d",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "连接属性",
+            "荷载限定属性",
+            "痕迹属性"
+          ],
+          "source_body_sha256": "e78134338fa49c6fcc86f5927eff18350da33d26a804754c8603825a8f9f170f"
+        },
+        {
+          "title": "台阶 Steps",
+          "kind": "entry",
+          "block_id": "doxcnhxz2QcxjcMTVtyOXo0J9gf",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnhxz2QcxjcMTVtyOXo0J9gf",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "层级属性",
+            "过渡属性",
+            "通行引导属性"
+          ],
+          "source_body_sha256": "d0dd013ce1d7aff82a32cac76257fe14662b0f4a96e76c18ce37aa3166677522"
+        },
+        {
+          "title": "路牌 Road sign",
+          "kind": "entry",
+          "block_id": "doxcnyr44DfVqQPBgIzLdcVtQzh",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnyr44DfVqQPBgIzLdcVtQzh",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "指令规训属性",
+            "日常隐形属性",
+            "标准符号属性"
+          ],
+          "source_body_sha256": "e054b1107ee9c20839cd3d5cab0833e62802fdb40f3b679eade0c06efa563e3a"
+        },
+        {
+          "title": "共享单车 Shared Bicycle",
+          "kind": "entry",
+          "block_id": "doxcnRbGOF1JblD4IHxgrTmwMsb",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnRbGOF1JblD4IHxgrTmwMsb",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "使用属性",
+            "锁属性",
+            "流动性属性"
+          ],
+          "source_body_sha256": "3a4c07ba60e56cd5738b3c92c57ecacdde08d71e9a5e197e40bc31b5c81c2daf"
+        },
+        {
+          "title": "电动车 Electric vehicle",
+          "kind": "entry",
+          "block_id": "doxcnUA2dwNliCyWP5g5mXsFaUf",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnUA2dwNliCyWP5g5mXsFaUf",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "流动属性",
+            "续航束缚属性",
+            "废弃残值属性"
+          ],
+          "source_body_sha256": "402a87937e472047f00460a033c58e6d3030fa5c0b91b8827478266cf2751a0d"
+        },
+        {
+          "title": "汽车 Car",
+          "kind": "entry",
+          "block_id": "doxcn58AxGaIiQmgDXUL3tmvp2g",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcn58AxGaIiQmgDXUL3tmvp2g",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "包裹属性",
+            "驱动性属性",
+            "托管属性"
+          ],
+          "source_body_sha256": "14ef516477966d8f6e9928c7cbd26527ddbdf868309d04da99a52f9e2f3913c8"
+        },
+        {
+          "title": "地铁 Subway",
+          "kind": "entry",
+          "block_id": "doxcn06vojTrg8tjxO3TddHRhuc",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcn06vojTrg8tjxO3TddHRhuc",
+          "index_browsed": true,
+          "body_read_this_round": true,
+          "attribute_headings": [
+            "地下位移属性",
+            "拥挤临时共处属性",
+            "线路预设属性"
+          ],
+          "source_body_sha256": "f567ea0e5b7033776ff6971220f8b0a5233a058e7a64a08f21d6425a7034e2f5"
+        },
+        {
+          "title": "机场 Airport",
+          "kind": "entry",
+          "block_id": "doxcnndlPWrBnVkCzJMbyVO65Jf",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnndlPWrBnVkCzJMbyVO65Jf",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "悬置属性",
+            "身份筛查属性",
+            "节点属性"
+          ],
+          "source_body_sha256": "3ff06d10cfe16dd73530a56beaa0c95576f0cffef5750a2abbc63e0ab80b6b14"
+        },
+        {
+          "title": "船 Boat",
+          "kind": "entry",
+          "block_id": "doxcn0W9GTrWpcDXDOlN2r4hBhc",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcn0W9GTrWpcDXDOlN2r4hBhc",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "漂浮属性",
+            "封闭舱体属性",
+            "迁徙属性"
+          ],
+          "source_body_sha256": "0d0c3836958983ef520560564c16771f47a28b14963548520e9e3584991decc4"
+        },
+        {
+          "title": "传送带 Conveyor Belt",
+          "kind": "entry",
+          "block_id": "doxcn2l3pYBbEDfMvUneROClQ5t",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcn2l3pYBbEDfMvUneROClQ5t",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "连续属性",
+            "等速运输属性",
+            "分拣等待属性"
+          ],
+          "source_body_sha256": "8e767a3f4bd8dbc3a7ab5d35668b81c4b355f9338eb56f59d18859a992dea149"
+        },
+        {
+          "title": "自动扶梯 Escalator",
+          "kind": "entry",
+          "block_id": "doxcnfAAlYIQmhK3v8qwhsYVGWh",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnfAAlYIQmhK3v8qwhsYVGWh",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "移动阶梯属性",
+            "扶手同步属性",
+            "等待属性"
+          ],
+          "source_body_sha256": "d2e44308ba1d119ccdef8d33cca52df6cdcd1748f1409f512a5077b92f18c60c"
+        },
+        {
+          "title": "灯塔 lighthouse",
+          "kind": "entry",
+          "block_id": "doxcnGadIgrfTQxcwjqZ48h4TQf",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnGadIgrfTQxcwjqZ48h4TQf",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "定向指引属性",
+            "孤立属性",
+            "周期明暗属性"
+          ],
+          "source_body_sha256": "31f22b0c962a5f7d598c8761576f76a8197f3fd5e585a6e1901e0a92dd7f14aa"
+        },
+        {
+          "title": "信号铁塔 Signal tower",
+          "kind": "entry",
+          "block_id": "doxcnhS3BFkcgNWOCpG4p76tukb",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnhS3BFkcgNWOCpG4p76tukb",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "全域覆盖属性",
+            "地标属性",
+            "隐形在场属性"
+          ],
+          "source_body_sha256": "4af5363bf4202da4a7e3c3cf783d9feb86cdb23574768b4e23f1f3d7fd42c751"
+        }
+      ]
+    },
+    {
+      "title": "Chapter 1.4 | 遮蔽与裸露",
+      "block_id": "doxcnCpr3NfN3sjunBu5kQWqetb",
+      "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnCpr3NfN3sjunBu5kQWqetb",
+      "entries": [
+        {
+          "title": "玻璃 Glass",
+          "kind": "entry",
+          "block_id": "doxcnPyFfEboeNzAPbvGYLlP3vu",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnPyFfEboeNzAPbvGYLlP3vu",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "透明属性",
+            "易碎属性",
+            "熔融可塑属性"
+          ],
+          "source_body_sha256": "1a4c315b7ecbc6df70f88adb2a7e795a071e23a9ca73a236a753dce0d03f4e5a"
+        },
+        {
+          "title": "幕布 Curtain",
+          "kind": "entry",
+          "block_id": "doxcnGEjAYYnLmyINI5I8EUwcih",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnGEjAYYnLmyINI5I8EUwcih",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "二元遮蔽 / 呈现属性",
+            "承载属性",
+            "分割属性"
+          ],
+          "source_body_sha256": "b8bb875dee40e576ddc69c10f14cb4cb58281b8933d51e2b000f27a0f24dc264"
+        },
+        {
+          "title": "纱帘 Sheer Curtain",
+          "kind": "entry",
+          "block_id": "doxcnoYI1KIABs6nRstCqVSU2qT",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnoYI1KIABs6nRstCqVSU2qT",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "透光属性",
+            "若隐若现属性",
+            "风动属性"
+          ],
+          "source_body_sha256": "8de580145a0d2caa7f474da345d9f1d4764cc5af1fad7ca93be4fed9b0a0377e"
+        },
+        {
+          "title": "屏风 Screen",
+          "kind": "entry",
+          "block_id": "doxcnpJ0Z58cgYmtyDMha8b3yOe",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnpJ0Z58cgYmtyDMha8b3yOe",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "分隔属性",
+            "半透遮蔽属性",
+            "折叠属性"
+          ],
+          "source_body_sha256": "86510ee284f2ed98854c23c7767395aff2b3245fb9be6ff4044450fc77bfb13f"
+        },
+        {
+          "title": "百叶窗 Blinds",
+          "kind": "entry",
+          "block_id": "doxcnEMknscZS1Fsfe9feoGx8mP",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnEMknscZS1Fsfe9feoGx8mP",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "调节属性",
+            "光影分割属性",
+            "重复属性"
+          ],
+          "source_body_sha256": "559381bdcd14bee4eb384918be20bc1ed04b1fd5664e934912e8402218d2d619"
+        },
+        {
+          "title": "伞 Umbrella",
+          "kind": "entry",
+          "block_id": "doxcnAB9dwbyd5JXiuHTZJNn24e",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnAB9dwbyd5JXiuHTZJNn24e",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "专属遮蔽属性",
+            "开合属性",
+            "骨架支撑属性"
+          ],
+          "source_body_sha256": "43ed7e774cc9002e67cbf2bfd08374a2ffd19f632e5d6ebf4eb84628d0ac9751"
+        },
+        {
+          "title": "折扇 Folding fan",
+          "kind": "entry",
+          "block_id": "doxcnWe9Owzwq3fFEbNeAlcjtbm",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnWe9Owzwq3fFEbNeAlcjtbm",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "收展切换属性",
+            "半遮半掩属性",
+            "文化属性"
+          ],
+          "source_body_sha256": "791e417e97a76de6f2bdaa8b0ac1f2962142d8df3d48ace89c763b1413f77f5f"
+        },
+        {
+          "title": "监控 Surveillance",
+          "kind": "entry",
+          "block_id": "doxcncOy9rmUJ5McORGC9t5mCBy",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcncOy9rmUJ5McORGC9t5mCBy",
+          "index_browsed": true,
+          "body_read_this_round": true,
+          "attribute_headings": [
+            "视线悬挂属性",
+            "自动化记录属性",
+            "盲点属性",
+            "证据化储存属性"
+          ],
+          "source_body_sha256": "fcbb6d1917cf95d74c35650aa8142616a41b995d85ed92a6f3faa2b3a710e4b1"
+        }
+      ]
+    },
+    {
+      "title": "Chapter 1.5 | 栖居状态",
+      "block_id": "doxcnNRTRMkVIhgBcuNHQ9zvczb",
+      "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnNRTRMkVIhgBcuNHQ9zvczb",
+      "entries": [
+        {
+          "title": "帐篷 Tent",
+          "kind": "entry",
+          "block_id": "doxcnKJHhzF775vjYa6G0hmhVkc",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnKJHhzF775vjYa6G0hmhVkc",
+          "index_browsed": true,
+          "body_read_this_round": true,
+          "attribute_headings": [
+            "临时属性",
+            "遮蔽属性",
+            "便携属性"
+          ],
+          "source_body_sha256": "b77d7f7e49af9a0dd57cf7fd644f40a1aa89102c2a3728c908bf93e34314de3e"
+        },
+        {
+          "title": "行礼箱 Suitcase",
+          "kind": "entry",
+          "block_id": "doxcnpm5b9LH4m8thzI7ZViV4ch",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnpm5b9LH4m8thzI7ZViV4ch",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "便携属性",
+            "分层收纳属性",
+            "磨损属性"
+          ],
+          "source_body_sha256": "923d5070ebdf02a6421eaee3e8fb9f1e8ce4fa46c9a23d34fa46fee9de5f0138"
+        },
+        {
+          "title": "包包 Bag",
+          "kind": "entry",
+          "block_id": "doxcnyDv7WGnsOn4RdDVFC9hLyg",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnyDv7WGnsOn4RdDVFC9hLyg",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "收纳属性",
+            "随身依附属性",
+            "形变属性"
+          ],
+          "source_body_sha256": "c11d6c56b0dbc1b6853f85a616c1cdc0215c2f5185208e54da701638e9ca7bc2"
+        },
+        {
+          "title": "口袋 Pocket",
+          "kind": "entry",
+          "block_id": "doxcngRZ0NJ13xbkYk8eLDvTzIe",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcngRZ0NJ13xbkYk8eLDvTzIe",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "隐藏属性",
+            "承载属性",
+            "边界属性"
+          ],
+          "source_body_sha256": "2f9e671c09bbdba09f5d84ca6d782eaf764dad477ad3fadc00bc353ec7128d76"
+        }
+      ]
+    },
+    {
+      "title": "Chapter 2.1 | 不可逆过程",
+      "block_id": "doxcnLXkm26tUoCaV4x5M4KZMyb",
+      "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnLXkm26tUoCaV4x5M4KZMyb",
+      "entries": [
+        {
+          "title": "日历 Calendar",
+          "kind": "entry",
+          "block_id": "doxcnuaJSmE5cmV2ECRt2zm8Sth",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnuaJSmE5cmV2ECRt2zm8Sth",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "撕页不可逆属性",
+            "线性时序规训属性",
+            "空白属性"
+          ],
+          "source_body_sha256": "96c0d7aaa5aeb60c905a9b02c872cb12cc54b1c8dc1ccdafe03a88a79be3f839"
+        },
+        {
+          "title": "肥皂 Soap",
+          "kind": "entry",
+          "block_id": "doxcnWdGsXfHYlo1fc1fgHR5tqb",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnWdGsXfHYlo1fc1fgHR5tqb",
+          "index_browsed": true,
+          "body_read_this_round": true,
+          "attribute_headings": [
+            "溶解属性",
+            "清洁属性",
+            "泡沫属性"
+          ],
+          "source_body_sha256": "9f63a9888df64952fe81ad82ee16a852249a572c291adc1cb7add716c25c2742"
+        },
+        {
+          "title": "泡沫 Foam",
+          "kind": "entry",
+          "block_id": "doxcnERpACwAZghTw4O6WCkptdg",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnERpACwAZghTw4O6WCkptdg",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "膜属性",
+            "破裂属性",
+            "虹彩属性"
+          ],
+          "source_body_sha256": "7a689dd34640ad3ac7c6645fe14e07aa43e34ee18af4a8717b8c34f8050a06e2"
+        },
+        {
+          "title": "蜡烛 Candle",
+          "kind": "entry",
+          "block_id": "doxcnjlQ6jV8UdyqxpG8eQXAOhc",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnjlQ6jV8UdyqxpG8eQXAOhc",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "燃烧不可逆属性",
+            "温变可塑属性",
+            "临时属性"
+          ],
+          "source_body_sha256": "a49f314c4694190ec9e9bfc9fba7bc68d7cd76b5b933fea995a0fe8e5107e0b5"
+        },
+        {
+          "title": "火柴 Match",
+          "kind": "entry",
+          "block_id": "doxcnIWjeYVxr0lMKT1o25afzVb",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnIWjeYVxr0lMKT1o25afzVb",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "瞬间属性",
+            "牺牲属性",
+            "触发偶然属性"
+          ],
+          "source_body_sha256": "df4d8c27aa37d216a44a46683a3d3b820f23bd52b9d8e0d6b14a1caf62920b85"
+        },
+        {
+          "title": "冰块 Ice Cube",
+          "kind": "entry",
+          "block_id": "doxcnQ0IFU4VHyO2P1fFE7pQF9d",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnQ0IFU4VHyO2P1fFE7pQF9d",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "相变属性",
+            "透明属性",
+            "短暂属性"
+          ],
+          "source_body_sha256": "788f062ab098f636659768946dab58666a674852e5982156c328391e17372804"
+        },
+        {
+          "title": "食物：",
+          "kind": "group",
+          "block_id": "doxcnaQYevOxLC82khXrsnrH5c8",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnaQYevOxLC82khXrsnrH5c8",
+          "index_browsed": false,
+          "body_read_this_round": false,
+          "attribute_headings": [],
+          "source_body_sha256": "24f11a217268963cb8ffda2261a7cc4afed627d50c662c27be4345ff35e5519a"
+        },
+        {
+          "title": "鸡蛋 Egg",
+          "kind": "entry",
+          "block_id": "doxcnBTQTPZSag0EcM1eGx2xzbh",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnBTQTPZSag0EcM1eGx2xzbh",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "密闭孕育属性",
+            "脆薄属性",
+            "潜能分化属性"
+          ],
+          "source_body_sha256": "e27f5cc0a2469646d895f40f52c69f061fe652d3f5126eeae5eb17d713713c22"
+        },
+        {
+          "title": "冰淇淋 Ice cream",
+          "kind": "entry",
+          "block_id": "doxcnT6bEkQC1tzBKCNWrS8ae0b",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnT6bEkQC1tzBKCNWrS8ae0b",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "不可逆融化属性",
+            "甜感代偿属性",
+            "社交符号属性"
+          ],
+          "source_body_sha256": "e1b2a7f6694e17dfbb594fb857d5cb2de3dc97a8306a7dfbe5c54e447e7589e4"
+        },
+        {
+          "title": "面条 Noodle",
+          "kind": "entry",
+          "block_id": "doxcn8ISY2L33rviIPOnMpnOyre",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcn8ISY2L33rviIPOnMpnOyre",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "缠绕交叠属性",
+            "可塑属性",
+            "烟火属性"
+          ],
+          "source_body_sha256": "3888a839cef798aa2a6f6d4ad9531a7a45b5be18911cf9657e87bb28a41c1b0f"
+        },
+        {
+          "title": "米饭 Rice",
+          "kind": "entry",
+          "block_id": "doxcnyS9LqlCcMXQgK5xbbHUY0p",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnyS9LqlCcMXQgK5xbbHUY0p",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "日常生存属性",
+            "聚合离散属性",
+            "腐坏变质属性"
+          ],
+          "source_body_sha256": "b18e02cef412f755a403163e21eaef03e12716de702a1b55b09523aa85c29ca8"
+        },
+        {
+          "title": "水饺 Dumpling",
+          "kind": "entry",
+          "block_id": "doxcnh9bXhX3KXaFDQP5VYa7QId",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnh9bXhX3KXaFDQP5VYa7QId",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "包裹闭合属性",
+            "褶边痕迹属性",
+            "节俗情感载体属性"
+          ],
+          "source_body_sha256": "8003c0181ec5bd39834d7c20802e8dac4e0ad354098ec1fcf48fc57590453e7c"
+        },
+        {
+          "title": "零食 snack",
+          "kind": "entry",
+          "block_id": "doxcnyqICw2srz6bi0XoKOGrFZc",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnyqICw2srz6bi0XoKOGrFZc",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "即时情绪代偿属性",
+            "符号催眠属性",
+            "社交联结属性"
+          ],
+          "source_body_sha256": "e5e1b0895d575621953deb0197dde8fc94c268c3e54edd2c092f226032bc1849"
+        },
+        {
+          "title": "咖啡 Coffee",
+          "kind": "entry",
+          "block_id": "doxcnWddGwL69htP87Y6YJiN9Re",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnWddGwL69htP87Y6YJiN9Re",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "精力干预属性",
+            "废弃剩余属性",
+            "社交场景属性"
+          ],
+          "source_body_sha256": "522ade056a1a655c7b25c408de09d00b977f3403d1a732c7a0553c81cbddb263"
+        },
+        {
+          "title": "水果：",
+          "kind": "group",
+          "block_id": "doxcn0yCoAfzupU2wSvgwHYlwMe",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcn0yCoAfzupU2wSvgwHYlwMe",
+          "index_browsed": false,
+          "body_read_this_round": false,
+          "attribute_headings": [],
+          "source_body_sha256": "d1edd6674fb050940425e40dae16c98e6a9a1680caee1004e675d44d66865555"
+        },
+        {
+          "title": "苹果 Apple",
+          "kind": "entry",
+          "block_id": "doxcn2FS2fWuF27f8FchcQVXNyb",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcn2FS2fWuF27f8FchcQVXNyb",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "物理属性",
+            "人文典故属性",
+            "生命周期属性"
+          ],
+          "source_body_sha256": "019fae5a6b10310114ea9eb011533992215ad9cc4f3fc603d255b79e56e8f718"
+        },
+        {
+          "title": "梨子 Pear",
+          "kind": "entry",
+          "block_id": "doxcnPVHez7jKqpr1UevwOXyB2b",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnPVHez7jKqpr1UevwOXyB2b",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "形态属性",
+            "时间与不可逆属性",
+            "生命属性"
+          ],
+          "source_body_sha256": "ea98851643dc3841f0f3967da81946a2c1c045c5255e96f8035686d7ef6e4b9f"
+        },
+        {
+          "title": "石榴 Pomegranate",
+          "kind": "entry",
+          "block_id": "doxcnGDupV9dhAIL5hVLNq4dvpg",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnGDupV9dhAIL5hVLNq4dvpg",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "结构属性",
+            "生命属性",
+            "符号象征属性"
+          ],
+          "source_body_sha256": "fe64bde3af3a7cac869912485a6169b6c130f9413c0c712c2d137d99d2c61a0e"
+        },
+        {
+          "title": "香蕉 Banana",
+          "kind": "entry",
+          "block_id": "doxcnkcpFBjuRDhg0L85pxG68zf",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnkcpFBjuRDhg0L85pxG68zf",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "时间与不可逆属性",
+            "群体属性",
+            "符号象征属性"
+          ],
+          "source_body_sha256": "d27a4af4232f38bb502a90a35665265600a5bda0c2652f1723278dda78d8ed1a"
+        },
+        {
+          "title": "柠檬 Lemon",
+          "kind": "entry",
+          "block_id": "doxcnFnwmQ77uGlViX2rA8Sqmhe",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnFnwmQ77uGlViX2rA8Sqmhe",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "感官属性",
+            "保护属性",
+            "符号象征属性"
+          ],
+          "source_body_sha256": "0b3caf4f10d33c696d2ed15c03ef399dcfb5b04c5f97f26c301c56cc8d98bfec"
+        }
+      ]
+    },
+    {
+      "title": "Chapter 2.2 | 自然界转化",
+      "block_id": "doxcnrf6OWMdfI4lPngEbwXc3Xc",
+      "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnrf6OWMdfI4lPngEbwXc3Xc",
+      "entries": [
+        {
+          "title": "雨 Rain",
+          "kind": "entry",
+          "block_id": "doxcniOuz6BXOjIZaiefrDdxfKv",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcniOuz6BXOjIZaiefrDdxfKv",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "渗透属性",
+            "形态属性",
+            "净化属性"
+          ],
+          "source_body_sha256": "07c459d839c26aa54afe255c507db04e8509908df95b45bc994be76b73da2243"
+        },
+        {
+          "title": "河流 River",
+          "kind": "entry",
+          "block_id": "doxcnGpkHUup522PFlGF7CkOL5c",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnGpkHUup522PFlGF7CkOL5c",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "流动属性",
+            "空间生产属性",
+            "生态属性"
+          ],
+          "source_body_sha256": "26e432d95d3b638956e0e1f8390da3d3e99b37f3580c3f7848af8b412368dd0f"
+        },
+        {
+          "title": "泥土 Soil",
+          "kind": "entry",
+          "block_id": "doxcnjinohkii2CUkyx9h1Kb65g",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnjinohkii2CUkyx9h1Kb65g",
+          "index_browsed": true,
+          "body_read_this_round": true,
+          "attribute_headings": [
+            "循环属性",
+            "分层属性",
+            "根系依附属性"
+          ],
+          "source_body_sha256": "522cf5ed5c6d186a75d7abe53d57d5cc908fedb16af9a911faa05c3a70974ce4"
+        },
+        {
+          "title": "石头 Stone",
+          "kind": "entry",
+          "block_id": "doxcnnCAHCVjIQLhYBDLMq454Qb",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnnCAHCVjIQLhYBDLMq454Qb",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "耐蚀属性",
+            "坚硬沉默属性",
+            "堆叠平衡属性"
+          ],
+          "source_body_sha256": "09f18183639ac1cad33ae3cd4d164e07775de86c9955e8dcb806b89b6287a47f"
+        },
+        {
+          "title": "霉菌 Mold",
+          "kind": "entry",
+          "block_id": "doxcnu2w1ny7sWdSAei18aPSFpe",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnu2w1ny7sWdSAei18aPSFpe",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "二元共生属性",
+            "蔓延属性",
+            "色彩美学属性"
+          ],
+          "source_body_sha256": "bfb5c06692862e36b5404690b0a6f618c2a918621338f81772c1d428706df949"
+        },
+        {
+          "title": "雾气 Fog",
+          "kind": "entry",
+          "block_id": "doxcnkyV202aPiyfRzq0l0uw9Xg",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnkyV202aPiyfRzq0l0uw9Xg",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "边界消融属性",
+            "感官削弱属性",
+            "游移属性"
+          ],
+          "source_body_sha256": "05dd94369b2a974631605d832014e6dd1bdb0806766a60e02e82d6e0ee2ef5af"
+        },
+        {
+          "title": "云 Cloud",
+          "kind": "entry",
+          "block_id": "doxcnZwnzk48jO5Q75QohaUpdpb",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnZwnzk48jO5Q75QohaUpdpb",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "形态属性",
+            "飘浮属性",
+            "聚合属性"
+          ],
+          "source_body_sha256": "04dc4c80a02f43a143dc5e6710be75f77494b663a6beff0147f7290efd0919f4"
+        },
+        {
+          "title": "风 Wind",
+          "kind": "entry",
+          "block_id": "doxcnPiSbjGfJrc4txeFy8slRDb",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnPiSbjGfJrc4txeFy8slRDb",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "依物显形属性",
+            "流动属性",
+            "力量两极辩证属性"
+          ],
+          "source_body_sha256": "04d74489bda4dfb813b9b513cbd54ee24734002008c1c495e90a8a74c38bf6ae"
+        },
+        {
+          "title": "阳光 Sunlight",
+          "kind": "entry",
+          "block_id": "doxcnYZ8nAF3Jql5otlsbb7aFth",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnYZ8nAF3Jql5otlsbb7aFth",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "时序节律属性",
+            "明暗共生属性",
+            "穿透属性"
+          ],
+          "source_body_sha256": "107c3e47f940a2164cd6e9096fcba73a010d8e8feae663fed94205b4977c9b0a"
+        },
+        {
+          "title": "植物：",
+          "kind": "group",
+          "block_id": "doxcnlQNHWQEuiIb4D7pQKSYcib",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnlQNHWQEuiIb4D7pQKSYcib",
+          "index_browsed": false,
+          "body_read_this_round": false,
+          "attribute_headings": [],
+          "source_body_sha256": "e493a8538afd0c71b8772162db1acf1a1229c86e1e48b920cd019ddf953d2d90"
+        },
+        {
+          "title": "树 Tree",
+          "kind": "entry",
+          "block_id": "doxcnRbTtiNaJEUqfdeadDLTazc",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnRbTtiNaJEUqfdeadDLTazc",
+          "index_browsed": true,
+          "body_read_this_round": true,
+          "attribute_headings": [
+            "时间属性",
+            "根系网络属性",
+            "构造属性"
+          ],
+          "source_body_sha256": "b977646eae8984f27a06335e02164ad151855b6fec3469c64b4b507e7ccf82bb"
+        },
+        {
+          "title": "草 Grass",
+          "kind": "entry",
+          "block_id": "doxcn0HYd9EFGwySK26VCmhDnOg",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcn0HYd9EFGwySK26VCmhDnOg",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "循环属性",
+            "集群蔓延属性"
+          ],
+          "source_body_sha256": "78f1895c753d80f28dd882f2bb1ef210649da3308a3fac3c287ee2c38e6e4b58"
+        },
+        {
+          "title": "花 Flower",
+          "kind": "entry",
+          "block_id": "doxcnm2Yawe8FubhbHhkuqhxBqh",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnm2Yawe8FubhbHhkuqhxBqh",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "短暂属性",
+            "包裹属性",
+            "符号象征属性"
+          ],
+          "source_body_sha256": "40bf16eae99cccdc846493cb65a5433b03734f22211450064b30ddf2e53c7186"
+        },
+        {
+          "title": "竹子 Bamboo",
+          "kind": "entry",
+          "block_id": "doxcnwF4shcx1wmxSyJnij3gfkc",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnwF4shcx1wmxSyJnij3gfkc",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "通透属性",
+            "节段向上生长属性",
+            "柔韧属性"
+          ],
+          "source_body_sha256": "8a16cd20e58099a08f0c789e3ffa3ff5ae012e2d23e7152b7a1447c1a02207ff"
+        },
+        {
+          "title": "动物：",
+          "kind": "group",
+          "block_id": "doxcnlVJNcgxZz7es0tSV54Ghbd",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnlVJNcgxZz7es0tSV54Ghbd",
+          "index_browsed": false,
+          "body_read_this_round": false,
+          "attribute_headings": [],
+          "source_body_sha256": "0de5d50d1ef6a33e01ba8cd0618ea47a5e30c111ca345c9898b3d9d208ff26e5"
+        },
+        {
+          "title": "狗 Dog",
+          "kind": "entry",
+          "block_id": "doxcnvyXzcghbJQnjF5Js378qYb",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnvyXzcghbJQnjF5Js378qYb",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "驯化依附属性",
+            "忠诚属性",
+            "符号象征属性"
+          ],
+          "source_body_sha256": "bef9c3de80598c2263c261ec443b1e8ad6286f8173d806668214cba12e3f5ae5"
+        },
+        {
+          "title": "兔子 Rabbit",
+          "kind": "entry",
+          "block_id": "doxcnryj9lyx9fLmcYf5fdx5vxb",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnryj9lyx9fLmcYf5fdx5vxb",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "繁殖属性",
+            "脆弱属性",
+            "伪装属性"
+          ],
+          "source_body_sha256": "94b2e520226f63f9496336cad62a22fdade9606caea8d90571720dea4c2b77d0"
+        },
+        {
+          "title": "羊 Sheep",
+          "kind": "entry",
+          "block_id": "doxcnBeuX9Lkgudf9JbRcVyvi1d",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnBeuX9Lkgudf9JbRcVyvi1d",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "褪毛属性",
+            "反刍属性",
+            "群居属性"
+          ],
+          "source_body_sha256": "76474075bd2cf67d67d77bfcb0e6d9294696b1f7c7ce3a41326f92aed5710052"
+        },
+        {
+          "title": "马 Horse",
+          "kind": "entry",
+          "block_id": "doxcnS1NWsLVQwul6csYEEHgbnb",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnS1NWsLVQwul6csYEEHgbnb",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "蹄部再生属性",
+            "站立休眠属性",
+            "奔跑属性"
+          ],
+          "source_body_sha256": "993fa288183d5db643b707deecdb8292226dd04ebe9f46595ce3133b32996232"
+        },
+        {
+          "title": "鸟 Bird",
+          "kind": "entry",
+          "block_id": "doxcnWlzA03AUweiLyRz6ZiNhUg",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnWlzA03AUweiLyRz6ZiNhUg",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "飞行属性",
+            "跨纬度迁徙行为属性",
+            "声信号传递属性"
+          ],
+          "source_body_sha256": "67e748a6799e6b4b23d567dbbfbae2d3f2b794132a838042dfdd41fa55c844a0"
+        },
+        {
+          "title": "蛇 Snack",
+          "kind": "entry",
+          "block_id": "doxcnNlG8DJ4jn7nPJRYe7EKf7f",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnNlG8DJ4jn7nPJRYe7EKf7f",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "蜿蜒软态属性",
+            "二元符号属性"
+          ],
+          "source_body_sha256": "2bafd1745bf13dfdeae4c91e455bcdead7efe65a86c7e43017e097eebddbad76"
+        },
+        {
+          "title": "蜗牛Snail",
+          "kind": "entry",
+          "block_id": "doxcnvxWx4t5cnPQ61ctCJvWdJc",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnvxWx4t5cnPQ61ctCJvWdJc",
+          "index_browsed": true,
+          "body_read_this_round": true,
+          "attribute_headings": [
+            "庇护属性",
+            "慢速属性",
+            "雌雄同体属性"
+          ],
+          "source_body_sha256": "e3a94f9f4132378882cb21f36774c670510cb2f7d998104ba309840bbe68eafe"
+        },
+        {
+          "title": "鱼 Fish",
+          "kind": "entry",
+          "block_id": "doxcndD0qQGyfJxMb9dVtA7xY6g",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcndD0qQGyfJxMb9dVtA7xY6g",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "水生属性",
+            "鳞面反光的伪装属性",
+            "群游属性"
+          ],
+          "source_body_sha256": "b9b45a0350eb747467946150ca339f12307993cbd4831fea23f94cff84276516"
+        }
+      ]
+    },
+    {
+      "title": "Chapter 2.3 | 人工循环",
+      "block_id": "doxcnC7SeZk3XqqOz1aiAffNsHe",
+      "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnC7SeZk3XqqOz1aiAffNsHe",
+      "entries": [
+        {
+          "title": "钟表 Clock",
+          "kind": "entry",
+          "block_id": "doxcnwkD7UtqguGnIQ97GaCarVh",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnwkD7UtqguGnIQ97GaCarVh",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "分割属性",
+            "微小偏移属性",
+            "循环属性"
+          ],
+          "source_body_sha256": "172ddd05bd51eee3cdbea6f453b9018b7892c3a99b05d4f7ebb8740da655c5a2"
+        },
+        {
+          "title": "计数器 Counter",
+          "kind": "entry",
+          "block_id": "doxcnVJOTsYMm3ue5bzpHAkslfb",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnVJOTsYMm3ue5bzpHAkslfb",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "递变显示属性",
+            "单向累加不可逆属性",
+            "标准化属性"
+          ],
+          "source_body_sha256": "93be3375d334b97a463943084497268ee13042e6018c8ecedc0fb81e921b5c07"
+        },
+        {
+          "title": "沙漏 Hourglass",
+          "kind": "entry",
+          "block_id": "doxcndBBTpzSEmfpTittrJe0pge",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcndBBTpzSEmfpTittrJe0pge",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "流逝属性",
+            "瓶颈阻滞属性",
+            "重启属性"
+          ],
+          "source_body_sha256": "badc67e0aeeab0a1c8a3b19114aee5969c9baab0e92b7fa2659a93c50159f896"
+        },
+        {
+          "title": "卡牌 Playing Card",
+          "kind": "entry",
+          "block_id": "doxcnydmikzHAvZwMfN9f7O2nBd",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnydmikzHAvZwMfN9f7O2nBd",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "遮蔽属性",
+            "数值等级属性",
+            "洗牌重组属性"
+          ],
+          "source_body_sha256": "772e4b58adb4f33ff0214488df2ea306cf5dbcb0722ed2621f65e4d5de97133b"
+        },
+        {
+          "title": "洗衣机 Washing Machine",
+          "kind": "entry",
+          "block_id": "doxcnRw7aCXoeyJvIEGbeVB4y7t",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnRw7aCXoeyJvIEGbeVB4y7t",
+          "index_browsed": true,
+          "body_read_this_round": true,
+          "attribute_headings": [
+            "重复旋转属性",
+            "封闭运作属性",
+            "消耗属性"
+          ],
+          "source_body_sha256": "6e4b06c1ed67fcb5bde811c24e1db6da68317865939ed4f7a719d714d1f52f19"
+        },
+        {
+          "title": "打印机 Printer",
+          "kind": "entry",
+          "block_id": "doxcnsQUe3MId7qdNy1KrAPhoKe",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnsQUe3MId7qdNy1KrAPhoKe",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "数字转译属性",
+            "机械重复属性",
+            "故障属性"
+          ],
+          "source_body_sha256": "b41970314d89b18a5aeeaf75053774e7ac13390ac9be816dae0b76484487b835"
+        },
+        {
+          "title": "跑步机 Treadmill",
+          "kind": "entry",
+          "block_id": "doxcn79FifxaETatgm72BSUEbbf",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcn79FifxaETatgm72BSUEbbf",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "原地前进属性",
+            "预设属性",
+            "数据反馈属性"
+          ],
+          "source_body_sha256": "db04de7790a6b8c2f94025cb220cfd092c138c481d9f68a414f22ba80a868b31"
+        },
+        {
+          "title": "车轮 Wheel",
+          "kind": "entry",
+          "block_id": "doxcnO4yEQ3ny8LOfS24lITpiIh",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnO4yEQ3ny8LOfS24lITpiIh",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "滚动磨损属性",
+            "闭环属性",
+            "废弃剩余属性"
+          ],
+          "source_body_sha256": "6b8ea96c83a5f2280328789c077560fd3494acbe797fb0e3a0a026711eba88ff"
+        },
+        {
+          "title": "风扇 Fan",
+          "kind": "entry",
+          "block_id": "doxcnEOkUHBPGmg9OYEvwjWbC6f",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnEOkUHBPGmg9OYEvwjWbC6f",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "气流驱动属性",
+            "循环属性",
+            "局部秩序干预属性"
+          ],
+          "source_body_sha256": "b8656c184eb9394439676d180db3a3c77891f70964e84cbb2890e3619c0134cd"
+        }
+      ]
+    },
+    {
+      "title": "Chapter 2.4 | 铭写与信息表层",
+      "block_id": "doxcnCvlPXw7Ifh0fh5hNPV54Hg",
+      "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnCvlPXw7Ifh0fh5hNPV54Hg",
+      "entries": [
+        {
+          "title": "黑板 Blackboard",
+          "kind": "entry",
+          "block_id": "doxcnxsvgoB7LcmXVULXEQf8iFg",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnxsvgoB7LcmXVULXEQf8iFg",
+          "index_browsed": true,
+          "body_read_this_round": true,
+          "attribute_headings": [
+            "临时属性",
+            "公开讲述属性",
+            "擦除留痕属性"
+          ],
+          "source_body_sha256": "d0f5f3f5657b0e70ed22843569b4b51b534d583815d518973e222a3ba25695ed"
+        },
+        {
+          "title": "日记本 Diary Notebook",
+          "kind": "entry",
+          "block_id": "doxcnq47G0MHVvj0NNYShnTSPpc",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnq47G0MHVvj0NNYShnTSPpc",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "私密收纳属性",
+            "时间属性",
+            "缺席见证属性"
+          ],
+          "source_body_sha256": "48786572487cec9d03d7ae8a1ec5a9743869212fdc44aad74c060386a621b08f"
+        },
+        {
+          "title": "书 Book",
+          "kind": "entry",
+          "block_id": "doxcn1PtXoKGXOoMGlW5aWWhc7y",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcn1PtXoKGXOoMGlW5aWWhc7y",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "页码组织属性",
+            "书脊连接成册属性",
+            "遮挡属性"
+          ],
+          "source_body_sha256": "a794cdedc74a28796556f670be3200ccda4d0a7a2291b00146b75c4ef046eaa9"
+        },
+        {
+          "title": "笔记 Note",
+          "kind": "entry",
+          "block_id": "doxcnqsXpSM6RgCa6W8FUO1Qucg",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnqsXpSM6RgCa6W8FUO1Qucg",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "筛选属性",
+            "补写插入属性",
+            "层叠属性"
+          ],
+          "source_body_sha256": "1942d4e15e2344e88d82a235640aa8c698fe3948e58581b07f413bb9b7e7ec9a"
+        },
+        {
+          "title": "墨水 Ink",
+          "kind": "entry",
+          "block_id": "doxcnxa4RfRcT6XuaBXTP4KbHsd",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnxa4RfRcT6XuaBXTP4KbHsd",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "渗透属性",
+            "浓度层级属性",
+            "不可逆属性"
+          ],
+          "source_body_sha256": "ca4457292e78e65a2b238b35d8863db3f27d155f2c6d690569cd0b87b03ea43d"
+        }
+      ]
+    },
+    {
+      "title": "Chapter 2.5 | 痕迹的断裂与重组",
+      "block_id": "doxcnjB1Ve5gXf6uadjoPH9E1rg",
+      "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnjB1Ve5gXf6uadjoPH9E1rg",
+      "entries": [
+        {
+          "title": "拼图 Jigsaw Puzzle",
+          "kind": "entry",
+          "block_id": "doxcn4i9wEXOA1dGf3K4cQuq7Wg",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcn4i9wEXOA1dGf3K4cQuq7Wg",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "咬合属性",
+            "延迟成形属性",
+            "碎片属性"
+          ],
+          "source_body_sha256": "f65ea632ef476a04b3e633106508d12f9094ed35ef331f4acf5e6abc5b72daae"
+        },
+        {
+          "title": "旧照 Old Photo",
+          "kind": "entry",
+          "block_id": "doxcnoiC9ttMt3DHWEiBoBjE9cd",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnoiC9ttMt3DHWEiBoBjE9cd",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "定格属性",
+            "褪色不可逆属性"
+          ],
+          "source_body_sha256": "3d574ef0125ba17bd8e93e31bfc2983609908af0935e7663020952b157feb2ce"
+        },
+        {
+          "title": "抹布 Rag",
+          "kind": "entry",
+          "block_id": "doxcnmpSp0PooKccqvyldEYDVlf",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnmpSp0PooKccqvyldEYDVlf",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "污渍吸纳属性",
+            "耗损属性",
+            "跨场景适配属性"
+          ],
+          "source_body_sha256": "942e84efa5d215f324ba8cc5c1f27fe1bd0f6b472aee9a1c431db2a98648f460"
+        },
+        {
+          "title": "扫把 Broom",
+          "kind": "entry",
+          "block_id": "doxcnJPx79TNPDNLGzQOCgmavfg",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnJPx79TNPDNLGzQOCgmavfg",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "清扫属性",
+            "边缘属性",
+            "非对称使用属性"
+          ],
+          "source_body_sha256": "78d005e41a11b85541807c006f02bc1cc86c280d90805e0dac554dc965cb9f31"
+        },
+        {
+          "title": "垃圾 Garbage",
+          "kind": "entry",
+          "block_id": "doxcnEWNr2utIbvequA3N9EBM3b",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnEWNr2utIbvequA3N9EBM3b",
+          "index_browsed": true,
+          "body_read_this_round": true,
+          "attribute_headings": [
+            "弃置属性",
+            "混杂堆积属性",
+            "回收再分类属性"
+          ],
+          "source_body_sha256": "86fadb27b52c0287bc54ef91965bf5db440f5cc5a826464dfd68f805935f65dc"
+        },
+        {
+          "title": "划痕 Scratch",
+          "kind": "entry",
+          "block_id": "doxcngb58N4Mogvj9XRFgJzqnIh",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcngb58N4Mogvj9XRFgJzqnIh",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "不可逆属性",
+            "外力方向记录属性",
+            "叠加属性"
+          ],
+          "source_body_sha256": "bccef85a8c3aadfbb104de22d53dc47796dc013047f2911b8475019ccb737f1f"
+        },
+        {
+          "title": "裂缝 Crack",
+          "kind": "entry",
+          "block_id": "doxcnjhdXzDOO1fzNpEd8dytbah",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnjhdXzDOO1fzNpEd8dytbah",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "断裂属性",
+            "间隙属性",
+            "延伸属性"
+          ],
+          "source_body_sha256": "e24e1803576976f87d90019d87ccc8e0dd8d799622e97c34728a46738c5de60c"
+        },
+        {
+          "title": "锈迹 Rust",
+          "kind": "entry",
+          "block_id": "doxcnSTHlHBsHHn57pc7b8KgQcc",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnSTHlHBsHHn57pc7b8KgQcc",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "时间生长属性",
+            "腐蚀属性",
+            "美学转化属性"
+          ],
+          "source_body_sha256": "abb9e9484dcfa2020e2eb8ba9022b1364b1be11cd3896ac765df4b8f5f0b3530"
+        },
+        {
+          "title": "污渍 Stain",
+          "kind": "entry",
+          "block_id": "doxcnxpoXybrEvbYfBYT5reU1ad",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnxpoXybrEvbYfBYT5reU1ad",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "渗透属性",
+            "痕迹沉积属性",
+            "无主化属性"
+          ],
+          "source_body_sha256": "ee3edc415c6bd1a043fafd252efd522ab0b6ba9fdbedd54093309b62e1c5fd5e"
+        }
+      ]
+    },
+    {
+      "title": "Chapter 3.1 | 身体本体与生长",
+      "block_id": "doxcnBKhChAj0HFiHaokIBXoUdh",
+      "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnBKhChAj0HFiHaokIBXoUdh",
+      "entries": [
+        {
+          "title": "头发 Hair",
+          "kind": "entry",
+          "block_id": "doxcn9XAwDveD7II8kHAzKnyl1e",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcn9XAwDveD7II8kHAzKnyl1e",
+          "index_browsed": true,
+          "body_read_this_round": true,
+          "attribute_headings": [
+            "身体延伸属性",
+            "痕迹属性",
+            "符号象征属性"
+          ],
+          "source_body_sha256": "220c4d2e417898dd61341e2a0bc023181f6c02f5236a20e22a4ba98580ad0fcd"
+        },
+        {
+          "title": "指甲 Nail",
+          "kind": "entry",
+          "block_id": "doxcn3KPbbDvEQIXp9VjTEwP2Uc",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcn3KPbbDvEQIXp9VjTEwP2Uc",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "生命标记属性",
+            "角质层属性",
+            "增生属性"
+          ],
+          "source_body_sha256": "7897cc27b0980a307e0290bffa0231d4856372dae54aab96d61204eee9271fb3"
+        },
+        {
+          "title": "眼睛 Eye",
+          "kind": "entry",
+          "block_id": "doxcnXWyhwt0Pjz9wAUqbdq3z0b",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnXWyhwt0Pjz9wAUqbdq3z0b",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "单向凝视属性",
+            "镜像反射属性",
+            "光学中介属性"
+          ],
+          "source_body_sha256": "491de9452fca4391ccc1ddd9d94f0f03d10639d5f46ca5d98d1756bc3875a0ed"
+        },
+        {
+          "title": "皮肤 Skin",
+          "kind": "entry",
+          "block_id": "doxcnEU72UTrebF8Eq3fnDf6fRb",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnEU72UTrebF8Eq3fnDf6fRb",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "边界屏障属性",
+            "痕迹属性",
+            "身份属性"
+          ],
+          "source_body_sha256": "a019070e38f11fc66d1acf33a4750db3e5dff74b1b3bf59137f1429c411bed44"
+        },
+        {
+          "title": "脐带 Umbilical Cord",
+          "kind": "entry",
+          "block_id": "doxcnsoBkTvAFhMVQybEb6ELA8e",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnsoBkTvAFhMVQybEb6ELA8e",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "生命传递属性",
+            "联结属性",
+            "形态属性"
+          ],
+          "source_body_sha256": "6a49a8912b1b4788d6a8bf620f8f390f832f8b0c67dee045123fd6a01e565ef9"
+        },
+        {
+          "title": "子宫 Uterus",
+          "kind": "entry",
+          "block_id": "doxcnvQIVKhRsDoCsWVY2XulXvh",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnvQIVKhRsDoCsWVY2XulXvh",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "孕育属性",
+            "收缩自愈属性",
+            "边界属性"
+          ],
+          "source_body_sha256": "2a796493cdc34a19adc6c3faa6068ccaf497dbfd72c1360a293dff2756b38b12"
+        },
+        {
+          "title": "脊柱 Spine",
+          "kind": "entry",
+          "block_id": "doxcnWyYQbpOfTAMaq2Kiw9KKQh",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnWyYQbpOfTAMaq2Kiw9KKQh",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "结构属性",
+            "支撑属性",
+            "形变韧性属性"
+          ],
+          "source_body_sha256": "6aa4dd54c7b9c5d9e78c4c00448c8cfd74267665b4fc2f9d713c3c6c6d3ec99c"
+        },
+        {
+          "title": "其他器官 other organs",
+          "kind": "entry",
+          "block_id": "doxcnZwhtIDOSURCfGHGoPApShh",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnZwhtIDOSURCfGHGoPApShh",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "协同属性",
+            "可替换属性",
+            "脆弱坚韧属性"
+          ],
+          "source_body_sha256": "bdb4fbbd85d09910edc8905b2c1dfd7c557b053f4fa3f0be65888b27e2a7806c"
+        },
+        {
+          "title": "皱纹 wrinkle",
+          "kind": "entry",
+          "block_id": "doxcn12CjEgeZe7Eju6US64FS9e",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcn12CjEgeZe7Eju6US64FS9e",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "时间刻度属性",
+            "表情沉积属性",
+            "审美标签属性"
+          ],
+          "source_body_sha256": "47b45be1df57321669cda5b653966c74c4ec45d516d275a4352e32098db0a739"
+        },
+        {
+          "title": "指纹 fingerprint",
+          "kind": "entry",
+          "block_id": "doxcnUaQZ1p37O7479F5p41gFGc",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnUaQZ1p37O7479F5p41gFGc",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "身份标识属性",
+            "触物留痕属性",
+            "生物识别属性"
+          ],
+          "source_body_sha256": "3905636ba798a56267dfb1c9ca7114eb8ca53aaa127636c62610841377679efe"
+        },
+        {
+          "title": "影子 shadow",
+          "kind": "entry",
+          "block_id": "doxcnHj9APAkBjLfSEP9MyGjuVc",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnHj9APAkBjLfSEP9MyGjuVc",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "依附共生属性",
+            "动态无定属性",
+            "明暗二元属性"
+          ],
+          "source_body_sha256": "c20338a9f994e7c6e30edeb4e4552d55c836131884a424f06be18602721cda40"
+        }
+      ]
+    },
+    {
+      "title": "Chapter 3.2 | 环绕、支撑与替代",
+      "block_id": "doxcnXNk2RzIDsM8Mp08i8frb7b",
+      "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnXNk2RzIDsM8Mp08i8frb7b",
+      "entries": [
+        {
+          "title": "戒指 Ring",
+          "kind": "entry",
+          "block_id": "doxcniORHAkzda78UWpbT6IOCJg",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcniORHAkzda78UWpbT6IOCJg",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "闭环属性",
+            "佩戴属性",
+            "身份符号属性"
+          ],
+          "source_body_sha256": "37b615f22fdd3b2f35aa6ac43a7242713ace0a8e6018df9787ce1c2348783d65"
+        },
+        {
+          "title": "眼镜 Glasses",
+          "kind": "entry",
+          "block_id": "doxcncBtQZaxX6FOTGlh1b8Hbud",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcncBtQZaxX6FOTGlh1b8Hbud",
+          "index_browsed": true,
+          "body_read_this_round": true,
+          "attribute_headings": [
+            "过滤属性",
+            "认知中介属性",
+            "伪装属性"
+          ],
+          "source_body_sha256": "9008a72cc293d95a5c166b7166de9679956a2dc6945afce4389ad4ad851d9572"
+        },
+        {
+          "title": "创可贴 Band-Aid",
+          "kind": "entry",
+          "block_id": "doxcn6sGGogUkZWgOx6Trx6X0Uf",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcn6sGGogUkZWgOx6Trx6X0Uf",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "覆盖属性",
+            "粘性属性",
+            "一次性属性"
+          ],
+          "source_body_sha256": "1218f230a0d100ff07e6caea0d0246532ab77ae155a6645418460a3366dca83b"
+        },
+        {
+          "title": "药丸 Pill",
+          "kind": "entry",
+          "block_id": "doxcnlLRIrX1LRx4j8blxRPTyce",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnlLRIrX1LRx4j8blxRPTyce",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "标准化属性",
+            "剂量属性"
+          ],
+          "source_body_sha256": "3f5b4e35cc5dc4aa06cec98795ef20c1580ce9b195894c4bb21a5142a3b5403b"
+        },
+        {
+          "title": "针线 Needle Thread",
+          "kind": "entry",
+          "block_id": "doxcnkZS0hfb3s21l0UmRX7DUbc",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnkZS0hfb3s21l0UmRX7DUbc",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "缝合属性",
+            "人文属性",
+            "行为属性"
+          ],
+          "source_body_sha256": "6cec9db9260e5f44a30fbb569b8fcaa7cd6dec422516a05df9d8bbde5ff38db8"
+        },
+        {
+          "title": "补丁 Patch",
+          "kind": "entry",
+          "block_id": "doxcn2Lkp4rm3pako6GQrh2wx8e",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcn2Lkp4rm3pako6GQrh2wx8e",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "修复属性",
+            "跨材质拼接属性",
+            "叠加属性"
+          ],
+          "source_body_sha256": "d488bf02357baf58f8cb633e34e53ee64a79f755492fccf924a7c9edf2730110"
+        },
+        {
+          "title": "纱布 Gauze",
+          "kind": "entry",
+          "block_id": "doxcnF9n5yCEfurVFoolp9yWBwc",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnF9n5yCEfurVFoolp9yWBwc",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "结构属性",
+            "易塑属性",
+            "保护属性"
+          ],
+          "source_body_sha256": "94fa41f47091b3644cea0eed1552ebc7f1b3ac6fe53bd912e5748cae9a5f72b1"
+        },
+        {
+          "title": "输液袋 Infusion Bag",
+          "kind": "entry",
+          "block_id": "doxcnTQDTFDS9nBONjsjIpaBqTf",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnTQDTFDS9nBONjsjIpaBqTf",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "匀速滴注属性",
+            "透明属性",
+            "悬挂属性"
+          ],
+          "source_body_sha256": "522ce5d1fd33d61a1912d3bc43eea15b6d67e94889ac94e9410feda4e3ea8a78"
+        },
+        {
+          "title": "剪刀 Scissors",
+          "kind": "entry",
+          "block_id": "doxcnaoDyiNInCicu7tIHAzd4Qf",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnaoDyiNInCicu7tIHAzd4Qf",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "双刃分割属性",
+            "精准操控属性",
+            "隐暴属性"
+          ],
+          "source_body_sha256": "35edd8e2da1c121bf6234b3e4d86571313082cd589399b9a9bef1d4fce2291d8"
+        }
+      ]
+    },
+    {
+      "title": "Chapter 3.3 | 重塑与规训",
+      "block_id": "doxcnsJVJlHYfjgszrsAiPxtwpc",
+      "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnsJVJlHYfjgszrsAiPxtwpc",
+      "entries": [
+        {
+          "title": "胸衣 Corset",
+          "kind": "entry",
+          "block_id": "doxcnwxf9TzrLLefzIUbIRaAZKe",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnwxf9TzrLLefzIUbIRaAZKe",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "束缚塑形属性",
+            "第二层皮肤依附属性",
+            "符号属性"
+          ],
+          "source_body_sha256": "4c2f2735234bf26d2bdd3ade95685b92be0838ca8124df3aac656a95b87f2a18"
+        },
+        {
+          "title": "围裙 Apron",
+          "kind": "entry",
+          "block_id": "doxcngcTvYXkFlsyonhRQxzJebY",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcngcTvYXkFlsyonhRQxzJebY",
+          "index_browsed": true,
+          "body_read_this_round": true,
+          "attribute_headings": [
+            "防护属性",
+            "职业标识属性",
+            "承载属性"
+          ],
+          "source_body_sha256": "072aa1ea89e8f620abefbae63f43f19d5252f574a18f373b39c12c9299041f33"
+        },
+        {
+          "title": "高跟鞋 High Heels",
+          "kind": "entry",
+          "block_id": "doxcn1mI1vGj9HzXbG7vuvcjvbU",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcn1mI1vGj9HzXbG7vuvcjvbU",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "抬高属性",
+            "姿态强制矫正属性",
+            "疼痛属性"
+          ],
+          "source_body_sha256": "77d6b3bd4b896875b2cbaa751ccf6a9d5ab132a4abcb2f31c7556ad54c6a2959"
+        },
+        {
+          "title": "皮鞋 Leather Shoes",
+          "kind": "entry",
+          "block_id": "doxcnLKUNHVplK2tRM86AOvzcjb",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnLKUNHVplK2tRM86AOvzcjb",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "身份属性",
+            "包裹属性",
+            "磨损属性"
+          ],
+          "source_body_sha256": "1763d9a08474489563f2a8b824dbdc01bec3e77f078444f6d8b892e71ec257be"
+        }
+      ]
+    },
+    {
+      "title": "Chapter 3.4 | 遮蔽与拟像",
+      "block_id": "doxcnuNE1wo2PPqog9oHZINXRVZ",
+      "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnuNE1wo2PPqog9oHZINXRVZ",
+      "entries": [
+        {
+          "title": "面具 Mask",
+          "kind": "entry",
+          "block_id": "doxcn2kMOQ5o1qEKSTOMJwAsnsg",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcn2kMOQ5o1qEKSTOMJwAsnsg",
+          "index_browsed": true,
+          "body_read_this_round": true,
+          "attribute_headings": [
+            "遮蔽属性",
+            "匿名属性",
+            "身份代换属性"
+          ],
+          "source_body_sha256": "d030c5e035a1e8f1ac00df671a35ec85bac2f272ddf614bf3f8e35980ddd65b1"
+        },
+        {
+          "title": "口罩 facemask",
+          "kind": "entry",
+          "block_id": "doxcn6RR4BVB1IfEE4s0RBroaWe",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcn6RR4BVB1IfEE4s0RBroaWe",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "呼吸屏障属性",
+            "身份遮蔽属性",
+            "一次性消耗属性"
+          ],
+          "source_body_sha256": "89dde7c6ee57d9c3a4a59ff426e34eaa84934eb5d52346ab57afbc04ed14b406"
+        },
+        {
+          "title": "梳子Comb",
+          "kind": "entry",
+          "block_id": "doxcnScFMlo516ZxsG1RLg68kzc",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnScFMlo516ZxsG1RLg68kzc",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "秩序规整属性",
+            "损耗属性",
+            "身体中介属性"
+          ],
+          "source_body_sha256": "f2a258433f41b98606a3fbedcafe7e5f543a203dc6a0d2e74f3d9f07689b7beb"
+        },
+        {
+          "title": "化妆品 Cosmetics",
+          "kind": "entry",
+          "block_id": "doxcnr4gwQIaulG9byeZrE6HWkc",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnr4gwQIaulG9byeZrE6HWkc",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "遮盖修饰属性",
+            "消耗属性"
+          ],
+          "source_body_sha256": "6358c64fbdc92761a94c079c0b94f0a9ade419023b506d42a07051f9929d419d"
+        },
+        {
+          "title": "假发 Wig",
+          "kind": "entry",
+          "block_id": "doxcnZEG597cTT3W2sSqiHNurwg",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnZEG597cTT3W2sSqiHNurwg",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "可拆卸属性",
+            "替身属性",
+            "异体附着属性"
+          ],
+          "source_body_sha256": "26a79ba0bebd80ea27aeee4e2205b54cceb437ff39fed55a667a151d4fe84740"
+        },
+        {
+          "title": "丝袜 Stockings",
+          "kind": "entry",
+          "block_id": "doxcn3wxPD0ADOCo1LLXig4wHfd",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcn3wxPD0ADOCo1LLXig4wHfd",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "统一化属性",
+            "第二皮肤属性",
+            "弹性适应属性"
+          ],
+          "source_body_sha256": "2a7252e8c5db8656df6879efeb79dcb12f216bccbb8822a43cf51b1f16f431e2"
+        },
+        {
+          "title": "手套 Gloves",
+          "kind": "entry",
+          "block_id": "doxcn6kkYjrPlHIEcotnKtDRLXf",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcn6kkYjrPlHIEcotnKtDRLXf",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "遮蔽属性",
+            "触觉中介属性",
+            "空壳属性"
+          ],
+          "source_body_sha256": "b2e1f30494dfd95a37baee6d4d5585645a858a13ee2e0161877f0931aa74fa64"
+        },
+        {
+          "title": "墨镜 Sunglasses",
+          "kind": "entry",
+          "block_id": "doxcnE2yVZBUiJoNauhOIBAUvse",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnE2yVZBUiJoNauhOIBAUvse",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "滤光属性",
+            "身份遮蔽属性",
+            "暗属性"
+          ],
+          "source_body_sha256": "d5d5bd76709f7ef573710733191624cb6136ae8e873847950ff080de817c9c2c"
+        },
+        {
+          "title": "假人dummy",
+          "kind": "entry",
+          "block_id": "doxcnC4AyIJCQvqlb7vHHpL5vec",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnC4AyIJCQvqlb7vHHpL5vec",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "拟真替代属性",
+            "怪怖 uncanny 属性",
+            "批量复制属性"
+          ],
+          "source_body_sha256": "ce2844e99865992a7a0f0780a47baded5e4e9bf6078ba7b12d1223ee67b25230"
+        },
+        {
+          "title": "玩偶 Doll",
+          "kind": "entry",
+          "block_id": "doxcnpdciPJMTkCsBniePssXoTc",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnpdciPJMTkCsBniePssXoTc",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "情感投射载体属性",
+            "替身承受属性",
+            "童年记忆锚点属性",
+            "非生命拟人格属性"
+          ],
+          "source_body_sha256": "7786efd021e08a79d8cfbe55e2b5a454191942a8c47802bc1281952fe75be2f5"
+        }
+      ]
+    },
+    {
+      "title": "Chapter 3.5 | 感知与媒介",
+      "block_id": "doxcnFSW8hTPebk7WlhfgJBGlLh",
+      "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnFSW8hTPebk7WlhfgJBGlLh",
+      "entries": [
+        {
+          "title": "电视屏幕Television screen",
+          "kind": "entry",
+          "block_id": "doxcncyYJxiitOPtx1QIIKQKJyc",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcncyYJxiitOPtx1QIIKQKJyc",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "显像属性",
+            "单向传播属性",
+            "家庭空间占位属性"
+          ],
+          "source_body_sha256": "1e4686c7392fb39cdd2c4bac4d06b6498a936d4afa41ddb3e8ac991634611132"
+        },
+        {
+          "title": "投影仪 Projector",
+          "kind": "entry",
+          "block_id": "doxcnrOUWIDcONFMf6nuhhszirf",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnrOUWIDcONFMf6nuhhszirf",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "非实体投射属性",
+            "依赖属性",
+            "临时属性"
+          ],
+          "source_body_sha256": "6f95215933c0cc9162607ad9e1adb48789860e36f984c5fbd3b0d3bf92591939"
+        },
+        {
+          "title": "闪光灯 Flash",
+          "kind": "entry",
+          "block_id": "doxcnNOd6cg2wlNYeEd3IR33Rnf",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnNOd6cg2wlNYeEd3IR33Rnf",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "爆闪属性",
+            "无条件曝光属性",
+            "暴力入侵属性"
+          ],
+          "source_body_sha256": "ba3a7b7f47399495c890ee4889892dd9cb72c9bf7edc04dcdd43f58e9cc924a8"
+        },
+        {
+          "title": "镜子 Mirror",
+          "kind": "entry",
+          "block_id": "doxcnvqLfPEtPkc7YuTqlIPbjsd",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnvqLfPEtPkc7YuTqlIPbjsd",
+          "index_browsed": true,
+          "body_read_this_round": true,
+          "attribute_headings": [
+            "镜像属性",
+            "完整度关联属性",
+            "表层干扰属性"
+          ],
+          "source_body_sha256": "77edda5790f4c41a330afb964b5718c810aad286b55025579f1a56e0f3a31e23"
+        },
+        {
+          "title": "凸面镜 Convex Mirror",
+          "kind": "entry",
+          "block_id": "doxcn0ynFLWR3KJ3mjbli4l8ovd",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcn0ynFLWR3KJ3mjbli4l8ovd",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "全视收纳属性",
+            "扭曲属性",
+            "盲区提示属性"
+          ],
+          "source_body_sha256": "27787d86650bd6f0a88bcc8ce207a1b96cd3081c9f5e4e3f73a1021bfb74ed35"
+        },
+        {
+          "title": "棱镜 Prism",
+          "kind": "entry",
+          "block_id": "doxcnDSRqccyqgbw4Re1RmfULfb",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnDSRqccyqgbw4Re1RmfULfb",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "棱面属性",
+            "光影聚散属性",
+            "折射属性"
+          ],
+          "source_body_sha256": "f4e2bd2d5ff7b9ae6cfdb5984eb30917ab93541775ff0623775b28060d722124"
+        },
+        {
+          "title": "放大镜 Magnifier",
+          "kind": "entry",
+          "block_id": "doxcnYjZsGG75dl6ZiZjOWnjtMf",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnYjZsGG75dl6ZiZjOWnjtMf",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "选择性放大属性",
+            "边缘畸变属性"
+          ],
+          "source_body_sha256": "d9a27c4c57cc613056d3178d2afbc362c8736dfaf2584bfabbf099e164915c74"
+        },
+        {
+          "title": "水面倒影 Water Reflection",
+          "kind": "entry",
+          "block_id": "doxcnbEBBQGJPxeKdpO8cwBEkud",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnbEBBQGJPxeKdpO8cwBEkud",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "镜像属性",
+            "动态易逝属性",
+            "不可复原成像属性"
+          ],
+          "source_body_sha256": "9127f0f5291612a3b616559847d7b7aba1e6902191a5e78481f0b203195c868b"
+        },
+        {
+          "title": "万花筒 Kaleidoscope",
+          "kind": "entry",
+          "block_id": "doxcnHRb4CP55UohkaiqiA2vSsg",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnHRb4CP55UohkaiqiA2vSsg",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "秩序生成属性",
+            "碎片聚合属性",
+            "变幻属性"
+          ],
+          "source_body_sha256": "108a7d19a7470e2e399804d34a6d66b47aeb43604c54ef38137178233f34670a"
+        }
+      ]
+    },
+    {
+      "title": "Chapter 3.6 | 社会与连接",
+      "block_id": "doxcnp6DF3jFTlqSH4Rb1TtbU6g",
+      "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnp6DF3jFTlqSH4Rb1TtbU6g",
+      "entries": [
+        {
+          "title": "手机 Phone",
+          "kind": "entry",
+          "block_id": "doxcnTwby0cnRj28ZUhtgpyBQab",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnTwby0cnRj28ZUhtgpyBQab",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "分裂属性",
+            "随身依附属性",
+            "信息容器属性"
+          ],
+          "source_body_sha256": "0329afd56d439ea89c4c2ee5b1fc2fb9a5c3820e3aecd84c56c31e085d2d84b4"
+        },
+        {
+          "title": "充电线 Charging Cable",
+          "kind": "entry",
+          "block_id": "doxcnWd5uIznPJ4N6fDSxOwTBkd",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnWd5uIznPJ4N6fDSxOwTBkd",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "供能属性",
+            "牵连属性",
+            "接口脆弱属性"
+          ],
+          "source_body_sha256": "5e146ba0eb080531837dd6f15678c3f5f6afafc81e87da3531077df3eb58f55a"
+        },
+        {
+          "title": "鼠标 Mouse",
+          "kind": "entry",
+          "block_id": "doxcn8rCHQ3QIyKNlKmCbMsDLfg",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcn8rCHQ3QIyKNlKmCbMsDLfg",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "指令中介属性",
+            "重复属性",
+            "隐形操控属性"
+          ],
+          "source_body_sha256": "235ef1d03a9f342d0f1db618e947bb22a9cac81074fdb2f7ca9cf5997cd204b8"
+        },
+        {
+          "title": "键盘 Keyboard",
+          "kind": "entry",
+          "block_id": "doxcnCJqgEUdnANK8JDvl5uSiob",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnCJqgEUdnANK8JDvl5uSiob",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "按压触发属性",
+            "符号编码属性",
+            "磨损属性"
+          ],
+          "source_body_sha256": "91d3da4b2aedf3e2623765144b104142a51e1e462ad66c3593a3fee3a1448924"
+        },
+        {
+          "title": "耳机 Headphones",
+          "kind": "entry",
+          "block_id": "doxcnAWiJK2XBtZZ1Za6tDwgBgc",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnAWiJK2XBtZZ1Za6tDwgBgc",
+          "index_browsed": true,
+          "body_read_this_round": true,
+          "attribute_headings": [
+            "隔离属性",
+            "身体延伸属性",
+            "符号象征属性"
+          ],
+          "source_body_sha256": "e4f3dfec35267dafa306def714093f823ef71b52165aaa0b3a5f4aca74f8e231"
+        },
+        {
+          "title": "香烟 Cigarettes",
+          "kind": "entry",
+          "block_id": "doxcnhZFn0dqlOAKVHJyVAKdkEb",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnhZFn0dqlOAKVHJyVAKdkEb",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "弥散属性"
+          ],
+          "source_body_sha256": "2a2e63f9c15f5ec230b585b1bbae03febaa848037de032ca9b8ffdf8bed36916"
+        },
+        {
+          "title": "酒 Wine",
+          "kind": "entry",
+          "block_id": "doxcnVo56LFswdEshP4W2hJdbne",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnVo56LFswdEshP4W2hJdbne",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "挥发属性",
+            "神经松弛属性",
+            "多场景社交绑定属性"
+          ],
+          "source_body_sha256": "ff93f31af4a716d018805dcdb58d9ebc08fa3201db1cf56a3fb4930c4c3d6ba0"
+        },
+        {
+          "title": "红包 Red envelope",
+          "kind": "entry",
+          "block_id": "doxcnv5mJK9iVQF6sh8sGucJHwf",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnv5mJK9iVQF6sh8sGucJHwf",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "仪式交换属性",
+            "流转属性",
+            "红色允诺属性"
+          ],
+          "source_body_sha256": "00f542a92e4b69b5e905d10a4c3297930d879d9f1e2da1568f79e1598dd94190"
+        },
+        {
+          "title": "二维码 QR Code",
+          "kind": "entry",
+          "block_id": "doxcn0JmrCOKBQAvIfQMEAWVQJh",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcn0JmrCOKBQAvIfQMEAWVQJh",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "编码属性",
+            "跳转属性",
+            "隐形基础设施属性"
+          ],
+          "source_body_sha256": "ba5136caad7eb9f5213ea5be4f848583eb99ee85069dd6bb5170729c1831fbab"
+        },
+        {
+          "title": "自动贩卖机 Vending machine",
+          "kind": "entry",
+          "block_id": "doxcn9jKgcxGQmTNyAtdRIgt2gb",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcn9jKgcxGQmTNyAtdRIgt2gb",
+          "index_browsed": true,
+          "body_read_this_round": false,
+          "attribute_headings": [
+            "无人值守交易属性",
+            "透明陈列属性",
+            "即时反馈属性"
+          ],
+          "source_body_sha256": "3733b2c4e2f4d89aec9a94781e279c206c478a22b7ebff1faf2ef6b1f880f65a"
+        },
+        {
+          "title": "钱 Money",
+          "kind": "entry",
+          "block_id": "doxcnHrU4U1CPEaJuCVTBsHKC2g",
+          "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnHrU4U1CPEaJuCVTBsHKC2g",
+          "index_browsed": true,
+          "body_read_this_round": true,
+          "attribute_headings": [
+            "等价交换属性",
+            "符号权力属性"
+          ],
+          "source_body_sha256": "8fa8676f0bc40fe7887d4ad68b415dc39b81c3984e09c69238846ae697f11f49"
+        }
+      ]
+    }
+  ],
+  "primary_checks": [
+    {
+      "work": "The Forty Part Motet",
+      "url": "https://cardiffmiller.com/installations/the-forty-part-motet/",
+      "scope": "作品记录的声音配置与聆听路径；与换感官标签分别解释"
+    },
+    {
+      "work": "Touch Sanitation Performance",
+      "url": "https://queensmuseum.org/exhibition/mierle-laderman-ukeles-maintenance-art/",
+      "scope": "维护劳动与城市行为；与黑板接续书写提案分别解释"
+    }
+  ]
+}

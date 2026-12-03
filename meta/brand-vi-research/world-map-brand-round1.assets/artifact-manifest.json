@@ -1,0 +1,386 @@
+{
+  "date": "2026-10-16",
+  "scope": "公共知识品牌阶段研究与屏幕设计交付",
+  "asset_state": "draft",
+  "audience_test_performed": false,
+  "independent_agent_handoff_performed": false,
+  "files": [
+    {
+      "path": "HANDOFF.txt",
+      "sha256": "8180eda8810a93011c02fb6d838ad5897a4f04244371eeb837797720719833a7",
+      "bytes": 1294
+    },
+    {
+      "path": "before/.vitepress/config.mts.txt",
+      "sha256": "1ef945cfc01244581d7172c4db13f600a7090bd9c4981dcff083f33ad05f2569",
+      "bytes": 23233
+    },
+    {
+      "path": "before/aesthetics/00-structures/conception-creation.md.txt",
+      "sha256": "bdc634c54bd2eb3f67cb4cd3a35f67d1df8b8847c81fcd1d11cd2925b7c50b43",
+      "bytes": 9400
+    },
+    {
+      "path": "before/aesthetics/00-structures/context-interpretation.md.txt",
+      "sha256": "4c68db82ced649c981d813883005fa9b275b52efebd73d05e70b19776939f66e",
+      "bytes": 8512
+    },
+    {
+      "path": "before/aesthetics/00-structures/critique-development.md.txt",
+      "sha256": "2a9aba3b766a79f7f6250b03e838c67a4b0ff96d71cc07d869ee62189cbb5e77",
+      "bytes": 8255
+    },
+    {
+      "path": "before/aesthetics/02-methods/critique-transfer.md.txt",
+      "sha256": "24c58fa984b3f4cbff3dc652feb97d8aef6782cc269f4650b1f54d5cb09d0deb",
+      "bytes": 8555
+    },
+    {
+      "path": "before/aesthetics/02-methods/translation-generation.md.txt",
+      "sha256": "6c11a07e522b96ac0122b9a0c4ee0d18b309a5f99bb8af4d99b9790e47e10c06",
+      "bytes": 6982
+    },
+    {
+      "path": "before/aesthetics/03-applications/brand-vi.md.txt",
+      "sha256": "ba2681d5723ac2fe8ff6a0ee5b8c507c19987b645dec8167f6481dbec2282395",
+      "bytes": 6879
+    },
+    {
+      "path": "before/aesthetics/brand-capabilities/agent-execution.md.txt",
+      "sha256": "830910149207aa4f298439f31d08667348b0ae5d355d60b63f7afc3895ff08cf",
+      "bytes": 7422
+    },
+    {
+      "path": "before/aesthetics/brand-capabilities/concept-selection.assets/method-calls.json.txt",
+      "sha256": "4121f8e44e65e8b13fca58a040a8bd949bb07f61a49a2964f57dfa9f5df1d299",
+      "bytes": 17244
+    },
+    {
+      "path": "before/aesthetics/brand-capabilities/end-to-end-validation.md.txt",
+      "sha256": "443a1476db1eef1e3f4e8ff51074d0521496338a68187e60dbb50bbdc99fa22d",
+      "bytes": 5883
+    },
+    {
+      "path": "before/aesthetics/brand-capabilities/evaluation-selection.md.txt",
+      "sha256": "17f67313891efe44d9033cb3b5c2eb137cb941bdf9ad9e57e8b1ea56b6fde05b",
+      "bytes": 11909
+    },
+    {
+      "path": "before/aesthetics/brand-capabilities/index.md.txt",
+      "sha256": "10671efb54881672ee7cee197d7891bb251b31e540864f6c032f13d9764a749b",
+      "bytes": 4080
+    },
+    {
+      "path": "before/aesthetics/brand-capabilities/logo-wordmark-craft.md.txt",
+      "sha256": "84d7a4584bb5e91c8963c382fa5d6772c7c176538b2e5ac11529ae6d5c0a945a",
+      "bytes": 6166
+    },
+    {
+      "path": "before/aesthetics/brand-capabilities/production-handoff.md.txt",
+      "sha256": "1102667616d6f64285e3e57d5ef93d50c87abcade8db9f8dc3caa80b0f57403e",
+      "bytes": 4767
+    },
+    {
+      "path": "before/aesthetics/brand-capabilities/research-strategy.md.txt",
+      "sha256": "71c0653810655dd64303b78962923428a6e86d146ad1b44376cfb21756e824ab",
+      "bytes": 3742
+    },
+    {
+      "path": "before/aesthetics/brand-capabilities/strategy-to-concept.md.txt",
+      "sha256": "0557bbcefc7df31aafff2434fa0217c84c36c0c3e914fc726ec0bae0d7260011",
+      "bytes": 10738
+    },
+    {
+      "path": "before/aesthetics/brand-capabilities/system-transfer.md.txt",
+      "sha256": "e473f9313560898ce10dbd4f92fe28d6ee4c5e4bb51d391923502074a03899cb",
+      "bytes": 3506
+    },
+    {
+      "path": "before/aesthetics/brand-vi-exploration-process.md.txt",
+      "sha256": "7ffdf44837c06bf69e53ae53c9d19ce2beac0f92b0b0d14c65362b08b461c474",
+      "bytes": 8833
+    },
+    {
+      "path": "before/aesthetics/brand-vi-framework.md.txt",
+      "sha256": "c679c0deb910eb0c3f35318940c0337d89829776cd26b6ea3dacba8f50d5cea6",
+      "bytes": 23798
+    },
+    {
+      "path": "before/aesthetics/brand-vi-operation-library.md.txt",
+      "sha256": "5d5bacf8406f6b87b6049f553ac603e78b88f064c839a0bb78cf6a7a050de455",
+      "bytes": 27597
+    },
+    {
+      "path": "before/meta/aesthetics-research/catalog.assets/documents.json.txt",
+      "sha256": "308f1529d5cc30db6f109485c906676e67dfabe8409a00b1a6f9a1e15aa5b07c",
+      "bytes": 84994
+    },
+    {
+      "path": "before/meta/aesthetics-research/content-register.md.txt",
+      "sha256": "82099202b353cb7f023a4eef87c0ec9f048df24755b9a00ff81ce9bb94ab6f0c",
+      "bytes": 46734
+    },
+    {
+      "path": "before/meta/aesthetics-research/open-questions.md.txt",
+      "sha256": "d0db36f38e7f388e4018f3fd54e10b56950359d82e349eba56f807d97cab8506",
+      "bytes": 14998
+    },
+    {
+      "path": "before/meta/brand-vi-research/index.md.txt",
+      "sha256": "a0191a1930d85694ee472b74d5a3d16c9f2568bd5889b57350bc01539fda6f94",
+      "bytes": 24951
+    },
+    {
+      "path": "before/meta/evolution-log/index.md.txt",
+      "sha256": "a4f90a5020cf307f4d4874a51897faa697282bb083c12d56e9a902eb7f84207b",
+      "bytes": 47396
+    },
+    {
+      "path": "brief.json",
+      "sha256": "039fdd74149a565725b8d8b8f81c37d332942ab1be0a6f3c9a4bc222dc4b1641",
+      "bytes": 2786
+    },
+    {
+      "path": "build-study.py",
+      "sha256": "aee340fdbea9a2cf15dfc4e81ea971cd5d149f300833b9c5e114550208d600cb",
+      "bytes": 30331
+    },
+    {
+      "path": "case-report-v0.1.txt",
+      "sha256": "f1a35243b51f5a1a1abfabb9ec81c6048cd6a5b882592d043c8c92f07f138b87",
+      "bytes": 16122
+    },
+    {
+      "path": "case-report-v0.2.txt",
+      "sha256": "7936843202675b56642e93bb02871a7ece8b3320b7b533fba4fd7789ed237ce0",
+      "bytes": 17119
+    },
+    {
+      "path": "check-study.py",
+      "sha256": "8eebec83a5c197fba889bd6dba189ecba029369d38fa6fd729759f8e3fb3b5a7",
+      "bytes": 4515
+    },
+    {
+      "path": "comparison-overview.png",
+      "sha256": "3c54abf23dcb3938641ef8de1756c15434689d7da1915f140b32b4bd58ae4f98",
+      "bytes": 353754
+    },
+    {
+      "path": "decision.json",
+      "sha256": "d6f6a432c4a06bc75865b56971e51c7c208ac60508553edeac089092ce1af2f2",
+      "bytes": 3813
+    },
+    {
+      "path": "feedback-before-2026-10-16/HANDOFF.txt.txt",
+      "sha256": "4bfd11c5dab138e6abc549751433c31622fea1443b8c0dcd7d0e5878780574cd",
+      "bytes": 990
+    },
+    {
+      "path": "feedback-before-2026-10-16/artifact-manifest.json.txt",
+      "sha256": "3ebf68091d9396de22a92adc8aa39e5581b1c4abcd94f5a4b16a58d154cfa80d",
+      "bytes": 11204
+    },
+    {
+      "path": "feedback-before-2026-10-16/build-study.py.txt",
+      "sha256": "3058a3ae2fb8354b6b1469e9dc40cbf0821fcaaca1176814821f6aa133ca1149",
+      "bytes": 30389
+    },
+    {
+      "path": "feedback-before-2026-10-16/decision.json.txt",
+      "sha256": "9936f9ac7a200e81fab1ac96adddfcf45b66814f9c2b5176e6e7aed197b8c2ff",
+      "bytes": 2237
+    },
+    {
+      "path": "feedback-before-2026-10-16/handoff.json.txt",
+      "sha256": "fdd4c36e2d9e1b4f1f01c29182273cfae0e142234a3af5c7300221154d3cb02c",
+      "bytes": 1300
+    },
+    {
+      "path": "feedback-before-2026-10-16/studio.htm.txt",
+      "sha256": "493d171dba7b8a4a11c187ecf4ef86950278adbe25a456685e3f503754742b56",
+      "bytes": 1265192
+    },
+    {
+      "path": "feedback-before-2026-10-16/world-map-brand-round1.md.txt",
+      "sha256": "f1a35243b51f5a1a1abfabb9ec81c6048cd6a5b882592d043c8c92f07f138b87",
+      "bytes": 16122
+    },
+    {
+      "path": "handoff.json",
+      "sha256": "2b4af895caaaded895c52cea636a751d11f15742a2b78f5c58fb776b1da4c864",
+      "bytes": 1465
+    },
+    {
+      "path": "hero-a-390.png",
+      "sha256": "ac4a27f83b6ffce861be11275913e6d60c77156abb83772b97c9cb3cca07c684",
+      "bytes": 166969
+    },
+    {
+      "path": "hero-a.png",
+      "sha256": "99d657e6e4efa2d0122cc609fb31f62915d987d468043e995eb4e028f5e882b8",
+      "bytes": 1003841
+    },
+    {
+      "path": "hero-b-390.png",
+      "sha256": "f93e67f05cc0d7e2efaf0bb80c4fac0dacd6c3a642b3a2d41e88f19a83ea29d6",
+      "bytes": 49695
+    },
+    {
+      "path": "hero-b.png",
+      "sha256": "6ceeaa27531158ab5b0a702567bf74bb83210fe17933c9d59fe4bc87b967a295",
+      "bytes": 120872
+    },
+    {
+      "path": "hero-c-390.png",
+      "sha256": "c1f0eb0fb6331a6e43c9ed187c355b652b6bfd9d1cc1969d9c5e2526ca14de6d",
+      "bytes": 31847
+    },
+    {
+      "path": "hero-c.png",
+      "sha256": "941ae8090ff93e96905d73902495f7e914a80ff92729b13310adf7d2652116cd",
+      "bytes": 47983
+    },
+    {
+      "path": "integration-manifest.json",
+      "sha256": "41a4cce1d51643c5a0495afbed27250340537caadf0f206ee2c6f0a64ed9a0ab",
+      "bytes": 12786
+    },
+    {
+      "path": "mark-a.svg",
+      "sha256": "025db6710a8df89bff89450731f17bce6eda67968b580c1d9fe042e5eb14d167",
+      "bytes": 297
+    },
+    {
+      "path": "mark-b-mono.svg",
+      "sha256": "14c368b666f32335a2806714523a23ad1d4b954d11f9a22d018caf81a892653c",
+      "bytes": 398
+    },
+    {
+      "path": "mark-b-reverse.svg",
+      "sha256": "acd701e56837ee31612d04b2c4e47de49187ef7cd44b0d6f66965e62cc1a399f",
+      "bytes": 398
+    },
+    {
+      "path": "mark-b.svg",
+      "sha256": "2be44ec4dccf5f0888fdb55482d78c2215d5310d512ff827d62dd94e1aa9cfef",
+      "bytes": 398
+    },
+    {
+      "path": "mark-c-small.svg",
+      "sha256": "82dabf3a8d4aa2979914c63846a0c7265bea02d656d57e0b90087d0720b628a1",
+      "bytes": 260
+    },
+    {
+      "path": "mark-c.svg",
+      "sha256": "259ccf0f8a34f98b4a68f3082a49a2cc7fb715d96e804ba7c093343924e20b1b",
+      "bytes": 287
+    },
+    {
+      "path": "method-trace.json",
+      "sha256": "9b061beb7500868e7164a284d5d823708bb003fe404be4aeede3d45296c90d60",
+      "bytes": 5921
+    },
+    {
+      "path": "observed-breakpoints.json",
+      "sha256": "00bde07f2e96457c94966de8e5d430903f930bce01db8a5baabcea3172525080",
+      "bytes": 1294
+    },
+    {
+      "path": "overview-initial.png",
+      "sha256": "2a4f95debb0395949657967fac73e00674f326b81c421f59e83c6de5387b1ca7",
+      "bytes": 355673
+    },
+    {
+      "path": "owner-feedback-2026-10-16.json",
+      "sha256": "728a37051a9e5c0ef86d21308e30ca6cb2493054810320444c8be6f27f4e84d9",
+      "bytes": 567
+    },
+    {
+      "path": "research.json",
+      "sha256": "e6a809e3176206847f48b538edba02b33492923ea685fc772753bff0c49cd800",
+      "bytes": 3147
+    },
+    {
+      "path": "route-a-initial.png",
+      "sha256": "6fa06ad685b876e6366a50a4d71f56ccc7483d1ed07b7b7de370bd0ae70b7a09",
+      "bytes": 1290343
+    },
+    {
+      "path": "route-a.png",
+      "sha256": "d44dea87d30f3b988d5e53381fb9a5c66ebba9a008e9eb7e74bf4bdc3d27634e",
+      "bytes": 1329192
+    },
+    {
+      "path": "route-b-initial.png",
+      "sha256": "167f3cb3e003fb3cf11fd41ec1dbca87abcec0c4ce186e7b169a02304a6bb0e5",
+      "bytes": 286338
+    },
+    {
+      "path": "route-b.png",
+      "sha256": "d7b7a64f5760e548c24bff29249900502c6abc7d195d1d9f9ca9ca640a90cc71",
+      "bytes": 312462
+    },
+    {
+      "path": "route-c-initial.png",
+      "sha256": "72798ec21fd2bc9ae4255f511f39be7a4c6d5b538fb98e8fcf7e2ad8da7fc5ad",
+      "bytes": 190300
+    },
+    {
+      "path": "route-c.png",
+      "sha256": "f67780ed39f7aceb89f76b4c732dfb0e4553b3d4a3de923a17140e274212e26f",
+      "bytes": 222913
+    },
+    {
+      "path": "screen-check-initial.json",
+      "sha256": "33bc8c430f82c2da9f67a243e5cd77a841970aa69355a235d3738b7d27f12130",
+      "bytes": 3321
+    },
+    {
+      "path": "screen-check.json",
+      "sha256": "7e4f0db767541448f83d68c5d471678d51d9014888d190a8465d1a5c81e310d2",
+      "bytes": 10411
+    },
+    {
+      "path": "semantic-crop-initial.json",
+      "sha256": "1607c57f68a28b48a331b9d3c2fc844d48ddeb5635e613b84e58f4bc365f2433",
+      "bytes": 1408
+    },
+    {
+      "path": "studio-personal-initial.htm",
+      "sha256": "9d5671fa0eeefab1557ef622b9049d305e87d0d214d8d60df12ece8796b72288",
+      "bytes": 1257659
+    },
+    {
+      "path": "studio.htm",
+      "sha256": "b67d7328739cf65cab0e28f482df098a6de4be9e733b5f6725466ee3b50b57c0",
+      "bytes": 1265134
+    },
+    {
+      "path": "tokens.json",
+      "sha256": "95038e36f98a4b1706bcf33b18a2c1e21dda64200e9f6fc6aa8aa538497f30f8",
+      "bytes": 1895
+    },
+    {
+      "path": "wordmark-a.svg",
+      "sha256": "e147af91f29b1a4dc631cb992d346d87db5a63d4ea1527e6d3cc444ab737bf7e",
+      "bytes": 473
+    },
+    {
+      "path": "wordmark-b-reverse.svg",
+      "sha256": "416d75add4bc43ccc43c96b063541fd3d3fd128622ee73a35802085210e4f0d5",
+      "bytes": 574
+    },
+    {
+      "path": "wordmark-b.svg",
+      "sha256": "c9466d56786741c222d2f32ed37423167ea3880d8280170119ee0f6419f0d81f",
+      "bytes": 574
+    },
+    {
+      "path": "wordmark-c.svg",
+      "sha256": "ce08741e049ef8ba8ac08bfa53f8898e564808c857d447687f3ca57866fb5b72",
+      "bytes": 461
+    }
+  ],
+  "version": "0.2",
+  "owner_feedback_recorded": true
+}

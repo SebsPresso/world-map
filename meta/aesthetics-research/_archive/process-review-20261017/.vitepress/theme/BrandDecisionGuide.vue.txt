@@ -1,0 +1,59 @@
+<script setup lang="ts">
+import { computed, ref } from 'vue'
+import { withBase } from 'vitepress'
+import curriculum from '../brand-learning.json'
+
+const questions = [
+  curriculum.task,
+  ...curriculum.steps.map(step => ({ ...step, link: `/brand-design/${step.id}` })),
+]
+const position = ref(0)
+const destination = ref<(typeof questions)[number] | typeof curriculum.validation | null>(null)
+const current = computed(() => questions[position.value])
+function answer(ready: boolean) {
+  if (!ready) destination.value = current.value
+  else if (position.value < questions.length - 1) position.value++
+  else destination.value = curriculum.validation
+}
+function restart() { position.value = 0; destination.value = null }
+function previous() { destination.value = null; if (position.value > 0) position.value-- }
+</script>
+
+<template>
+  <section class="brand-guide" aria-label="定位当前构思步骤">
+    <div aria-live="polite" aria-atomic="true">
+      <template v-if="!destination">
+        <p class="brand-guide-progress">判断 {{ position + 1 }} / {{ questions.length }}</p>
+        <p class="brand-guide-question">{{ current.question }}</p>
+        <p class="brand-guide-hint">按手上实际记录回答，定位材料缺口；方案是否有效，随后用作品与使用检查。</p>
+      </template>
+      <template v-else>
+        <p class="brand-guide-progress">当前入口</p>
+        <p class="brand-guide-question">{{ destination.title }}</p>
+        <p>{{ destination.summary }}</p>
+        <a class="brand-guide-destination" :href="withBase(destination.link)">开始这一项 →</a>
+      </template>
+    </div>
+    <div class="brand-guide-actions">
+      <template v-if="!destination">
+        <button type="button" @click="answer(true)">已经明确，继续</button>
+        <button type="button" @click="answer(false)">还没有，先补这一项</button>
+      </template>
+      <button v-if="position > 0" type="button" @click="previous">上一个判断</button>
+      <button v-if="destination" type="button" @click="restart">重新定位</button>
+    </div>
+  </section>
+</template>
+
+<style scoped>
+.brand-guide { margin: 24px 0; padding: 24px; border: 1px solid var(--vp-c-divider); border-left: 3px solid var(--vp-c-brand-1); border-radius: 6px; background: var(--vp-c-bg-soft); }
+.brand-guide-progress { color: var(--vp-c-text-2); font-size: 13px; margin-top: 0; }
+.brand-guide-question { font-size: 20px; line-height: 1.65; font-weight: 600; }
+.brand-guide-hint { font-size: 14px; color: var(--vp-c-text-2); }
+.brand-guide-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
+.brand-guide-actions button { cursor: pointer; padding: 8px 13px; border: 1px solid var(--vp-c-divider); border-radius: 4px; background: var(--vp-c-bg); color: var(--vp-c-text-1); font: inherit; font-size: 14px; }
+.brand-guide-actions button:hover { border-color: var(--vp-c-brand-1); }
+.brand-guide-actions button:focus-visible { outline: 2px solid var(--vp-c-brand-1); outline-offset: 3px; }
+.brand-guide-destination { display: inline-block; font-weight: 600; }
+@media (max-width: 640px) { .brand-guide { padding: 18px; } .brand-guide-question { font-size: 18px; } }
+</style>

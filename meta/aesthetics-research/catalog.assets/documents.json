@@ -1,0 +1,3198 @@
+{
+  "snapshot_date": "2026-10-15",
+  "scope": "美学与已整理VI研究、归位历史、教学维护及相关本地工作稿",
+  "documents": [
+    {
+      "path": "aesthetics/00-structures/conception-creation.md",
+      "title": "A5 构想与创作",
+      "role": "认知骨架",
+      "nodes": [
+        "A5"
+      ],
+      "use": "/aesthetics/00-structures/",
+      "status": "mature",
+      "published": true
+    },
+    {
+      "path": "aesthetics/00-structures/content-map.md",
+      "title": "美学内容归位与补充顺序",
+      "role": "认知骨架",
+      "nodes": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5",
+        "A6"
+      ],
+      "use": "/aesthetics/00-structures/",
+      "status": "mature",
+      "published": true
+    },
+    {
+      "path": "aesthetics/00-structures/context-interpretation.md",
+      "title": "A4 语境与解释",
+      "role": "认知骨架",
+      "nodes": [
+        "A4"
+      ],
+      "use": "/aesthetics/00-structures/",
+      "status": "mature",
+      "published": true
+    },
+    {
+      "path": "aesthetics/00-structures/critique-development.md",
+      "title": "A6 批评与发展",
+      "role": "认知骨架",
+      "nodes": [
+        "A6"
+      ],
+      "use": "/aesthetics/00-structures/",
+      "status": "mature",
+      "published": true
+    },
+    {
+      "path": "aesthetics/00-structures/experience-question.md",
+      "title": "A1 经验与问题",
+      "role": "认知骨架",
+      "nodes": [
+        "A1"
+      ],
+      "use": "/aesthetics/00-structures/",
+      "status": "mature",
+      "published": true
+    },
+    {
+      "path": "aesthetics/00-structures/form-relations.md",
+      "title": "A2 形式与关系",
+      "role": "认知骨架",
+      "nodes": [
+        "A2"
+      ],
+      "use": "/aesthetics/00-structures/",
+      "status": "mature",
+      "published": true
+    },
+    {
+      "path": "aesthetics/00-structures/index.md",
+      "title": "美学认知骨架",
+      "role": "认知骨架",
+      "nodes": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5",
+        "A6"
+      ],
+      "use": "/aesthetics/00-structures/",
+      "status": "mature",
+      "published": true
+    },
+    {
+      "path": "aesthetics/00-structures/learning-path.md",
+      "title": "美学渐进学习路径",
+      "role": "认知骨架",
+      "nodes": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5",
+        "A6"
+      ],
+      "use": "/aesthetics/00-structures/",
+      "status": "mature",
+      "published": true
+    },
+    {
+      "path": "aesthetics/00-structures/medium-generation.md",
+      "title": "A3 媒介与生成",
+      "role": "认知骨架",
+      "nodes": [
+        "A3"
+      ],
+      "use": "/aesthetics/00-structures/",
+      "status": "mature",
+      "published": true
+    },
+    {
+      "path": "aesthetics/00-structures/research-fields.md",
+      "title": "美学研究领域与认知路径",
+      "role": "认知骨架",
+      "nodes": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5",
+        "A6"
+      ],
+      "use": "/aesthetics/00-structures/",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "aesthetics/01-learning/independent-project.md",
+      "title": "自主课题与过程档案",
+      "role": "学习单元",
+      "nodes": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5",
+        "A6"
+      ],
+      "use": "/aesthetics/00-structures/learning-path",
+      "status": "mature",
+      "published": true
+    },
+    {
+      "path": "aesthetics/01-learning/objects-to-inquiry.md",
+      "title": "物件关系的三个创作练习",
+      "role": "学习单元",
+      "nodes": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5",
+        "A6"
+      ],
+      "use": "/aesthetics/03-applications/art-practice",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "aesthetics/01-learning/relations-to-expression.md",
+      "title": "从观察与关系走向表达语言",
+      "role": "学习单元",
+      "nodes": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5",
+        "A6"
+      ],
+      "use": "/aesthetics/00-structures/learning-path",
+      "status": "mature",
+      "published": true
+    },
+    {
+      "path": "aesthetics/01-learning/rules-to-practice.md",
+      "title": "从规则读解走向试作与交接",
+      "role": "学习单元",
+      "nodes": [
+        "A2",
+        "A3",
+        "A4",
+        "A5",
+        "A6"
+      ],
+      "use": "/aesthetics/00-structures/learning-path",
+      "status": "mature",
+      "published": true
+    },
+    {
+      "path": "aesthetics/02-methods/critique-transfer.md",
+      "title": "批评与迁移方法",
+      "role": "共同方法",
+      "nodes": [
+        "A6",
+        "A4"
+      ],
+      "use": "/aesthetics/02-methods/",
+      "status": "mature",
+      "published": true
+    },
+    {
+      "path": "aesthetics/02-methods/index.md",
+      "title": "美学方法与调用地图",
+      "role": "共同方法",
+      "nodes": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5",
+        "A6"
+      ],
+      "use": "/aesthetics/02-methods/",
+      "status": "mature",
+      "published": true
+    },
+    {
+      "path": "aesthetics/02-methods/object-relations.md",
+      "title": "从物件属性发展创作问题",
+      "role": "共同方法",
+      "nodes": [
+        "A1",
+        "A3",
+        "A4",
+        "A5"
+      ],
+      "use": "/aesthetics/02-methods/",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "aesthetics/02-methods/observation-comparison.md",
+      "title": "观察与比较方法",
+      "role": "共同方法",
+      "nodes": [
+        "A1",
+        "A2"
+      ],
+      "use": "/aesthetics/02-methods/",
+      "status": "mature",
+      "published": true
+    },
+    {
+      "path": "aesthetics/02-methods/translation-generation.md",
+      "title": "转译与生成方法",
+      "role": "共同方法",
+      "nodes": [
+        "A5",
+        "A3"
+      ],
+      "use": "/aesthetics/02-methods/",
+      "status": "mature",
+      "published": true
+    },
+    {
+      "path": "aesthetics/03-applications/art-practice.md",
+      "title": "艺术观看与创作工作台",
+      "role": "应用工作台",
+      "nodes": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5",
+        "A6"
+      ],
+      "use": "/aesthetics/03-applications/art-practice",
+      "status": "mature",
+      "published": true
+    },
+    {
+      "path": "aesthetics/03-applications/brand-vi.md",
+      "title": "品牌VI设计工作台",
+      "role": "应用工作台",
+      "nodes": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5",
+        "A6"
+      ],
+      "use": "/aesthetics/03-applications/brand-vi",
+      "status": "mature",
+      "published": true
+    },
+    {
+      "path": "aesthetics/03-applications/digital-surface.md",
+      "title": "数字表面与Hero工作台",
+      "role": "应用工作台",
+      "nodes": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5",
+        "A6"
+      ],
+      "use": "/aesthetics/03-applications/digital-surface",
+      "status": "mature",
+      "published": true
+    },
+    {
+      "path": "aesthetics/03-applications/vi-rules-handoff.md",
+      "title": "VI规则 参照与交接工作台",
+      "role": "应用工作台",
+      "nodes": [
+        "A2",
+        "A3",
+        "A4",
+        "A5",
+        "A6"
+      ],
+      "use": "/aesthetics/03-applications/brand-vi",
+      "status": "mature",
+      "published": true
+    },
+    {
+      "path": "aesthetics/aesthetic-experience.md",
+      "title": "审美经验",
+      "role": "基础与解释专题",
+      "nodes": [
+        "A1",
+        "A4"
+      ],
+      "use": "/aesthetics/03-applications/art-practice",
+      "status": "mature",
+      "published": true,
+      "reading_path": "/aesthetics/01-learning/relations-to-expression#当代艺术分支-从静态关系走向行动"
+    },
+    {
+      "path": "aesthetics/brand-capabilities/agent-execution.md",
+      "title": "AI agent的品牌创作执行接口",
+      "role": "能力补充",
+      "nodes": [
+        "A1",
+        "A3",
+        "A5",
+        "A6"
+      ],
+      "use": "/aesthetics/brand-capabilities/",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "aesthetics/brand-capabilities/end-to-end-validation.md",
+      "title": "完整品牌项目的贯通验证",
+      "role": "能力补充",
+      "nodes": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5",
+        "A6"
+      ],
+      "use": "/aesthetics/brand-capabilities/",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "aesthetics/brand-capabilities/evaluation-selection.md",
+      "title": "品牌方案评价与选优",
+      "role": "能力补充",
+      "nodes": [
+        "A1",
+        "A4",
+        "A6"
+      ],
+      "use": "/aesthetics/brand-capabilities/",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "aesthetics/brand-capabilities/index.md",
+      "title": "品牌推导能力补充计划",
+      "role": "能力补充",
+      "nodes": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5",
+        "A6"
+      ],
+      "use": "/aesthetics/03-applications/brand-vi",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "aesthetics/brand-capabilities/logo-wordmark-craft.md",
+      "title": "原创标志与字标精修",
+      "role": "能力补充",
+      "nodes": [
+        "A2",
+        "A3",
+        "A5",
+        "A6"
+      ],
+      "use": "/aesthetics/brand-capabilities/",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "aesthetics/brand-capabilities/production-handoff.md",
+      "title": "品牌生产与资产交付",
+      "role": "能力补充",
+      "nodes": [
+        "A3",
+        "A4",
+        "A6"
+      ],
+      "use": "/aesthetics/brand-capabilities/",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "aesthetics/brand-capabilities/research-strategy.md",
+      "title": "品牌研究与战略定义",
+      "role": "能力补充",
+      "nodes": [
+        "A1",
+        "A4"
+      ],
+      "use": "/aesthetics/brand-capabilities/",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "aesthetics/brand-capabilities/strategy-to-concept.md",
+      "title": "品牌策略到创意概念",
+      "role": "能力补充",
+      "nodes": [
+        "A4",
+        "A5",
+        "A6"
+      ],
+      "use": "/aesthetics/brand-capabilities/",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "aesthetics/brand-capabilities/system-transfer.md",
+      "title": "视觉生成与系统的跨题材迁移",
+      "role": "能力补充",
+      "nodes": [
+        "A2",
+        "A3",
+        "A5",
+        "A6"
+      ],
+      "use": "/aesthetics/brand-capabilities/",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "aesthetics/brand-creative-mechanisms.md",
+      "title": "从物件关系发展品牌创作机制",
+      "role": "应用专题",
+      "nodes": [
+        "A1",
+        "A3",
+        "A4",
+        "A5",
+        "A6"
+      ],
+      "use": "/aesthetics/03-applications/brand-vi",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "aesthetics/brand-sensory-direction.md",
+      "title": "从肌理与形式关系细化品牌感知方向",
+      "role": "应用专题",
+      "nodes": [
+        "A5",
+        "A2",
+        "A3"
+      ],
+      "use": "/aesthetics/03-applications/brand-vi",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "aesthetics/brand-tone-strategy.md",
+      "title": "品牌调性：从切入点到完整表达方向",
+      "role": "应用专题",
+      "nodes": [
+        "A1",
+        "A4",
+        "A5"
+      ],
+      "use": "/aesthetics/03-applications/brand-vi",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "aesthetics/brand-vi-appreciating-method.md",
+      "title": "品牌 VI 品读方法：从提取到判断",
+      "role": "专项方法",
+      "nodes": [
+        "A4",
+        "A1",
+        "A6"
+      ],
+      "use": "/aesthetics/03-applications/brand-vi",
+      "status": "draft",
+      "published": true,
+      "reading_path": "/aesthetics/01-learning/rules-to-practice#回写之前-先让自己的规则接受反例"
+    },
+    {
+      "path": "aesthetics/brand-vi-asset-derivation.md",
+      "title": "品牌 VI 资产的推导与协调",
+      "role": "应用专题",
+      "nodes": [
+        "A5",
+        "A2",
+        "A3"
+      ],
+      "use": "/aesthetics/03-applications/brand-vi",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "aesthetics/brand-vi-composition-rules.md",
+      "title": "品牌 VI 的组合与变化规则",
+      "role": "应用专题",
+      "nodes": [
+        "A2",
+        "A5",
+        "A6"
+      ],
+      "use": "/aesthetics/03-applications/brand-vi",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "aesthetics/brand-vi-design-reasoning.md",
+      "title": "品牌 VI 的切入点与设计方法库",
+      "role": "专项方法",
+      "nodes": [
+        "A5",
+        "A1",
+        "A4"
+      ],
+      "use": "/aesthetics/03-applications/brand-vi",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "aesthetics/brand-vi-exploration-process.md",
+      "title": "品牌 VI 的探索 推导与迭代流程",
+      "role": "应用专题",
+      "nodes": [
+        "A5",
+        "A6"
+      ],
+      "use": "/aesthetics/03-applications/brand-vi",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "aesthetics/brand-vi-framework.md",
+      "title": "品牌 VI 设计骨架研究稿",
+      "role": "应用专题",
+      "nodes": [
+        "A5",
+        "A6",
+        "A4"
+      ],
+      "use": "/aesthetics/03-applications/brand-vi",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "aesthetics/brand-vi-operation-library.md",
+      "title": "品牌 VI 策略与操作卡",
+      "role": "专项方法",
+      "nodes": [
+        "A5",
+        "A2",
+        "A3"
+      ],
+      "use": "/aesthetics/03-applications/brand-vi",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "aesthetics/brand-vi-thinking-routes.md",
+      "title": "品牌 VI 的思考策略与启发式路由",
+      "role": "专项方法",
+      "nodes": [
+        "A5",
+        "A1",
+        "A6"
+      ],
+      "use": "/aesthetics/03-applications/brand-vi",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "aesthetics/brand-vi-typography-system.md",
+      "title": "品牌字体如何长成排版系统",
+      "role": "应用专题",
+      "nodes": [
+        "A2",
+        "A3",
+        "A5"
+      ],
+      "use": "/aesthetics/03-applications/brand-vi",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "aesthetics/brand-vi-working-conclusions.md",
+      "title": "品牌 VI 的阶段性认知与设计判断",
+      "role": "专项方法",
+      "nodes": [
+        "A6",
+        "A4"
+      ],
+      "use": "/aesthetics/03-applications/brand-vi",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "aesthetics/color-relations-perception.md",
+      "title": "色彩关系：从相对知觉到画面组织",
+      "role": "基础与解释专题",
+      "nodes": [
+        "A2",
+        "A1",
+        "A3"
+      ],
+      "use": "/aesthetics/03-applications/art-practice",
+      "status": "mature",
+      "published": true
+    },
+    {
+      "path": "aesthetics/commercial-art-development.md",
+      "title": "商业艺术的并行发展：形式、物件与体验",
+      "role": "基础与解释专题",
+      "nodes": [
+        "A4",
+        "A3",
+        "A5"
+      ],
+      "use": "/aesthetics/03-applications/art-practice",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "aesthetics/form-meaning.md",
+      "title": "形式与意味",
+      "role": "基础与解释专题",
+      "nodes": [
+        "A2",
+        "A4"
+      ],
+      "use": "/aesthetics/03-applications/art-practice",
+      "status": "mature",
+      "published": true,
+      "reading_path": "/aesthetics/01-learning/relations-to-expression#当代艺术分支-从静态关系走向行动"
+    },
+    {
+      "path": "aesthetics/index.md",
+      "title": "美学",
+      "role": "认知骨架",
+      "nodes": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5",
+        "A6"
+      ],
+      "use": "/aesthetics/",
+      "status": "mature",
+      "published": true
+    },
+    {
+      "path": "aesthetics/life-environment.md",
+      "title": "生命与环境 从材料变化追到系统关系",
+      "role": "基础与解释专题",
+      "nodes": [
+        "A3",
+        "A5",
+        "A6"
+      ],
+      "use": "/aesthetics/03-applications/art-practice",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "aesthetics/maintenance-labor.md",
+      "title": "维护与劳动 日常秩序怎样持续",
+      "role": "基础与解释专题",
+      "nodes": [
+        "A3",
+        "A4",
+        "A6"
+      ],
+      "use": "/aesthetics/03-applications/art-practice",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "aesthetics/material-vi-derivation.md",
+      "title": "从材料特征到品牌 VI 的推导与迭代",
+      "role": "应用专题",
+      "nodes": [
+        "A5",
+        "A3",
+        "A6"
+      ],
+      "use": "/aesthetics/03-applications/brand-vi",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "aesthetics/perception-body-mediation.md",
+      "title": "感知与身体 中介怎样组织经验",
+      "role": "基础与解释专题",
+      "nodes": [
+        "A1",
+        "A2",
+        "A3",
+        "A4"
+      ],
+      "use": "/aesthetics/03-applications/art-practice",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "aesthetics/realm-conception.md",
+      "title": "境界与意境",
+      "role": "基础与解释专题",
+      "nodes": [
+        "A4",
+        "A1"
+      ],
+      "use": "/aesthetics/03-applications/art-practice",
+      "status": "mature",
+      "published": true,
+      "reading_path": "/aesthetics/01-learning/relations-to-expression#当代艺术分支-从静态关系走向行动"
+    },
+    {
+      "path": "aesthetics/texture-material-perception.md",
+      "title": "肌理与物质感知：从观看到审美判断",
+      "role": "基础与解释专题",
+      "nodes": [
+        "A3",
+        "A2",
+        "A5"
+      ],
+      "use": "/aesthetics/03-applications/art-practice",
+      "status": "mature",
+      "published": true
+    },
+    {
+      "path": "aesthetics/value-tonal-structure.md",
+      "title": "明度与明暗结构：从黑白灰进入艺术的形式分析",
+      "role": "基础与解释专题",
+      "nodes": [
+        "A2",
+        "A1",
+        "A3"
+      ],
+      "use": "/aesthetics/03-applications/art-practice",
+      "status": "mature",
+      "published": true
+    },
+    {
+      "path": "meta/aesthetics-research/boundary-time-study.md",
+      "title": "容纳与边界 耗损与时间的比较样稿",
+      "role": "实践与反馈",
+      "nodes": [
+        "A1",
+        "A3",
+        "A5",
+        "A6"
+      ],
+      "use": "/aesthetics/01-learning/objects-to-inquiry",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/aesthetics-research/content-register.md",
+      "title": "美学完整文档目录",
+      "role": "知识维护",
+      "nodes": [
+        "A4",
+        "A6"
+      ],
+      "use": "/meta/aesthetics-research/",
+      "status": "mature",
+      "published": true
+    },
+    {
+      "path": "meta/aesthetics-research/history/aesthetic-experience-stub-2026-10-14.md",
+      "title": "审美经验的占位稿快照",
+      "role": "历史快照",
+      "nodes": [
+        "A4",
+        "A6"
+      ],
+      "use": "/meta/aesthetics-research/",
+      "status": "archived",
+      "published": true
+    },
+    {
+      "path": "meta/aesthetics-research/history/form-meaning-stub-2026-10-14.md",
+      "title": "形式与意味的占位稿快照",
+      "role": "历史快照",
+      "nodes": [
+        "A4",
+        "A6"
+      ],
+      "use": "/meta/aesthetics-research/",
+      "status": "archived",
+      "published": true
+    },
+    {
+      "path": "meta/aesthetics-research/history/realm-conception-stub-2026-10-14.md",
+      "title": "境界与意境的占位稿快照",
+      "role": "历史快照",
+      "nodes": [
+        "A4",
+        "A6"
+      ],
+      "use": "/meta/aesthetics-research/",
+      "status": "archived",
+      "published": true
+    },
+    {
+      "path": "meta/aesthetics-research/index.md",
+      "title": "美学知识维护与研究档案",
+      "role": "知识维护",
+      "nodes": [
+        "A4",
+        "A6"
+      ],
+      "use": "/meta/aesthetics-research/",
+      "status": "mature",
+      "published": true
+    },
+    {
+      "path": "meta/aesthetics-research/mindmap-brand-capabilities.md",
+      "title": "从灵感地图补入品牌创作能力",
+      "role": "研究维护",
+      "nodes": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5",
+        "A6"
+      ],
+      "use": "/aesthetics/brand-capabilities/",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/aesthetics-research/mindmap-concept-selection.md",
+      "title": "策略到概念与选优的飞书深读",
+      "role": "研究维护",
+      "nodes": [
+        "A4",
+        "A5",
+        "A6"
+      ],
+      "use": "/aesthetics/brand-capabilities/strategy-to-concept",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/aesthetics-research/mindmap-intake.md",
+      "title": "灵感地图的阅读与采纳",
+      "role": "知识维护",
+      "nodes": [
+        "A3",
+        "A4",
+        "A5",
+        "A6"
+      ],
+      "use": "/meta/aesthetics-research/",
+      "status": "mature",
+      "published": true
+    },
+    {
+      "path": "meta/aesthetics-research/mindmap-system-reading.md",
+      "title": "灵感地图的体系扩读与骨架审视",
+      "role": "研究维护",
+      "nodes": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5",
+        "A6"
+      ],
+      "use": "/aesthetics/00-structures/research-fields",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/aesthetics-research/mindmap-three-lines.md",
+      "title": "感知 维护与生命环境 三线深读与架构复检",
+      "role": "研究维护",
+      "nodes": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5",
+        "A6"
+      ],
+      "use": "/aesthetics/00-structures/research-fields",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/aesthetics-research/open-questions.md",
+      "title": "美学问题与证据台账",
+      "role": "知识维护",
+      "nodes": [
+        "A4",
+        "A6"
+      ],
+      "use": "/meta/aesthetics-research/",
+      "status": "mature",
+      "published": true
+    },
+    {
+      "path": "meta/aesthetics-research/repair-study.md",
+      "title": "被修补的知识的两种阅读样稿",
+      "role": "实践与反馈",
+      "nodes": [
+        "A3",
+        "A4",
+        "A5",
+        "A6"
+      ],
+      "use": "/aesthetics/01-learning/objects-to-inquiry",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/aesthetics-research/situation-index.md",
+      "title": "VI处境与修正的完整索引",
+      "role": "知识维护",
+      "nodes": [
+        "A4",
+        "A6"
+      ],
+      "use": "/meta/aesthetics-research/",
+      "status": "mature",
+      "published": true
+    },
+    {
+      "path": "meta/aesthetics-research/teaching-foundations.md",
+      "title": "美学教学与源典的阅读依据",
+      "role": "教学依据",
+      "nodes": [
+        "A4",
+        "A6"
+      ],
+      "use": "/meta/aesthetics-research/",
+      "status": "mature",
+      "published": true
+    },
+    {
+      "path": "meta/aesthetics-research/vi-intake.md",
+      "title": "VI新研究回流与采纳记录",
+      "role": "知识维护",
+      "nodes": [
+        "A3",
+        "A4",
+        "A6"
+      ],
+      "use": "/meta/aesthetics-research/",
+      "status": "mature",
+      "published": true
+    },
+    {
+      "path": "meta/ai-collaboration/drafts/brand-vi/adaptive.md",
+      "title": "VI 抽读稿：Spotify 与 Dropbox 的可变表达",
+      "role": "本地工作稿",
+      "nodes": [
+        "A4",
+        "A5",
+        "A6"
+      ],
+      "use": "/meta/brand-vi-research/case-review",
+      "status": "local-draft",
+      "published": false
+    },
+    {
+      "path": "meta/ai-collaboration/drafts/brand-vi/assets-consumer.md",
+      "title": "VI2 到 VI3 抽读 - 麦当劳与 voco 的资产协调",
+      "role": "本地工作稿",
+      "nodes": [
+        "A4",
+        "A5",
+        "A6"
+      ],
+      "use": "/meta/brand-vi-research/asset-review",
+      "status": "local-draft",
+      "published": false
+    },
+    {
+      "path": "meta/ai-collaboration/drafts/brand-vi/assets-digital.md",
+      "title": "数字品牌四资产的选择与协调：Spotify、Dropbox 与 Means 对照",
+      "role": "本地工作稿",
+      "nodes": [
+        "A4",
+        "A5",
+        "A6"
+      ],
+      "use": "/meta/brand-vi-research/asset-review",
+      "status": "local-draft",
+      "published": false
+    },
+    {
+      "path": "meta/ai-collaboration/drafts/brand-vi/assets-institution.md",
+      "title": "标志、字体、色彩与辅助图形的协调：RMIT / MIT Media Lab",
+      "role": "本地工作稿",
+      "nodes": [
+        "A4",
+        "A5",
+        "A6"
+      ],
+      "use": "/meta/brand-vi-research/asset-review",
+      "status": "local-draft",
+      "published": false
+    },
+    {
+      "path": "meta/ai-collaboration/drafts/brand-vi/composition-chinese.md",
+      "title": "VI4 第一轮 - 中文品牌的组合与信息规则",
+      "role": "本地工作稿",
+      "nodes": [
+        "A4",
+        "A5",
+        "A6"
+      ],
+      "use": "/meta/brand-vi-research/composition-review",
+      "status": "local-draft",
+      "published": false
+    },
+    {
+      "path": "meta/ai-collaboration/drafts/brand-vi/composition-digital.md",
+      "title": "VI4 数字传播组合规则：Dropbox 主对照与 Spotify 边界",
+      "role": "本地工作稿",
+      "nodes": [
+        "A4",
+        "A5",
+        "A6"
+      ],
+      "use": "/meta/brand-vi-research/composition-review",
+      "status": "local-draft",
+      "published": false
+    },
+    {
+      "path": "meta/ai-collaboration/drafts/brand-vi/composition-rmit.md",
+      "title": "VI4 第一轮：RMIT 如何把资产组成应用",
+      "role": "本地工作稿",
+      "nodes": [
+        "A4",
+        "A5",
+        "A6"
+      ],
+      "use": "/meta/brand-vi-research/composition-review",
+      "status": "local-draft",
+      "published": false
+    },
+    {
+      "path": "meta/ai-collaboration/drafts/brand-vi/consumer.md",
+      "title": "消费品牌 VI 抽读 - 可口可乐与麦当劳",
+      "role": "本地工作稿",
+      "nodes": [
+        "A4",
+        "A5",
+        "A6"
+      ],
+      "use": "/meta/brand-vi-research/case-review",
+      "status": "local-draft",
+      "published": false
+    },
+    {
+      "path": "meta/ai-collaboration/drafts/brand-vi/enterprise.md",
+      "title": "大型企业与专项执行抽读：Microsoft 2013 / FedEx 2009",
+      "role": "本地工作稿",
+      "nodes": [
+        "A4",
+        "A5",
+        "A6"
+      ],
+      "use": "/meta/brand-vi-research/case-review",
+      "status": "local-draft",
+      "published": false
+    },
+    {
+      "path": "meta/ai-collaboration/drafts/brand-vi/process-adaptive.md",
+      "title": "VI 生成过程抽读：Spotify 与 Dropbox",
+      "role": "本地工作稿",
+      "nodes": [
+        "A4",
+        "A5",
+        "A6"
+      ],
+      "use": "/meta/brand-vi-research/process-review",
+      "status": "local-draft",
+      "published": false
+    },
+    {
+      "path": "meta/ai-collaboration/drafts/brand-vi/process-consumer.md",
+      "title": "消费品牌 VI 如何长出来 - 原始过程证据",
+      "role": "本地工作稿",
+      "nodes": [
+        "A4",
+        "A5",
+        "A6"
+      ],
+      "use": "/meta/brand-vi-research/process-review",
+      "status": "local-draft",
+      "published": false
+    },
+    {
+      "path": "meta/ai-collaboration/drafts/brand-vi/process-enterprise.md",
+      "title": "从生成结构切入：MIT Media Lab 两代身份系统",
+      "role": "本地工作稿",
+      "nodes": [
+        "A4",
+        "A5",
+        "A6"
+      ],
+      "use": "/meta/brand-vi-research/process-review",
+      "status": "local-draft",
+      "published": false
+    },
+    {
+      "path": "meta/ai-collaboration/drafts/brand-vi/round2-assets.md",
+      "title": "第二轮资产方案审核：连续响应与样品索引",
+      "role": "本地工作稿",
+      "nodes": [
+        "A4",
+        "A5",
+        "A6"
+      ],
+      "use": "/meta/brand-vi-research/asset-review",
+      "status": "local-draft",
+      "published": false
+    },
+    {
+      "path": "meta/ai-collaboration/drafts/brand-vi/round2-brief.md",
+      "title": "材料研究工作室第二轮：假设简报",
+      "role": "本地工作稿",
+      "nodes": [
+        "A4",
+        "A5",
+        "A6"
+      ],
+      "use": "/meta/brand-vi-research/practice-round2",
+      "status": "local-draft",
+      "published": false
+    },
+    {
+      "path": "meta/ai-collaboration/drafts/brand-vi/round2-content.md",
+      "title": "材料工作室第二轮内容角色与失效检查",
+      "role": "本地工作稿",
+      "nodes": [
+        "A4",
+        "A5",
+        "A6"
+      ],
+      "use": "/meta/brand-vi-research/practice-round2",
+      "status": "local-draft",
+      "published": false
+    },
+    {
+      "path": "meta/ai-collaboration/drafts/brand-vi/round3-adaptation.md",
+      "title": "第三轮生产适配候选：签名、单色线图与双面样品卡",
+      "role": "本地工作稿",
+      "nodes": [
+        "A4",
+        "A5",
+        "A6"
+      ],
+      "use": "/meta/brand-vi-research/practice-round3",
+      "status": "local-draft",
+      "published": false
+    },
+    {
+      "path": "meta/ai-collaboration/drafts/brand-vi/round3-content.md",
+      "title": "双面样品卡的内容分工与取舍",
+      "role": "本地工作稿",
+      "nodes": [
+        "A4",
+        "A5",
+        "A6"
+      ],
+      "use": "/meta/brand-vi-research/practice-round3",
+      "status": "local-draft",
+      "published": false
+    },
+    {
+      "path": "meta/ai-collaboration/drafts/brand-vi/round3-culture.md",
+      "title": "第三轮：教育与文化活动的设计操作",
+      "role": "本地工作稿",
+      "nodes": [
+        "A4",
+        "A5",
+        "A6"
+      ],
+      "use": "/meta/brand-vi-research/method-review-round3",
+      "status": "local-draft",
+      "published": false
+    },
+    {
+      "path": "meta/ai-collaboration/drafts/brand-vi/round3-events.md",
+      "title": "第三轮 VI 抽读：赛事专项与奥林匹克品牌主干",
+      "role": "本地工作稿",
+      "nodes": [
+        "A4",
+        "A5",
+        "A6"
+      ],
+      "use": "/meta/brand-vi-research/method-review-round3",
+      "status": "local-draft",
+      "published": false
+    },
+    {
+      "path": "meta/ai-collaboration/drafts/brand-vi/round3-evidence.md",
+      "title": "第三轮：证据边界与结束条件",
+      "role": "本地工作稿",
+      "nodes": [
+        "A4",
+        "A5",
+        "A6"
+      ],
+      "use": "/meta/brand-vi-research/method-review-round3",
+      "status": "local-draft",
+      "published": false
+    },
+    {
+      "path": "meta/ai-collaboration/drafts/brand-vi/round3-hospitality.md",
+      "title": "第三轮 VI 抽读 - 酒店服务与实体体验",
+      "role": "本地工作稿",
+      "nodes": [
+        "A4",
+        "A5",
+        "A6"
+      ],
+      "use": "/meta/brand-vi-research/method-review-round3",
+      "status": "local-draft",
+      "published": false
+    },
+    {
+      "path": "meta/ai-collaboration/drafts/brand-vi/round3-root.md",
+      "title": "第三轮根代理抽读 BBC Sounds 与 Pfizer",
+      "role": "本地工作稿",
+      "nodes": [
+        "A4",
+        "A5",
+        "A6"
+      ],
+      "use": "/meta/brand-vi-research/method-review-round3",
+      "status": "local-draft",
+      "published": false
+    },
+    {
+      "path": "meta/ai-collaboration/drafts/brand-vi/signal-rich-brief.md",
+      "title": "纸材料研究工作室：先拓宽信号，再检验删减",
+      "role": "本地工作稿",
+      "nodes": [
+        "A4",
+        "A5",
+        "A6"
+      ],
+      "use": "/meta/brand-vi-research/signal-rich-study",
+      "status": "local-draft",
+      "published": false
+    },
+    {
+      "path": "meta/ai-collaboration/drafts/brand-vi/signal-rich-content.md",
+      "title": "纸材料研究的信号充分稿与删减检验",
+      "role": "本地工作稿",
+      "nodes": [
+        "A4",
+        "A5",
+        "A6"
+      ],
+      "use": "/meta/brand-vi-research/signal-rich-study",
+      "status": "local-draft",
+      "published": false
+    },
+    {
+      "path": "meta/ai-collaboration/drafts/brand-vi/signal-rich-sensory.md",
+      "title": "纸纤维研究的丰富视觉信号与删减依赖",
+      "role": "本地工作稿",
+      "nodes": [
+        "A4",
+        "A5",
+        "A6"
+      ],
+      "use": "/meta/brand-vi-research/signal-rich-study",
+      "status": "local-draft",
+      "published": false
+    },
+    {
+      "path": "meta/ai-collaboration/drafts/brand-vi/tone-digital.md",
+      "title": "品牌调性的确定与展开：Spotify、Dropbox、Mailchimp",
+      "role": "本地工作稿",
+      "nodes": [
+        "A4",
+        "A5",
+        "A6"
+      ],
+      "use": "/meta/brand-vi-research/tone-review",
+      "status": "local-draft",
+      "published": false
+    },
+    {
+      "path": "meta/ai-collaboration/drafts/brand-vi/tone-hospitality.md",
+      "title": "酒店品牌调性的策略来源与贯彻",
+      "role": "本地工作稿",
+      "nodes": [
+        "A4",
+        "A5",
+        "A6"
+      ],
+      "use": "/meta/brand-vi-research/tone-review",
+      "status": "local-draft",
+      "published": false
+    },
+    {
+      "path": "meta/ai-collaboration/drafts/brand-vi/tone-institution.md",
+      "title": "调性策略抽读：RMIT 与 IBM",
+      "role": "本地工作稿",
+      "nodes": [
+        "A4",
+        "A5",
+        "A6"
+      ],
+      "use": "/meta/brand-vi-research/tone-review",
+      "status": "local-draft",
+      "published": false
+    },
+    {
+      "path": "meta/ai-collaboration/drafts/refactor-aesthetics-cognitive-skeleton.md",
+      "title": "美学认知骨架与知识生长提案",
+      "role": "本地工作稿",
+      "nodes": [
+        "A4",
+        "A5",
+        "A6"
+      ],
+      "use": "/aesthetics/00-structures/",
+      "status": "local-draft",
+      "published": false
+    },
+    {
+      "path": "meta/ai-collaboration/drafts/refactor-aesthetics-integrated-plan.md",
+      "title": "美学认知骨架与渐进学习的整合方案",
+      "role": "本地工作稿",
+      "nodes": [
+        "A4",
+        "A5",
+        "A6"
+      ],
+      "use": "/aesthetics/00-structures/",
+      "status": "local-draft",
+      "published": false
+    },
+    {
+      "path": "meta/ai-collaboration/drafts/review-aesthetics-art-education.md",
+      "title": "美术教学与当代艺术培养体系对美学骨架的复审",
+      "role": "本地工作稿",
+      "nodes": [
+        "A4",
+        "A5",
+        "A6"
+      ],
+      "use": "/meta/aesthetics-research/teaching-foundations",
+      "status": "local-draft",
+      "published": false
+    },
+    {
+      "path": "meta/ai-collaboration/drafts/review-domestic-art-school-progression.md",
+      "title": "广美央美等院校的渐进式教学与美学学习路径",
+      "role": "本地工作稿",
+      "nodes": [
+        "A4",
+        "A5",
+        "A6"
+      ],
+      "use": "/meta/aesthetics-research/teaching-foundations",
+      "status": "local-draft",
+      "published": false
+    },
+    {
+      "path": "meta/brand-vi-research/appreciation-plan.md",
+      "title": "全库赏析执行计划：七层分级",
+      "role": "研究维护",
+      "nodes": [
+        "A4",
+        "A6"
+      ],
+      "use": "/meta/aesthetics-research/open-questions",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/asset-review.md",
+      "title": "品牌 VI 资产推导案例记录",
+      "role": "专题证据",
+      "nodes": [
+        "A2",
+        "A4",
+        "A5",
+        "A6"
+      ],
+      "use": "/aesthetics/03-applications/brand-vi",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/baseline-v0.1.md",
+      "title": "品牌 VI 初始骨架快照",
+      "role": "历史快照",
+      "nodes": [
+        "A4",
+        "A6"
+      ],
+      "use": "/meta/aesthetics-research/",
+      "status": "archived",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/baseline-v0.2.md",
+      "title": "品牌 VI 骨架 v0.2 快照",
+      "role": "历史快照",
+      "nodes": [
+        "A4",
+        "A6"
+      ],
+      "use": "/meta/aesthetics-research/",
+      "status": "archived",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/baseline-v0.3.md",
+      "title": "品牌 VI 骨架 v0.3 快照",
+      "role": "历史快照",
+      "nodes": [
+        "A4",
+        "A6"
+      ],
+      "use": "/meta/aesthetics-research/",
+      "status": "archived",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/baseline-v0.4.md",
+      "title": "品牌 VI 骨架 v0.4 快照",
+      "role": "历史快照",
+      "nodes": [
+        "A4",
+        "A6"
+      ],
+      "use": "/meta/aesthetics-research/",
+      "status": "archived",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/baseline-v0.5.md",
+      "title": "品牌 VI 骨架 v0.5 快照",
+      "role": "历史快照",
+      "nodes": [
+        "A4",
+        "A6"
+      ],
+      "use": "/meta/aesthetics-research/",
+      "status": "archived",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/baseline-v0.6.md",
+      "title": "品牌 VI 骨架 v0.6 快照",
+      "role": "历史快照",
+      "nodes": [
+        "A4",
+        "A6"
+      ],
+      "use": "/meta/aesthetics-research/",
+      "status": "archived",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/baseline-v0.7.md",
+      "title": "品牌 VI 骨架 v0.7 快照",
+      "role": "历史快照",
+      "nodes": [
+        "A4",
+        "A6"
+      ],
+      "use": "/meta/brand-vi-research/capability-integration",
+      "status": "archived",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/broad-scan-beauty.md",
+      "title": "美妆与香氛品牌手册：商业艺术与资产路径初扫",
+      "role": "初扫与比较",
+      "nodes": [
+        "A2",
+        "A3",
+        "A4"
+      ],
+      "use": "/aesthetics/commercial-art-development",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/broad-scan-culture.md",
+      "title": "公共文化机构与城市视觉：五册手册抽读",
+      "role": "初扫与比较",
+      "nodes": [
+        "A2",
+        "A3",
+        "A4"
+      ],
+      "use": "/aesthetics/commercial-art-development",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/broad-scan-digital.md",
+      "title": "数字与内容平台品牌系统广撒网初读",
+      "role": "初扫与比较",
+      "nodes": [
+        "A2",
+        "A3",
+        "A4"
+      ],
+      "use": "/aesthetics/commercial-art-development",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/broad-scan-ecosystems.md",
+      "title": "场所、节展与创意组织：四册商业文化生态抽读",
+      "role": "初扫与比较",
+      "nodes": [
+        "A2",
+        "A3",
+        "A4"
+      ],
+      "use": "/aesthetics/commercial-art-development",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/broad-scan-food.md",
+      "title": "饮食与咖啡品牌视觉宽扫：五册证据与线索",
+      "role": "初扫与比较",
+      "nodes": [
+        "A2",
+        "A3",
+        "A4"
+      ],
+      "use": "/aesthetics/commercial-art-development",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/broad-scan-history.md",
+      "title": "商业艺术广域调查的年代锚点与当代对照",
+      "role": "初扫与比较",
+      "nodes": [
+        "A2",
+        "A3",
+        "A4"
+      ],
+      "use": "/aesthetics/commercial-art-development",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/broad-scan-lifestyle.md",
+      "title": "五个生活方式、时尚与情绪消费品牌的手册抽读",
+      "role": "初扫与比较",
+      "nodes": [
+        "A2",
+        "A3",
+        "A4"
+      ],
+      "use": "/aesthetics/commercial-art-development",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/broad-scan-mobility.md",
+      "title": "交通与科技产品品牌识别手册广撒网初读",
+      "role": "初扫与比较",
+      "nodes": [
+        "A2",
+        "A3",
+        "A4"
+      ],
+      "use": "/aesthetics/commercial-art-development",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/broad-scan-retail.md",
+      "title": "零售与大众商品品牌手册：四册证据与线索",
+      "role": "初扫与比较",
+      "nodes": [
+        "A2",
+        "A3",
+        "A4"
+      ],
+      "use": "/aesthetics/commercial-art-development",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/broad-scan-versions.md",
+      "title": "Pidan、OPPO与Burberry的同品牌资料版本对照",
+      "role": "初扫与比较",
+      "nodes": [
+        "A2",
+        "A3",
+        "A4"
+      ],
+      "use": "/aesthetics/commercial-art-development",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/broad-scan.md",
+      "title": "商业艺术广撒网：品牌、文化与媒介样本总览",
+      "role": "初扫与比较",
+      "nodes": [
+        "A2",
+        "A3",
+        "A4"
+      ],
+      "use": "/aesthetics/commercial-art-development",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/capability-case-deep-dive.md",
+      "title": "品牌 VI 案例深度解析",
+      "role": "专题证据",
+      "nodes": [
+        "A4",
+        "A6"
+      ],
+      "use": "/meta/brand-vi-research/capability-integration",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/capability-integration.md",
+      "title": "品牌案例怎样进入创作与判断",
+      "role": "研究维护",
+      "nodes": [
+        "A4",
+        "A6"
+      ],
+      "use": "/meta/brand-vi-research/capability-integration",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/capability-wiring.md",
+      "title": "品牌能力与判据的调用关系",
+      "role": "知识维护",
+      "nodes": [
+        "A4",
+        "A6"
+      ],
+      "use": "/meta/brand-vi-research/capability-integration",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/carrier-dependency.md",
+      "title": "载体依赖分级：这 66 条模式里有多少能离开「企业 VI 手册 PDF」",
+      "role": "专项方法",
+      "nodes": [
+        "A4",
+        "A6"
+      ],
+      "use": "/meta/brand-vi-research/capability-integration",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/case-review.md",
+      "title": "品牌 VI 第一轮案例检验",
+      "role": "专题证据",
+      "nodes": [
+        "A2",
+        "A4",
+        "A5",
+        "A6"
+      ],
+      "use": "/aesthetics/03-applications/brand-vi",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/composition-review.md",
+      "title": "品牌 VI 组合规则案例记录",
+      "role": "专题证据",
+      "nodes": [
+        "A2",
+        "A4",
+        "A5",
+        "A6"
+      ],
+      "use": "/aesthetics/03-applications/brand-vi",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/conclusion-evidence.md",
+      "title": "VI 阶段性结论的依据与待验证项",
+      "role": "研究维护",
+      "nodes": [
+        "A4",
+        "A6"
+      ],
+      "use": "/meta/aesthetics-research/open-questions",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/deep-art-production.md",
+      "title": "场所运营里的商业艺术：建筑、影像与节展IP",
+      "role": "专题证据",
+      "nodes": [
+        "A3",
+        "A4",
+        "A5"
+      ],
+      "use": "/aesthetics/03-applications/art-practice",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/deep-audit-culture-history.md",
+      "title": "商业艺术文化与历史研究复核：归属、版本与媒介证据",
+      "role": "来源复核",
+      "nodes": [
+        "A4",
+        "A6"
+      ],
+      "use": "/aesthetics/02-methods/critique-transfer",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/deep-audit-form-objects.md",
+      "title": "形式判断与物体空间案例独立复核",
+      "role": "来源复核",
+      "nodes": [
+        "A4",
+        "A6"
+      ],
+      "use": "/aesthetics/02-methods/critique-transfer",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/deep-composition.md",
+      "title": "图形怎样进入构图：Blank ME、每日黑巧与 LEGO",
+      "role": "专题证据",
+      "nodes": [
+        "A2",
+        "A3",
+        "A4",
+        "A5"
+      ],
+      "use": "/aesthetics/commercial-art-development",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/deep-content-media.md",
+      "title": "持续内容与动态图形：数字媒介中的署名、运动和界面",
+      "role": "专题证据",
+      "nodes": [
+        "A2",
+        "A3",
+        "A4",
+        "A5"
+      ],
+      "use": "/aesthetics/commercial-art-development",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/deep-cultural-translation.md",
+      "title": "文化如何转为可观看、可触碰的形式：观夏、闻献与花西子",
+      "role": "专题证据",
+      "nodes": [
+        "A3",
+        "A4",
+        "A5"
+      ],
+      "use": "/aesthetics/03-applications/art-practice",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/deep-history-media.md",
+      "title": "历史资产跨年代与媒介的重新分工：NASA、Burberry与Cadillac",
+      "role": "专题证据",
+      "nodes": [
+        "A3",
+        "A4",
+        "A5"
+      ],
+      "use": "/aesthetics/03-applications/art-practice",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/deep-investigation.md",
+      "title": "商业艺术逐条细查：从画面组织到场所与时间",
+      "role": "专题证据",
+      "nodes": [
+        "A2",
+        "A3",
+        "A4",
+        "A5"
+      ],
+      "use": "/aesthetics/commercial-art-development",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/deep-objects-space.md",
+      "title": "商品形体、材料与空间如何承载记忆：三顿半、Tagi.与Blue Bottle张园",
+      "role": "专题证据",
+      "nodes": [
+        "A2",
+        "A3",
+        "A5"
+      ],
+      "use": "/aesthetics/03-applications/digital-surface",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/deep-public-content.md",
+      "title": "作品与品牌框架怎样共处：公共文化的两种组织",
+      "role": "专题证据",
+      "nodes": [
+        "A3",
+        "A4",
+        "A5"
+      ],
+      "use": "/aesthetics/03-applications/art-practice",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/evolution.md",
+      "title": "品牌 VI 骨架修订记录",
+      "role": "演进记录",
+      "nodes": [
+        "A4",
+        "A6"
+      ],
+      "use": "/meta/evolution-log/",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/fiber-correction.md",
+      "title": "纸纤维的材料表意修正",
+      "role": "实践与反馈",
+      "nodes": [
+        "A2",
+        "A3",
+        "A5",
+        "A6"
+      ],
+      "use": "/aesthetics/01-learning/relations-to-expression",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/fold-review.md",
+      "title": "折叠复核登记：哪些折叠在藏知识，哪些折得对",
+      "role": "知识维护",
+      "nodes": [
+        "A4",
+        "A6"
+      ],
+      "use": "/meta/brand-vi-research/capability-integration",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/grain-perception-study.md",
+      "title": "颗粒感与磨砂表面的设计研究",
+      "role": "实践与反馈",
+      "nodes": [
+        "A2",
+        "A3",
+        "A5",
+        "A6"
+      ],
+      "use": "/aesthetics/01-learning/relations-to-expression",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/handoff-criteria.md",
+      "title": "交接的三份判据（七项检查 · 四句话模板 · 取件状态表）",
+      "role": "专项方法",
+      "nodes": [
+        "A4",
+        "A6"
+      ],
+      "use": "/meta/brand-vi-research/capability-integration",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/index.md",
+      "title": "品牌 VI 研究记录",
+      "role": "研究维护",
+      "nodes": [
+        "A4",
+        "A6"
+      ],
+      "use": "/meta/aesthetics-research/open-questions",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/ledger-audit.md",
+      "title": "台账体检：最危险的一档被度量缺陷伪装成了中间档",
+      "role": "来源复核",
+      "nodes": [
+        "A4",
+        "A6"
+      ],
+      "use": "/meta/brand-vi-research/capability-integration",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/library-coverage.md",
+      "title": "商业艺术持续研究：全库覆盖与完成标准",
+      "role": "研究维护",
+      "nodes": [
+        "A4",
+        "A6"
+      ],
+      "use": "/meta/aesthetics-research/open-questions",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/logo-wordmark-cases.md",
+      "title": "标志与字标精修 · 案例深度解析报告",
+      "role": "专题证据",
+      "nodes": [
+        "A4",
+        "A6"
+      ],
+      "use": "/meta/brand-vi-research/capability-integration",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/method-guardrails.md",
+      "title": "二十条必须写进方法的护栏",
+      "role": "专项方法",
+      "nodes": [
+        "A4",
+        "A6"
+      ],
+      "use": "/meta/brand-vi-research/capability-integration",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/method-review-round3.md",
+      "title": "品牌 VI 方法库第三轮案例检验",
+      "role": "专题证据",
+      "nodes": [
+        "A2",
+        "A4",
+        "A5",
+        "A6"
+      ],
+      "use": "/aesthetics/03-applications/brand-vi",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/numbering-governance.md",
+      "title": "编号治理全景：五套编号各自跑在哪一层，以及唯一真正在用的那套",
+      "role": "知识维护",
+      "nodes": [
+        "A4",
+        "A6"
+      ],
+      "use": "/meta/brand-vi-research/capability-integration",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/paper-graphic-language.md",
+      "title": "纸材料的平面视觉语言与三触点试作",
+      "role": "实践与反馈",
+      "nodes": [
+        "A2",
+        "A3",
+        "A5",
+        "A6"
+      ],
+      "use": "/aesthetics/01-learning/relations-to-expression",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/pause-checkpoint.md",
+      "title": "商业艺术研究暂停记录",
+      "role": "历史快照",
+      "nodes": [
+        "A4",
+        "A6"
+      ],
+      "use": "/meta/aesthetics-research/",
+      "status": "archived",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/practice-round1.md",
+      "title": "材料研究工作室的组合试作",
+      "role": "实践与反馈",
+      "nodes": [
+        "A2",
+        "A3",
+        "A5",
+        "A6"
+      ],
+      "use": "/aesthetics/01-learning/relations-to-expression",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/practice-round2.md",
+      "title": "材料研究工作室的识别资产与三触点试作",
+      "role": "实践与反馈",
+      "nodes": [
+        "A2",
+        "A3",
+        "A5",
+        "A6"
+      ],
+      "use": "/aesthetics/01-learning/relations-to-expression",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/practice-round3.md",
+      "title": "材料研究工作室的小尺寸与纸面适配",
+      "role": "实践与反馈",
+      "nodes": [
+        "A2",
+        "A3",
+        "A5",
+        "A6"
+      ],
+      "use": "/aesthetics/01-learning/relations-to-expression",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/process-review.md",
+      "title": "品牌 VI 生成过程案例记录",
+      "role": "专题证据",
+      "nodes": [
+        "A2",
+        "A4",
+        "A5",
+        "A6"
+      ],
+      "use": "/aesthetics/03-applications/brand-vi",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/production-handoff-cases.md",
+      "title": "品牌生产与资产交付 · 案例深度解析",
+      "role": "专题证据",
+      "nodes": [
+        "A4",
+        "A6"
+      ],
+      "use": "/meta/brand-vi-research/capability-integration",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/research-and-practice-plan.md",
+      "title": "品牌 VI 研究策略与实践节奏",
+      "role": "研究维护",
+      "nodes": [
+        "A4",
+        "A6"
+      ],
+      "use": "/meta/aesthetics-research/open-questions",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/round-23-adversarial-cases.md",
+      "title": "对抗轮案例补缺：本轮推翻了什么，坐实了什么",
+      "role": "来源复核",
+      "nodes": [
+        "A4",
+        "A6"
+      ],
+      "use": "/meta/brand-vi-research/capability-integration",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/round10-audit.md",
+      "title": "第10轮剩余11份来源的独立目视复核",
+      "role": "来源复核",
+      "nodes": [
+        "A4",
+        "A6"
+      ],
+      "use": "/aesthetics/02-methods/critique-transfer",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/round10-root-audit.md",
+      "title": "IKEA题材指南的身份复核：圆方构想与正式标志史",
+      "role": "来源复核",
+      "nodes": [
+        "A4",
+        "A6"
+      ],
+      "use": "/aesthetics/02-methods/critique-transfer",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/round10-sensorial-breadth.md",
+      "title": "十二份服饰、制造与零售资料：商品如何接触身体与日常",
+      "role": "专题证据",
+      "nodes": [
+        "A2",
+        "A3",
+        "A5"
+      ],
+      "use": "/aesthetics/03-applications/digital-surface",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/round11-root-audit.md",
+      "title": "字体组八份来源的单页复核：形状、色值与未完成样张",
+      "role": "来源复核",
+      "nodes": [
+        "A4",
+        "A6"
+      ],
+      "use": "/aesthetics/02-methods/critique-transfer",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/round11-typography-breadth.md",
+      "title": "八份商业与公共机构指南中的字族、字标和内容层级",
+      "role": "专题证据",
+      "nodes": [
+        "A2",
+        "A4",
+        "A5"
+      ],
+      "use": "/aesthetics/03-applications/brand-vi",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/round12-audit.md",
+      "title": "第12轮PPTX信息稿复核：页面事实与阶段边界",
+      "role": "来源复核",
+      "nodes": [
+        "A4",
+        "A6"
+      ],
+      "use": "/aesthetics/02-methods/critique-transfer",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/round12-presentations-breadth.md",
+      "title": "图形怎样接到模板、文化与工作流程",
+      "role": "专题证据",
+      "nodes": [
+        "A2",
+        "A3",
+        "A4",
+        "A5"
+      ],
+      "use": "/aesthetics/commercial-art-development",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/round13-audit.md",
+      "title": "第13轮信息组单页独立抽查",
+      "role": "来源复核",
+      "nodes": [
+        "A4",
+        "A6"
+      ],
+      "use": "/aesthetics/02-methods/critique-transfer",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/round13-information-breadth.md",
+      "title": "从空间索引到行动文本：十二份公共与机构信息样本",
+      "role": "专题证据",
+      "nodes": [
+        "A2",
+        "A4",
+        "A5"
+      ],
+      "use": "/aesthetics/03-applications/brand-vi",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/round14-sensorial-breadth.md",
+      "title": "十二份产品与服务资料：视觉识别如何连接佩戴、使用与选择",
+      "role": "专题证据",
+      "nodes": [
+        "A2",
+        "A3",
+        "A5"
+      ],
+      "use": "/aesthetics/03-applications/digital-surface",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/round15-18-investigation.md",
+      "title": "信息路径、商品体验与组织训练：续查三十一份资料",
+      "role": "专题证据",
+      "nodes": [
+        "A2",
+        "A3",
+        "A4",
+        "A5"
+      ],
+      "use": "/aesthetics/commercial-art-development",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/round15-information-breadth.md",
+      "title": "从路径到标签：十二份信息与公共识别样本",
+      "role": "专题证据",
+      "nodes": [
+        "A2",
+        "A4",
+        "A5"
+      ],
+      "use": "/aesthetics/03-applications/brand-vi",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/round16-audit.md",
+      "title": "第16轮演示资料独立复核：身份与页面边界",
+      "role": "来源复核",
+      "nodes": [
+        "A4",
+        "A6"
+      ],
+      "use": "/aesthetics/02-methods/critique-transfer",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/round16-presentations-breadth.md",
+      "title": "九份原始演示资料：商品、活动、推介与理论编录",
+      "role": "专题证据",
+      "nodes": [
+        "A2",
+        "A3",
+        "A4",
+        "A5"
+      ],
+      "use": "/aesthetics/commercial-art-development",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/round17-root-audit.md",
+      "title": "第17轮消费与服务资料单页复核",
+      "role": "来源复核",
+      "nodes": [
+        "A4",
+        "A6"
+      ],
+      "use": "/aesthetics/02-methods/critique-transfer",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/round17-sensorial-breadth.md",
+      "title": "十二份消费与服务资料：图像如何连接商品、包装与体验",
+      "role": "专题证据",
+      "nodes": [
+        "A2",
+        "A3",
+        "A5"
+      ],
+      "use": "/aesthetics/03-applications/digital-surface",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/round18-audit.md",
+      "title": "第18轮旧演示独立复核：页面事实与转换边界",
+      "role": "来源复核",
+      "nodes": [
+        "A4",
+        "A6"
+      ],
+      "use": "/aesthetics/02-methods/critique-transfer",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/round18-legacy-presentations.md",
+      "title": "七份旧演示资料：模板、商品陈列与组织训练",
+      "role": "专题证据",
+      "nodes": [
+        "A2",
+        "A3",
+        "A4",
+        "A5"
+      ],
+      "use": "/aesthetics/commercial-art-development",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/round19-21-investigation.md",
+      "title": "文字角色、内容层级与商品情境：续查三十六份资料",
+      "role": "专题证据",
+      "nodes": [
+        "A2",
+        "A3",
+        "A4",
+        "A5"
+      ],
+      "use": "/aesthetics/commercial-art-development",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/round19-root-audit.md",
+      "title": "第19轮单页复核：商品图像与身份细节",
+      "role": "来源复核",
+      "nodes": [
+        "A4",
+        "A6"
+      ],
+      "use": "/aesthetics/02-methods/critique-transfer",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/round19-sensorial-breadth.md",
+      "title": "十二份消费与生活方式资料：图像如何组织商品与场景",
+      "role": "专题证据",
+      "nodes": [
+        "A2",
+        "A3",
+        "A5"
+      ],
+      "use": "/aesthetics/03-applications/digital-surface",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/round2-audit.md",
+      "title": "商业艺术第二轮专题原始证据复核",
+      "role": "来源复核",
+      "nodes": [
+        "A4",
+        "A6"
+      ],
+      "use": "/aesthetics/02-methods/critique-transfer",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/round2-history-touchpoints.md",
+      "title": "符号进入工序与使用：NASA Artemis II、Burberry 触点",
+      "role": "专题证据",
+      "nodes": [
+        "A3",
+        "A4",
+        "A5"
+      ],
+      "use": "/aesthetics/03-applications/art-practice",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/round2-investigation.md",
+      "title": "商业艺术第二轮：形式进入材料、动作与制作",
+      "role": "专题证据",
+      "nodes": [
+        "A2",
+        "A3",
+        "A4",
+        "A5"
+      ],
+      "use": "/aesthetics/commercial-art-development",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/round2-motion-evidence.md",
+      "title": "从运动规则到实际帧序：任务素材与创作过程的分工",
+      "role": "专题证据",
+      "nodes": [
+        "A2",
+        "A3",
+        "A5"
+      ],
+      "use": "/aesthetics/03-applications/digital-surface",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/round2-objects-use.md",
+      "title": "三顿半返航小罐与Tagi苹果礼屋：从动作到现场记录的第二轮核验",
+      "role": "专题证据",
+      "nodes": [
+        "A2",
+        "A3",
+        "A5"
+      ],
+      "use": "/aesthetics/03-applications/digital-surface",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/round2-packaging-release.md",
+      "title": "两个品牌识别边界的配对校对：Blank ME 大B与每日黑巧三角线",
+      "role": "专题证据",
+      "nodes": [
+        "A2",
+        "A3",
+        "A5"
+      ],
+      "use": "/aesthetics/03-applications/digital-surface",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/round2-production-credits.md",
+      "title": "方所影片与摩登天空草莓视觉的制作署名补查",
+      "role": "专题证据",
+      "nodes": [
+        "A2",
+        "A3",
+        "A4",
+        "A5"
+      ],
+      "use": "/aesthetics/commercial-art-development",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/round2-space-making.md",
+      "title": "窗、席与移动陈列：闻献囍堂、花西子隐园的空间核查",
+      "role": "专题证据",
+      "nodes": [
+        "A2",
+        "A3",
+        "A5"
+      ],
+      "use": "/aesthetics/03-applications/digital-surface",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/round20-information-breadth.md",
+      "title": "信息层级如何落到页面与触点：十二份机构识别读本",
+      "role": "专题证据",
+      "nodes": [
+        "A2",
+        "A4",
+        "A5"
+      ],
+      "use": "/aesthetics/03-applications/brand-vi",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/round21-audit.md",
+      "title": "第21批十二份字体资料的独立原页复核",
+      "role": "来源复核",
+      "nodes": [
+        "A4",
+        "A6"
+      ],
+      "use": "/aesthetics/02-methods/critique-transfer",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/round21-typography-breadth.md",
+      "title": "字体怎样承担任务：十二份识别与传播资料",
+      "role": "专题证据",
+      "nodes": [
+        "A2",
+        "A4",
+        "A5"
+      ],
+      "use": "/aesthetics/03-applications/brand-vi",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/round22-23-investigation.md",
+      "title": "从品牌方向到条件选择与完整表达",
+      "role": "专题证据",
+      "nodes": [
+        "A2",
+        "A3",
+        "A4",
+        "A5"
+      ],
+      "use": "/aesthetics/commercial-art-development",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/round22-sensorial-breadth.md",
+      "title": "第22轮消费与空间：方向从产品、人群、文化和运营条件展开",
+      "role": "专题证据",
+      "nodes": [
+        "A2",
+        "A3",
+        "A5"
+      ],
+      "use": "/aesthetics/03-applications/digital-surface",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/round23-information-breadth.md",
+      "title": "内容、机构关系与文化主题怎样进入表达",
+      "role": "专题证据",
+      "nodes": [
+        "A2",
+        "A4",
+        "A5"
+      ],
+      "use": "/aesthetics/03-applications/brand-vi",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/round3-audit.md",
+      "title": "商业艺术第三轮专题证据复核",
+      "role": "来源复核",
+      "nodes": [
+        "A4",
+        "A6"
+      ],
+      "use": "/aesthetics/02-methods/critique-transfer",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/round3-image-context.md",
+      "title": "图像怎样与信息共处：NASA 的主体、位置和使用情境",
+      "role": "专题证据",
+      "nodes": [
+        "A2",
+        "A4",
+        "A5"
+      ],
+      "use": "/aesthetics/03-applications/brand-vi",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/round3-information.md",
+      "title": "公共导视如何编排复杂信息：铁路、校园、城市与医院",
+      "role": "专题证据",
+      "nodes": [
+        "A2",
+        "A4",
+        "A5"
+      ],
+      "use": "/aesthetics/03-applications/brand-vi",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/round3-investigation.md",
+      "title": "商业艺术第三轮：语言、信息、材料与图像情境",
+      "role": "专题证据",
+      "nodes": [
+        "A2",
+        "A3",
+        "A4",
+        "A5"
+      ],
+      "use": "/aesthetics/commercial-art-development",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/round3-sensorial.md",
+      "title": "光线如何显出材料：四组商业影像的尺度与分工",
+      "role": "专题证据",
+      "nodes": [
+        "A2",
+        "A3",
+        "A5"
+      ],
+      "use": "/aesthetics/03-applications/digital-surface",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/round3-typography.md",
+      "title": "字形怎样接住语言：方正 IT、UCL、巴黎 2024 与 Ringling College",
+      "role": "专题证据",
+      "nodes": [
+        "A2",
+        "A4",
+        "A5"
+      ],
+      "use": "/aesthetics/03-applications/brand-vi",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/round4-audit.md",
+      "title": "第四轮材料的交叉复核：规则、样张和项目证据的边界",
+      "role": "来源复核",
+      "nodes": [
+        "A4",
+        "A6"
+      ],
+      "use": "/aesthetics/02-methods/critique-transfer",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/round4-information-breadth.md",
+      "title": "公共信息如何分层：从校园导视到文化机构与城市界面",
+      "role": "专题证据",
+      "nodes": [
+        "A2",
+        "A4",
+        "A5"
+      ],
+      "use": "/aesthetics/03-applications/brand-vi",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/round4-investigation.md",
+      "title": "商业艺术第四轮：内容、场景与作品资源的配套",
+      "role": "专题证据",
+      "nodes": [
+        "A2",
+        "A3",
+        "A4",
+        "A5"
+      ],
+      "use": "/aesthetics/commercial-art-development",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/round4-payments-interface.md",
+      "title": "支付品牌怎样分配识别、动作与状态：五份资料的对照",
+      "role": "专题证据",
+      "nodes": [
+        "A2",
+        "A4",
+        "A5"
+      ],
+      "use": "/aesthetics/03-applications/brand-vi",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/round4-recovered-observations.md",
+      "title": "图像、字句与内容怎样共处：八份观察的恢复与复看",
+      "role": "专题证据",
+      "nodes": [
+        "A2",
+        "A3",
+        "A4",
+        "A5"
+      ],
+      "use": "/aesthetics/commercial-art-development",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/round4-sensorial-breadth.md",
+      "title": "商业图像怎样分配观看距离：八份产品与空间资料抽读",
+      "role": "专题证据",
+      "nodes": [
+        "A2",
+        "A3",
+        "A5"
+      ],
+      "use": "/aesthetics/03-applications/digital-surface",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/round4-typography-breadth.md",
+      "title": "商业字体、编辑与图像系统：八份品牌指南的视觉抽读",
+      "role": "专题证据",
+      "nodes": [
+        "A2",
+        "A4",
+        "A5"
+      ],
+      "use": "/aesthetics/03-applications/brand-vi",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/round5-audit.md",
+      "title": "第五轮交叉复核：图像、来源与证据边界",
+      "role": "来源复核",
+      "nodes": [
+        "A4",
+        "A6"
+      ],
+      "use": "/aesthetics/02-methods/critique-transfer",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/round5-culture-retail.md",
+      "title": "文化内容如何进入零售：书店、活动与文物资源",
+      "role": "专题证据",
+      "nodes": [
+        "A3",
+        "A4",
+        "A5"
+      ],
+      "use": "/aesthetics/03-applications/art-practice",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/round5-information-breadth.md",
+      "title": "信息层级怎样穿过空间与受众：八份公共内容样本",
+      "role": "专题证据",
+      "nodes": [
+        "A2",
+        "A4",
+        "A5"
+      ],
+      "use": "/aesthetics/03-applications/brand-vi",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/round5-investigation.md",
+      "title": "商业艺术第五轮：作品怎样进入组织、内容与持续使用",
+      "role": "专题证据",
+      "nodes": [
+        "A2",
+        "A3",
+        "A4",
+        "A5"
+      ],
+      "use": "/aesthetics/commercial-art-development",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/round5-sensorial-breadth.md",
+      "title": "商品图、表面与陈列：八份品牌资料中的感官编码",
+      "role": "专题证据",
+      "nodes": [
+        "A2",
+        "A3",
+        "A5"
+      ],
+      "use": "/aesthetics/03-applications/digital-surface",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/round5-typography-breadth.md",
+      "title": "品牌规则如何走进组织与制作现场：八份识别手册抽读",
+      "role": "专题证据",
+      "nodes": [
+        "A2",
+        "A4",
+        "A5"
+      ],
+      "use": "/aesthetics/03-applications/brand-vi",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/round6-8-audit.md",
+      "title": "第六至八轮独立单页复核：图像与来源边界",
+      "role": "来源复核",
+      "nodes": [
+        "A4",
+        "A6"
+      ],
+      "use": "/aesthetics/02-methods/critique-transfer",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/round6-investigation.md",
+      "title": "商业艺术第六轮：字体、产品与场景的配套",
+      "role": "专题证据",
+      "nodes": [
+        "A2",
+        "A3",
+        "A4",
+        "A5"
+      ],
+      "use": "/aesthetics/commercial-art-development",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/round6-presentations-breadth.md",
+      "title": "八份原始演示文稿：产品、人物和空间怎样接续",
+      "role": "专题证据",
+      "nodes": [
+        "A2",
+        "A3",
+        "A4",
+        "A5"
+      ],
+      "use": "/aesthetics/commercial-art-development",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/round6-sensorial-breadth.md",
+      "title": "光、表面与场景尺度：八份品牌资料的感官表达",
+      "role": "专题证据",
+      "nodes": [
+        "A2",
+        "A3",
+        "A5"
+      ],
+      "use": "/aesthetics/03-applications/digital-surface",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/round6-typography-breadth.md",
+      "title": "字族、内容与交付流程：八份品牌指南抽读",
+      "role": "专题证据",
+      "nodes": [
+        "A2",
+        "A4",
+        "A5"
+      ],
+      "use": "/aesthetics/03-applications/brand-vi",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/round7-sensorial-breadth.md",
+      "title": "产品图像怎样让表面可读：八份消费品牌资料中的光、背景与尺度",
+      "role": "专题证据",
+      "nodes": [
+        "A2",
+        "A3",
+        "A5"
+      ],
+      "use": "/aesthetics/03-applications/digital-surface",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/round8-sensorial-breadth.md",
+      "title": "产品怎样进入日常：十二份消费品牌资料中的包装、影像与陈列",
+      "role": "专题证据",
+      "nodes": [
+        "A2",
+        "A3",
+        "A5"
+      ],
+      "use": "/aesthetics/03-applications/digital-surface",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/round9-14-investigation.md",
+      "title": "商业艺术续查：信息任务、商品关系与持续使用",
+      "role": "专题证据",
+      "nodes": [
+        "A2",
+        "A3",
+        "A4",
+        "A5"
+      ],
+      "use": "/aesthetics/commercial-art-development",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/round9-audit.md",
+      "title": "信息系统样本的独立单页复核",
+      "role": "来源复核",
+      "nodes": [
+        "A4",
+        "A6"
+      ],
+      "use": "/aesthetics/02-methods/critique-transfer",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/round9-information-breadth.md",
+      "title": "从远距导向到行动文本：八份信息系统样本",
+      "role": "专题证据",
+      "nodes": [
+        "A2",
+        "A4",
+        "A5"
+      ],
+      "use": "/aesthetics/03-applications/brand-vi",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/signal-rich-study.md",
+      "title": "纸材料研究的多信号充分表达",
+      "role": "实践与反馈",
+      "nodes": [
+        "A2",
+        "A3",
+        "A5",
+        "A6"
+      ],
+      "use": "/aesthetics/01-learning/relations-to-expression",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/situation-criteria.md",
+      "title": "13 条处境判据表（VI 品读）",
+      "role": "处境与修正",
+      "nodes": [
+        "A4",
+        "A6"
+      ],
+      "use": "/meta/brand-vi-research/capability-integration",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/situation-entries.md",
+      "title": "处境条目库：品读沉淀",
+      "role": "处境与修正",
+      "nodes": [
+        "A4",
+        "A5",
+        "A6"
+      ],
+      "use": "/meta/aesthetics-research/situation-index",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/situation-index.md",
+      "title": "VI处境索引V2研究原稿",
+      "role": "处境与修正",
+      "nodes": [
+        "A4",
+        "A6"
+      ],
+      "use": "/meta/aesthetics-research/situation-index",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/skeleton-connections.md",
+      "title": "骨架接缝登记：六个节点与军火库的连接，以及可重放的变换配方",
+      "role": "知识维护",
+      "nodes": [
+        "A4",
+        "A6"
+      ],
+      "use": "/meta/brand-vi-research/capability-integration",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/spread-criteria.md",
+      "title": "跨页判别式：D1 达标、D2 作废，以及一份两个判别式都看不见的纯图件",
+      "role": "专项方法",
+      "nodes": [
+        "A4",
+        "A6"
+      ],
+      "use": "/meta/brand-vi-research/capability-integration",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/tone-review.md",
+      "title": "品牌调性案例记录",
+      "role": "专题证据",
+      "nodes": [
+        "A1",
+        "A4",
+        "A5"
+      ],
+      "use": "/aesthetics/brand-tone-strategy",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/wiring-criteria.md",
+      "title": "判据接线体检：13 条零渗透是缺陷，成因是那次重写",
+      "role": "知识维护",
+      "nodes": [
+        "A4",
+        "A6"
+      ],
+      "use": "/meta/brand-vi-research/capability-integration",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/world-map-brand-round1.md",
+      "title": "World Map公共知识品牌第一轮推导",
+      "role": "实践与反馈",
+      "nodes": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5",
+        "A6"
+      ],
+      "use": "/aesthetics/03-applications/brand-vi",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/world-map-entry-guidance-study.md",
+      "title": "World Map Hero 的入口与视觉引导",
+      "role": "实践与反馈",
+      "nodes": [
+        "A2",
+        "A3",
+        "A5",
+        "A6"
+      ],
+      "use": "/aesthetics/01-learning/relations-to-expression",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/world-map-hero-proportion-study.md",
+      "title": "World Map Hero 的比例与布局",
+      "role": "实践与反馈",
+      "nodes": [
+        "A2",
+        "A3",
+        "A5",
+        "A6"
+      ],
+      "use": "/aesthetics/01-learning/relations-to-expression",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/world-map-vi-entry-study.md",
+      "title": "World Map 品牌 VI 的入口探索",
+      "role": "实践与反馈",
+      "nodes": [
+        "A1",
+        "A5",
+        "A6"
+      ],
+      "use": "/aesthetics/01-learning/relations-to-expression",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/brand-vi-research/world-map-vi-system-study.md",
+      "title": "World Map 品牌 VI 的两组系统试作",
+      "role": "实践与反馈",
+      "nodes": [
+        "A2",
+        "A3",
+        "A5",
+        "A6"
+      ],
+      "use": "/aesthetics/01-learning/relations-to-expression",
+      "status": "draft",
+      "published": true
+    },
+    {
+      "path": "meta/evolution-log/aesthetics-entry-before-growth-2026-10-14.md",
+      "title": "美学内容归位前的入口快照",
+      "role": "历史快照",
+      "nodes": [
+        "A4",
+        "A6"
+      ],
+      "use": "/meta/aesthetics-research/",
+      "status": "archived",
+      "published": true
+    },
+    {
+      "path": "meta/evolution-log/index.md",
+      "title": "index",
+      "role": "演进记录",
+      "nodes": [
+        "A4",
+        "A6"
+      ],
+      "use": "/meta/evolution-log/",
+      "status": "",
+      "published": true
+    }
+  ],
+  "role_counts": {
+    "专项方法": 9,
+    "专题证据": 65,
+    "共同方法": 5,
+    "初扫与比较": 11,
+    "历史快照": 12,
+    "基础与解释专题": 10,
+    "处境与修正": 3,
+    "学习单元": 4,
+    "实践与反馈": 14,
+    "应用专题": 9,
+    "应用工作台": 4,
+    "教学依据": 1,
+    "本地工作稿": 32,
+    "来源复核": 20,
+    "演进记录": 2,
+    "知识维护": 11,
+    "研究维护": 10,
+    "能力补充": 9,
+    "认知骨架": 11
+  }
+}

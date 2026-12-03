@@ -1,0 +1,43 @@
+---
+title: 品牌推导能力补充计划
+type: overview
+layer: aesthetics
+group: aesthetics
+status: stub
+source: 本项目品牌推导能力盘点与用户确认的待补计划
+last_updated: 2026-10-15
+related:
+  - /aesthetics/03-applications/brand-vi
+  - /meta/aesthetics-research/open-questions
+---
+
+# 品牌推导能力补充计划
+
+为AI agent完成品牌推导与创作登记待补能力，后续按实际项目补知识、操作和验证。
+
+**当前状态：待补充。**下列八项均为占位，保存上一轮能力盘点的缺口；各页的完成条件也是待实际检验的工作目标。已有专题与实践继续按原范围使用。
+
+## 待补能力
+
+| 占位文件 | 补充安排 | 主要补足什么 |
+|---|---|---|
+| [品牌研究与战略定义](./research-strategy) | 优先补充 | 业务与产品能力、受众任务、访谈与现场资料的取得及分析。 |
+| [品牌策略到创意概念](./strategy-to-concept) | 优先补充 | 从品牌事实和定位提出实质不同的概念路线。 |
+| [原创标志与字标精修](./logo-wordmark-craft) | 专项补充 | 从品牌概念展开草图，比较图形标、字标及其组合。 |
+| [视觉生成与系统的跨题材迁移](./system-transfer) | 专项补充 | 在不同品牌任务中重新选择视觉语言，记录哪些方法保留、改写或失效。 |
+| [品牌方案评价与选优](./evaluation-selection) | 优先补充 | 按真实简报确定评价目标，比较相关性、区别、表达、阅读与使用。 |
+| [品牌生产与资产交付](./production-handoff) | 专项补充 | 印刷、材料、工艺、色彩及样件的实际输出与确认。 |
+| [AI agent的品牌创作执行接口](./agent-execution) | 优先补充 | 任务输入、必需依据、当前状态和中间产物之间的接口。 |
+| [完整品牌项目的贯通验证](./end-to-end-validation) | 贯穿验证 | 选择有真实业务、受众、内容与约束的项目，明确范围和完成目标。 |
+
+## 怎样接续补充
+
+优先围绕真实品牌问题补研究与战略、概念取舍、方案评价和agent执行接口。标志精修、迁移及生产交付由项目中的具体困难展开，完整项目验证贯穿各项。
+
+每次补充留下实际依据、操作与产物、所得及失效范围，并回写相关专题和武器库。知识补齐、流程跑通和效果得到验证分别登记；占位建立后，已有问题继续保持开放。
+
+## 相关链接
+
+- [品牌VI设计工作台](/aesthetics/03-applications/brand-vi)
+- [品牌VI六模块](/aesthetics/brand-vi-framework)
+- [问题与证据台账](/meta/aesthetics-research/open-questions)

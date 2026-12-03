@@ -1,0 +1,55 @@
+<style>
+  .wm-frost-applications { padding: 36px clamp(28px,4vw,64px) 48px; background:#f3f0e8; color:#181818; }
+  .wm-frost-label { margin:0 0 20px; font-size:12px; font-weight:400; }
+  .wm-frost-covers { display:grid; grid-template-columns:1fr 1fr; gap:20px; }
+  .wm-frost-cover { min-height:275px; position:relative; isolation:isolate; overflow:hidden; background:#ddd; padding:24px; display:flex; flex-direction:column; }
+  .wm-frost-cover img { position:absolute; inset:0; z-index:-1; width:100%; height:100%; object-fit:cover; object-position:25% 50%; }
+  .wm-frost-cover:nth-child(2) img { object-position:35% 90%; }
+  .wm-frost-brand { font-size:13px; font-weight:500; letter-spacing:-.4px; }
+  .wm-frost-index { font:11px/1.5 Menlo,Consolas,monospace; margin-top:18px; }
+  .wm-frost-cover h2 { font-size:clamp(25px,3.2vw,44px); font-weight:500; letter-spacing:-.04em; line-height:1.3; margin:auto 0 10px; }
+  .wm-frost-cover p { font-size:12px; line-height:1.7; margin:0; }
+  .wm-frost-reading { padding-top:38px; margin-top:32px; }
+  .wm-frost-rule { height:1px; background:linear-gradient(to right,#555 0 47%,transparent 47% 51%,#555 51% 100%); }
+  .wm-frost-rule::after { content:""; display:block; margin-left:48%; width:2%; height:4px; transform:translateY(-1.5px); background:#aaa; }
+  .wm-frost-reading header { display:flex; align-items:baseline; justify-content:space-between; gap:16px; font-size:13px; margin:22px 0 28px; }
+  .wm-frost-reading header span { font-size:11px; }
+  .wm-frost-reading-content { max-width:580px; }
+  .wm-frost-reading h2 { font-size:clamp(26px,3.6vw,46px); letter-spacing:-.035em; font-weight:500; line-height:1.3; margin:0 0 18px; }
+  .wm-frost-reading p { font-size:14px; line-height:1.9; margin:0; }
+  @media(max-width:580px) {
+    .wm-frost-applications { padding:28px 24px 36px; }
+    .wm-frost-covers { grid-template-columns:1fr; }
+    .wm-frost-cover { min-height:260px; padding:20px; }
+    .wm-frost-cover h2 { font-size:29px; }
+    .wm-frost-reading header { flex-wrap:wrap; }
+    .wm-frost-reading p { font-size:13px; }
+  }
+</style>
+<section class="wm-frost-applications" aria-label="灰度磨砂的章节与正文适配">
+  <h2 class="wm-frost-label">章节封面</h2>
+  <div class="wm-frost-covers">
+    <article class="wm-frost-cover">
+      <img alt="" aria-hidden="true">
+      <span class="wm-frost-brand">World Map</span>
+      <span class="wm-frost-index">AESTHETICS / MATERIAL</span>
+      <h2>肌理与<br>物质感知</h2>
+      <p>观察表面<br>理解生成</p>
+    </article>
+    <article class="wm-frost-cover">
+      <img alt="" aria-hidden="true">
+      <span class="wm-frost-brand">World Map</span>
+      <span class="wm-frost-index">AESTHETICS / COLOR</span>
+      <h2>色彩<br>关系</h2>
+      <p>辨认差异<br>组织画面</p>
+    </article>
+  </div>
+  <article class="wm-frost-reading" aria-label="正文开篇适配">
+    <div class="wm-frost-rule" aria-hidden="true"></div>
+    <header><strong class="wm-frost-brand">World Map</strong><span>美学 / 形式基础</span></header>
+    <div class="wm-frost-reading-content">
+      <h2>从观看到审美判断</h2>
+      <p>先设定一种材料怎样经历作用、留下痕迹，再决定怎样用光与观看尺度呈现这些痕迹。材料、作用、时间、尺度、光与分布，需要围绕同一个表达目标配合。</p>
+    </div>
+  </article>
+</section>

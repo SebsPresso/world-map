@@ -1,0 +1,90 @@
+{
+  "date": "2026-10-17",
+  "files": [
+    {
+      "path": ".vitepress/brand-learning.json",
+      "snapshot": ".vitepress/brand-learning.json.txt",
+      "sha256": "fe9aa1e7fbaa1db8aa867a11a7a7b255b9758059ecb47666800aec0afc6a75c1"
+    },
+    {
+      "path": ".vitepress/theme/BrandPath.vue",
+      "snapshot": ".vitepress/theme/BrandPath.vue.txt",
+      "sha256": "d7f6d2c190045c6c0ca30cde4aed02afe6e6afad73449a604e30fdeb726d0add"
+    },
+    {
+      "path": ".vitepress/theme/BrandDecisionGuide.vue",
+      "snapshot": ".vitepress/theme/BrandDecisionGuide.vue.txt",
+      "sha256": "533c1373501fe0547b9244313d1bad12d91b40b7baa5606a2dd2417423e5f2ec"
+    },
+    {
+      "path": ".vitepress/sidebars/arts-and-brand.mts",
+      "snapshot": ".vitepress/sidebars/arts-and-brand.mts.txt",
+      "sha256": "62f590505a65b3e81661250c1276fd45cbdbc4a93d85de4d6fe1425c1d33c7be"
+    },
+    {
+      "path": "index.md",
+      "snapshot": "index.md.txt",
+      "sha256": "3db9610f2b31295d173d4235634bf1709df9fe338eed6b8b5f9e0a448daf07dc"
+    },
+    {
+      "path": "brand-design/index.md",
+      "snapshot": "brand-design/index.md.txt",
+      "sha256": "832f0515db29e369182d8c73f1951eebd0c88a2fdcf68b968441953e613bc50a"
+    },
+    {
+      "path": "brand-design/learning-path.md",
+      "snapshot": "brand-design/learning-path.md.txt",
+      "sha256": "e3fb8cf5705c0eb37f52146d28b7ff9bd8b5398f39c28c844667e32a28252d10"
+    },
+    {
+      "path": "brand-design/principles.md",
+      "snapshot": "brand-design/principles.md.txt",
+      "sha256": "a425f65912134516aa945fb3e36a7de34123ee461d30e04b25a8f39a1dc129cf"
+    },
+    {
+      "path": "brand-design/toolkit.md",
+      "snapshot": "brand-design/toolkit.md.txt",
+      "sha256": "e2d47620c2874e146b16503ebdfda390ba01acc45687a23c377fe73ee94635da"
+    },
+    {
+      "path": "brand-design/capabilities/index.md",
+      "snapshot": "brand-design/capabilities/index.md.txt",
+      "sha256": "09be1304c06b37cfb327f9fdbf45441231a2446b9df942d214a98dce68441ac0"
+    },
+    {
+      "path": "brand-design/validate.md",
+      "snapshot": "brand-design/validate.md.txt",
+      "sha256": "3bee5674ecd989500bf997ef27f9efc0867d543eafc2460ce71e7c63705d853a"
+    },
+    {
+      "path": "brand-design/walkthrough.md",
+      "snapshot": "brand-design/walkthrough.md.txt",
+      "sha256": "0fcf0f5922f9cbdc6f60272a45be5a94d4b9eebb254cef52db973ed63d3d864e"
+    },
+    {
+      "path": "aesthetics/brand-vi-thinking-routes.md",
+      "snapshot": "aesthetics/brand-vi-thinking-routes.md.txt",
+      "sha256": "46efa9e084d942a6db913a80e2a3bc82ea206bc6a0f5d6acec3fe8757521d1a4"
+    },
+    {
+      "path": "brand-design/tone.md",
+      "snapshot": "brand-design/tone.md.txt",
+      "sha256": "d42d532ba1d3d3314ef2c1257d203aa47973eb58e9773ecd187e3e253b35a234"
+    },
+    {
+      "path": "brand-design/deconstruct.md",
+      "snapshot": "brand-design/deconstruct.md.txt",
+      "sha256": "3334610d35fef5a9b46dbc17d685cd2984467143c79abf82efdfc3c6122cfbe5"
+    },
+    {
+      "path": "brand-design/substitute.md",
+      "snapshot": "brand-design/substitute.md.txt",
+      "sha256": "1b1e86fd1e192cdfa54ce03f0853a16efb99652ac118eb6e7bbc15eac5e816c1"
+    },
+    {
+      "path": "brand-design/recompose.md",
+      "snapshot": "brand-design/recompose.md.txt",
+      "sha256": "996ed8a99703cf1055389688bcd26e097613a66cbeb800e76bf7061b7548a70f"
+    }
+  ]
+}

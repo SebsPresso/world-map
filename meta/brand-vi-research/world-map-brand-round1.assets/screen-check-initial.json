@@ -1,0 +1,165 @@
+{
+  "url": "http://127.0.0.1:5173/meta/brand-vi-research/world-map-brand-round1.assets/studio.htm",
+  "status": "initial_screen_checks",
+  "viewports": [
+    {
+      "width": 320,
+      "scroll": 320,
+      "heroes": [
+        {
+          "id": "hero-a",
+          "copyBottom": 392.3125,
+          "navTop": 679,
+          "overlap": 0
+        },
+        {
+          "id": "hero-b",
+          "copyBottom": 392.3125,
+          "navTop": 679,
+          "overlap": 0
+        },
+        {
+          "id": "hero-c",
+          "copyBottom": 392.3125,
+          "navTop": 679,
+          "overlap": 0
+        }
+      ],
+      "textOverflow": [],
+      "assets": 0
+    },
+    {
+      "width": 390,
+      "scroll": 390,
+      "heroes": [
+        {
+          "id": "hero-a",
+          "copyBottom": 392.3125,
+          "navTop": 679,
+          "overlap": 0
+        },
+        {
+          "id": "hero-b",
+          "copyBottom": 392.3125,
+          "navTop": 679,
+          "overlap": 0
+        },
+        {
+          "id": "hero-c",
+          "copyBottom": 392.3125,
+          "navTop": 679,
+          "overlap": 0
+        }
+      ],
+      "textOverflow": [],
+      "assets": 0
+    },
+    {
+      "width": 736,
+      "scroll": 736,
+      "heroes": [
+        {
+          "id": "hero-a",
+          "copyBottom": 482.6875,
+          "navTop": 567,
+          "overlap": 0
+        },
+        {
+          "id": "hero-b",
+          "copyBottom": 482.6875,
+          "navTop": 567,
+          "overlap": 0
+        },
+        {
+          "id": "hero-c",
+          "copyBottom": 482.6875,
+          "navTop": 567,
+          "overlap": 0
+        }
+      ],
+      "textOverflow": [],
+      "assets": 0
+    },
+    {
+      "width": 1024,
+      "scroll": 1024,
+      "heroes": [
+        {
+          "id": "hero-a",
+          "copyBottom": 482.6875,
+          "navTop": 567,
+          "overlap": 0
+        },
+        {
+          "id": "hero-b",
+          "copyBottom": 482.6875,
+          "navTop": 567,
+          "overlap": 0
+        },
+        {
+          "id": "hero-c",
+          "copyBottom": 482.6875,
+          "navTop": 567,
+          "overlap": 0
+        }
+      ],
+      "textOverflow": [],
+      "assets": 0
+    },
+    {
+      "width": 1440,
+      "scroll": 1440,
+      "heroes": [
+        {
+          "id": "hero-a",
+          "copyBottom": 519.78125,
+          "navTop": 567,
+          "overlap": 0
+        },
+        {
+          "id": "hero-b",
+          "copyBottom": 519.78125,
+          "navTop": 567,
+          "overlap": 0
+        },
+        {
+          "id": "hero-c",
+          "copyBottom": 519.78125,
+          "navTop": 567,
+          "overlap": 0
+        }
+      ],
+      "textOverflow": [],
+      "assets": 0
+    },
+    {
+      "width": 1920,
+      "scroll": 1920,
+      "heroes": [
+        {
+          "id": "hero-a",
+          "copyBottom": 527.875,
+          "navTop": 597,
+          "overlap": 0
+        },
+        {
+          "id": "hero-b",
+          "copyBottom": 527.875,
+          "navTop": 597,
+          "overlap": 0
+        },
+        {
+          "id": "hero-c",
+          "copyBottom": 527.875,
+          "navTop": 597,
+          "overlap": 0
+        }
+      ],
+      "textOverflow": [],
+      "assets": 0
+    }
+  ],
+  "page_errors": [],
+  "audience_test_performed": false,
+  "independent_reviewer": false
+}

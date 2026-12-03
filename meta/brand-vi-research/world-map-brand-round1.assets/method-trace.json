@@ -1,0 +1,122 @@
+{
+  "project": "World Map公共知识品牌第一轮",
+  "status": "actual_author_run_with_scoped_screen_checks",
+  "new_agent_handoff_performed": false,
+  "calls": [
+    {
+      "order": 1,
+      "method_id": "concept-claim",
+      "definition_version": "0.2",
+      "definition_document": "/aesthetics/brand-capabilities/strategy-to-concept#写出可被作品承担的命题",
+      "actual_input": "现有内容、历史反馈与用户公共品牌目标",
+      "actual_artifact": "brief.json",
+      "output": [
+        "a:有立场的入口",
+        "b:关系中的坐标",
+        "c:持续修订的图谱"
+      ],
+      "changed_decision": "用户目标改变后，重写受众、承诺及首屏任务",
+      "execution_kind": "本轮作者依方法开展制作与比较后的结构化记录；非自动执行器逐时日志"
+    },
+    {
+      "order": 2,
+      "method_id": "concept-tension",
+      "definition_version": "0.2",
+      "definition_document": "/aesthetics/brand-capabilities/strategy-to-concept#用张力确定取舍与表达边界",
+      "actual_input": "复杂体系与首次可进入；稳定判断与可修订",
+      "actual_artifact": "brief.json",
+      "output": [
+        "问题入口先行，世界观解释可继续回查",
+        "当前内容明确，装饰痕迹不作为真实版本"
+      ],
+      "changed_decision": "让表达与认知负担按触点分工",
+      "execution_kind": "本轮作者依方法开展制作与比较后的结构化记录；非自动执行器逐时日志"
+    },
+    {
+      "order": 3,
+      "method_id": "concept-mechanisms",
+      "definition_version": "0.2",
+      "definition_document": "/aesthetics/brand-capabilities/strategy-to-concept#改变生成机制形成竞争路线",
+      "actual_input": "三个命题与并行入口约束",
+      "actual_artifact": "tokens.json",
+      "output": [
+        "A阈口与后续空间",
+        "B共同参照与并行分支",
+        "C当前层与退后层"
+      ],
+      "changed_decision": "B初稿串行曲线改成三条并行分支",
+      "execution_kind": "本轮作者依方法开展制作与比较后的结构化记录；非自动执行器逐时日志"
+    },
+    {
+      "order": 4,
+      "method_id": "concept-probe",
+      "definition_version": "0.2",
+      "definition_document": "/aesthetics/brand-capabilities/strategy-to-concept#用最小联合稿检查概念的实际约束",
+      "actual_input": "共同内容、五触点与困难输入",
+      "actual_artifact": "studio.htm",
+      "output": [
+        "3套首页、问题入口、长标题章节、阅读和分享卡",
+        "3套核心标记与组合签名及C小尺寸变体"
+      ],
+      "changed_decision": "新目标进入制作；小标记、裁切和移动签名分别修订",
+      "execution_kind": "本轮作者依方法开展制作与比较后的结构化记录；非自动执行器逐时日志"
+    },
+    {
+      "order": 5,
+      "method_id": "compare-frame",
+      "definition_version": "0.2",
+      "definition_document": "/aesthetics/brand-capabilities/evaluation-selection#确定这一轮比较的对象与条件",
+      "actual_input": "公共品牌简报v0.2及三套实际稿",
+      "actual_artifact": "brief.json",
+      "output": [
+        "整组方案的作者比较；实现按对应目标检查",
+        "历史认可只支持A已看过的局部"
+      ],
+      "changed_decision": "不把新的品牌目标、旧偏好与未检理解混作总分",
+      "execution_kind": "本轮作者依方法开展制作与比较后的结构化记录；非自动执行器逐时日志"
+    },
+    {
+      "order": 6,
+      "method_id": "compare-discriminator",
+      "definition_version": "0.2",
+      "definition_document": "/aesthetics/brand-capabilities/evaluation-selection#设计能区分解释的困难输入",
+      "actual_input": "并行结构、名称可见、长标题及目标链接",
+      "actual_artifact": "screen-check.json",
+      "output": [
+        "6宽度的3候选",
+        "图形语义锚点与入口实际跳转"
+      ],
+      "changed_decision": "无横向越界仍可能裁去工程节点，补语义锚点检查",
+      "execution_kind": "本轮作者依方法开展制作与比较后的结构化记录；非自动执行器逐时日志"
+    },
+    {
+      "order": 7,
+      "method_id": "compare-evidence",
+      "definition_version": "0.2",
+      "definition_document": "/aesthetics/brand-capabilities/evaluation-selection#分开依据-偏好与未知",
+      "actual_input": "历史反馈、作者逐稿审查、浏览器记录",
+      "actual_artifact": "decision.json",
+      "output": [
+        "历史审美支持、结构判断、实现检查与未知分列"
+      ],
+      "changed_decision": "不把链接到达或截图可见升为受众理解",
+      "execution_kind": "本轮作者依方法开展制作与比较后的结构化记录；非自动执行器逐时日志"
+    },
+    {
+      "order": 8,
+      "method_id": "compare-decision",
+      "definition_version": "0.2",
+      "definition_document": "/aesthetics/brand-capabilities/evaluation-selection#按关键所得决定下一动作",
+      "actual_input": "公共品牌重点、当前所得及剩余未知",
+      "actual_artifact": "decision.json",
+      "output": [
+        "阶段优先B；A保留完整备选；C保留专题方向",
+        "下一轮公共读者比较与核心标识精修"
+      ],
+      "changed_decision": "目标变化后旧A优先结论改写；不是新受众反馈推翻旧审美认可",
+      "execution_kind": "本轮作者依方法开展制作与比较后的结构化记录；非自动执行器逐时日志"
+    }
+  ],
+  "definition_snapshot": "meta/brand-vi-research/world-map-brand-round1.assets/before/aesthetics/brand-capabilities/concept-selection.assets/method-calls.json.txt",
+  "definition_sha256": "4121f8e44e65e8b13fca58a040a8bd949bb07f61a49a2964f57dfa9f5df1d299"
+}

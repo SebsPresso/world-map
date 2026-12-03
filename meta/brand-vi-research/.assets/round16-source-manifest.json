@@ -1,0 +1,834 @@
+{
+  "schema_version": 1,
+  "date": "2026-10-11",
+  "round": 16,
+  "completion_status": "stage_results_library_in_progress",
+  "method": "Preserves explicit agent/root actual visual scope declarations. Preparation, source extraction, and validation are not visual reading. Contact-sheet and enlarged scopes remain distinct. Publication of these records does not prove full-document reading or independent outcomes.",
+  "reports": [
+    "meta/brand-vi-research/round16-presentations-breadth.md"
+  ],
+  "local_sources": [
+    {
+      "catalog_id": "VI 1230",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1230】美赞臣企业简介品牌手册.pptx",
+      "total_pages": 14,
+      "unit": "slide",
+      "profile": ".tmp/commercial-art-library/presentation-profiles/26c5c618d9e6c58a.json",
+      "status_before_selection": "awaiting_content_and_visual_review",
+      "sha256": "9072835c2587d26336da41ee39bef2b2749d49ecf7b8624aeb47d697f9e3f2e6",
+      "file_properties": {
+        "docProps/core.xml": {
+          "title": " ",
+          "creator": " ",
+          "lastModifiedBy": " ",
+          "revision": "181",
+          "created": "2019-06-19T02:08:00Z",
+          "modified": "2024-09-19T07:49:10Z",
+          "description": " ",
+          "subject": " ",
+          "category": " ",
+          "keywords": " "
+        },
+        "docProps/app.xml": {
+          "TotalTime": "1",
+          "Words": "32",
+          "Application": "Microsoft Office PowerPoint",
+          "PresentationFormat": "宽屏",
+          "Paragraphs": "5",
+          "Slides": "14",
+          "Notes": "1",
+          "HiddenSlides": "0",
+          "MMClips": "0",
+          "ScaleCrop": "false",
+          "LinksUpToDate": "false",
+          "SharedDoc": "false",
+          "HyperlinksChanged": "false",
+          "AppVersion": "16.0000"
+        }
+      },
+      "original_slide_size_emu": {
+        "cx": "12192000",
+        "cy": "6858000"
+      },
+      "source_identity": "美赞臣中国简介；实际封面2024.07；企业及产品/公益介绍，不是VI规范。metadata创建2019、修改2024不等于版本发行证据。",
+      "findings": [
+        "s6以六个蓝圆图标/数字、三处生产基地照片及九个品类标识网格组织企业概览；数字是来源自报，未独立核验。",
+        "s12将公益自述画成上升阶梯：圆形图、年度框和说明组成六个项目段，手与心形置于右上。营养、公益量与减排均未独立核验，不作产品或效果建议。"
+      ],
+      "content_screening": "Original ordered structure/text/image/background properties read for identity and sampling; machine extraction alone not counted as visual reading. Role retained as case, proposal, promotional report or theory compilation.",
+      "visually_checked_pages": {
+        "thumbnail_contact_sheet": [
+          1,
+          3,
+          6,
+          10,
+          12,
+          14
+        ],
+        "enlarged_full_page": [
+          6,
+          12
+        ]
+      },
+      "images_checked": {
+        "contact_sheet": ".tmp/commercial-art-round16/presentations/1230/contact-sheet.jpg",
+        "enlarged_files": [
+          ".tmp/commercial-art-round16/presentations/1230/slide-006.png",
+          ".tmp/commercial-art-round16/presentations/1230/slide-012.png"
+        ]
+      },
+      "inspection_method": "Root actually opened contact sheet and both listed original-PPTX imported PNGs; no animations or sound inspected, image-driven pages not assumed blank.",
+      "report": "meta/brand-vi-research/round16-presentations-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "catalog_id": "VI 1252",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1252】品牌建设术语释义手册(上).pptx",
+      "total_pages": 71,
+      "unit": "slide",
+      "profile": ".tmp/commercial-art-library/presentation-profiles/c63dfb77e784087a.json",
+      "status_before_selection": "awaiting_content_and_visual_review",
+      "sha256": "f36c2e8906ee36b634a7104eba8e7ac45081758a85d5203af7525a2791f8352f",
+      "file_properties": {
+        "docProps/core.xml": {
+          "title": "PowerPoint 演示文稿",
+          "creator": "颸雨 张",
+          "lastModifiedBy": "颸雨 张",
+          "revision": "23",
+          "created": "2024-01-10T08:59:36Z",
+          "modified": "2024-01-11T08:30:19Z"
+        },
+        "docProps/app.xml": {
+          "TotalTime": "248",
+          "Words": "3993",
+          "Application": "Microsoft Office PowerPoint",
+          "PresentationFormat": "宽屏",
+          "Paragraphs": "458",
+          "Slides": "71",
+          "Notes": "0",
+          "HiddenSlides": "0",
+          "MMClips": "0",
+          "ScaleCrop": "false",
+          "LinksUpToDate": "false",
+          "SharedDoc": "false",
+          "HyperlinksChanged": "false",
+          "AppVersion": "16.0000"
+        }
+      },
+      "original_slide_size_emu": {
+        "cx": "12192000",
+        "cy": "6858000"
+      },
+      "source_identity": "品牌建设术语释义手册上册，71片；metadata创建/修改2024-01，creator颸雨 张仅为属性记录，编者和来源原典未证。非单一品牌案例。",
+      "findings": [
+        "s16蓝色章头/页脚、左侧中英术语与右侧短释义反复构成阅读位置；定义是汇编主张而非独立验证。",
+        "s68同一模板给出Visual Identity释义，末尾字孤行显示模板容纳文字仍有长度限制。上/下册目录连续，来源关系按互补汇编保留。"
+      ],
+      "content_screening": "Original ordered structure/text/image/background properties read for identity and sampling; machine extraction alone not counted as visual reading. Role retained as case, proposal, promotional report or theory compilation.",
+      "visually_checked_pages": {
+        "thumbnail_contact_sheet": [
+          1,
+          2,
+          16,
+          35,
+          48,
+          68,
+          71
+        ],
+        "enlarged_full_page": [
+          16,
+          68
+        ]
+      },
+      "images_checked": {
+        "contact_sheet": ".tmp/commercial-art-round16/presentations/1252/contact-sheet.jpg",
+        "enlarged_files": [
+          ".tmp/commercial-art-round16/presentations/1252/slide-016.png",
+          ".tmp/commercial-art-round16/presentations/1252/slide-068.png"
+        ]
+      },
+      "inspection_method": "Root actually opened contact sheet and both listed original-PPTX imported PNGs; no animations or sound inspected, image-driven pages not assumed blank.",
+      "report": "meta/brand-vi-research/round16-presentations-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "catalog_id": "VI 247",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 247】（干货）品牌建设术语释义手册（下）.pptx",
+      "total_pages": 96,
+      "unit": "slide",
+      "profile": ".tmp/commercial-art-library/presentation-profiles/86a62f49f0b6d70b.json",
+      "status_before_selection": "awaiting_content_and_visual_review",
+      "sha256": "d406ff838de39091f6be9940d6d0ec02e133ce3be1226ddbc1efa02f21ec18e0",
+      "file_properties": {
+        "docProps/core.xml": {
+          "title": "PowerPoint 演示文稿",
+          "creator": "颸雨 张",
+          "lastModifiedBy": "颸雨 张",
+          "revision": "51",
+          "created": "2024-01-10T08:59:36Z",
+          "modified": "2024-02-22T10:11:16Z"
+        },
+        "docProps/app.xml": {
+          "TotalTime": "902",
+          "Words": "5247",
+          "Application": "Microsoft Office PowerPoint",
+          "PresentationFormat": "宽屏",
+          "Paragraphs": "615",
+          "Slides": "96",
+          "Notes": "0",
+          "HiddenSlides": "0",
+          "MMClips": "0",
+          "ScaleCrop": "false",
+          "LinksUpToDate": "false",
+          "SharedDoc": "false",
+          "HyperlinksChanged": "false",
+          "AppVersion": "16.0000"
+        }
+      },
+      "original_slide_size_emu": {
+        "cx": "12192000",
+        "cy": "6858000"
+      },
+      "source_identity": "同一题名术语释义下册，96片；metadata最后修改2024-02，列PRAT07至11。与1252上下互补，不计两新品牌。",
+      "findings": [
+        "s33 Field Testing词条将真实环境中的产品测试与目标用户联系，实际仅概念说明，没有测试报告。",
+        "s72 User Response条目列点赞、评论、转发推荐等，蓝色章头与左术语/右说明仍固定；指标名称不构成实际观测结果。"
+      ],
+      "content_screening": "Original ordered structure/text/image/background properties read for identity and sampling; machine extraction alone not counted as visual reading. Role retained as case, proposal, promotional report or theory compilation.",
+      "visually_checked_pages": {
+        "thumbnail_contact_sheet": [
+          1,
+          2,
+          9,
+          33,
+          56,
+          72,
+          96
+        ],
+        "enlarged_full_page": [
+          33,
+          72
+        ]
+      },
+      "images_checked": {
+        "contact_sheet": ".tmp/commercial-art-round16/presentations/247/contact-sheet.jpg",
+        "enlarged_files": [
+          ".tmp/commercial-art-round16/presentations/247/slide-033.png",
+          ".tmp/commercial-art-round16/presentations/247/slide-072.png"
+        ]
+      },
+      "inspection_method": "Root actually opened contact sheet and both listed original-PPTX imported PNGs; no animations or sound inspected, image-driven pages not assumed blank.",
+      "report": "meta/brand-vi-research/round16-presentations-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "catalog_id": "VI 503",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 503】Best_Global_Brands.sflb品牌手册 11172 31.pptx",
+      "total_pages": 33,
+      "unit": "slide",
+      "profile": ".tmp/commercial-art-library/presentation-profiles/99a6ea5a601a0453.json",
+      "status_before_selection": "awaiting_content_and_visual_review",
+      "sha256": "196498ce7c3b599544f633e3ffd07d6b341b43a3c2834ee9a7eeca7713b5ac9b",
+      "file_properties": {
+        "docProps/core.xml": {
+          "title": "PowerPoint 演示文稿",
+          "creator": "邓 康",
+          "lastModifiedBy": "邓 康",
+          "revision": "1",
+          "created": "2022-02-14T03:41:02Z",
+          "modified": "2022-02-14T03:42:25Z"
+        },
+        "docProps/app.xml": {
+          "Template": "Office Theme",
+          "TotalTime": "1",
+          "Words": "0",
+          "Application": "Microsoft Office PowerPoint",
+          "PresentationFormat": "宽屏",
+          "Paragraphs": "0",
+          "Slides": "33",
+          "Notes": "0",
+          "HiddenSlides": "0",
+          "MMClips": "0",
+          "ScaleCrop": "false",
+          "LinksUpToDate": "false",
+          "SharedDoc": "false",
+          "HyperlinksChanged": "false",
+          "AppVersion": "16.0000"
+        }
+      },
+      "original_slide_size_emu": {
+        "cx": "6858000",
+        "cy": "12192000"
+      },
+      "source_identity": "栅格图拼入PPTX的Best Global Brands2011报告部分；内嵌cover标Interbrand/2011，PPTX属性创建2022。33片止于报告印刷p32，不认定完整百强报告，也不是某品牌VI。",
+      "findings": [
+        "s8内嵌报告印刷p7：左栏BMW Guggenheim Lab叙述，右栏现场图和大号引语。只按报告陈述观察，未确认所有项目过程。",
+        "s25内嵌报告印刷p24：排名编号、箭头/变动、红色估值、品牌图标与双栏解释重复成记录；排名不作审美质量或商业艺术效果度量。",
+        "源PPTX大小cx6858000/cy12192000，但图片x=-1145819、width9149646，横向跨出画布。整片PNG左右文字缺失，与原件放置关系一致；另提取image1/8/25实际查看完整图片，仅作本地嵌入素材补读，不称Office整片恢复。"
+      ],
+      "content_screening": "Original ordered structure/text/image/background properties read for identity and sampling; machine extraction alone not counted as visual reading. Role retained as case, proposal, promotional report or theory compilation.",
+      "visually_checked_pages": {
+        "thumbnail_contact_sheet": [
+          1,
+          3,
+          8,
+          12,
+          18,
+          25,
+          33
+        ],
+        "enlarged_full_page": [
+          8,
+          25
+        ]
+      },
+      "images_checked": {
+        "contact_sheet": ".tmp/commercial-art-round16/presentations/503/contact-sheet.jpg",
+        "enlarged_files": [
+          ".tmp/commercial-art-round16/presentations/503/slide-008.png",
+          ".tmp/commercial-art-round16/presentations/503/slide-025.png"
+        ]
+      },
+      "inspection_method": "Root actually opened contact sheet and both listed original-PPTX imported PNGs; no animations or sound inspected, image-driven pages not assumed blank.",
+      "embedded_asset_followup": {
+        "corresponding_original_slides": [
+          1,
+          8,
+          25
+        ],
+        "actually_opened_files": [
+          ".tmp/commercial-art-round16/presentations/503/extracted/image1.png",
+          ".tmp/commercial-art-round16/presentations/503/extracted/image8.png",
+          ".tmp/commercial-art-round16/presentations/503/extracted/image25.png"
+        ],
+        "scope": "Local unmodified embedded raster assets, not reconstructed full-slide exports."
+      },
+      "report": "meta/brand-vi-research/round16-presentations-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "catalog_id": "VI 704",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 704】豪享双11 税末盛惠 汽车品牌新车型双十一全国联动钜惠活动指导手册【汽车】【促销活动】.pptx",
+      "total_pages": 45,
+      "unit": "slide",
+      "profile": ".tmp/commercial-art-library/presentation-profiles/6da40db92514c2f4.json",
+      "status_before_selection": "awaiting_content_and_visual_review",
+      "sha256": "69e09cf80b06103032dfbcc14950cd2b7aedfd0347e23c3104ac61335b2a068e",
+      "file_properties": {
+        "docProps/core.xml": {
+          "revision": "1",
+          "created": "2024-08-14T05:25:01Z",
+          "modified": "2024-08-14T05:25:05Z"
+        },
+        "docProps/app.xml": {
+          "TotalTime": "0",
+          "Words": "4052",
+          "Application": "Microsoft Office PowerPoint",
+          "PresentationFormat": "宽屏",
+          "Paragraphs": "896",
+          "Slides": "45",
+          "Notes": "2",
+          "HiddenSlides": "0",
+          "MMClips": "0",
+          "ScaleCrop": "false",
+          "LinksUpToDate": "false",
+          "SharedDoc": "false",
+          "HyperlinksChanged": "false",
+          "AppVersion": "16.0000"
+        }
+      },
+      "original_slide_size_emu": {
+        "cx": "12192000",
+        "cy": "6858000"
+      },
+      "source_identity": "EXEED星途双11活动指引；全文原生文字s4标2022-11-20合肥站、全系，metadata创建2024；策划/执行指导，未证活动实施。JIN页脚线索不等于确认作者。",
+      "findings": [
+        "s22左侧时间表用蓝色一行突出车型介绍/政策，箭头指向主持人和价目广告图，内容与活动顺序相连。历史价格/优惠不作当前购买建议。",
+        "s42道旗、收银处横板、手举牌共用蓝天/车阵，长度和高宽不同，配明确厘米规格；页面不能证明物料已制或广告已发布。s33联系表是DEMO社媒/视频截图，未播放影像。"
+      ],
+      "content_screening": "Original ordered structure/text/image/background properties read for identity and sampling; machine extraction alone not counted as visual reading. Role retained as case, proposal, promotional report or theory compilation.",
+      "visually_checked_pages": {
+        "thumbnail_contact_sheet": [
+          1,
+          3,
+          11,
+          22,
+          33,
+          42,
+          45
+        ],
+        "enlarged_full_page": [
+          22,
+          42
+        ]
+      },
+      "images_checked": {
+        "contact_sheet": ".tmp/commercial-art-round16/presentations/704/contact-sheet.jpg",
+        "enlarged_files": [
+          ".tmp/commercial-art-round16/presentations/704/slide-022.png",
+          ".tmp/commercial-art-round16/presentations/704/slide-042.png"
+        ]
+      },
+      "inspection_method": "Root actually opened contact sheet and both listed original-PPTX imported PNGs; no animations or sound inspected, image-driven pages not assumed blank.",
+      "report": "meta/brand-vi-research/round16-presentations-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "catalog_id": "VI 775",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 775】香氛U9品牌手册.pptx",
+      "total_pages": 25,
+      "unit": "slide",
+      "profile": ".tmp/commercial-art-library/presentation-profiles/b7b9fdd21af88de9.json",
+      "status_before_selection": "awaiting_content_and_visual_review",
+      "sha256": "efc9a2f652ee949a1d547d157162178a9adfdd3e8d4cb0cef2905fddb2e9b250",
+      "file_properties": {
+        "docProps/core.xml": {
+          "title": "A Year of Groth",
+          "lastModifiedBy": "Administrator",
+          "revision": "5",
+          "created": "2006-08-16T00:00:00Z",
+          "modified": "2022-08-06T09:53:16Z"
+        },
+        "docProps/app.xml": {
+          "TotalTime": "0",
+          "Words": "2470",
+          "Application": "WPS 演示",
+          "PresentationFormat": "On-screen Show (4:3)",
+          "Paragraphs": "338",
+          "Slides": "25",
+          "Notes": "0",
+          "HiddenSlides": "0",
+          "MMClips": "0",
+          "ScaleCrop": "false",
+          "LinksUpToDate": "false",
+          "SharedDoc": "false",
+          "HyperlinksChanged": "false",
+          "AppVersion": "14.0000"
+        }
+      },
+      "original_slide_size_emu": {
+        "cx": "18288000",
+        "cy": "10287000"
+      },
+      "source_identity": "U9香氛产品目录/品牌介绍，25片；metadata创建2006、最后修改2022，旧模板题名A Year of Groth不能给品牌定年。页内自述2018至2022历程未外部核验。",
+      "findings": [
+        "s12左标题/8款香型及黑底诗性文案，右侧粗纹黄色香包、字样缎带、暗植物和花朵近景，视觉提供织物及气氛线索，未闻香或验证成分。",
+        "s23将2021车载/走珠和2021–2022生活香氛列为垂直时间线，STEP04重复出现。时间属于品牌自述，不作独立发布证据。"
+      ],
+      "content_screening": "Original ordered structure/text/image/background properties read for identity and sampling; machine extraction alone not counted as visual reading. Role retained as case, proposal, promotional report or theory compilation.",
+      "visually_checked_pages": {
+        "thumbnail_contact_sheet": [
+          1,
+          3,
+          7,
+          12,
+          18,
+          23,
+          25
+        ],
+        "enlarged_full_page": [
+          12,
+          23
+        ]
+      },
+      "images_checked": {
+        "contact_sheet": ".tmp/commercial-art-round16/presentations/775/contact-sheet.jpg",
+        "enlarged_files": [
+          ".tmp/commercial-art-round16/presentations/775/slide-012.png",
+          ".tmp/commercial-art-round16/presentations/775/slide-023.png"
+        ]
+      },
+      "inspection_method": "Root actually opened contact sheet and both listed original-PPTX imported PNGs; no animations or sound inspected, image-driven pages not assumed blank.",
+      "report": "meta/brand-vi-research/round16-presentations-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "catalog_id": "VI 798",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 798】蒸三疯定位文化及理念手册【餐饮】【品牌定位】【品牌手册】【蒸海鲜】.pptx",
+      "total_pages": 42,
+      "unit": "slide",
+      "profile": ".tmp/commercial-art-library/presentation-profiles/072ec56613efb55c.json",
+      "status_before_selection": "awaiting_content_and_visual_review",
+      "sha256": "a383febbf42c95eade505e9835bb37ab144e0cab40773770eb9dbfb49740ca2b",
+      "file_properties": {
+        "docProps/core.xml": {
+          "lastModifiedBy": "Y",
+          "revision": "12",
+          "created": "2018-03-15T03:01:00Z",
+          "modified": "2019-11-08T07:09:29Z"
+        },
+        "docProps/app.xml": {
+          "TotalTime": "0",
+          "Words": "2013",
+          "Application": "WPS 演示",
+          "PresentationFormat": "On-screen Show (4:3)",
+          "Paragraphs": "498",
+          "Slides": "42",
+          "Notes": "0",
+          "HiddenSlides": "0",
+          "MMClips": "0",
+          "ScaleCrop": "false",
+          "LinksUpToDate": "false",
+          "SharedDoc": "false",
+          "HyperlinksChanged": "false",
+          "AppVersion": "14.0000"
+        }
+      },
+      "original_slide_size_emu": {
+        "cx": "9144000",
+        "cy": "6858000"
+      },
+      "source_identity": "蒸三疯定位文化及理念方案，42片；源件末页列COPYWRITER/联系信息，正式设计者、委托及采用未证。metadata创建2018、修改2019，不等于作品发布。",
+      "findings": [
+        "s20围桌食物照片里双手分别举盖与持筷，蒸汽和反光锅盖连接观看动作，青花酒瓶/器皿与木桌呈地方生活线索；不证明菜品实际质量。",
+        "s39将载酒、锅蒸和情感记忆的短句居中放在浅灰留白，以红色小章和英文署名收束；摄影与定位文字按各自职责分析，未认定整套VI已采用。"
+      ],
+      "content_screening": "Original ordered structure/text/image/background properties read for identity and sampling; machine extraction alone not counted as visual reading. Role retained as case, proposal, promotional report or theory compilation.",
+      "visually_checked_pages": {
+        "thumbnail_contact_sheet": [
+          1,
+          3,
+          10,
+          20,
+          30,
+          39,
+          42
+        ],
+        "enlarged_full_page": [
+          20,
+          39
+        ]
+      },
+      "images_checked": {
+        "contact_sheet": ".tmp/commercial-art-round16/presentations/798/contact-sheet.jpg",
+        "enlarged_files": [
+          ".tmp/commercial-art-round16/presentations/798/slide-020.png",
+          ".tmp/commercial-art-round16/presentations/798/slide-039.png"
+        ]
+      },
+      "inspection_method": "Root actually opened contact sheet and both listed original-PPTX imported PNGs; no animations or sound inspected, image-driven pages not assumed blank.",
+      "report": "meta/brand-vi-research/round16-presentations-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "catalog_id": "VI 817",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 817】织里吾悦拓客方案【商业地产】【品牌手册】【品牌定位】【招商手册】.pptx",
+      "total_pages": 39,
+      "unit": "slide",
+      "profile": ".tmp/commercial-art-library/presentation-profiles/f8fa22ff38589aaa.json",
+      "status_before_selection": "awaiting_content_and_visual_review",
+      "sha256": "1053608d8be749ce85d80c4f492a009868ff3c39367691bbb276711c84588e08",
+      "file_properties": {
+        "docProps/core.xml": {
+          "title": "PowerPoint 演示文稿",
+          "creator": "Microsoft Office User",
+          "lastModifiedBy": "China",
+          "revision": "1056",
+          "created": "2020-12-07T01:15:13Z",
+          "modified": "2021-05-25T07:48:10Z"
+        },
+        "docProps/app.xml": {
+          "Template": "Office Theme",
+          "TotalTime": "0",
+          "Words": "0",
+          "Application": "Microsoft Office PowerPoint",
+          "PresentationFormat": "自定义",
+          "Paragraphs": "0",
+          "Slides": "39",
+          "Notes": "0",
+          "HiddenSlides": "0",
+          "MMClips": "0",
+          "ScaleCrop": "false",
+          "LinksUpToDate": "false",
+          "SharedDoc": "false",
+          "HyperlinksChanged": "false",
+          "AppVersion": "16.0000"
+        }
+      },
+      "original_slide_size_emu": {
+        "cx": "10799763",
+        "cy": "7199313"
+      },
+      "source_identity": "织里吾悦广场Times Cloud Mansion项目推介，39片；含投资价值、商业规划和楼层平面，实际用途为地产销售/招商说明而非纯VI。metadata2020/2021，未确认发行日。",
+      "findings": [
+        "s20分别用商业区效果图和西装人物咖啡照片配圈层/品牌投资主张；统计、消费与投资保证是销售自述，未核不作投资建议。",
+        "s37二层平面用图例区分零售/餐饮/主力店/商铺/走廊/后勤，红虚线圈550/350平方米区域；页内明确平面仅示意、以PART7技术图为准，未证安装或建成。"
+      ],
+      "content_screening": "Original ordered structure/text/image/background properties read for identity and sampling; machine extraction alone not counted as visual reading. Role retained as case, proposal, promotional report or theory compilation.",
+      "visually_checked_pages": {
+        "thumbnail_contact_sheet": [
+          1,
+          3,
+          10,
+          20,
+          30,
+          37,
+          39
+        ],
+        "enlarged_full_page": [
+          20,
+          37
+        ]
+      },
+      "images_checked": {
+        "contact_sheet": ".tmp/commercial-art-round16/presentations/817/contact-sheet.jpg",
+        "enlarged_files": [
+          ".tmp/commercial-art-round16/presentations/817/slide-020.png",
+          ".tmp/commercial-art-round16/presentations/817/slide-037.png"
+        ]
+      },
+      "inspection_method": "Root actually opened contact sheet and both listed original-PPTX imported PNGs; no animations or sound inspected, image-driven pages not assumed blank.",
+      "report": "meta/brand-vi-research/round16-presentations-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "catalog_id": "VI 895",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 895】品牌管理框架手册.pptx",
+      "total_pages": 142,
+      "unit": "slide",
+      "profile": ".tmp/commercial-art-library/presentation-profiles/1f9c249f42e8226f.json",
+      "status_before_selection": "awaiting_content_and_visual_review",
+      "sha256": "bd7e6b75b3832679457ca15a162363eaa6c696157c33ce72cdd48a771214f4ff",
+      "file_properties": {
+        "docProps/core.xml": {
+          "creator": "EVR-AN00",
+          "created": "2023-04-07T10:34:50Z",
+          "modified": "2023-04-08T03:01:26Z"
+        },
+        "docProps/app.xml": {
+          "ScaleCrop": "0",
+          "LinksUpToDate": "0"
+        }
+      },
+      "original_slide_size_emu": {
+        "cy": "6858000",
+        "cx": "9144000"
+      },
+      "source_identity": "品牌管理学科框架课件142片；多项理论与作者年份为课件二手归纳，不是企业规范或本项目经验证方法；元数据时间/页内2023/1/21不视为理论年代。",
+      "findings": [
+        "s97中心粉色组合战略联到六个黄色维度，下方蓝色目标框；关系图是概念框架，不提供部署或因果测试。",
+        "s123题名引用Keller2003品牌价值链：四阶段横向方框/红箭头，下方三个圆形因素上指阶段间连接；只保留课件表意，不当作已证商业艺术带来市场/股东结果。"
+      ],
+      "content_screening": "Original ordered structure/text/image/background properties read for identity and sampling; machine extraction alone not counted as visual reading. Role retained as case, proposal, promotional report or theory compilation.",
+      "visually_checked_pages": {
+        "thumbnail_contact_sheet": [
+          1,
+          2,
+          12,
+          38,
+          76,
+          97,
+          123,
+          131,
+          142
+        ],
+        "enlarged_full_page": [
+          97,
+          123
+        ]
+      },
+      "images_checked": {
+        "contact_sheet": ".tmp/commercial-art-round16/presentations/895/contact-sheet.jpg",
+        "enlarged_files": [
+          ".tmp/commercial-art-round16/presentations/895/slide-097.png",
+          ".tmp/commercial-art-round16/presentations/895/slide-123.png"
+        ]
+      },
+      "inspection_method": "Root actually opened contact sheet and both listed original-PPTX imported PNGs; no animations or sound inspected, image-driven pages not assumed blank.",
+      "report": "meta/brand-vi-research/round16-presentations-breadth.md",
+      "round_role": "new_source_sample"
+    }
+  ],
+  "web_sources": [
+    {
+      "url": "https://www.prnewswire.com/news-releases/interbrand-releases-12th-annual-best-global-brands-report-131046718.html",
+      "scope": "Interbrand provided2011-10-04 press release: confirms annual2011 report context and self-declared valuation inputs, not localPPTX byteidentity or ranking independent validation. Text-only reading.",
+      "pixels_checked": false
+    }
+  ],
+  "topic_evidence": {
+    "presentations": {
+      "schema_version": 1,
+      "date": "2026-10-11",
+      "round": 16,
+      "group": "original-presentations-breadth",
+      "method": "Nine original-PPTX sources structure-screened with relationship-ordered ZIP/XML; nine contact sheets actually inspected(64 physical source slides),18 single-slide PNGs actually opened,3 local503embedded assets actually opened. Another renderer, no Office equivalence/animations/audio/deployment claimed. Metadata preparation is not reading."
+    }
+  },
+  "independent_audits": [
+    {
+      "report": "meta/brand-vi-research/round16-audit.md",
+      "evidence": {
+        "schema_version": 1,
+        "round": "round16-independent-audit",
+        "date": "2026-10-11",
+        "method": "Independently opened one existing enlarged single-slide PNG for each of nine source PPTX files. Also compared VI503 rendered physical slide 25 to its unmodified embedded image25 and viewed embedded image8. Existing parser output only; no fresh render, PowerPoint/Office verification, animation or video playback, external author/project verification, or physical deployment test. Contact sheets and other pages are not claimed as part of this independent pass.",
+        "local_sources": [
+          {
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1230】美赞臣企业简介品牌手册.pptx",
+            "total_pages": 14,
+            "visually_checked_pages": [
+              6
+            ],
+            "inspection_method": "本次独立用view_image打开已保存的高分辨率单页PNG；这是既有解析器渲染，不是本次重新渲染，也未在PowerPoint/Office原生界面核对。只记录本轮我实际打开的物理页。",
+            "findings": [
+              "s6可见六个蓝圆图标/数值块，下面三张生产基地照片与右侧九个产品标识另成两组；支持版面分组的描述，不验证数字或基地信息。"
+            ],
+            "source_identity": "美赞臣中国简介；实际封面2024.07；企业及产品/公益介绍，不是VI规范。metadata创建2019、修改2024不等于版本发行证据。",
+            "content_screening": "单页定向复核；未对整份演示逐页复读。来源身份补充采用第16轮原始资料结构筛查；本次图像观察只支持可见页面，不独立核实属性日期、作者、采用、执行或效果。",
+            "rendered_files": [
+              "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round16\\presentations\\1230\\slide-006.png"
+            ]
+          },
+          {
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1252】品牌建设术语释义手册(上).pptx",
+            "total_pages": 71,
+            "visually_checked_pages": [
+              68
+            ],
+            "inspection_method": "本次独立用view_image打开已保存的高分辨率单页PNG；这是既有解析器渲染，不是本次重新渲染，也未在PowerPoint/Office原生界面核对。只记录本轮我实际打开的物理页。",
+            "findings": [
+              "s68把“视觉识别系统 / Visual Identity (VI)”置左，定义文字置右，顶部蓝栏和底部蓝线构成跨页框架；行末“象”单字换行，说明内容虽有较大留白仍存在文本长度边界。"
+            ],
+            "source_identity": "品牌建设术语释义手册上册，71片；metadata创建/修改2024-01，creator颸雨 张仅为属性记录，编者和来源原典未证。非单一品牌案例。",
+            "content_screening": "单页定向复核；未对整份演示逐页复读。来源身份补充采用第16轮原始资料结构筛查；本次图像观察只支持可见页面，不独立核实属性日期、作者、采用、执行或效果。",
+            "rendered_files": [
+              "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round16\\presentations\\1252\\slide-068.png"
+            ]
+          },
+          {
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 247】（干货）品牌建设术语释义手册（下）.pptx",
+            "total_pages": 96,
+            "visually_checked_pages": [
+              72
+            ],
+            "inspection_method": "本次独立用view_image打开已保存的高分辨率单页PNG；这是既有解析器渲染，不是本次重新渲染，也未在PowerPoint/Office原生界面核对。只记录本轮我实际打开的物理页。",
+            "findings": [
+              "s72标题为“用户反应 / User Response”；右侧列点赞、评论、转发推荐等，并附英语词列。该页是词条解释，不是用户行为数据或观测。"
+            ],
+            "source_identity": "同一题名术语释义下册，96片；metadata最后修改2024-02，列PRAT07至11。与1252上下互补，不计两新品牌。",
+            "content_screening": "单页定向复核；未对整份演示逐页复读。来源身份补充采用第16轮原始资料结构筛查；本次图像观察只支持可见页面，不独立核实属性日期、作者、采用、执行或效果。",
+            "rendered_files": [
+              "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round16\\presentations\\247\\slide-072.png"
+            ]
+          },
+          {
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 503】Best_Global_Brands.sflb品牌手册 11172 31.pptx",
+            "total_pages": 33,
+            "visually_checked_pages": [
+              25
+            ],
+            "inspection_method": "本次独立用view_image打开已保存的高分辨率单页PNG；这是既有解析器渲染，不是本次重新渲染，也未在PowerPoint/Office原生界面核对。只记录本轮我实际打开的物理页。",
+            "findings": [
+              "整片s25中可见品牌排名21—25的一部分，左、右栏外缘文字和图形被画布裁断；报告印刷页脚标24。",
+              "与另行查看的嵌入image25相比，原图保留完整左右栏：名次号、品牌标志、百分比/估值和说明形成重复记录单元。",
+              "源profile记录画布宽6,858,000 EMU、图片x=-1,145,819、宽9,149,646 EMU；图像右缘亦越过画布。坐标与可见裁切相符，故不把失边归为报告原页排版。"
+            ],
+            "source_identity": "栅格图拼入PPTX的Best Global Brands2011报告部分；内嵌cover标Interbrand/2011，PPTX属性创建2022。33片止于报告印刷p32，不认定完整百强报告，也不是某品牌VI。",
+            "content_screening": "单页定向复核；未对整份演示逐页复读。来源身份补充采用第16轮原始资料结构筛查；本次图像观察只支持可见页面，不独立核实属性日期、作者、采用、执行或效果。",
+            "rendered_files": [
+              "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round16\\presentations\\503\\slide-025.png"
+            ],
+            "supplemental_files_checked": [
+              "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round16\\presentations\\503\\extracted\\image25.png",
+              "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round16\\presentations\\503\\extracted\\image8.png"
+            ],
+            "supplemental_scope": "直接查看PPTX中未修改的嵌入栅格image25以对照整片；另查看image8。它们是独立素材，未重建或声称恢复完整Office页面。"
+          },
+          {
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 704】豪享双11 税末盛惠 汽车品牌新车型双十一全国联动钜惠活动指导手册【汽车】【促销活动】.pptx",
+            "total_pages": 45,
+            "visually_checked_pages": [
+              22
+            ],
+            "inspection_method": "本次独立用view_image打开已保存的高分辨率单页PNG；这是既有解析器渲染，不是本次重新渲染，也未在PowerPoint/Office原生界面核对。只记录本轮我实际打开的物理页。",
+            "findings": [
+              "s22表格按时间列出活动环节，14:55–15:00“车辆介绍/公布政策”以蓝色强调，向右箭头接至主持人现场图与车型促销图。它是策划指引的顺序和素材关系，不证明活动已执行或价格当前有效。"
+            ],
+            "source_identity": "EXEED星途双11活动指引；全文原生文字s4标2022-11-20合肥站、全系，metadata创建2024；策划/执行指导，未证活动实施。JIN页脚线索不等于确认作者。",
+            "content_screening": "单页定向复核；未对整份演示逐页复读。来源身份补充采用第16轮原始资料结构筛查；本次图像观察只支持可见页面，不独立核实属性日期、作者、采用、执行或效果。",
+            "rendered_files": [
+              "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round16\\presentations\\704\\slide-022.png"
+            ]
+          },
+          {
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 775】香氛U9品牌手册.pptx",
+            "total_pages": 25,
+            "visually_checked_pages": [
+              23
+            ],
+            "inspection_method": "本次独立用view_image打开已保存的高分辨率单页PNG；这是既有解析器渲染，不是本次重新渲染，也未在PowerPoint/Office原生界面核对。只记录本轮我实际打开的物理页。",
+            "findings": [
+              "s23竖向时间线连接年份、产品系列说明和STEP框；连续出现两个STEP 04。可描述页面重复标号，不替来源解释或修正其时间顺序。"
+            ],
+            "source_identity": "U9香氛产品目录/品牌介绍，25片；metadata创建2006、最后修改2022，旧模板题名A Year of Groth不能给品牌定年。页内自述2018至2022历程未外部核验。",
+            "content_screening": "单页定向复核；未对整份演示逐页复读。来源身份补充采用第16轮原始资料结构筛查；本次图像观察只支持可见页面，不独立核实属性日期、作者、采用、执行或效果。",
+            "rendered_files": [
+              "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round16\\presentations\\775\\slide-023.png"
+            ]
+          },
+          {
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 798】蒸三疯定位文化及理念手册【餐饮】【品牌定位】【品牌手册】【蒸海鲜】.pptx",
+            "total_pages": 42,
+            "visually_checked_pages": [
+              39
+            ],
+            "inspection_method": "本次独立用view_image打开已保存的高分辨率单页PNG；这是既有解析器渲染，不是本次重新渲染，也未在PowerPoint/Office原生界面核对。只记录本轮我实际打开的物理页。",
+            "findings": [
+              "s39以浅灰底和大块留白承托居中的灰色中文短句，句下有小型红色印记与“ZHENG SAN FENG”字样；这是方案页上的图文呈现，不足以确认作者、委托、批准或实用。"
+            ],
+            "source_identity": "蒸三疯定位文化及理念方案，42片；源件末页列COPYWRITER/联系信息，正式设计者、委托及采用未证。metadata创建2018、修改2019，不等于作品发布。",
+            "content_screening": "单页定向复核；未对整份演示逐页复读。来源身份补充采用第16轮原始资料结构筛查；本次图像观察只支持可见页面，不独立核实属性日期、作者、采用、执行或效果。",
+            "rendered_files": [
+              "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round16\\presentations\\798\\slide-039.png"
+            ]
+          },
+          {
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 817】织里吾悦拓客方案【商业地产】【品牌手册】【品牌定位】【招商手册】.pptx",
+            "total_pages": 39,
+            "visually_checked_pages": [
+              37
+            ],
+            "inspection_method": "本次独立用view_image打开已保存的高分辨率单页PNG；这是既有解析器渲染，不是本次重新渲染，也未在PowerPoint/Office原生界面核对。只记录本轮我实际打开的物理页。",
+            "findings": [
+              "s37标题为“2F平面分布图”；楼层图以多种浅色区域配零售、餐饮、主力店、商铺、走廊、后勤图例，红色虚线圈出550m²与350m²。页脚注明平面仅作示意、以PART 7技术图纸为准，不能据此认定建成状态。"
+            ],
+            "source_identity": "织里吾悦广场Times Cloud Mansion项目推介，39片；含投资价值、商业规划和楼层平面，实际用途为地产销售/招商说明而非纯VI。metadata2020/2021，未确认发行日。",
+            "content_screening": "单页定向复核；未对整份演示逐页复读。来源身份补充采用第16轮原始资料结构筛查；本次图像观察只支持可见页面，不独立核实属性日期、作者、采用、执行或效果。",
+            "rendered_files": [
+              "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round16\\presentations\\817\\slide-037.png"
+            ]
+          },
+          {
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 895】品牌管理框架手册.pptx",
+            "total_pages": 142,
+            "visually_checked_pages": [
+              123
+            ],
+            "inspection_method": "本次独立用view_image打开已保存的高分辨率单页PNG；这是既有解析器渲染，不是本次重新渲染，也未在PowerPoint/Office原生界面核对。只记录本轮我实际打开的物理页。",
+            "findings": [
+              "s123标题直接标注“品牌价值链（Brand Value Chain, Keller, 2003）”，横向四阶段以红箭头相连，下方三个圆形因素分别上接阶段间节点。观察支持对该课件图式的形式描述，不构成理论来源核验或效果验证。"
+            ],
+            "source_identity": "品牌管理学科框架课件142片；多项理论与作者年份为课件二手归纳，不是企业规范或本项目经验证方法；元数据时间/页内2023/1/21不视为理论年代。",
+            "content_screening": "单页定向复核；未对整份演示逐页复读。来源身份补充采用第16轮原始资料结构筛查；本次图像观察只支持可见页面，不独立核实属性日期、作者、采用、执行或效果。",
+            "rendered_files": [
+              "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round16\\presentations\\895\\slide-123.png"
+            ]
+          }
+        ],
+        "web_sources": [],
+        "unresolved": [
+          "未在PowerPoint/Office原生界面重新打开九份原件；观察针对既有解析器渲染图，转换保真度未由本次独立验证。",
+          "未核实项目委托、作者身份、规范/提案采用、活动执行、建成状态、用户理解、现场可读性、记忆或商业效果。",
+          "VI503的profile坐标与页面裁切相互印证，但本次未重新抽取原件XML；full-slide PNG与嵌入图的差异不能说明Office中最终显示状态。"
+        ]
+      }
+    }
+  ],
+  "totals": {
+    "local_source_files": 9,
+    "new_source_files": 9,
+    "recovered_and_rechecked_files": 0,
+    "unique_cited_web_urls": 1
+  }
+}

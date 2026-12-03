@@ -1,0 +1,77 @@
+{
+  "date": "2026-10-16",
+  "checks": [
+    {
+      "path": "aesthetics/form-organization-expression",
+      "width": 1440,
+      "title": "形式组织与表现性 ​",
+      "overflow": false,
+      "headings": 6,
+      "brokenImages": [],
+      "errors": []
+    },
+    {
+      "path": "aesthetics/form-organization-expression",
+      "width": 390,
+      "title": "形式组织与表现性 ​",
+      "overflow": false,
+      "headings": 6,
+      "brokenImages": [],
+      "errors": []
+    },
+    {
+      "path": "aesthetics/form-meaning",
+      "width": 1440,
+      "title": "形式与意味 ​",
+      "overflow": false,
+      "headings": 8,
+      "brokenImages": [],
+      "errors": []
+    },
+    {
+      "path": "aesthetics/form-meaning",
+      "width": 390,
+      "title": "形式与意味 ​",
+      "overflow": false,
+      "headings": 8,
+      "brokenImages": [],
+      "errors": []
+    },
+    {
+      "path": "aesthetics/aesthetic-judgment",
+      "width": 1440,
+      "title": "审美判断的依据与分歧 ​",
+      "overflow": false,
+      "headings": 7,
+      "brokenImages": [],
+      "errors": []
+    },
+    {
+      "path": "aesthetics/aesthetic-judgment",
+      "width": 390,
+      "title": "审美判断的依据与分歧 ​",
+      "overflow": false,
+      "headings": 7,
+      "brokenImages": [],
+      "errors": []
+    },
+    {
+      "path": "meta/brand-vi-research/aesthetic-foundations-deepening",
+      "width": 1440,
+      "title": "形式 意味与审美判断的理论深化 ​",
+      "overflow": false,
+      "headings": 7,
+      "brokenImages": [],
+      "errors": []
+    },
+    {
+      "path": "meta/brand-vi-research/aesthetic-foundations-deepening",
+      "width": 390,
+      "title": "形式 意味与审美判断的理论深化 ​",
+      "overflow": false,
+      "headings": 7,
+      "brokenImages": [],
+      "errors": []
+    }
+  ]
+}

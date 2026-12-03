@@ -1,0 +1,343 @@
+{
+  "status": "reconstructed_source_ledger_replayed_after_rollback",
+  "original_ledger_url_count_from_history": 27,
+  "recovered_entries": 21,
+  "sources": [
+    {
+      "id": "R01",
+      "case": "shuowen-wooden-strips",
+      "url": "https://www.hbwy.org.cn/c/2025/05/21/127499.shtml",
+      "read": "rechecked_official_school_credited_directory",
+      "supports": [
+        "2025届本科、作者、题名、木质与尺寸；同作者两件比较"
+      ],
+      "limits": [
+        "目录未给本件获奖或制作过程"
+      ],
+      "image_viewed": false,
+      "checked_date": "2026-11-12",
+      "check_context": "Same recovery conversation before environment rollback; not fetched again during replay",
+      "original_ledger_entry_recovered": false
+    },
+    {
+      "id": "R02",
+      "case": "shuowen-wooden-strips",
+      "url": "https://www.hbwy.org.cn/upload/resources/image/2025/05/21/122380_1400x1400.jpeg",
+      "read": "downloaded_and_visually_reviewed_before_rollback",
+      "supports": [
+        "八木条、文字、背景与间距"
+      ],
+      "limits": [
+        "不能从成品倒推工序；媒体文件已随环境回滚遗失"
+      ],
+      "image_viewed": true,
+      "checked_date": "2026-11-12",
+      "check_context": "Same recovery conversation before environment rollback; not fetched again during replay",
+      "original_ledger_entry_recovered": false
+    },
+    {
+      "id": "R03",
+      "case": "shuowen-wooden-strips",
+      "url": "https://www.hbwy.org.cn/upload/resources/image/2025/05/21/122381_1400x1400.jpeg",
+      "read": "downloaded_and_visually_reviewed_before_rollback",
+      "supports": [
+        "黑色书写与木纹、细小分断"
+      ],
+      "limits": [
+        "不能从成品倒推工序；媒体文件已随环境回滚遗失"
+      ],
+      "image_viewed": true,
+      "checked_date": "2026-11-12",
+      "check_context": "Same recovery conversation before environment rollback; not fetched again during replay",
+      "original_ledger_entry_recovered": false
+    },
+    {
+      "id": "R04",
+      "case": "shuowen-wooden-strips",
+      "url": "https://www.hbwy.org.cn/upload/resources/image/2025/05/21/122385_1400x1400.jpeg",
+      "read": "downloaded_and_visually_reviewed_before_rollback",
+      "supports": [
+        "同作者另一件组合图，不是实际展墙图"
+      ],
+      "limits": [
+        "不能从成品倒推工序；媒体文件已随环境回滚遗失"
+      ],
+      "image_viewed": true,
+      "checked_date": "2026-11-12",
+      "check_context": "Same recovery conversation before environment rollback; not fetched again during replay",
+      "original_ledger_entry_recovered": false
+    },
+    {
+      "id": "R05",
+      "case": "shuowen-wooden-strips",
+      "url": "https://www.hbwy.org.cn/upload/resources/image/2025/05/21/122391_1400x1400.jpeg",
+      "read": "downloaded_and_visually_reviewed_before_rollback",
+      "supports": [
+        "同作者另一件浅字深底图，目录仅标装饰材料"
+      ],
+      "limits": [
+        "不能从成品倒推工序；媒体文件已随环境回滚遗失"
+      ],
+      "image_viewed": true,
+      "checked_date": "2026-11-12",
+      "check_context": "Same recovery conversation before environment rollback; not fetched again during replay",
+      "original_ledger_entry_recovered": false
+    },
+    {
+      "id": "R06",
+      "case": "stitched-stars-and-rivers",
+      "url": "https://dsx.hifa.edu.cn/info/1021/2898.htm",
+      "read": "rechecked_official_process_report",
+      "supports": [
+        "材料、压痕缝合、7电机4舵机、尺寸与三层；原文2021届"
+      ],
+      "limits": [
+        "报道陈述不等于独立运行验证；届别冲突保留"
+      ],
+      "image_viewed": false,
+      "checked_date": "2026-11-12",
+      "check_context": "Same recovery conversation before environment rollback; not fetched again during replay",
+      "original_ledger_entry_recovered": false
+    },
+    {
+      "id": "R07",
+      "case": "stitched-stars-and-rivers",
+      "url": "https://jwc.hifa.edu.cn/info/1091/3049.htm",
+      "read": "rechecked_official_award_notice",
+      "supports": [
+        "2026校内优秀本科毕业作品二等奖组公示"
+      ],
+      "limits": [
+        "不推定全国奖；不静默修正2021届"
+      ],
+      "image_viewed": false,
+      "checked_date": "2026-11-12",
+      "check_context": "Same recovery conversation before environment rollback; not fetched again during replay",
+      "original_ledger_entry_recovered": false
+    },
+    {
+      "id": "R08",
+      "case": "stitched-stars-and-rivers",
+      "url": "https://jwc.hifa.edu.cn/info/1091/3057.htm",
+      "read": "rechecked_official_school_nomination",
+      "supports": [
+        "2026千里之行校内推荐名单"
+      ],
+      "limits": [
+        "不是全国最终入选或奖项证明"
+      ],
+      "image_viewed": false,
+      "checked_date": "2026-11-12",
+      "check_context": "Same recovery conversation before environment rollback; not fetched again during replay",
+      "original_ledger_entry_recovered": false
+    },
+    {
+      "id": "R09",
+      "case": "stitched-stars-and-rivers",
+      "url": "https://dsx.hifa.edu.cn/__local/F/66/2B/8E34748C6C70A45B6BE54721B4A_C0996C33_31EB4.jpeg",
+      "read": "downloaded_and_visually_reviewed_before_rollback",
+      "supports": [
+        "三条错落深色布面与金属色图形"
+      ],
+      "limits": [
+        "初次503，重试成功；静照不证明运行；媒体文件随回滚遗失"
+      ],
+      "image_viewed": true,
+      "checked_date": "2026-11-12",
+      "check_context": "Same recovery conversation before environment rollback; not fetched again during replay",
+      "original_ledger_entry_recovered": false
+    },
+    {
+      "id": "R10",
+      "case": "stitched-stars-and-rivers",
+      "url": "https://dsx.hifa.edu.cn/__local/8/48/69/5E30435B5997B271FDD601A45AC_74E8E51D_C24D2.png",
+      "read": "downloaded_and_visually_reviewed_before_rollback",
+      "supports": [
+        "手部接近金属色螺旋纹；纹路亮暗差异"
+      ],
+      "limits": [
+        "不由一帧认定连续动作；反射因果需控制光位；媒体文件随回滚遗失"
+      ],
+      "image_viewed": true,
+      "checked_date": "2026-11-12",
+      "check_context": "Same recovery conversation before environment rollback; not fetched again during replay",
+      "original_ledger_entry_recovered": false
+    },
+    {
+      "id": "R11",
+      "case": "ordinary-plants",
+      "url": "https://ysjyxy.hifa.edu.cn/info/1003/2894.htm",
+      "read": "rechecked_official_graduate_feature",
+      "supports": [
+        "2026硕士优秀毕业作品推介；透明袋、气球报纸；图注12与正文10"
+      ],
+      "limits": [
+        "数量冲突未解；作者说明不等于时间变化验证"
+      ],
+      "image_viewed": false,
+      "checked_date": "2026-11-12",
+      "check_context": "Same recovery conversation before environment rollback; not fetched again during replay",
+      "original_ledger_entry_recovered": false
+    },
+    {
+      "id": "R12",
+      "case": "ordinary-plants",
+      "url": "https://ysjyxy.hifa.edu.cn/__local/1/C6/1B/EAA61475A959FB2D59E4D0C22FA_FFFDEE8A_E6006.jpg",
+      "read": "downloaded_and_visually_reviewed_before_rollback",
+      "supports": [
+        "绘画与装置照片的组合版面"
+      ],
+      "limits": [
+        "不是全套库存或真实展墙排列；媒体文件随回滚遗失"
+      ],
+      "image_viewed": true,
+      "checked_date": "2026-11-12",
+      "check_context": "Same recovery conversation before environment rollback; not fetched again during replay",
+      "original_ledger_entry_recovered": false
+    },
+    {
+      "id": "R13",
+      "case": "ordinary-plants",
+      "url": "https://ysjyxy.hifa.edu.cn/__local/5/25/BD/79A77B186C98B40C2C522D395BE_75E7710E_79A34.jpg?e=.jpg",
+      "read": "downloaded_and_visually_reviewed_before_rollback",
+      "supports": [
+        "蔬果其一：色块、粉色间隙与方向线痕"
+      ],
+      "limits": [
+        "照片不证明笔序工具或触感；媒体文件随回滚遗失"
+      ],
+      "image_viewed": true,
+      "checked_date": "2026-11-12",
+      "check_context": "Same recovery conversation before environment rollback; not fetched again during replay",
+      "original_ledger_entry_recovered": false
+    },
+    {
+      "id": "R14",
+      "case": "somewhere-around-900mhz",
+      "url": "https://graduation.kabk.nl/2023/christian-schwarz",
+      "read": "rechecked_official_graduate_catalogue",
+      "supports": [
+        "2023 Bachelor ArtScience、作者机制声明与媒体图件"
+      ],
+      "limits": [
+        "未试听、未核运行，不收集设备信息"
+      ],
+      "image_viewed": false,
+      "checked_date": "2026-11-12",
+      "check_context": "Same recovery conversation before environment rollback; not fetched again during replay",
+      "original_ledger_entry_recovered": false
+    },
+    {
+      "id": "R15",
+      "case": "somewhere-around-900mhz",
+      "url": "https://graduation.kabk.nl/media/pages/2023/christian-schwarz/5cf93d91cf-1687527422/3_res-1600x-q80-sharpen10.jpg",
+      "read": "downloaded_and_visually_reviewed_before_rollback",
+      "supports": [
+        "悬吊小屏幕、透明外壳及连接件"
+      ],
+      "limits": [
+        "静照不证明实际采集或听觉；不转录设备标识；媒体文件随回滚遗失"
+      ],
+      "image_viewed": true,
+      "checked_date": "2026-11-12",
+      "check_context": "Same recovery conversation before environment rollback; not fetched again during replay",
+      "original_ledger_entry_recovered": false
+    },
+    {
+      "id": "R16",
+      "case": "somewhere-around-900mhz",
+      "url": "https://graduation.kabk.nl/media/pages/2023/christian-schwarz/b0bea6044d-1687527487/2u1a0275_square-1600x-q80-sharpen10.jpg",
+      "read": "downloaded_and_visually_reviewed_before_rollback",
+      "supports": [
+        "频率曲线屏幕近景"
+      ],
+      "limits": [
+        "静照不证明实际采集或听觉；不转录设备标识；媒体文件随回滚遗失"
+      ],
+      "image_viewed": true,
+      "checked_date": "2026-11-12",
+      "check_context": "Same recovery conversation before environment rollback; not fetched again during replay",
+      "original_ledger_entry_recovered": false
+    },
+    {
+      "id": "R17",
+      "case": "somewhere-around-900mhz",
+      "url": "https://graduation.kabk.nl/media/pages/2023/christian-schwarz/cfbb93a753-1687527343/2u1a0260_res-1600x-q80-sharpen10.jpg",
+      "read": "downloaded_and_visually_reviewed_before_rollback",
+      "supports": [
+        "开放框架与戴耳机观看者"
+      ],
+      "limits": [
+        "静照不证明实际采集或听觉；不转录设备标识；媒体文件随回滚遗失"
+      ],
+      "image_viewed": true,
+      "checked_date": "2026-11-12",
+      "check_context": "Same recovery conversation before environment rollback; not fetched again during replay",
+      "original_ledger_entry_recovered": false
+    },
+    {
+      "id": "R18",
+      "case": "somewhere-around-900mhz",
+      "url": "https://graduation.kabk.nl/media/pages/2023/christian-schwarz/5ed029f1a5-1687892615/ill_ren3-1600x-q80-sharpen10.jpg",
+      "read": "downloaded_and_visually_reviewed_before_rollback",
+      "supports": [
+        "纸面图表近景，不是渲染图"
+      ],
+      "limits": [
+        "静照不证明实际采集或听觉；不转录设备标识；媒体文件随回滚遗失"
+      ],
+      "image_viewed": true,
+      "checked_date": "2026-11-12",
+      "check_context": "Same recovery conversation before environment rollback; not fetched again during replay",
+      "original_ledger_entry_recovered": false
+    },
+    {
+      "id": "R19",
+      "case": "somewhere-around-900mhz",
+      "url": "https://www.ilar.xyz/",
+      "read": "html_retrieved_only_before_rollback",
+      "supports": [
+        "官方目录所链作者站；HTML含content.js引用"
+      ],
+      "limits": [
+        "未读取content.js项目正文，不将当前版本当毕业展版本；HTML随回滚遗失"
+      ],
+      "image_viewed": false,
+      "checked_date": "2026-11-12",
+      "check_context": "Same recovery conversation before environment rollback; not fetched again during replay",
+      "original_ledger_entry_recovered": false
+    },
+    {
+      "id": "R20",
+      "case": "somewhere-around-900mhz",
+      "url": "https://heyzine.com/flip-book/8a4ea84de0.html",
+      "read": "official_link_and_historical_research_record",
+      "supports": [
+        "官方目录论文链接；原批选读部分章节"
+      ],
+      "limits": [
+        "此次恢复网页读取失败，不声称重新读全文"
+      ],
+      "image_viewed": false,
+      "checked_date": "2026-11-12",
+      "check_context": "Same recovery conversation before environment rollback; not fetched again during replay",
+      "original_ledger_entry_recovered": false
+    },
+    {
+      "id": "R21",
+      "case": "somewhere-around-900mhz",
+      "url": "https://cdnm.heyzine.com/files/uploaded/v2/8a4ea84de0aa7be0420746ef47e7bb7e37ef1e4c.pdf",
+      "read": "retrieved_pdf_metadata_and_first_four_pages_text_before_rollback",
+      "supports": [
+        "64页；Net Gen XYZ / The End of the Technological Drift；April 2023"
+      ],
+      "limits": [
+        "未重读完整论证；原批选读仅作思想背景，非装置实现；PDF随回滚遗失"
+      ],
+      "image_viewed": false,
+      "checked_date": "2026-11-12",
+      "check_context": "Same recovery conversation before environment rollback; not fetched again during replay",
+      "original_ledger_entry_recovered": false
+    }
+  ]
+}

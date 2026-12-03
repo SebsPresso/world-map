@@ -1,0 +1,81 @@
+{
+  "retrieved": "2026-11-11",
+  "window": [
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "covered_years": [
+    2022,
+    2024,
+    2026
+  ],
+  "missing_years": [
+    2023,
+    2025
+  ],
+  "case_count": 3,
+  "institution_count": 2,
+  "sources": [
+    {
+      "id": "G01",
+      "url": "https://ansitong.com/12-times-that-the-water-stood-still1",
+      "title": "12次水的驻足",
+      "kind": "artist_statement",
+      "access": "direct_text",
+      "scope": "中英作品文字、材料与年份",
+      "case": "water-pauses",
+      "limits": [
+        "未观看十二段全片",
+        "未逐张检视图片",
+        "未验证制作与受众"
+      ]
+    },
+    {
+      "id": "G02",
+      "url": "https://www.cafa.edu.cn/st/2022/90121733.htm",
+      "title": "中央美院2022年千里行奖揭晓",
+      "kind": "institution_record",
+      "access": "search_index_only_direct_timeout",
+      "scope": "安思潼本科、实验艺术学院与提名奖索引条目",
+      "case": "water-pauses",
+      "limits": [
+        "正文直取超时",
+        "不支持大奖或完整评审意见"
+      ]
+    },
+    {
+      "id": "G03",
+      "url": "https://transmedia-art.xafa.edu.cn/info/1211/3471.htm",
+      "title": "2024无界西美 DOTA 跨媒体艺术系研究生毕业作品展",
+      "kind": "institution_artist_statement",
+      "access": "direct_text",
+      "scope": "费凡条目、作品阐述、相邻论文摘要",
+      "case": "living-room-specimen",
+      "limits": [
+        "原页文字错漏未扩成地理事实",
+        "未检视全部图片视频",
+        "论文概括不等于本作独立效果证据"
+      ]
+    },
+    {
+      "id": "G04",
+      "url": "https://www.cafa.com.cn/cn/news/details/8332954",
+      "title": "徐梓宸：与数字生命幻彩共生",
+      "kind": "institution_artist_interview",
+      "access": "search_index_only_direct_timeout",
+      "published": "2026-05-28",
+      "scope": "索引返回作者动机、数据与运行、显示设备取舍、观看反馈回答和图注",
+      "case": "thermal-history",
+      "limits": [
+        "正文直取超时",
+        "同文栏目和大小写别名合并",
+        "未验证软件、传感参数或受众",
+        "未据此认定AI、人流或手势交互"
+      ]
+    }
+  ],
+  "analysis_status": "文献分析与未执行的反事实比较；不代表全国趋势或迁移效果"
+}

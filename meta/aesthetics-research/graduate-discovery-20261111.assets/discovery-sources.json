@@ -1,0 +1,935 @@
+{
+  "scope": "2022—2026院校与展览入口发现，非全量普查；读取方式逐条记录",
+  "checked_date": "2026-11-11",
+  "sources": [
+    {
+      "id": "CAFA22AW",
+      "institution": "中央美术学院",
+      "years": [
+        2022
+      ],
+      "title": "千里行奖提名名单",
+      "selection_basis": "award_official",
+      "url": "https://www.cafa.edu.cn/st/2022/90121733.htm",
+      "access": "indexed_only_open_timeout",
+      "notes": "10名提名者；名单同时含创作及论文，不能记为10件艺术作品。",
+      "priority": "P1",
+      "checked_date": "2026-11-11",
+      "work_records_enumerated": false
+    },
+    {
+      "id": "CAFA23AW",
+      "institution": "中央美术学院",
+      "years": [
+        2023
+      ],
+      "title": "千里行奖提名名单",
+      "selection_basis": "award_official",
+      "url": "https://www.cafa.edu.cn/st/2023/90122296.htm",
+      "access": "indexed_only_open_502",
+      "notes": "10名提名者；作品/论文混合。",
+      "priority": "P1",
+      "checked_date": "2026-11-11",
+      "work_records_enumerated": false
+    },
+    {
+      "id": "CAFA25AW",
+      "institution": "中央美术学院",
+      "years": [
+        2025
+      ],
+      "title": "千里行奖提名名单",
+      "selection_basis": "award_official",
+      "url": "https://www.cafa.edu.cn/st/2025/90133128.htm",
+      "access": "indexed_only_open_timeout",
+      "notes": "10名提名者、131名院系推荐入围者，均非本台账已分析量。官方手机同文也超时。",
+      "priority": "P0",
+      "checked_date": "2026-11-11",
+      "work_records_enumerated": false
+    },
+    {
+      "id": "CAFA26AW",
+      "institution": "中央美术学院",
+      "years": [
+        2026
+      ],
+      "title": "千里行奖提名名单",
+      "selection_basis": "award_official",
+      "url": "https://www.cafa.edu.cn/st/2026/90133651.htm",
+      "access": "indexed_only_open_timeout",
+      "notes": "标题明确10名提名者，个体记录待取正文。",
+      "priority": "P1",
+      "checked_date": "2026-11-11",
+      "work_records_enumerated": false
+    },
+    {
+      "id": "CAFA22EX",
+      "institution": "中央美术学院",
+      "years": [
+        2022
+      ],
+      "title": "2022本科线上毕业展上线公告",
+      "selection_basis": "general_exhibition",
+      "url": "https://www.cafa.edu.cn/st/2022/90121685.htm",
+      "access": "indexed_only",
+      "notes": "指向2022art.cafa.edu.cn；第一阶段443位学生，非整个年度或已读数。",
+      "priority": "P1",
+      "checked_date": "2026-11-11",
+      "work_records_enumerated": false
+    },
+    {
+      "id": "CAFA23FE",
+      "institution": "中央美术学院",
+      "years": [
+        2023
+      ],
+      "title": "艺术资讯网毕业季专题",
+      "selection_basis": "official_editorial_selection",
+      "url": "https://www.cafa.com.cn/cn/special_topics/details/5211498",
+      "access": "indexed_only",
+      "notes": "可沿毕业生访谈查创作过程；专题选择不等于校奖。",
+      "priority": "P1",
+      "checked_date": "2026-11-11",
+      "work_records_enumerated": false
+    },
+    {
+      "id": "CAFA26IN",
+      "institution": "中央美术学院",
+      "years": [
+        2026
+      ],
+      "title": "焕彩逐梦毕业生采访：朱惟希",
+      "selection_basis": "official_editorial_selection",
+      "url": "https://www.cafa.com.cn/cn/News/details/8332949",
+      "access": "indexed_only",
+      "notes": "问题涉及灵感、材料、创作思考；适合深读。",
+      "priority": "P1",
+      "checked_date": "2026-11-11",
+      "work_records_enumerated": false
+    },
+    {
+      "id": "CAA22AW",
+      "institution": "中国美术学院",
+      "years": [
+        2022
+      ],
+      "title": "刘宇飞《芳的蜡烛》金奖与动画节奖项官方报道",
+      "selection_basis": "award_official",
+      "url": "https://www.caa.edu.cn/info/1234/1812.htm",
+      "access": "indexed_only",
+      "notes": "同页也谈2021毕业生，须剔除时间窗之外记录。",
+      "priority": "P1",
+      "checked_date": "2026-11-11",
+      "work_records_enumerated": false
+    },
+    {
+      "id": "CAA23BK",
+      "institution": "中国美术学院",
+      "years": [
+        2023
+      ],
+      "title": "2023林风眠金奖作品集出版采购公告",
+      "selection_basis": "award_catalog_exists",
+      "url": "https://www.caa.edu.cn/info/26541/443842.htm",
+      "access": "indexed_only",
+      "notes": "仅证明作品集存在，不是可分析作品全文。",
+      "priority": "P2",
+      "checked_date": "2026-11-11",
+      "work_records_enumerated": false
+    },
+    {
+      "id": "CAA24BK",
+      "institution": "中国美术学院",
+      "years": [
+        2024
+      ],
+      "title": "2024林风眠金奖作品集出版采购公告",
+      "selection_basis": "award_catalog_exists",
+      "url": "https://www.caa.edu.cn/info/26541/442382.htm",
+      "access": "indexed_only",
+      "notes": "待取得公开作品目录；不可把采购条目当作品。",
+      "priority": "P2",
+      "checked_date": "2026-11-11",
+      "work_records_enumerated": false
+    },
+    {
+      "id": "CAA24FI",
+      "institution": "中国美术学院",
+      "years": [
+        2024
+      ],
+      "title": "纤维艺术系硕士毕业展逐作目录",
+      "selection_basis": "mixed_general_and_explicit_awards",
+      "url": "https://fiberartnow.caa.edu.cn/info/1003/1004.htm",
+      "access": "readable_text_images_linked",
+      "notes": "孙成岩珍藏系列三作逐项标金奖，其他作品不自动继承奖项。图链可得但未逐图视觉核验。",
+      "priority": "P0",
+      "checked_date": "2026-11-11",
+      "work_records_enumerated": false
+    },
+    {
+      "id": "CAA25IN",
+      "institution": "中国美术学院",
+      "years": [
+        2025
+      ],
+      "title": "跨媒体艺术学院毕业展",
+      "selection_basis": "general_exhibition",
+      "url": "https://intermediart.caa.edu.cn/updates/page/2/",
+      "access": "indexed_only_open_timeout",
+      "notes": "官方说明114名毕业生：72本科、39硕士、3博士；人数不当作作品数。",
+      "priority": "P1",
+      "checked_date": "2026-11-11",
+      "work_records_enumerated": false
+    },
+    {
+      "id": "CAA25AW",
+      "institution": "中国美术学院",
+      "years": [
+        2025
+      ],
+      "title": "毕业典礼与林风眠创作奖",
+      "selection_basis": "award_event_only",
+      "url": "https://www.caa.edu.cn/info/1194/1270.htm",
+      "access": "indexed_only",
+      "notes": "证实颁奖；不含本轮可核完整作品名单。",
+      "priority": "P2",
+      "checked_date": "2026-11-11",
+      "work_records_enumerated": false
+    },
+    {
+      "id": "CAA26AG",
+      "institution": "中国美术学院",
+      "years": [
+        2026
+      ],
+      "title": "Gold Award Series: Intimate Lover",
+      "selection_basis": "award_official",
+      "url": "https://en.caa.edu.cn/info/5241/14229.htm",
+      "access": "readable_text_images_linked",
+      "notes": "作者、媒介、机制与导师评语可读；学位层级须另核。",
+      "priority": "P0",
+      "checked_date": "2026-11-11",
+      "work_records_enumerated": false
+    },
+    {
+      "id": "CAA26AR",
+      "institution": "中国美术学院",
+      "years": [
+        2026
+      ],
+      "title": "Gold Award Series: Old Factory, New Learning",
+      "selection_basis": "award_official",
+      "url": "https://en.caa.edu.cn/info/5241/14269.htm",
+      "access": "readable_text_images_linked",
+      "notes": "作者、建筑设计、调研与方案推导可读；学位层级须另核。",
+      "priority": "P0",
+      "checked_date": "2026-11-11",
+      "work_records_enumerated": false
+    },
+    {
+      "id": "GAFAALL",
+      "institution": "广州美术学院",
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "title": "工业设计学院历年毕业展",
+      "selection_basis": "general_exhibition",
+      "url": "https://sid.gzarts.edu.cn/bysjz.htm",
+      "access": "readable_index_dynamic_year_links",
+      "notes": "年度标签均可读；年度链接在文本提取中缺失，不能称每年作品已遍历。",
+      "priority": "P0",
+      "checked_date": "2026-11-11",
+      "work_records_enumerated": false
+    },
+    {
+      "id": "GAFA22AW",
+      "institution": "广州美术学院",
+      "years": [
+        2022
+      ],
+      "title": "硕士优秀毕业创作名单公示",
+      "selection_basis": "award_proposed_official",
+      "url": "https://www.gzarts.edu.cn/info/1320/36834.htm",
+      "access": "readable_names_no_work_titles",
+      "notes": "44名创作拟获奖者另有44名论文拟获奖者；须追最终决议与作品题名。",
+      "priority": "P1",
+      "checked_date": "2026-11-11",
+      "work_records_enumerated": false
+    },
+    {
+      "id": "GAFA22BA",
+      "institution": "广州美术学院",
+      "years": [
+        2022
+      ],
+      "title": "本科毕业创作优秀奖拟名单",
+      "selection_basis": "award_proposed_official",
+      "url": "https://www.gzarts.edu.cn/info/1320/36824.htm",
+      "access": "indexed_only_attachment_unread",
+      "notes": "285位拟获创作奖，63位优秀毕业生是另一概念；附件待读。",
+      "priority": "P1",
+      "checked_date": "2026-11-11",
+      "work_records_enumerated": false
+    },
+    {
+      "id": "GAFA23AW",
+      "institution": "广州美术学院",
+      "years": [
+        2023
+      ],
+      "title": "硕士优秀毕业创作名单公示",
+      "selection_basis": "award_proposed_official",
+      "url": "https://www.gzarts.edu.cn/info/1320/126894.htm",
+      "access": "indexed_only_attachment_unread",
+      "notes": "59名创作拟获奖者；作品名和学院从附件读取后匹配目录。",
+      "priority": "P1",
+      "checked_date": "2026-11-11",
+      "work_records_enumerated": false
+    },
+    {
+      "id": "GAFA24AW",
+      "institution": "广州美术学院",
+      "years": [
+        2024
+      ],
+      "title": "硕士优秀毕业创作名单公示",
+      "selection_basis": "award_proposed_official",
+      "url": "https://www.gzarts.edu.cn/info/1321/158664.htm",
+      "access": "indexed_only",
+      "notes": "56名拟获奖创作，45篇拟优秀论文不可相加当作品。",
+      "priority": "P1",
+      "checked_date": "2026-11-11",
+      "work_records_enumerated": false
+    },
+    {
+      "id": "GAFA25VC",
+      "institution": "广州美术学院",
+      "years": [
+        2025
+      ],
+      "title": "视觉艺术设计学院站酷联合线上展",
+      "selection_basis": "partner_general_exhibition",
+      "url": "https://www.zcool.com.cn/special/exhibition/gzarts2025",
+      "access": "indexed_only",
+      "notes": "介绍称241位毕业生、94件作品；不是评奖94件。需保留平台合作身份。",
+      "priority": "P1",
+      "checked_date": "2026-11-11",
+      "work_records_enumerated": false
+    },
+    {
+      "id": "GAFA25SC",
+      "institution": "广州美术学院",
+      "years": [
+        2025
+      ],
+      "title": "雕塑与公共艺术学院线上展目录",
+      "selection_basis": "general_exhibition",
+      "url": "https://sspa.gzarts.edu.cn/xszt/byzl/a2025.htm",
+      "access": "indexed_only",
+      "notes": "动态目录可能混现2026内容，逐作核验学年，不能据URL推断。",
+      "priority": "P1",
+      "checked_date": "2026-11-11",
+      "work_records_enumerated": false
+    },
+    {
+      "id": "GAFA26TX",
+      "institution": "广州美术学院",
+      "years": [
+        2026
+      ],
+      "title": "染织艺术设计系毕业展",
+      "selection_basis": "general_exhibition",
+      "url": "https://sid.gzarts.edu.cn/bysjz/arts2026/rzyssjx.htm",
+      "access": "indexed_only",
+      "notes": "柔软力主题及作品材料说明可检索；奖项另匹配。",
+      "priority": "P1",
+      "checked_date": "2026-11-11",
+      "work_records_enumerated": false
+    },
+    {
+      "id": "XAFA22EX",
+      "institution": "西安美术学院",
+      "years": [
+        2022
+      ],
+      "title": "时空留痕·无界西美本科展公告",
+      "selection_basis": "general_exhibition",
+      "url": "https://www.xafa.edu.cn/info/2477/113141.htm",
+      "access": "indexed_only",
+      "notes": "活动证明，非逐作目录。",
+      "priority": "P2",
+      "checked_date": "2026-11-11",
+      "work_records_enumerated": false
+    },
+    {
+      "id": "XAFA23EX",
+      "institution": "西安美术学院",
+      "years": [
+        2023
+      ],
+      "title": "本科展教务处公告",
+      "selection_basis": "general_exhibition",
+      "url": "https://jiaowu.xafa.edu.cn/info/1012/1991.htm",
+      "access": "indexed_only",
+      "notes": "称线上线下开放，但未核全目录入口。",
+      "priority": "P2",
+      "checked_date": "2026-11-11",
+      "work_records_enumerated": false
+    },
+    {
+      "id": "XAFA24AW",
+      "institution": "西安美术学院",
+      "years": [
+        2024
+      ],
+      "title": "毕业颁奖典礼",
+      "selection_basis": "award_event_only",
+      "url": "https://www.xafa.edu.cn/info/2477/123541.htm",
+      "access": "indexed_only",
+      "notes": "证实本科、硕士优秀作品奖及院长提名奖；作品名未取。",
+      "priority": "P2",
+      "checked_date": "2026-11-11",
+      "work_records_enumerated": false
+    },
+    {
+      "id": "XAFA24CAT",
+      "institution": "西安美术学院",
+      "years": [
+        2024
+      ],
+      "title": "郑景瀚毕业季主视觉作品页",
+      "selection_basis": "partner_award_claim",
+      "url": "https://xafa.meishu.org.cn/arts/3783-112868.html",
+      "access": "indexed_only_open_timeout",
+      "notes": "平台称优秀毕业作品一等奖；尚未完成校方回链验证，不按官方奖项已核。",
+      "priority": "P1",
+      "checked_date": "2026-11-11",
+      "work_records_enumerated": false
+    },
+    {
+      "id": "XAFA25AW",
+      "institution": "西安美术学院",
+      "years": [
+        2025
+      ],
+      "title": "毕业颁奖暨汇报展演",
+      "selection_basis": "award_event_only",
+      "url": "https://www.xafa.edu.cn/info/2477/127811.htm",
+      "access": "indexed_only",
+      "notes": "有奖项类别，无可读完整逐作名单。",
+      "priority": "P2",
+      "checked_date": "2026-11-11",
+      "work_records_enumerated": false
+    },
+    {
+      "id": "XAFA25CR",
+      "institution": "西安美术学院",
+      "years": [
+        2025
+      ],
+      "title": "工艺美术毕业季大赛获奖",
+      "selection_basis": "award_official",
+      "url": "https://publicart.xafa.edu.cn/info/1013/7193.htm",
+      "access": "readable_text_images_linked",
+      "notes": "3位作者、3件作品、金/铜/优秀奖级别、材料与短说明已逐作录入；无详细迭代记录。",
+      "priority": "P1",
+      "checked_date": "2026-11-11",
+      "work_records_enumerated": true
+    },
+    {
+      "id": "XAFA26AW",
+      "institution": "西安美术学院",
+      "years": [
+        2026
+      ],
+      "title": "2026毕业颁奖典礼",
+      "selection_basis": "award_event_only",
+      "url": "https://tuanwei.xafa.edu.cn/info/1151/15062.htm",
+      "access": "indexed_only",
+      "notes": "只证实颁奖事件，仍缺作品级材料。",
+      "priority": "P2",
+      "checked_date": "2026-11-11",
+      "work_records_enumerated": false
+    },
+    {
+      "id": "SCFA26EX",
+      "institution": "四川美术学院",
+      "years": [
+        2026
+      ],
+      "title": "开放的六月创作记实",
+      "selection_basis": "official_editorial_selection",
+      "url": "https://www.scfai.edu.cn/info/1125/257144.htm",
+      "access": "indexed_only",
+      "notes": "创作记实潜在过程资料；公告规模不作台账覆盖数。",
+      "priority": "P1",
+      "checked_date": "2026-11-11",
+      "work_records_enumerated": false
+    },
+    {
+      "id": "HIFA26REC",
+      "institution": "湖北美术学院",
+      "years": [
+        2026
+      ],
+      "title": "千里之行全国美院毕业展推荐公示",
+      "selection_basis": "official_exhibition_recommendation",
+      "url": "https://jwc.hifa.edu.cn/info/1091/3057.htm",
+      "access": "readable_recommendation_table",
+      "notes": "15条校内推荐公示含12条视觉/设计作品和3篇论文；不等于已核全国入选或获奖。",
+      "priority": "P1",
+      "checked_date": "2026-11-11",
+      "work_records_enumerated": true
+    },
+    {
+      "id": "HIFA26ED",
+      "institution": "湖北美术学院",
+      "years": [
+        2026
+      ],
+      "title": "艺术教育学院本科优秀作品推介",
+      "selection_basis": "official_editorial_selection",
+      "url": "https://ysjyxy.hifa.edu.cn/info/1003/2906.htm",
+      "access": "indexed_only",
+      "notes": "罗淋、何佳、高婕、魏思怡、周世鹏；校方推介，不冒称统一奖项。",
+      "priority": "P1",
+      "checked_date": "2026-11-11",
+      "work_records_enumerated": false
+    },
+    {
+      "id": "LAFA25AW",
+      "institution": "鲁迅美术学院",
+      "years": [
+        2025
+      ],
+      "title": "蒋蔓《昆仑》工艺毕业季大赛金奖",
+      "selection_basis": "award_official",
+      "url": "https://www.lumei.edu.cn/gymssjxy/info/1002/2061.htm",
+      "access": "readable_text_images_linked",
+      "notes": "作者、毕业届、工艺、获奖依据及阐释均可读。",
+      "priority": "P0",
+      "checked_date": "2026-11-11",
+      "work_records_enumerated": false
+    },
+    {
+      "id": "LAFA24EX",
+      "institution": "鲁迅美术学院",
+      "years": [
+        2024
+      ],
+      "title": "本科毕业作品推送（三）",
+      "selection_basis": "official_editorial_selection",
+      "url": "https://www.lumei.edu.cn/ysbwg/info/1004/1467.htm",
+      "access": "indexed_only",
+      "notes": "可检索全国美展信息可视化与交互平台候选。",
+      "priority": "P1",
+      "checked_date": "2026-11-11",
+      "work_records_enumerated": false
+    },
+    {
+      "id": "TAFA24EX",
+      "institution": "天津美术学院",
+      "years": [
+        2024
+      ],
+      "title": "环境与建筑艺术硕士优秀作品展示",
+      "selection_basis": "official_editorial_selection",
+      "url": "https://hjjzys.tjarts.edu.cn/info/1013/2460.htm",
+      "access": "indexed_only",
+      "notes": "题名、作者、创作说明可检索；并非已核统一评奖名单。",
+      "priority": "P1",
+      "checked_date": "2026-11-11",
+      "work_records_enumerated": false
+    },
+    {
+      "id": "RCA22",
+      "institution": "Royal College of Art",
+      "years": [
+        2022
+      ],
+      "title": "RCA2022数字展",
+      "selection_basis": "general_exhibition",
+      "url": "https://2022.rca.ac.uk/",
+      "access": "indexed_only",
+      "notes": "覆盖毕业群体，不能一概称奖项优秀。",
+      "priority": "P1",
+      "checked_date": "2026-11-11",
+      "work_records_enumerated": false
+    },
+    {
+      "id": "RCA23",
+      "institution": "Royal College of Art",
+      "years": [
+        2023
+      ],
+      "title": "RCA2023官方总入口",
+      "selection_basis": "general_exhibition",
+      "url": "https://www.rca.ac.uk/news-and-events/news/rca2023/",
+      "access": "indexed_only",
+      "notes": "待追作品站；官方称2400余毕业生，不是本台账数。",
+      "priority": "P2",
+      "checked_date": "2026-11-11",
+      "work_records_enumerated": false
+    },
+    {
+      "id": "RCA24",
+      "institution": "Royal College of Art",
+      "years": [
+        2024
+      ],
+      "title": "Student Profiles 2024",
+      "selection_basis": "general_exhibition",
+      "url": "https://2024.rca.ac.uk/",
+      "access": "indexed_only",
+      "notes": "校方新闻回链可证身份；逐作未遍历。",
+      "priority": "P1",
+      "checked_date": "2026-11-11",
+      "work_records_enumerated": false
+    },
+    {
+      "id": "RCA25",
+      "institution": "Royal College of Art",
+      "years": [
+        2025
+      ],
+      "title": "RCA2025官方总入口",
+      "selection_basis": "general_exhibition",
+      "url": "https://www.rca.ac.uk/news-and-events/news/rca2025/",
+      "access": "indexed_only",
+      "notes": "分学院展览；目录本轮待取。",
+      "priority": "P2",
+      "checked_date": "2026-11-11",
+      "work_records_enumerated": false
+    },
+    {
+      "id": "RISDALL",
+      "institution": "Rhode Island School of Design",
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "title": "Grad Show Directory",
+      "selection_basis": "general_exhibition",
+      "url": "https://publications.risd.edu/",
+      "access": "readable_index",
+      "notes": "2022–26五年均有官方链接。不要用搜索中的2025-0占位页。",
+      "priority": "P0",
+      "checked_date": "2026-11-11",
+      "work_records_enumerated": false
+    },
+    {
+      "id": "RISD24",
+      "institution": "Rhode Island School of Design",
+      "years": [
+        2024
+      ],
+      "title": "Grad Show 2024",
+      "selection_basis": "general_exhibition",
+      "url": "https://publications.risd.edu/grad-show-2024",
+      "access": "readable_author_index",
+      "notes": "可读19专业及作者目录；有姓名无链接者，不能假设人人有作品全文。",
+      "priority": "P0",
+      "checked_date": "2026-11-11",
+      "work_records_enumerated": false
+    },
+    {
+      "id": "RISD25",
+      "institution": "Rhode Island School of Design",
+      "years": [
+        2025
+      ],
+      "title": "Grad Show 2025",
+      "selection_basis": "general_exhibition",
+      "url": "https://publications.risd.edu/grad-show-2025",
+      "access": "readable_department_index",
+      "notes": "实际目录跳至risdmuseum.org，官网链接确认；尚未遍历。",
+      "priority": "P0",
+      "checked_date": "2026-11-11",
+      "work_records_enumerated": false
+    },
+    {
+      "id": "KABKALL",
+      "institution": "Royal Academy of Art The Hague",
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "title": "Graduation Catalogue Archive",
+      "selection_basis": "general_exhibition",
+      "url": "https://graduation.kabk.nl/archive",
+      "access": "readable_year_index_dynamic_project_list",
+      "notes": "有五年入口、专业/媒介/主题过滤；2022项目列表提取仅占位符。直接作品页可读。",
+      "priority": "P0",
+      "checked_date": "2026-11-11",
+      "work_records_enumerated": false
+    },
+    {
+      "id": "KABK24AW",
+      "institution": "Royal Academy of Art The Hague",
+      "years": [
+        2024
+      ],
+      "title": "官方资助与奖项名单",
+      "selection_basis": "award_official_varied_bodies",
+      "url": "https://www.kabk.nl/en/news/encouragement-opportunities-and-grants-to-graduates-of-2024",
+      "access": "readable_awards_project_links",
+      "notes": "要分别记奖项/驻留/展览支持，不把全部写同一种金奖。",
+      "priority": "P0",
+      "checked_date": "2026-11-11",
+      "work_records_enumerated": false
+    },
+    {
+      "id": "GOLD2526",
+      "institution": "Goldsmiths University of London",
+      "years": [
+        2025,
+        2026
+      ],
+      "title": "Degree shows校方精选",
+      "selection_basis": "official_editorial_selection",
+      "url": "https://www.gold.ac.uk/degree-shows/",
+      "access": "readable_selected_work_links",
+      "notes": "2026与2025可见精选，既非全体目录也非校奖排名。",
+      "priority": "P1",
+      "checked_date": "2026-11-11",
+      "work_records_enumerated": false
+    },
+    {
+      "id": "UALALL",
+      "institution": "University of the Arts London",
+      "years": [
+        2022,
+        2026
+      ],
+      "title": "UAL Shows与Showcase入口",
+      "selection_basis": "general_exhibition_with_curated_collections",
+      "url": "https://www.arts.ac.uk/students/ual-shows",
+      "access": "indexed_only",
+      "notes": "当前2026显示仍有11–12月毕业展，年内覆盖尚未结束；2022另有官方使用说明。",
+      "priority": "P2",
+      "checked_date": "2026-11-11",
+      "work_records_enumerated": false
+    },
+    {
+      "id": "SAIC26",
+      "institution": "School of the Art Institute of Chicago",
+      "years": [
+        2026
+      ],
+      "title": "Graduate exhibitions艺术家目录",
+      "selection_basis": "general_exhibition",
+      "url": "https://web.saic.edu/gradshow2026/artists/",
+      "access": "indexed_only",
+      "notes": "不同官方页第一展人数39/40不一致，先不报总数。",
+      "priority": "P1",
+      "checked_date": "2026-11-11",
+      "work_records_enumerated": false
+    },
+    {
+      "id": "GSA26",
+      "institution": "Glasgow School of Art",
+      "years": [
+        2026
+      ],
+      "title": "GSA Showcase 2026",
+      "selection_basis": "general_exhibition",
+      "url": "https://2026.gsashowcase.net/",
+      "access": "indexed_only",
+      "notes": "作品页与学生写作有潜在过程资料；未核奖项。",
+      "priority": "P1",
+      "checked_date": "2026-11-11",
+      "work_records_enumerated": false
+    },
+    {
+      "id": "GEIDAI26",
+      "institution": "Tokyo University of the Arts",
+      "years": [
+        2026
+      ],
+      "title": "第74回卒業・修了作品展",
+      "selection_basis": "general_exhibition",
+      "url": "https://museum.geidai.ac.jp/exhibit/2026/01/sotsuten25.html",
+      "access": "indexed_only",
+      "notes": "2026年1月举办属日本2025学年；台账分别存展出年/学年，不混归。",
+      "priority": "P2",
+      "checked_date": "2026-11-11",
+      "work_records_enumerated": false
+    },
+    {
+      "id": "CAFA24COL",
+      "institution": "中央美术学院",
+      "years": [
+        2024
+      ],
+      "title": "2024届馆藏作品概览",
+      "selection_basis": "official_museum_collection_selection",
+      "url": "https://www.cafamuseum.org/en/exhibit/newsdetail/3497",
+      "access": "indexed_only_open_timeout",
+      "notes": "收藏委员会选择28名学生作品；人数不是去重作品数。",
+      "priority": "P1",
+      "checked_date": "2026-11-11",
+      "work_records_enumerated": false
+    },
+    {
+      "id": "CAFA25COL",
+      "institution": "中央美术学院",
+      "years": [
+        2025
+      ],
+      "title": "2025届毕业作品馆藏目录",
+      "selection_basis": "official_museum_collection_selection",
+      "url": "https://www.cafamuseum.org/exhibit/newsdetail/3840",
+      "access": "indexed_only",
+      "notes": "可用于奖项以外校方收藏标准交叉抽样；部分创作早于毕业年，需分开存年。",
+      "priority": "P1",
+      "checked_date": "2026-11-11",
+      "work_records_enumerated": false
+    },
+    {
+      "id": "CAFA25CN",
+      "institution": "中央美术学院",
+      "years": [
+        2025
+      ],
+      "title": "中国画研究生作品特辑",
+      "selection_basis": "official_editorial_selection",
+      "url": "https://www.cafamuseum.org/exhibit/newsdetail/3791",
+      "access": "indexed_only_open_timeout",
+      "notes": "含樊令超《响风山》；可证中国画研究生展示身份。",
+      "priority": "P0",
+      "checked_date": "2026-11-11",
+      "work_records_enumerated": false
+    },
+    {
+      "id": "CAA23INAW",
+      "institution": "中国美术学院",
+      "years": [
+        2023
+      ],
+      "title": "跨媒体学院毕业创作奖与毕业名单",
+      "selection_basis": "award_official",
+      "url": "https://intermediart.caa.edu.cn/blog/2023/07/30/%E6%9C%AA%E6%9D%A5%E5%8F%AF%E6%9C%9F%EF%BD%9C%E8%B7%A8%E5%AA%92%E4%BD%93%E8%89%BA%E6%9C%AF%E5%AD%A6%E9%99%A22023%E5%B1%8A%E6%AF%95%E4%B8%9A%E5%85%B8%E7%A4%BC/",
+      "access": "indexed_only",
+      "notes": "温辰旻/张家铭金奖；学位名单可供关联，过程全文待找。",
+      "priority": "P1",
+      "checked_date": "2026-11-11",
+      "work_records_enumerated": false
+    },
+    {
+      "id": "GAFA22FULL",
+      "institution": "广州美术学院",
+      "years": [
+        2022
+      ],
+      "title": "工业设计2022年度完整聚合页面",
+      "selection_basis": "general_exhibition",
+      "url": "https://sid.gzarts.edu.cn/bysjz/ex2022.htm",
+      "access": "readable_large_text_mixed_dates",
+      "notes": "本轮返回11339行。混有2017级与2021命名内容；裸是/否字段未知，不可当优秀标记。未枚举去重。",
+      "priority": "P1",
+      "checked_date": "2026-11-11",
+      "work_records_enumerated": false
+    },
+    {
+      "id": "GAFA24FULL",
+      "institution": "广州美术学院",
+      "years": [
+        2024
+      ],
+      "title": "工业设计2024年度聚合页面",
+      "selection_basis": "general_exhibition",
+      "url": "https://sid.gzarts.edu.cn/bysjz/ex2024.htm",
+      "access": "readable_large_text",
+      "notes": "本轮返回4753行，有逐作题名作者材料与说明。页面最佳人气标题不等于校奖，不从裸是/否推断。",
+      "priority": "P0",
+      "checked_date": "2026-11-11",
+      "work_records_enumerated": false
+    },
+    {
+      "id": "GAFA25GRADAW",
+      "institution": "广州美术学院",
+      "years": [
+        2025
+      ],
+      "title": "研究生优秀毕业作品公示",
+      "selection_basis": "award_proposed_official",
+      "url": "https://www.gzarts.edu.cn/info/3460/167074.htm",
+      "access": "readable_names_no_work_titles",
+      "notes": "58名创作拟获奖者+57名论文拟获奖者；不同类别，作品名待匹配。",
+      "priority": "P1",
+      "checked_date": "2026-11-11",
+      "work_records_enumerated": false
+    },
+    {
+      "id": "GAFA23SCULPTAW",
+      "institution": "广州美术学院",
+      "years": [
+        2023
+      ],
+      "title": "2023全国高校毕业生优秀雕塑作品奖",
+      "selection_basis": "award_official",
+      "url": "https://sspa.gzarts.edu.cn/info/1012/1921.htm",
+      "access": "indexed_only",
+      "notes": "赵永霖等五件毕业创作获1金2银2铜；另有人负责深读，本目录不重复完成量。",
+      "priority": "P1",
+      "checked_date": "2026-11-11",
+      "work_records_enumerated": false
+    },
+    {
+      "id": "THU22EX",
+      "institution": "清华大学美术学院",
+      "years": [
+        2022
+      ],
+      "title": "2022线上毕业展官方公告",
+      "selection_basis": "general_exhibition",
+      "url": "https://www.tsinghua.edu.cn/info/1660/95801.htm",
+      "access": "indexed_only",
+      "notes": "官方提供https://exhibition.ad.tsinghua.edu.cn/2022/入口；尚未打开作品。",
+      "priority": "P2",
+      "checked_date": "2026-11-11",
+      "work_records_enumerated": false
+    },
+    {
+      "id": "THU23EX",
+      "institution": "清华大学美术学院",
+      "years": [
+        2023
+      ],
+      "title": "2023本科线下与本硕线上毕业展",
+      "selection_basis": "general_exhibition",
+      "url": "https://www.ad.tsinghua.edu.cn/info/1389/29825.htm",
+      "access": "indexed_only",
+      "notes": "活动公告，可继续沿官方展览站；不是奖项或已分析库。",
+      "priority": "P2",
+      "checked_date": "2026-11-11",
+      "work_records_enumerated": false
+    },
+    {
+      "id": "CNACS22AW",
+      "institution": "跨院校：工艺美术学会",
+      "years": [
+        2022
+      ],
+      "title": "2022首届毕业季工艺美术作品获奖名单",
+      "selection_basis": "professional_award_primary",
+      "url": "https://www.cnacs.net.cn/12/202208/3953.html",
+      "access": "indexed_only",
+      "notes": "主办机构名单源，可连接多校2022作品；必须再核创作过程。",
+      "priority": "P1",
+      "checked_date": "2026-11-11",
+      "work_records_enumerated": false
+    }
+  ]
+}

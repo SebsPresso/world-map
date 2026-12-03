@@ -1,0 +1,69 @@
+---
+title: 境界与意境
+type: concept
+layer: aesthetics
+group: aesthetics
+status: mature
+confidence: ★★★☆☆
+source: 宗白华诗画比较选文 既有作品分析与表达实践
+last_updated: 2026-10-14
+related:
+  - /aesthetics/00-structures/context-interpretation
+  - /aesthetics/aesthetic-experience
+  - /aesthetics/form-meaning
+  - /meta/aesthetics-research/teaching-foundations
+---
+
+# 境界与意境
+
+从局部手法进入作品的整体经验，研究景象、意味、媒介与观看怎样共同成立，并据此选择表达和呈现方式。
+
+> 骨架定位：本篇支持[认知节点](/aesthetics/00-structures/context-interpretation)，通过[方法调用地图](/aesthetics/02-methods/)进入比较、表达与批评。
+
+> 置信度：★★★☆☆（综合推断）。本篇以宗白华诗画比较选文为一个解释入口，连接已有实践；其他意境、境界和气韵理论按具体源典继续对读。
+
+## 从整体经验看局部关系
+
+看清一个颜色、边缘或肌理之后，继续问：它怎样参与整件作品的空间、情绪、时间与联想？哪些关系让经验连续，哪些中断引出新的意味？
+
+这里以“景象与意味怎样共同成立”作为工作问题。整体经验通过多项关系和观看条件展开，可以由稀少元素形成，也可以由复杂内容形成。
+
+## 一个源典入口与其范围
+
+宗白华的诗画比较讨论形象暗示、文字补充，以及不同媒介各自的表现条件。他也保留突破既定界限的作品问题。由此可以研究一种经验换到不同媒介后，需要改变哪些表达关系。[北大所刊选文](https://www.ici.pku.edu.cn/info/1066/1527.htm)
+
+这支持媒介与意味的对读。本篇的设计动作和评价方式为项目归纳；阅读范围见[教学与源典依据](/meta/aesthetics-research/teaching-foundations)。
+
+## 整体经验的四项检查
+
+| 检查 | 具体问题 | 可以留下什么 |
+|---|---|---|
+| 景象关系 | 空间、光、物件、边缘与尺度怎样共同出现？ | 整体关系图 |
+| 意味与联想 | 哪些来自作品细节，哪些来自记忆、题名或文化资料？ | 有依据的解释及分歧 |
+| 媒介与时间 | 一次显露、持续观看、移动或先后如何参与？ | 过程与观看记录 |
+| 整体取舍 | 哪项关系使经验延续，哪项改变会形成另一种整体？ | 候选、比较及选择理由 |
+
+观察和解释相互修正。先明确当前研究的经验，再判断各部分怎样共同工作。
+
+## 图像 文本与实际进入的分工
+
+WorldMap希望建立“一个正在成形、可以继续进入的个人世界”。早期画面已有表面和深度，观看者仍需读说明才能领悟入口；后来将边界、跨越与后续空间一起呈现，再让文案、行动和页面内容接上。
+
+[原过程](/meta/brand-vi-research/world-map-entry-guidance-study)说明，氛围、对象理解和完整品牌认识承担不同任务。空间图像提供关系候选，真实内容和持续使用继续发展立场。这个项目的反馈保留当次范围。
+
+## 起步练习
+
+选择一个实际经验，如接近、等待、停留或留下痕迹。先用图像关系表达，再用短文本、时间序列或空间安排提出另一种表达。比较各自直接呈现、暗示和需要补充的部分。
+
+各稿写明景象、意味、媒介和观看条件，记录实际所得。选择使问题更有力量的配置，也允许两种表达互相补充。详细推进见[艺术实践工作台](/aesthetics/03-applications/art-practice)。
+
+## 继续研究与跨模块接口
+
+王国维的境界论、气韵及不同解释传统进入[问题台账](/meta/aesthetics-research/open-questions)，按原文和作品逐项对读。原跨模块假设保存在[占位稿快照](/meta/aesthetics-research/history/realm-conception-stub-2026-10-14)，使用时保留各领域的独立依据。
+
+## 相关链接
+
+- [审美经验](/aesthetics/aesthetic-experience)
+- [形式与意味](/aesthetics/form-meaning)
+- [语境与解释](/aesthetics/00-structures/context-interpretation)
+- [艺术观看与创作工作台](/aesthetics/03-applications/art-practice)

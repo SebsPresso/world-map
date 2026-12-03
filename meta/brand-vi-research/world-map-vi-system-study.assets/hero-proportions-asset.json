@@ -1,0 +1,6 @@
+{
+  "source": "hero-threshold-background.png",
+  "inline": "hero-threshold-inline.webp",
+  "conversion": "Browser canvas WebP serialization at quality 0.88, original dimensions retained. Used by every layout. Original PNG retained.",
+  "inline_fragment_bytes": 418394
+}

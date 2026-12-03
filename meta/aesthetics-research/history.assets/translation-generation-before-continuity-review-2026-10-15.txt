@@ -1,0 +1,93 @@
+---
+title: 转译与生成方法
+type: concept
+layer: aesthetics
+group: aesthetics-methods
+status: mature
+confidence: ★★★☆☆
+source: 既有VI启发式路由 感知方向 材料转译与作品实践
+last_updated: 2026-10-15
+related:
+  - /aesthetics/00-structures/conception-creation
+  - /aesthetics/00-structures/medium-generation
+  - /aesthetics/02-methods/critique-transfer
+---
+
+# 转译与生成方法
+
+将经验、问题、材料与约束转成不同表达候选，说明关系、操作和各部分的职责。
+
+> 置信度：★★★☆☆（综合推断）。这些接口主要由已有VI方法及项目实践归纳；开放艺术中的具体适用性随课题与评价目标检验。
+
+## 看“纸”怎样逐步变成一套平面语言
+
+![纸材料试作中的交织、毛边、孔隙与透叠](../../meta/brand-vi-research/paper-graphic-language.assets/language-736-light.png)
+
+*本项目已经取得当次纸感与应用统一的用户反馈，具体信号贡献另待比较。*
+
+此前只靠层线和折痕，纸纤维联想很弱。后续把完整纸面、交织、毛边、孔隙与透叠一起组织起来：曲线承担交织，轮廓承担边缘，面与覆盖承担层间关系。它使“纸”从一个名词逐渐变成可操作的关系。
+
+当你也只有一个词，先取M06、M07展开条件与动作；已有材料线索，用M08转译关系；资产都在抢同一任务，调用M09分工；新内容使它失效，回M10处理条件。具体原稿和反馈见[纸案例](/meta/brand-vi-research/paper-graphic-language)。
+
+## M06 把感受展开为条件
+
+先准备感受词、对象或情境，以及希望研究或改变的经验。
+
+问谁在什么条件下产生这种感受，哪些内容、形式、行为或呈现可能参与。写两种关系解释，再分别提出动作。
+
+做完留下关系句及竞争小样。形容词不会独自确定颜色或形状。完整VI使用见[调性](/aesthetics/brand-tone-strategy)、[感知方向](/aesthetics/brand-sensory-direction)。
+
+## M07 将概念改写为动作与状态
+
+先准备连接、探索、照顾、留下等概念，及具体对象关系。
+
+明确谁与谁、原先与后来、怎样变化。例如连接可分为并置、接合、穿越、接力或汇集；分别寻找适合当前问题的形式和媒介操作。动作也会分配选择与责任：开启一只信封时，谁能看、谁决定开启、谁必须等待，都可能改变同一外形的意味。
+
+做完留下不同动作的小稿、预期所得及依据。比较时写清改变的是材料作用、人的行动还是二者关系；结果也可以使题目转向。动作只有装饰性而缺少问题关联时，返回经验或语境。依据：[启发式路由](/aesthetics/brand-vi-thinking-routes)、[材料作用](/aesthetics/texture-material-perception)；具体进入人的处境时，取[物件关系方法](/aesthetics/02-methods/object-relations)。
+
+## M08 迁移关系结构
+
+先准备材料、业务、现场或作品线索，以及目标媒介。
+
+提取部件、连接、显露、重复、变化的关系，再写目标媒介中的对应。例如实体层间显露可以成为图像遮挡、阅读层级或时间展开的候选。关系还涉及谁取得内容、谁能够改变它：从补片迁到知识修订，需要分别安排当前使用与理由回查，实体接缝的意义则由新处境重新建立。
+
+做完留下来源—关系—操作—控制条件对照，再制作两个成员或两段内容。写明保留的材料或角色关系，以及新对象改变的条件；物理性能、文化意义和使用效果分别建立新依据。详见[材料VI推导](/aesthetics/material-vi-derivation)、[形式与意味](/aesthetics/form-meaning)及[修补与关系练习](/aesthetics/01-learning/objects-to-inquiry#修补与关系)。
+
+## M09 分配职责与联合信号
+
+先准备多种目标、资产或信号，以及实际内容。
+
+给整体、内部、边界、光、文字和行为分配任务。对象含混时补能联合区分它的信号；不同目标冲突时分载体、区域、模式或触点，再联合调整强度。
+
+做完留下职责表、联合稿与主要误读。认出材料、认出品牌、内容易读和整体审美分别比较。依据：[纸案例](/meta/brand-vi-research/paper-graphic-language)、[资产协调](/aesthetics/brand-vi-asset-derivation)。
+
+## M10 从实际条件反推实现
+
+先准备最终容器、真实内容、媒介和不能回避的限制。
+
+先区分需要适应的实际条件与自己设置的表达规则。把最脆弱的长标题、小标记、复杂背景或动作放入实际条件，找出失效位置。决定重排、改变强度、补版本或返回任务分工，再在宽松条件展开。
+
+在开放艺术中，也可以主动设置“每次阅读移走一层”等规则，研究它怎样分配行动与留下痕迹。保留材料条件，改变一条规则，比较参与者的选择和实际所得；由谁、为何要保留这条限制，也可以成为作品问题。[耗损与时间练习](/aesthetics/01-learning/objects-to-inquiry#耗损与时间)把这项选择接到纸样和连续记录。
+
+做完留下困难与宽松输入的对照，以及保留关系和变体规则。容器适配支持对应输出，其他任务效果继续检验。依据：[组合规则](/aesthetics/brand-vi-composition-rules)、[Hero适配](/meta/brand-vi-research/world-map-hero-proportion-study)。
+
+### M10的使用条件包括执行与参照
+
+新VI研究把“输出能否成立”进一步落实到实际角色和参照。先写一条规定的触发、对象、动作、基准和失效出口；根据接手者能取得的资料、模板或实样选择供给方式。同一关系可以由条件规则、受控模板、实物部件或专门配方实现，分别比较所得与代价。
+
+颜色、尺寸和工艺按对应媒介说明；一个代号能回指本册定义时，不应立即判为缺数值。跨文件先核对身份和适用版次。具体表和新输入检查见[VI规则与交接](/aesthetics/03-applications/vi-rules-handoff)。这是对实际条件的扩展，没有新增一套必须顺序执行的设计流程。
+
+### 在字体系统中联合调用M09与M10
+
+M09先分配标题、正文、编号与说明的表达／阅读责任；M10换入长标题、双语、肌理底和字体不可用等输入。根据失效位置回到角色、字族、参数或容器。[字体专题](/aesthetics/brand-vi-typography-system)补充比例、格式查表与模板三种实现路线，选择依变化来源决定。
+
+## 与制作和批评交接
+
+候选形成后调用VI的[具体操作卡](/aesthetics/brand-vi-operation-library)，或在艺术课题中选择自己的媒介与动作。留下可观看产物，进入[批评与迁移](/aesthetics/02-methods/critique-transfer)。自由尝试中的意外也可以回到经验形成新问题。
+
+## 相关链接
+
+- [方法调用地图](/aesthetics/02-methods/)
+- [构想与创作](/aesthetics/00-structures/conception-creation)
+- [媒介与生成](/aesthetics/00-structures/medium-generation)
+- [艺术实践工作台](/aesthetics/03-applications/art-practice)

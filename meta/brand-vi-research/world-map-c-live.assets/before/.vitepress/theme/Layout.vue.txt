@@ -1,0 +1,18 @@
+<script setup lang="ts">
+import { useData } from 'vitepress'
+import DefaultTheme from 'vitepress/theme'
+import WorldMapHero from './WorldMapHero.vue'
+
+const { frontmatter } = useData()
+</script>
+
+<template>
+  <DefaultTheme.Layout>
+    <template #home-hero-before>
+      <WorldMapHero v-if="frontmatter.worldMapHero" :hero="frontmatter.worldMapHero" />
+    </template>
+    <template #layout-bottom>
+      <MermaidPreview />
+    </template>
+  </DefaultTheme.Layout>
+</template>

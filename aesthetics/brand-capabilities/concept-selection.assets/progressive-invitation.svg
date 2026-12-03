@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600" role="img" aria-labelledby="title desc">
+<title id="title">同一逐步加入概念的初稿与修订</title><desc id="desc">教学示意。初稿将时间地点放在待展开层；修订让必要信息常显，故事保留分段展开。不是实际使用测试。</desc>
+<rect width="800" height="600" fill="#f3f5f6"/>
+<g font-family="PingFang SC, Noto Sans CJK SC, sans-serif" fill="#203445">
+<text x="28" y="38" font-size="23" font-weight="600">同一概念 保留探索 改变信息分工</text>
+<text x="28" y="66" font-size="16">虚构共餐简报 初始状态需要可查时间 地点与参与方式</text>
+<g id="progressive-initial">
+<rect x="24" y="90" width="362" height="450" rx="8" fill="white" stroke="#b2bec7"/>
+<text x="44" y="125" font-size="19" font-weight="600">初稿</text>
+<text x="44" y="165" font-size="28" font-weight="600">一步步加入</text>
+<text x="44" y="200" font-size="18">邻里共餐</text>
+<text x="44" y="238" font-size="18">可带一道菜 也可空手参加</text>
+<rect x="44" y="267" width="322" height="196" fill="#e6edf2"/>
+<path d="M44 315H366M44 363H366M44 411H366" stroke="#a4b5c1"/>
+<text x="60" y="300" font-size="18">展开 邀请中的更多内容</text>
+<text x="60" y="347" font-size="18">时间与地点放在此层</text>
+<text x="60" y="394" font-size="18">需展开后查看</text>
+<text x="60" y="442" font-size="18">菜的故事也在后续层</text>
+<text x="44" y="497" font-size="17" fill="#8b4635">规格检查 必要信息未常显</text>
+<text x="44" y="523" font-size="16" fill="#576b7b">先修订实现 保留概念待试</text>
+</g>
+<g id="progressive-revised">
+<rect x="414" y="90" width="362" height="450" rx="8" fill="white" stroke="#b2bec7"/>
+<text x="434" y="125" font-size="19" font-weight="600">修订</text>
+<text x="434" y="165" font-size="28" font-weight="600">一步步加入</text>
+<text x="434" y="200" font-size="18">邻里共餐</text>
+<text x="434" y="238" font-size="18">周六18:00 社区厨房</text>
+<text x="434" y="271" font-size="18">可带一道菜 也可空手参加</text>
+<rect x="434" y="300" width="322" height="163" fill="#e6edf2"/>
+<path d="M434 352H756M434 406H756" stroke="#a4b5c1"/>
+<text x="450" y="334" font-size="18">按兴趣继续</text>
+<text x="450" y="388" font-size="18">这道菜从哪里来</text>
+<text x="450" y="442" font-size="18">谁愿意说说自己的做法</text>
+<text x="434" y="497" font-size="17" fill="#315e54">规格检查 支持必要信息配置</text>
+<text x="434" y="523" font-size="16" fill="#576b7b">实际理解与探索意愿继续待比</text>
+</g>
+<text x="28" y="578" font-size="16" fill="#576b7b">作者示意图检查支持当前配置 判断概念优劣仍需对应依据与比较</text>
+</g></svg>

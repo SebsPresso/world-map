@@ -1,0 +1,981 @@
+{
+  "schema_version": 1,
+  "date": "2026-10-11",
+  "round": 14,
+  "completion_status": "stage_results_library_in_progress",
+  "method": "Preserves explicit agent/root actual visual scope declarations. Preparation, source extraction, and validation are not visual reading. Contact-sheet and enlarged scopes remain distinct. Publication of these records does not prove full-document reading or independent outcomes.",
+  "reports": [
+    "meta/brand-vi-research/round14-sensorial-breadth.md"
+  ],
+  "local_sources": [
+    {
+      "role": "main_sample",
+      "source_id": "4fa3ec88097b522f",
+      "name": "【必看088】Tiffany & Co. Brand Book",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【必看088】Tiffany & Co. Brand Book.pdf",
+      "total_pages": 58,
+      "review_status_before_selection": "awaiting_content_and_visual_review",
+      "canonical_self": true,
+      "sha256": null,
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          1,
+          3,
+          15,
+          32,
+          58
+        ],
+        "individually_opened_pages": [
+          32,
+          58
+        ],
+        "contact_sheet": ".tmp/commercial-art-round14/sensorial/sources/4fa3ec88097b522f/scan/contact-sheet.jpg",
+        "rendered_files": [
+          ".tmp/commercial-art-round14/sensorial/sources/4fa3ec88097b522f/scan/page-001.png",
+          ".tmp/commercial-art-round14/sensorial/sources/4fa3ec88097b522f/scan/page-003.png",
+          ".tmp/commercial-art-round14/sensorial/sources/4fa3ec88097b522f/scan/page-015.png",
+          ".tmp/commercial-art-round14/sensorial/sources/4fa3ec88097b522f/scan/page-032.png",
+          ".tmp/commercial-art-round14/sensorial/sources/4fa3ec88097b522f/scan/page-058.png",
+          ".tmp/commercial-art-round14/sensorial/sources/4fa3ec88097b522f/scan/zoom-p032.png",
+          ".tmp/commercial-art-round14/sensorial/sources/4fa3ec88097b522f/scan/zoom-p058.png",
+          ".tmp/commercial-art-round14/sensorial/sources/4fa3ec88097b522f/scan/contact-sheet.jpg"
+        ]
+      },
+      "inspection_method": "对源PDF逐页提取可选择文本并读取元数据作身份/目录筛查；Poppler按5个指定物理页渲染成联系表，两个另选物理页分别以1400px长边整页PNG渲染。12张联系表和24张独立PNG均实际通过view_image打开。联系表样页与放大页分别登记；文本提取、目录、页面缩略图和渲染本身不计作阅读。原件内任何操作性文字仅作为研究材料，不执行联系或审批行为。",
+      "render_artifact_directory": ".tmp/commercial-art-round14/sensorial/sources/4fa3ec88097b522f/scan",
+      "findings": [
+        "物理p.1以整面蒂芙尼蓝绿和小型黑色衬线字标建立干净、低噪声的首屏，颜色先于产品承载识别。",
+        "物理p.32把一瓶透明香氛大图放在左侧，右侧用同色小标题和长段落扩展至香氛、家居与配饰；单一器物配宽留白，使品类延展像一本生活方式目录，而非拥挤的SKU清单。"
+      ],
+      "source_identity": {
+        "file_title": "文件名/封面标识为Tiffany & Co. Brand Book；PDF元数据无内部题名",
+        "author": null,
+        "version_or_date": "元数据创建2024-08-29，修改2024-10-23；未列正式版号",
+        "document_type": "以Tiffany名称及字标制作的未署名概念/项目册，不能验证为公司官方指南",
+        "identity_note": "封面使用Tiffany & Co.字标。物理p.58出现“ethics clause”及空白签名/日期，支持其可能是课程或设计项目提交件的判断，但作者、机构和委托关系均未注明。物理p.15含收入增长比较图，未见数据来源；物理p.32对香氛、家居和配饰的品牌主张只能记录为册内自述，不作为公司产品事实。馆藏另有一份21页蒂芙尼PDF，为不同canonical文件，本轮未核看，也不以路径或品牌名推定版本关系。",
+        "metadata_creation_date_raw": "D:20240829020216Z",
+        "metadata_modified_date_raw": "D:20241023124841+08'00'",
+        "metadata_author": null,
+        "creator": "https://issuudownload.net",
+        "pdf_metadata_raw": {
+          "/CreationDate": "D:20240829020216Z",
+          "/Creator": "https://issuudownload.net",
+          "/ModDate": "D:20241023124841+08'00'",
+          "/Producer": "https://issuudownload.net"
+        }
+      },
+      "content_screening": {
+        "coverage_status_before_review": "awaiting_content_and_visual_review",
+        "canonical_self": true,
+        "method": "全文逐物理页文本提取（单页最多6500字符），核对可见封面/页眉/页脚、标题、目录、作者、版号和用途文字。图像型页面可能无可抽文本；所有图像结论仅依据明确列出的contact-sheet和individually-opened pages。抽取不计阅读。",
+        "total_pages_text_scanned": 58,
+        "pages_with_nonempty_extracted_text": 0,
+        "extracted_characters_total": 0,
+        "summary": "封面使用Tiffany & Co.字标。物理p.58出现“ethics clause”及空白签名/日期，支持其可能是课程或设计项目提交件的判断，但作者、机构和委托关系均未注明。物理p.15含收入增长比较图，未见数据来源；物理p.32对香氛、家居和配饰的品牌主张只能记录为册内自述，不作为公司产品事实。馆藏另有一份21页蒂芙尼PDF，为不同canonical文件，本轮未核看，也不以路径或品牌名推定版本关系。"
+      },
+      "open_questions": [
+        "作者、学校/机构、委托方及是否获准使用商标和图片未列；仅把它作为未署名设计项目分析。",
+        "p.15收入对比图无数据出处；p.32跨品类文字是页内主张，不据此确认Tiffany商品线或官方策略。"
+      ],
+      "report": "meta/brand-vi-research/round14-sensorial-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "role": "main_sample",
+      "source_id": "c845317bd1744bfe",
+      "name": "【手册VI 303】AUGUSTBERG手表品牌VI手册",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 303】AUGUSTBERG手表品牌VI手册.pdf",
+      "total_pages": 51,
+      "review_status_before_selection": "awaiting_content_and_visual_review",
+      "canonical_self": true,
+      "sha256": null,
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          1,
+          3,
+          13,
+          37,
+          51
+        ],
+        "individually_opened_pages": [
+          37,
+          51
+        ],
+        "contact_sheet": ".tmp/commercial-art-round14/sensorial/sources/c845317bd1744bfe/scan/contact-sheet.jpg",
+        "rendered_files": [
+          ".tmp/commercial-art-round14/sensorial/sources/c845317bd1744bfe/scan/page-001.png",
+          ".tmp/commercial-art-round14/sensorial/sources/c845317bd1744bfe/scan/page-003.png",
+          ".tmp/commercial-art-round14/sensorial/sources/c845317bd1744bfe/scan/page-013.png",
+          ".tmp/commercial-art-round14/sensorial/sources/c845317bd1744bfe/scan/page-037.png",
+          ".tmp/commercial-art-round14/sensorial/sources/c845317bd1744bfe/scan/page-051.png",
+          ".tmp/commercial-art-round14/sensorial/sources/c845317bd1744bfe/scan/zoom-p037.png",
+          ".tmp/commercial-art-round14/sensorial/sources/c845317bd1744bfe/scan/zoom-p051.png",
+          ".tmp/commercial-art-round14/sensorial/sources/c845317bd1744bfe/scan/contact-sheet.jpg"
+        ]
+      },
+      "inspection_method": "对源PDF逐页提取可选择文本并读取元数据作身份/目录筛查；Poppler按5个指定物理页渲染成联系表，两个另选物理页分别以1400px长边整页PNG渲染。12张联系表和24张独立PNG均实际通过view_image打开。联系表样页与放大页分别登记；文本提取、目录、页面缩略图和渲染本身不计作阅读。原件内任何操作性文字仅作为研究材料，不执行联系或审批行为。",
+      "render_artifact_directory": ".tmp/commercial-art-round14/sensorial/sources/c845317bd1744bfe/scan",
+      "findings": [
+        "物理p.37把手表放在父亲手腕、孩子靠在身边的海边场景中，左栏写摄影应自然、像捕捉真实一刻；人的连接把“时间”从计时参数转成陪伴主题，视觉与本册“Timefulness”叙事相接。",
+        "物理p.51将十款Serenity腕表排成两行，背景与光线统一，表盘、金属色、表带材质和尺寸在每只表下分层标注；同一画面既保留系列整体感，也便于横向比较。"
+      ],
+      "source_identity": {
+        "file_title": "内页自称AUGUST BERG BRAND BOOK",
+        "author": null,
+        "version_or_date": "PDF创建/修改2019-12-30；未列版号",
+        "document_type": "品牌书，含定位、身份、版式、摄影、包装与系列产品信息",
+        "identity_note": "PDF由Adobe InDesign 15.0生成。物理p.3叙述品牌与Norbreeze Group、创办人Anders Peter；物理p.37–45为摄影规则，p.50说明包装和腕表材料。元数据未列具名设计作者；页内品牌自述不替代外部核验。",
+        "metadata_creation_date_raw": "D:20191230172536+08'00'",
+        "metadata_modified_date_raw": "D:20191230172746+08'00'",
+        "metadata_author": null,
+        "creator": "Adobe InDesign 15.0 (Macintosh)",
+        "pdf_metadata_raw": {
+          "/CreationDate": "D:20191230172536+08'00'",
+          "/Creator": "Adobe InDesign 15.0 (Macintosh)",
+          "/ModDate": "D:20191230172746+08'00'",
+          "/Producer": "Adobe PDF Library 15.0",
+          "/Trapped": "/False"
+        }
+      },
+      "content_screening": {
+        "coverage_status_before_review": "awaiting_content_and_visual_review",
+        "canonical_self": true,
+        "method": "全文逐物理页文本提取（单页最多6500字符），核对可见封面/页眉/页脚、标题、目录、作者、版号和用途文字。图像型页面可能无可抽文本；所有图像结论仅依据明确列出的contact-sheet和individually-opened pages。抽取不计阅读。",
+        "total_pages_text_scanned": 51,
+        "pages_with_nonempty_extracted_text": 50,
+        "extracted_characters_total": 18800,
+        "summary": "PDF由Adobe InDesign 15.0生成。物理p.3叙述品牌与Norbreeze Group、创办人Anders Peter；物理p.37–45为摄影规则，p.50说明包装和腕表材料。元数据未列具名设计作者；页内品牌自述不替代外部核验。"
+      },
+      "open_questions": [
+        "摄影师、产品实物版本和品牌书的批准/发行状态未注明；规则和照片不证明佩戴体验或产品现状。"
+      ],
+      "report": "meta/brand-vi-research/round14-sensorial-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "role": "main_sample",
+      "source_id": "33f2c6b3ba6bb7cf",
+      "name": "【必看214】安德玛品牌手册-运动户外",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【必看214】安德玛品牌手册-运动户外.pdf",
+      "total_pages": 34,
+      "review_status_before_selection": "awaiting_content_and_visual_review",
+      "canonical_self": true,
+      "sha256": "47df5a1d9d2b8d4112c8d458f50d1cb1fb7e228907a51df330b6e7981867ff83",
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          1,
+          3,
+          10,
+          25,
+          34
+        ],
+        "individually_opened_pages": [
+          10,
+          25
+        ],
+        "contact_sheet": ".tmp/commercial-art-round14/sensorial/sources/33f2c6b3ba6bb7cf/scan/contact-sheet.jpg",
+        "rendered_files": [
+          ".tmp/commercial-art-round14/sensorial/sources/33f2c6b3ba6bb7cf/scan/page-001.png",
+          ".tmp/commercial-art-round14/sensorial/sources/33f2c6b3ba6bb7cf/scan/page-003.png",
+          ".tmp/commercial-art-round14/sensorial/sources/33f2c6b3ba6bb7cf/scan/page-010.png",
+          ".tmp/commercial-art-round14/sensorial/sources/33f2c6b3ba6bb7cf/scan/page-025.png",
+          ".tmp/commercial-art-round14/sensorial/sources/33f2c6b3ba6bb7cf/scan/page-034.png",
+          ".tmp/commercial-art-round14/sensorial/sources/33f2c6b3ba6bb7cf/scan/zoom-p010.png",
+          ".tmp/commercial-art-round14/sensorial/sources/33f2c6b3ba6bb7cf/scan/zoom-p025.png",
+          ".tmp/commercial-art-round14/sensorial/sources/33f2c6b3ba6bb7cf/scan/contact-sheet.jpg"
+        ]
+      },
+      "inspection_method": "对源PDF逐页提取可选择文本并读取元数据作身份/目录筛查；Poppler按5个指定物理页渲染成联系表，两个另选物理页分别以1400px长边整页PNG渲染。12张联系表和24张独立PNG均实际通过view_image打开。联系表样页与放大页分别登记；文本提取、目录、页面缩略图和渲染本身不计作阅读。原件内任何操作性文字仅作为研究材料，不执行联系或审批行为。",
+      "render_artifact_directory": ".tmp/commercial-art-round14/sensorial/sources/33f2c6b3ba6bb7cf/scan",
+      "findings": [
+        "物理p.10以红黑滤色的人体近景切掉面部和场地细节，让肩臂肌肉、运动衣和两个白色加号成为一组紧凑的品牌节拍；动作本身就是传播符号。",
+        "物理p.25把“Game On”运动鞋和“Finish Line”虚化跑道并列为两个阶段，分别标注活动时长与日期；静态两格将运动从准备到达成压缩为时间线，便于落到活动节奏。"
+      ],
+      "source_identity": {
+        "file_title": "PDF题名为“未标题-1”；封面/页内使用安德玛及#IWILLMAKEITCOUNT",
+        "author": "元数据Author为PPDDFF；未见具名设计者",
+        "version_or_date": "PDF创建/修改2026-05-24；物理p.25页脚标注June 2019",
+        "document_type": "面向荷兰市场的运动品牌活动/创意提案，非品牌规范手册",
+        "identity_note": "物理p.3列出campaign brief idea、brand activation flowchart与estimated results，物理p.25页脚出现June 2019。页面把Dutch focus performers作为目标语境。PDF较晚的元数据时间不能代替方案日期，数值写为预计结果而非实际效果。",
+        "metadata_creation_date_raw": "D:20260524223046+08'00'",
+        "metadata_modified_date_raw": "D:20260524223047+08'00'",
+        "metadata_author": "PPDDFF",
+        "creator": "Adobe Illustrator 26.4 (Macintosh)",
+        "pdf_metadata_raw": {
+          "/Author": "PPDDFF",
+          "/CreationDate": "D:20260524223046+08'00'",
+          "/Creator": "Adobe Illustrator 26.4 (Macintosh)",
+          "/Keywords": "",
+          "/ModDate": "D:20260524223047+08'00'",
+          "/Producer": "Adobe PDF library 16.07",
+          "/Title": "未标题-1"
+        }
+      },
+      "content_screening": {
+        "coverage_status_before_review": "awaiting_content_and_visual_review",
+        "canonical_self": true,
+        "method": "全文逐物理页文本提取（单页最多6500字符），核对可见封面/页眉/页脚、标题、目录、作者、版号和用途文字。图像型页面可能无可抽文本；所有图像结论仅依据明确列出的contact-sheet和individually-opened pages。抽取不计阅读。",
+        "total_pages_text_scanned": 34,
+        "pages_with_nonempty_extracted_text": 0,
+        "extracted_characters_total": 0,
+        "summary": "物理p.3列出campaign brief idea、brand activation flowchart与estimated results，物理p.25页脚出现June 2019。页面把Dutch focus performers作为目标语境。PDF较晚的元数据时间不能代替方案日期，数值写为预计结果而非实际效果。"
+      },
+      "open_questions": [
+        "实际投放、荷兰目标人群和p.34预计曝光/访问数据未核验；页内估算不能写成活动成果。"
+      ],
+      "report": "meta/brand-vi-research/round14-sensorial-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "role": "main_sample",
+      "source_id": "ed9272b299f7fd92",
+      "name": "【手册VI 1052】NOC-巴黎奥运会公布62个运动图标及视觉标识",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1052】NOC-巴黎奥运会公布62个运动图标及视觉标识.pdf",
+      "total_pages": 10,
+      "review_status_before_selection": "awaiting_content_and_visual_review",
+      "canonical_self": true,
+      "sha256": null,
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          1,
+          2,
+          4,
+          7,
+          10
+        ],
+        "individually_opened_pages": [
+          7,
+          10
+        ],
+        "contact_sheet": ".tmp/commercial-art-round14/sensorial/sources/ed9272b299f7fd92/scan/contact-sheet.jpg",
+        "rendered_files": [
+          ".tmp/commercial-art-round14/sensorial/sources/ed9272b299f7fd92/scan/page-001.png",
+          ".tmp/commercial-art-round14/sensorial/sources/ed9272b299f7fd92/scan/page-002.png",
+          ".tmp/commercial-art-round14/sensorial/sources/ed9272b299f7fd92/scan/page-004.png",
+          ".tmp/commercial-art-round14/sensorial/sources/ed9272b299f7fd92/scan/page-007.png",
+          ".tmp/commercial-art-round14/sensorial/sources/ed9272b299f7fd92/scan/page-010.png",
+          ".tmp/commercial-art-round14/sensorial/sources/ed9272b299f7fd92/scan/zoom-p007.png",
+          ".tmp/commercial-art-round14/sensorial/sources/ed9272b299f7fd92/scan/zoom-p010.png",
+          ".tmp/commercial-art-round14/sensorial/sources/ed9272b299f7fd92/scan/contact-sheet.jpg"
+        ]
+      },
+      "inspection_method": "对源PDF逐页提取可选择文本并读取元数据作身份/目录筛查；Poppler按5个指定物理页渲染成联系表，两个另选物理页分别以1400px长边整页PNG渲染。12张联系表和24张独立PNG均实际通过view_image打开。联系表样页与放大页分别登记；文本提取、目录、页面缩略图和渲染本身不计作阅读。原件内任何操作性文字仅作为研究材料，不执行联系或审批行为。",
+      "render_artifact_directory": ".tmp/commercial-art-round14/sensorial/sources/ed9272b299f7fd92/scan",
+      "findings": [
+        "物理p.7用四栏并列Placement、Third Party Identifications、Designs、Homologation Marks；一页把距离、第三方名称、设计禁用和安全认证分开处理，避免把所有标志简化为“logo摆放”。",
+        "物理p.10以黑方块白色动作剪影搭配国际联合会缩写和运动名称，水平网格保持一致，动作、器械和项目标签共同承担识别，适合快速扫描一整套跨项目服饰标记。"
+      ],
+      "source_identity": {
+        "file_title": "内页标题为Identifications on NOC Team Apparel — Practical Guidelines — Paris 2024；馆藏文件名另称公布62个运动图标",
+        "author": null,
+        "version_or_date": "PDF创建/修改2023-05-15；无作者或修订号",
+        "document_type": "巴黎2024 NOC队服标识实用指南，不是单独的62项图标手册",
+        "identity_note": "10页InDesign PDF。物理p.3–9围绕Olympic Charter、服装标识、第三方名称和摆放限制；物理p.10题为Sport Specific Guidelines，展示多项体育联合会/项目的简化图标。文件名不能替代内页题名，本轮只按队服标识指南描述。 此为Paris 2024品牌下的补充文件；round3已看VIS/字体，round5与round13已看活动地图、火炬路线、场馆资料和赛程，因此不计作新品牌案例。",
+        "metadata_creation_date_raw": "D:20230515094328+02'00'",
+        "metadata_modified_date_raw": "D:20230515094334+02'00'",
+        "metadata_author": null,
+        "creator": "Adobe InDesign 18.2 (Macintosh)",
+        "pdf_metadata_raw": {
+          "/CreationDate": "D:20230515094328+02'00'",
+          "/Creator": "Adobe InDesign 18.2 (Macintosh)",
+          "/ModDate": "D:20230515094334+02'00'",
+          "/Producer": "Adobe PDF Library 17.0",
+          "/Trapped": "/False"
+        },
+        "previously_reviewed_same_brand_sources": [
+          {
+            "report": "meta/brand-vi-research/round3-typography.md",
+            "scope": "Paris 2024 VIS manual: emblem/visual identity and display/text typography."
+          },
+          {
+            "report": "meta/brand-vi-research/round5-information-breadth.md",
+            "scope": "Games Map and Olympic Torch Relay presentation: event discovery, route, dates, and locations."
+          },
+          {
+            "report": "meta/brand-vi-research/round13-information-breadth.md",
+            "scope": "Venue data sheets and schedule v8: venue information and event-time structures."
+          }
+        ]
+      },
+      "content_screening": {
+        "coverage_status_before_review": "awaiting_content_and_visual_review",
+        "canonical_self": true,
+        "method": "全文逐物理页文本提取（单页最多6500字符），核对可见封面/页眉/页脚、标题、目录、作者、版号和用途文字。图像型页面可能无可抽文本；所有图像结论仅依据明确列出的contact-sheet和individually-opened pages。抽取不计阅读。",
+        "total_pages_text_scanned": 10,
+        "pages_with_nonempty_extracted_text": 10,
+        "extracted_characters_total": 15500,
+        "summary": "10页InDesign PDF。物理p.3–9围绕Olympic Charter、服装标识、第三方名称和摆放限制；物理p.10题为Sport Specific Guidelines，展示多项体育联合会/项目的简化图标。文件名不能替代内页题名，本轮只按队服标识指南描述。 品牌范围比较：Paris 2024的VIS/字体及活动地图、火炬路线、场馆资料和赛程已在round3、round5、round13研究；本件是NOC队服标识和sport-specific图标的补充文件，不视为新品牌。"
+      },
+      "open_questions": [
+        "它是巴黎2024适用指南，不能据此断定当前奥运规则仍相同；具体队服实例与完整sport-specific appendix未见。",
+        "该10页NOC队服指南属于已研究的Paris 2024品牌，作为不同使用范围的互补来源；其后续版本及当前规则状态未核。"
+      ],
+      "report": "meta/brand-vi-research/round14-sensorial-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "role": "main_sample",
+      "source_id": "5d97ad901c33f339",
+      "name": "【手册VI 677】捷星电器电力行业品牌包装形象展示手册-欧赛斯【机械制造业】",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 677】捷星电器电力行业品牌包装形象展示手册-欧赛斯【机械制造业】.pdf",
+      "total_pages": 36,
+      "review_status_before_selection": "awaiting_content_and_visual_review",
+      "canonical_self": true,
+      "sha256": null,
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          1,
+          3,
+          11,
+          25,
+          36
+        ],
+        "individually_opened_pages": [
+          11,
+          25
+        ],
+        "contact_sheet": ".tmp/commercial-art-round14/sensorial/sources/5d97ad901c33f339/scan/contact-sheet.jpg",
+        "rendered_files": [
+          ".tmp/commercial-art-round14/sensorial/sources/5d97ad901c33f339/scan/page-001.png",
+          ".tmp/commercial-art-round14/sensorial/sources/5d97ad901c33f339/scan/page-003.png",
+          ".tmp/commercial-art-round14/sensorial/sources/5d97ad901c33f339/scan/page-011.png",
+          ".tmp/commercial-art-round14/sensorial/sources/5d97ad901c33f339/scan/page-025.png",
+          ".tmp/commercial-art-round14/sensorial/sources/5d97ad901c33f339/scan/page-036.png",
+          ".tmp/commercial-art-round14/sensorial/sources/5d97ad901c33f339/scan/zoom-p011.png",
+          ".tmp/commercial-art-round14/sensorial/sources/5d97ad901c33f339/scan/zoom-p025.png",
+          ".tmp/commercial-art-round14/sensorial/sources/5d97ad901c33f339/scan/contact-sheet.jpg"
+        ]
+      },
+      "inspection_method": "对源PDF逐页提取可选择文本并读取元数据作身份/目录筛查；Poppler按5个指定物理页渲染成联系表，两个另选物理页分别以1400px长边整页PNG渲染。12张联系表和24张独立PNG均实际通过view_image打开。联系表样页与放大页分别登记；文本提取、目录、页面缩略图和渲染本身不计作阅读。原件内任何操作性文字仅作为研究材料，不执行联系或审批行为。",
+      "render_artifact_directory": ".tmp/commercial-art-round14/sensorial/sources/5d97ad901c33f339/scan",
+      "findings": [
+        "物理p.11以赛道上的运动员作满版背景，半透明灰框覆盖品牌经营理念；高速动作把抽象“策动战略”具体化为前进，但大段文字压住画面，图像和论述之间仍需留出阅读呼吸。",
+        "物理p.25把新字标放在大留白中，并将优化归纳为形状、颜色、组合三项；底部蓝到金黄的横带稳定贯穿画面，把B2B品牌的流程感变成一条重复签名。"
+      ],
+      "source_identity": {
+        "file_title": "内页标题为捷星电器品牌手册；版权/页眉指向欧赛斯OSENS",
+        "author": "物理p.1列Peter/何支涛为品牌客户总监，未明确设计团队署名",
+        "version_or_date": "元数据创建2015-07-26，修改2019-04-29；页内首页标15/7/26",
+        "document_type": "欧赛斯咨询提案/品牌手册草案式演示，未见批准版或执行记录",
+        "identity_note": "36页PowerPoint导出PDF。物理p.1和p.35带OSENS品牌客户总监信息；目录含序言、品牌定义、企业文化和视觉章节，p.23–25讲标志优化。将OSENS明确视作提案方，不把方案页当作捷星已采纳规范。",
+        "metadata_creation_date_raw": "D:20150726113544Z",
+        "metadata_modified_date_raw": "D:20190429104742+08'00'",
+        "metadata_author": null,
+        "creator": "PowerPoint",
+        "pdf_metadata_raw": {
+          "/CreationDate": "D:20150726113544Z",
+          "/Creator": "PowerPoint",
+          "/Keywords": "",
+          "/ModDate": "D:20190429104742+08'00'",
+          "/Producer": "Mac OS X 10.10.2 Quartz PDFContext",
+          "/AAPL:Keywords": "[]"
+        }
+      },
+      "content_screening": {
+        "coverage_status_before_review": "awaiting_content_and_visual_review",
+        "canonical_self": true,
+        "method": "全文逐物理页文本提取（单页最多6500字符），核对可见封面/页眉/页脚、标题、目录、作者、版号和用途文字。图像型页面可能无可抽文本；所有图像结论仅依据明确列出的contact-sheet和individually-opened pages。抽取不计阅读。",
+        "total_pages_text_scanned": 36,
+        "pages_with_nonempty_extracted_text": 35,
+        "extracted_characters_total": 3296,
+        "summary": "36页PowerPoint导出PDF。物理p.1和p.35带OSENS品牌客户总监信息；目录含序言、品牌定义、企业文化和视觉章节，p.23–25讲标志优化。将OSENS明确视作提案方，不把方案页当作捷星已采纳规范。"
+      },
+      "open_questions": [
+        "是否正式定稿、后续采纳与实际设备/包装上的应用均未核验；页内公司规模和服务主张是方案背景自述。"
+      ],
+      "report": "meta/brand-vi-research/round14-sensorial-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "role": "main_sample",
+      "source_id": "08562449470a2cd7",
+      "name": "【手册VI 838】飞雕品牌手册【电器】【品牌定位】【品牌手册】【视觉】 103951 4",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 838】飞雕品牌手册【电器】【品牌定位】【品牌手册】【视觉】 103951 4.pdf",
+      "total_pages": 41,
+      "review_status_before_selection": "awaiting_content_and_visual_review",
+      "canonical_self": true,
+      "sha256": null,
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          1,
+          3,
+          14,
+          28,
+          41
+        ],
+        "individually_opened_pages": [
+          14,
+          28
+        ],
+        "contact_sheet": ".tmp/commercial-art-round14/sensorial/sources/08562449470a2cd7/scan/contact-sheet.jpg",
+        "rendered_files": [
+          ".tmp/commercial-art-round14/sensorial/sources/08562449470a2cd7/scan/page-001.png",
+          ".tmp/commercial-art-round14/sensorial/sources/08562449470a2cd7/scan/page-003.png",
+          ".tmp/commercial-art-round14/sensorial/sources/08562449470a2cd7/scan/page-014.png",
+          ".tmp/commercial-art-round14/sensorial/sources/08562449470a2cd7/scan/page-028.png",
+          ".tmp/commercial-art-round14/sensorial/sources/08562449470a2cd7/scan/page-041.png",
+          ".tmp/commercial-art-round14/sensorial/sources/08562449470a2cd7/scan/zoom-p014.png",
+          ".tmp/commercial-art-round14/sensorial/sources/08562449470a2cd7/scan/zoom-p028.png",
+          ".tmp/commercial-art-round14/sensorial/sources/08562449470a2cd7/scan/contact-sheet.jpg"
+        ]
+      },
+      "inspection_method": "对源PDF逐页提取可选择文本并读取元数据作身份/目录筛查；Poppler按5个指定物理页渲染成联系表，两个另选物理页分别以1400px长边整页PNG渲染。12张联系表和24张独立PNG均实际通过view_image打开。联系表样页与放大页分别登记；文本提取、目录、页面缩略图和渲染本身不计作阅读。原件内任何操作性文字仅作为研究材料，不执行联系或审批行为。",
+      "render_artifact_directory": ".tmp/commercial-art-round14/sensorial/sources/08562449470a2cd7/scan",
+      "findings": [
+        "物理p.14将设计草图、界面样例、色卡和讨论中的人放在同一页，图像主旨不是展示电器本身，而是塑造“设计协作”的品牌氛围；统一页眉与标志让多种摄影仍像一套工作方法。",
+        "物理p.28把腕表、杂志、摩托车和跑车排列为“物品类”的风格参考，说明方案试图用熟悉的时尚/性能物件解释开关定位；这种跨品类联想能快速定调，也可能让开关产品失焦。"
+      ],
+      "source_identity": {
+        "file_title": "封面内题Feidiao Brand System Guidelines / 飞雕品牌系统手册；PDF元数据标题为策略呈报 修改 11-06",
+        "author": null,
+        "version_or_date": "PDF创建2015-11-06，修改2022-03-16；无内部版号",
+        "document_type": "品牌策略与系统指南混合文件",
+        "identity_note": "41页文件，封面含飞雕官网；PDF由Illustrator CC 2014生成。目录列品牌核心、调性、定位、主张、写真、卖点、金字塔等，p.14、28用图像板说明定位/风格。正式作者、批准人和样例是否真实投用未注明。",
+        "metadata_creation_date_raw": "D:20151106145813+09'00'",
+        "metadata_modified_date_raw": "D:20220316133101+08'00'",
+        "metadata_author": null,
+        "creator": "Adobe Illustrator CC 2014 (Windows)",
+        "pdf_metadata_raw": {
+          "/CreationDate": "D:20151106145813+09'00'",
+          "/Creator": "Adobe Illustrator CC 2014 (Windows)",
+          "/ModDate": "D:20220316133101+08'00'",
+          "/Producer": "Adobe PDF library 11.00",
+          "/Title": "策略呈报 修改 11-06"
+        }
+      },
+      "content_screening": {
+        "coverage_status_before_review": "awaiting_content_and_visual_review",
+        "canonical_self": true,
+        "method": "全文逐物理页文本提取（单页最多6500字符），核对可见封面/页眉/页脚、标题、目录、作者、版号和用途文字。图像型页面可能无可抽文本；所有图像结论仅依据明确列出的contact-sheet和individually-opened pages。抽取不计阅读。",
+        "total_pages_text_scanned": 41,
+        "pages_with_nonempty_extracted_text": 0,
+        "extracted_characters_total": 0,
+        "summary": "41页文件，封面含飞雕官网；PDF由Illustrator CC 2014生成。目录列品牌核心、调性、定位、主张、写真、卖点、金字塔等，p.14、28用图像板说明定位/风格。正式作者、批准人和样例是否真实投用未注明。"
+      },
+      "open_questions": [
+        "图像板所用品牌/摄影授权、风格方向的审批情况和正式产品应用未核验；p.28类比并非飞雕实际销售品类。"
+      ],
+      "report": "meta/brand-vi-research/round14-sensorial-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "role": "main_sample",
+      "source_id": "4a2560c3bd9820fb",
+      "name": "【手册VI 625】家居品牌定制新品上市-白月光系列【家居家装】【品牌定位】【品牌手册】",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 625】家居品牌定制新品上市-白月光系列【家居家装】【品牌定位】【品牌手册】.pdf",
+      "total_pages": 35,
+      "review_status_before_selection": "awaiting_content_and_visual_review",
+      "canonical_self": true,
+      "sha256": null,
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          1,
+          3,
+          12,
+          24,
+          35
+        ],
+        "individually_opened_pages": [
+          12,
+          24
+        ],
+        "contact_sheet": ".tmp/commercial-art-round14/sensorial/sources/4a2560c3bd9820fb/scan/contact-sheet.jpg",
+        "rendered_files": [
+          ".tmp/commercial-art-round14/sensorial/sources/4a2560c3bd9820fb/scan/page-001.png",
+          ".tmp/commercial-art-round14/sensorial/sources/4a2560c3bd9820fb/scan/page-003.png",
+          ".tmp/commercial-art-round14/sensorial/sources/4a2560c3bd9820fb/scan/page-012.png",
+          ".tmp/commercial-art-round14/sensorial/sources/4a2560c3bd9820fb/scan/page-024.png",
+          ".tmp/commercial-art-round14/sensorial/sources/4a2560c3bd9820fb/scan/page-035.png",
+          ".tmp/commercial-art-round14/sensorial/sources/4a2560c3bd9820fb/scan/zoom-p012.png",
+          ".tmp/commercial-art-round14/sensorial/sources/4a2560c3bd9820fb/scan/zoom-p024.png",
+          ".tmp/commercial-art-round14/sensorial/sources/4a2560c3bd9820fb/scan/contact-sheet.jpg"
+        ]
+      },
+      "inspection_method": "对源PDF逐页提取可选择文本并读取元数据作身份/目录筛查；Poppler按5个指定物理页渲染成联系表，两个另选物理页分别以1400px长边整页PNG渲染。12张联系表和24张独立PNG均实际通过view_image打开。联系表样页与放大页分别登记；文本提取、目录、页面缩略图和渲染本身不计作阅读。原件内任何操作性文字仅作为研究材料，不执行联系或审批行为。",
+      "render_artifact_directory": ".tmp/commercial-art-round14/sensorial/sources/4a2560c3bd9820fb/scan",
+      "findings": [
+        "物理p.12把雅典白橡门板和金属铜条样片放在卧室情境图旁，文字直接解释两种材料；观者可在整体氛围和真实产品样本间来回比对。",
+        "物理p.24以宽幅主卧渲染呈现柜体、线条、床头、窗景和光源，纵向柜门延伸墙面节奏，暖金细线与大面积浅色形成克制的高端感；空间图让系列的软装/饰面关系一眼可读。"
+      ],
+      "source_identity": {
+        "file_title": "白月光系列新品资料",
+        "author": "PDF元数据Author为Administrator；未列具名设计师",
+        "version_or_date": "封面写2022运用研发/产品管理部；元数据创建2022-08-06，修改2022-12-13",
+        "document_type": "中高端现代简欧定制家居系列的新品研发/上市方案",
+        "identity_note": "35页CorelDRAW 2020导出PDF。章节包含设计理念、物料卖点、尺寸规范、方案展示和软装配套；物理p.32说明软装配置仅供参考，具体以宅配系统为准。这是规划/产品提案，不是完工或长期执行记录。",
+        "metadata_creation_date_raw": "D:20220806165915+08'00'",
+        "metadata_modified_date_raw": "D:20221213205735+08'00'",
+        "metadata_author": "Administrator",
+        "creator": "CorelDRAW 2020",
+        "pdf_metadata_raw": {
+          "/Author": "Administrator",
+          "/CreationDate": "D:20220806165915+08'00'",
+          "/Creator": "CorelDRAW 2020",
+          "/ModDate": "D:20221213205735+08'00'",
+          "/Producer": "Corel PDF Engine Version 22.0.0.412",
+          "/Title": "白月光.cdr"
+        }
+      },
+      "content_screening": {
+        "coverage_status_before_review": "awaiting_content_and_visual_review",
+        "canonical_self": true,
+        "method": "全文逐物理页文本提取（单页最多6500字符），核对可见封面/页眉/页脚、标题、目录、作者、版号和用途文字。图像型页面可能无可抽文本；所有图像结论仅依据明确列出的contact-sheet和individually-opened pages。抽取不计阅读。",
+        "total_pages_text_scanned": 35,
+        "pages_with_nonempty_extracted_text": 34,
+        "extracted_characters_total": 3591,
+        "summary": "35页CorelDRAW 2020导出PDF。章节包含设计理念、物料卖点、尺寸规范、方案展示和软装配套；物理p.32说明软装配置仅供参考，具体以宅配系统为准。这是规划/产品提案，不是完工或长期执行记录。"
+      },
+      "open_questions": [
+        "页面是数字渲染，颜色、五金、家具清单与实际交付是否一致、系列是否生产销售均未核验。"
+      ],
+      "report": "meta/brand-vi-research/round14-sensorial-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "role": "main_sample",
+      "source_id": "349b626cec8f742f",
+      "name": "【手册VI 824】Twitch流媒体服务平台_Twitch_Guidelines",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 824】Twitch流媒体服务平台_Twitch_Guidelines.pdf",
+      "total_pages": 19,
+      "review_status_before_selection": "awaiting_content_and_visual_review",
+      "canonical_self": true,
+      "sha256": null,
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          1,
+          2,
+          6,
+          14,
+          19
+        ],
+        "individually_opened_pages": [
+          2,
+          6
+        ],
+        "contact_sheet": ".tmp/commercial-art-round14/sensorial/sources/349b626cec8f742f/scan/contact-sheet.jpg",
+        "rendered_files": [
+          ".tmp/commercial-art-round14/sensorial/sources/349b626cec8f742f/scan/page-001.png",
+          ".tmp/commercial-art-round14/sensorial/sources/349b626cec8f742f/scan/page-002.png",
+          ".tmp/commercial-art-round14/sensorial/sources/349b626cec8f742f/scan/page-006.png",
+          ".tmp/commercial-art-round14/sensorial/sources/349b626cec8f742f/scan/page-014.png",
+          ".tmp/commercial-art-round14/sensorial/sources/349b626cec8f742f/scan/page-019.png",
+          ".tmp/commercial-art-round14/sensorial/sources/349b626cec8f742f/scan/zoom-p002.png",
+          ".tmp/commercial-art-round14/sensorial/sources/349b626cec8f742f/scan/zoom-p006.png",
+          ".tmp/commercial-art-round14/sensorial/sources/349b626cec8f742f/scan/contact-sheet.jpg"
+        ]
+      },
+      "inspection_method": "对源PDF逐页提取可选择文本并读取元数据作身份/目录筛查；Poppler按5个指定物理页渲染成联系表，两个另选物理页分别以1400px长边整页PNG渲染。12张联系表和24张独立PNG均实际通过view_image打开。联系表样页与放大页分别登记；文本提取、目录、页面缩略图和渲染本身不计作阅读。原件内任何操作性文字仅作为研究材料，不执行联系或审批行为。",
+      "render_artifact_directory": ".tmp/commercial-art-round14/sensorial/sources/349b626cec8f742f/scan",
+      "findings": [
+        "物理p.2将紫色宣言与多格创作者/观众、动物表情、游戏画面和现场活动拼贴并列，群体图像把“内容由所有人共同做成”的文字变成平台社群肖像。",
+        "物理p.6以Cap Height、X-Height等线标出Twitch字标与developers、Fortnite的组合关系；合作方字体各异，但基准线、字高与留白让共品牌关系仍有秩序。"
+      ],
+      "source_identity": {
+        "file_title": "Twitch Identity Guidelines (Speedrun Edition), V2.0",
+        "author": null,
+        "version_or_date": "封面版本V2.0，01.07.21；PDF元数据创建2021-01-07",
+        "document_type": "19页平台身份/视觉指南",
+        "identity_note": "封面和页脚均标Twitch Identity Guidelines，包含标志、颜色、排版、布局和logo lockups；元数据未给作者。按可见指南内容分析，未外部验证其后续版本或现行适用性。",
+        "metadata_creation_date_raw": "D:20210107114604-08'00'",
+        "metadata_modified_date_raw": "D:20210107114611-08'00'",
+        "metadata_author": null,
+        "creator": "Adobe InDesign 16.0 (Macintosh)",
+        "pdf_metadata_raw": {
+          "/CreationDate": "D:20210107114604-08'00'",
+          "/Creator": "Adobe InDesign 16.0 (Macintosh)",
+          "/ModDate": "D:20210107114611-08'00'",
+          "/Producer": "Adobe PDF Library 15.0",
+          "/Trapped": "/False"
+        }
+      },
+      "content_screening": {
+        "coverage_status_before_review": "awaiting_content_and_visual_review",
+        "canonical_self": true,
+        "method": "全文逐物理页文本提取（单页最多6500字符），核对可见封面/页眉/页脚、标题、目录、作者、版号和用途文字。图像型页面可能无可抽文本；所有图像结论仅依据明确列出的contact-sheet和individually-opened pages。抽取不计阅读。",
+        "total_pages_text_scanned": 19,
+        "pages_with_nonempty_extracted_text": 11,
+        "extracted_characters_total": 11808,
+        "summary": "封面和页脚均标Twitch Identity Guidelines，包含标志、颜色、排版、布局和logo lockups；元数据未给作者。按可见指南内容分析，未外部验证其后续版本或现行适用性。"
+      },
+      "open_questions": [
+        "照片和表情素材的授权、指南后续更新与各示例的实际上线时间未核验；拼贴中的人数/平台活跃不作为效果证据。"
+      ],
+      "report": "meta/brand-vi-research/round14-sensorial-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "role": "main_sample",
+      "source_id": "7a0d3909465a5c8e",
+      "name": "【手册VI 763】上海浦东发展银行视觉设计手册",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 763】上海浦东发展银行视觉设计手册.pdf",
+      "total_pages": 79,
+      "review_status_before_selection": "awaiting_content_and_visual_review",
+      "canonical_self": true,
+      "sha256": null,
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          1,
+          3,
+          25,
+          52,
+          79
+        ],
+        "individually_opened_pages": [
+          52,
+          79
+        ],
+        "contact_sheet": ".tmp/commercial-art-round14/sensorial/sources/7a0d3909465a5c8e/scan/contact-sheet.jpg",
+        "rendered_files": [
+          ".tmp/commercial-art-round14/sensorial/sources/7a0d3909465a5c8e/scan/page-001.png",
+          ".tmp/commercial-art-round14/sensorial/sources/7a0d3909465a5c8e/scan/page-003.png",
+          ".tmp/commercial-art-round14/sensorial/sources/7a0d3909465a5c8e/scan/page-025.png",
+          ".tmp/commercial-art-round14/sensorial/sources/7a0d3909465a5c8e/scan/page-052.png",
+          ".tmp/commercial-art-round14/sensorial/sources/7a0d3909465a5c8e/scan/page-079.png",
+          ".tmp/commercial-art-round14/sensorial/sources/7a0d3909465a5c8e/scan/zoom-p052.png",
+          ".tmp/commercial-art-round14/sensorial/sources/7a0d3909465a5c8e/scan/zoom-p079.png",
+          ".tmp/commercial-art-round14/sensorial/sources/7a0d3909465a5c8e/scan/contact-sheet.jpg"
+        ]
+      },
+      "inspection_method": "对源PDF逐页提取可选择文本并读取元数据作身份/目录筛查；Poppler按5个指定物理页渲染成联系表，两个另选物理页分别以1400px长边整页PNG渲染。12张联系表和24张独立PNG均实际通过view_image打开。联系表样页与放大页分别登记；文本提取、目录、页面缩略图和渲染本身不计作阅读。原件内任何操作性文字仅作为研究材料，不执行联系或审批行为。",
+      "render_artifact_directory": ".tmp/commercial-art-round14/sensorial/sources/7a0d3909465a5c8e/scan",
+      "findings": [
+        "物理p.52将中、英、中英合署三类铭牌分层列出，配尺寸、字级、材料与丝网印刷说明；蓝红色底边帮助识别服务机构，文本和数值让视觉资产可以交给制作环节。",
+        "物理p.79把浦发信用卡与Citi标识分置卡片两端，中间以星空和“地球袋”图像承接旅游优惠文案；固定银行/合作方签名区使营销图既可讲主题，也保留责任归属。"
+      ],
+      "source_identity": {
+        "file_title": "上海浦东发展银行视觉设计手册2.0",
+        "author": null,
+        "version_or_date": "封面标2.0版本；PDF创建2008-04-15、修改2008-04-23",
+        "document_type": "扫描型银行视觉识别应用手册",
+        "identity_note": "79页PDF元数据由Acrobat 7.0 Image Conversion Plug-in生成，作者字段缺失。物理p.52标题牌规范提供尺寸、材质与字号；p.79展示浦发信用卡与Citi联名信用卡广告。旧规则不能当作现行数字或网点规范。",
+        "metadata_creation_date_raw": "D:20080415195915+08'00'",
+        "metadata_modified_date_raw": "D:20080423142148+08'00'",
+        "metadata_author": null,
+        "creator": "Adobe Acrobat 7.0",
+        "pdf_metadata_raw": {
+          "/CreationDate": "D:20080415195915+08'00'",
+          "/Creator": "Adobe Acrobat 7.0",
+          "/Producer": "Adobe Acrobat 7.0 Image Conversion Plug-in",
+          "/ModDate": "D:20080423142148+08'00'"
+        }
+      },
+      "content_screening": {
+        "coverage_status_before_review": "awaiting_content_and_visual_review",
+        "canonical_self": true,
+        "method": "全文逐物理页文本提取（单页最多6500字符），核对可见封面/页眉/页脚、标题、目录、作者、版号和用途文字。图像型页面可能无可抽文本；所有图像结论仅依据明确列出的contact-sheet和individually-opened pages。抽取不计阅读。",
+        "total_pages_text_scanned": 79,
+        "pages_with_nonempty_extracted_text": 0,
+        "extracted_characters_total": 0,
+        "summary": "79页PDF元数据由Acrobat 7.0 Image Conversion Plug-in生成，作者字段缺失。物理p.52标题牌规范提供尺寸、材质与字号；p.79展示浦发信用卡与Citi联名信用卡广告。旧规则不能当作现行数字或网点规范。"
+      },
+      "open_questions": [
+        "2008年版本的批准状态、后续版本、纸材色彩在实体输出中的表现和联名活动情况均未核验。"
+      ],
+      "report": "meta/brand-vi-research/round14-sensorial-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "role": "main_sample",
+      "source_id": "941ef938cbd69328",
+      "name": "【手册VI 1024】品牌手册丨顶级酒店度假村品牌 Club Med 简介",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 1024】品牌手册丨顶级酒店度假村品牌 Club Med 简介.pdf",
+      "total_pages": 35,
+      "review_status_before_selection": "awaiting_content_and_visual_review",
+      "canonical_self": true,
+      "sha256": null,
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          1,
+          3,
+          12,
+          24,
+          35
+        ],
+        "individually_opened_pages": [
+          12,
+          24
+        ],
+        "contact_sheet": ".tmp/commercial-art-round14/sensorial/sources/941ef938cbd69328/scan/contact-sheet.jpg",
+        "rendered_files": [
+          ".tmp/commercial-art-round14/sensorial/sources/941ef938cbd69328/scan/page-001.png",
+          ".tmp/commercial-art-round14/sensorial/sources/941ef938cbd69328/scan/page-003.png",
+          ".tmp/commercial-art-round14/sensorial/sources/941ef938cbd69328/scan/page-012.png",
+          ".tmp/commercial-art-round14/sensorial/sources/941ef938cbd69328/scan/page-024.png",
+          ".tmp/commercial-art-round14/sensorial/sources/941ef938cbd69328/scan/page-035.png",
+          ".tmp/commercial-art-round14/sensorial/sources/941ef938cbd69328/scan/zoom-p012.png",
+          ".tmp/commercial-art-round14/sensorial/sources/941ef938cbd69328/scan/zoom-p024.png",
+          ".tmp/commercial-art-round14/sensorial/sources/941ef938cbd69328/scan/contact-sheet.jpg"
+        ]
+      },
+      "inspection_method": "对源PDF逐页提取可选择文本并读取元数据作身份/目录筛查；Poppler按5个指定物理页渲染成联系表，两个另选物理页分别以1400px长边整页PNG渲染。12张联系表和24张独立PNG均实际通过view_image打开。联系表样页与放大页分别登记；文本提取、目录、页面缩略图和渲染本身不计作阅读。原件内任何操作性文字仅作为研究材料，不执行联系或审批行为。",
+      "render_artifact_directory": ".tmp/commercial-art-round14/sensorial/sources/941ef938cbd69328/scan",
+      "findings": [
+        "物理p.12把滑雪山景与木质露台照片铺在右侧，左侧分列销售队伍、营销案例、线上曝光，并嵌入网页平板框和社交平台标记；单页同时呈现目的地、内容和可预订渠道。",
+        "物理p.24让大幅半透明字母覆在悬崖度假村图上，蓝色标题压在图像中心；建筑体量与巨型字形共同把“高端目的地”表达为地点品牌，而非单一客房产品。"
+      ],
+      "source_identity": {
+        "file_title": "Club Med for Investors / Club Med打造世界级独一无二的度假体验",
+        "author": "PDF元数据Author为Amara, Samantha",
+        "version_or_date": "PDF创建/修改2023-02-28；未列版本号",
+        "document_type": "中文投资人/项目合作演示稿，不是品牌识别规范",
+        "identity_note": "35页PowerPoint导出PDF。页内带CLUB MED FOR INVESTORS页脚，面向文旅/地产业主介绍品牌、运营、合作模式与酒店案例；p.32含2022经营数据比较。商业数字及目的地建设主张为演示材料中的自述，未独立核验。",
+        "metadata_creation_date_raw": "D:20230228110926+08'00'",
+        "metadata_modified_date_raw": "D:20230228110926+08'00'",
+        "metadata_author": "Amara, Samantha",
+        "creator": "Microsoft® PowerPoint® for Microsoft 365",
+        "pdf_metadata_raw": {
+          "/Title": "Club Med for Investors",
+          "/Author": "Amara, Samantha",
+          "/CreationDate": "D:20230228110926+08'00'",
+          "/ModDate": "D:20230228110926+08'00'",
+          "/Producer": "Microsoft® PowerPoint® for Microsoft 365",
+          "/Creator": "Microsoft® PowerPoint® for Microsoft 365"
+        }
+      },
+      "content_screening": {
+        "coverage_status_before_review": "awaiting_content_and_visual_review",
+        "canonical_self": true,
+        "method": "全文逐物理页文本提取（单页最多6500字符），核对可见封面/页眉/页脚、标题、目录、作者、版号和用途文字。图像型页面可能无可抽文本；所有图像结论仅依据明确列出的contact-sheet和individually-opened pages。抽取不计阅读。",
+        "total_pages_text_scanned": 35,
+        "pages_with_nonempty_extracted_text": 35,
+        "extracted_characters_total": 8140,
+        "summary": "35页PowerPoint导出PDF。页内带CLUB MED FOR INVESTORS页脚，面向文旅/地产业主介绍品牌、运营、合作模式与酒店案例；p.32含2022经营数据比较。商业数字及目的地建设主张为演示材料中的自述，未独立核验。"
+      },
+      "open_questions": [
+        "图示酒店是否建成、运营案例与p.32经营数据是否真实/可比未核验；投资人话术不等于已发生结果。"
+      ],
+      "report": "meta/brand-vi-research/round14-sensorial-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "role": "main_sample",
+      "source_id": "f83aa7387003217e",
+      "name": "【手册VI 526】TheEmirates阿联酋航空徽标使用指南",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 526】TheEmirates阿联酋航空徽标使用指南.pdf",
+      "total_pages": 33,
+      "review_status_before_selection": "awaiting_content_and_visual_review",
+      "canonical_self": true,
+      "sha256": null,
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          1,
+          3,
+          11,
+          22,
+          33
+        ],
+        "individually_opened_pages": [
+          11,
+          29
+        ],
+        "contact_sheet": ".tmp/commercial-art-round14/sensorial/sources/f83aa7387003217e/scan/contact-sheet.jpg",
+        "rendered_files": [
+          ".tmp/commercial-art-round14/sensorial/sources/f83aa7387003217e/scan/page-001.png",
+          ".tmp/commercial-art-round14/sensorial/sources/f83aa7387003217e/scan/page-003.png",
+          ".tmp/commercial-art-round14/sensorial/sources/f83aa7387003217e/scan/page-011.png",
+          ".tmp/commercial-art-round14/sensorial/sources/f83aa7387003217e/scan/page-022.png",
+          ".tmp/commercial-art-round14/sensorial/sources/f83aa7387003217e/scan/page-033.png",
+          ".tmp/commercial-art-round14/sensorial/sources/f83aa7387003217e/scan/zoom-p011.png",
+          ".tmp/commercial-art-round14/sensorial/sources/f83aa7387003217e/scan/zoom-p029.png",
+          ".tmp/commercial-art-round14/sensorial/sources/f83aa7387003217e/scan/contact-sheet.jpg"
+        ]
+      },
+      "inspection_method": "对源PDF逐页提取可选择文本并读取元数据作身份/目录筛查；Poppler按5个指定物理页渲染成联系表，两个另选物理页分别以1400px长边整页PNG渲染。12张联系表和24张独立PNG均实际通过view_image打开。联系表样页与放大页分别登记；文本提取、目录、页面缩略图和渲染本身不计作阅读。原件内任何操作性文字仅作为研究材料，不执行联系或审批行为。",
+      "render_artifact_directory": ".tmp/commercial-art-round14/sensorial/sources/f83aa7387003217e/scan",
+      "findings": [
+        "物理p.11以蓝色方格标出七条斜向色带的比例、位置和留白，左侧双语文字解释间距与方向不可变；红、绿、黑分组把国旗颜色转成严格可重绘的几何标志。",
+        "物理p.29并排展示方形/圆形头像、图形单独版与完整锁定组合，再用绿色勾和红色叉标出正确与错误；规则直接适配个人头像和数字资料卡。"
+      ],
+      "source_identity": {
+        "file_title": "UAE Nation Brand Logo Usage Guidelines；PDF元数据题名TheEmirates_LogoGuidelines",
+        "author": null,
+        "version_or_date": "PDF创建/修改2020-01-15；无版号",
+        "document_type": "阿联酋国家品牌的阿拉伯语/英语logo usage guidelines，不是阿联酋航空标志指南",
+        "identity_note": "页脚反复写UAE Nation Brand与阿拉伯语对应名称，p.1自题UAE Nation Brand Logo Usage Guidelines。红、绿、黑条纹符号与“THE EMIRATES”并置。虽馆藏文件名含“阿联酋航空”，内页身份显示为国家品牌，不应归为航空服务。PDF元数据由Illustrator CC 23生成。",
+        "metadata_creation_date_raw": "D:20200115195242+04'00'",
+        "metadata_modified_date_raw": "D:20200115215948+04'00'",
+        "metadata_author": null,
+        "creator": "Adobe Illustrator CC 23.0 (Macintosh)",
+        "pdf_metadata_raw": {
+          "/CreationDate": "D:20200115195242+04'00'",
+          "/Creator": "Adobe Illustrator CC 23.0 (Macintosh)",
+          "/CreatorVersion": "21.0.0",
+          "/ModDate": "D:20200115215948+04'00'",
+          "/Producer": "Adobe PDF library 15.00",
+          "/Title": "TheEmirates_LogoGuidelines"
+        }
+      },
+      "content_screening": {
+        "coverage_status_before_review": "awaiting_content_and_visual_review",
+        "canonical_self": true,
+        "method": "全文逐物理页文本提取（单页最多6500字符），核对可见封面/页眉/页脚、标题、目录、作者、版号和用途文字。图像型页面可能无可抽文本；所有图像结论仅依据明确列出的contact-sheet和individually-opened pages。抽取不计阅读。",
+        "total_pages_text_scanned": 33,
+        "pages_with_nonempty_extracted_text": 33,
+        "extracted_characters_total": 30337,
+        "summary": "页脚反复写UAE Nation Brand与阿拉伯语对应名称，p.1自题UAE Nation Brand Logo Usage Guidelines。红、绿、黑条纹符号与“THE EMIRATES”并置。虽馆藏文件名含“阿联酋航空”，内页身份显示为国家品牌，不应归为航空服务。PDF元数据由Illustrator CC 23生成。"
+      },
+      "open_questions": [
+        "国家品牌指南的现行版本与具体公共机构执行情况未核验；各页面说明是规则自述，不能证明所有社交账号均合规。"
+      ],
+      "report": "meta/brand-vi-research/round14-sensorial-breadth.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "role": "main_sample",
+      "source_id": "6d6b707d0ea569d3",
+      "name": "【手册VI 267】艺红院品牌手册【创意服务】【品牌手册】【品牌定位】【营销手册】 122825 4",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 267】艺红院品牌手册【创意服务】【品牌手册】【品牌定位】【营销手册】 122825 4.pdf",
+      "total_pages": 72,
+      "review_status_before_selection": "awaiting_content_and_visual_review",
+      "canonical_self": true,
+      "sha256": null,
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          1,
+          3,
+          25,
+          50,
+          72
+        ],
+        "individually_opened_pages": [
+          25,
+          50
+        ],
+        "contact_sheet": ".tmp/commercial-art-round14/sensorial/sources/6d6b707d0ea569d3/scan/contact-sheet.jpg",
+        "rendered_files": [
+          ".tmp/commercial-art-round14/sensorial/sources/6d6b707d0ea569d3/scan/page-001.png",
+          ".tmp/commercial-art-round14/sensorial/sources/6d6b707d0ea569d3/scan/page-003.png",
+          ".tmp/commercial-art-round14/sensorial/sources/6d6b707d0ea569d3/scan/page-025.png",
+          ".tmp/commercial-art-round14/sensorial/sources/6d6b707d0ea569d3/scan/page-050.png",
+          ".tmp/commercial-art-round14/sensorial/sources/6d6b707d0ea569d3/scan/page-072.png",
+          ".tmp/commercial-art-round14/sensorial/sources/6d6b707d0ea569d3/scan/zoom-p025.png",
+          ".tmp/commercial-art-round14/sensorial/sources/6d6b707d0ea569d3/scan/zoom-p050.png",
+          ".tmp/commercial-art-round14/sensorial/sources/6d6b707d0ea569d3/scan/contact-sheet.jpg"
+        ]
+      },
+      "inspection_method": "对源PDF逐页提取可选择文本并读取元数据作身份/目录筛查；Poppler按5个指定物理页渲染成联系表，两个另选物理页分别以1400px长边整页PNG渲染。12张联系表和24张独立PNG均实际通过view_image打开。联系表样页与放大页分别登记；文本提取、目录、页面缩略图和渲染本身不计作阅读。原件内任何操作性文字仅作为研究材料，不执行联系或审批行为。",
+      "render_artifact_directory": ".tmp/commercial-art-round14/sensorial/sources/6d6b707d0ea569d3/scan",
+      "findings": [
+        "物理p.25把蓝色整页作为案例框架，左边呈现波兰语网页及人物摄影，右边留出手机预览；明亮的橙蓝摄影与沉静蓝色底板把网页、人物、移动页面归入一组项目证据。",
+        "物理p.50用白底展示一盒金莲花白茶：纸盒与内部分隔盒同时打开，鹿、花和叶片跨越正面与侧面连续铺陈；平面图案既标出茶品类别，也在开盒时延续到内装。"
+      ],
+      "source_identity": {
+        "file_title": "PDF无题名；页内自称2021 YHYBRAND DESIGN CASES",
+        "author": null,
+        "version_or_date": "元数据创建2021-03-20，修改2022-02-28；未列版号",
+        "document_type": "创意设计/品牌咨询服务机构介绍与案例集，非单一客户的品牌规范",
+        "identity_note": "72页WPS演示导出PDF。物理p.3说明公司提供品牌/活动/平面/包装等服务，p.10–68为案例图册，p.70–71介绍包装合作与印刷设备。客户及产能是公司介绍页的自述；单页案例、委托关系和成品是否量产均未外部核验。",
+        "metadata_creation_date_raw": "D:20210320183803+10'30'",
+        "metadata_modified_date_raw": "D:20220228143629+08'00'",
+        "metadata_author": "",
+        "creator": "WPS 演示",
+        "pdf_metadata_raw": {
+          "/Author": "",
+          "/Comments": "",
+          "/Company": "",
+          "/CreationDate": "D:20210320183803+10'30'",
+          "/Creator": "WPS 演示",
+          "/Keywords": "",
+          "/ModDate": "D:20220228143629+08'00'",
+          "/Producer": "",
+          "/SourceModified": "D:20210320183803+10'38'",
+          "/Subject": "",
+          "/Title": "",
+          "/Trapped": "/False"
+        }
+      },
+      "content_screening": {
+        "coverage_status_before_review": "awaiting_content_and_visual_review",
+        "canonical_self": true,
+        "method": "全文逐物理页文本提取（单页最多6500字符），核对可见封面/页眉/页脚、标题、目录、作者、版号和用途文字。图像型页面可能无可抽文本；所有图像结论仅依据明确列出的contact-sheet和individually-opened pages。抽取不计阅读。",
+        "total_pages_text_scanned": 72,
+        "pages_with_nonempty_extracted_text": 67,
+        "extracted_characters_total": 2494,
+        "summary": "72页WPS演示导出PDF。物理p.3说明公司提供品牌/活动/平面/包装等服务，p.10–68为案例图册，p.70–71介绍包装合作与印刷设备。客户及产能是公司介绍页的自述；单页案例、委托关系和成品是否量产均未外部核验。"
+      },
+      "open_questions": [
+        "p.25与p.50是否来自不同客户项目、署名或授权情况不清；包装图不能证明实物印刷、材料触感或市场投放。"
+      ],
+      "report": "meta/brand-vi-research/round14-sensorial-breadth.md",
+      "round_role": "new_source_sample"
+    }
+  ],
+  "web_sources": [],
+  "topic_evidence": {
+    "sensorial": {
+      "round": "round14-sensorial-breadth",
+      "date": "2026-10-11",
+      "scope": "Jewellery, sport, industrial product, home, and service image mechanisms; 12 previously unreviewed canonical PDF sources.",
+      "method_summary": "从coverage的未读canonical PDF中选择12份珠宝、体育、制造/家居和服务资料。每份完成全文可抽文本筛查、5个物理页联系表、2个另开整页PNG；60页联系表样页与24张zoom PNG均已通过view_image目视。实际视觉观察与文件身份各自登记，并把自称手册、品牌提案、赛事规范、投资人介绍和机构案例集区分开。没有网页搜索、外联、PDF/VI制作或对外发布。",
+      "brand_overlap_audit": {
+        "prior_round_selection_and_evidence_json_files_parsed": 41,
+        "prior_source_manifests_parsed": 11,
+        "prior_selected_unique_source_ids": 126,
+        "prior_selected_unique_source_paths": 177,
+        "previous_brand_overlap_audit": "内容复核发现Paris 2024在既有报告中已有识别、字体和赛事信息资料；本件是NOC队服标识与运动项目图标的补充来源。按文件与范围计数，不按品牌名计数。",
+        "reserved_round13_catalog_ids_excluded": [
+          "VI 1235",
+          "VI 688",
+          "VI 653",
+          "VI 382",
+          "VI 671",
+          "VI 486",
+          "VI 588",
+          "VI 762",
+          "VI 830",
+          "VI 921",
+          "VI 928",
+          "VI 545"
+        ],
+        "prior_reports_and_manifests_searched_for_selected_brand_names": true,
+        "prior_exact_name_or_identity_matches_in_reports_and_manifests": [
+          {
+            "brand_identity": "Paris 2024 event brand; this is a complementary source, not a new brand case.",
+            "prior_reviewed_scopes": [
+              {
+                "report": "meta/brand-vi-research/round3-typography.md",
+                "scope": "Paris 2024 VIS manual: emblem/visual identity and display/text typography."
+              },
+              {
+                "report": "meta/brand-vi-research/round5-information-breadth.md",
+                "scope": "Games Map and Olympic Torch Relay presentation: event discovery, route, dates, and locations."
+              },
+              {
+                "report": "meta/brand-vi-research/round13-information-breadth.md",
+                "scope": "Venue data sheets and schedule v8: venue information and event-time structures."
+              }
+            ],
+            "current_source_complement": "This 10-page NOC Team Apparel Practical Guidelines PDF covers apparel identification/placement restrictions and its p.10 sport-specific pictograms; it adds an apparel application scope beyond those reviewed materials.",
+            "counting_rule": "Count the separate canonical PDF/source and inspected page scope, not a new Paris 2024 brand."
+          }
+        ],
+        "all_12_canonical_sources_awaiting_visual_review": true,
+        "additional_unreviewed_same_brand_records_not_selected": [
+          "馆藏另有21页蒂芙尼品牌册，属于另一canonical文件；本轮只看58页Tiffany封面概念册，两册版本/内容关系未核，未计作两个新品牌。",
+          "安德玛另有VI 1211文件，但coverage标为VI 214 canonical源的精确重复别名；未另计来源。"
+        ],
+        "previously_reviewed_same_brand_sources": [
+          {
+            "report": "meta/brand-vi-research/round3-typography.md",
+            "scope": "Paris 2024 VIS manual: emblem/visual identity and display/text typography."
+          },
+          {
+            "report": "meta/brand-vi-research/round5-information-breadth.md",
+            "scope": "Games Map and Olympic Torch Relay presentation: event discovery, route, dates, and locations."
+          },
+          {
+            "report": "meta/brand-vi-research/round13-information-breadth.md",
+            "scope": "Venue data sheets and schedule v8: venue information and event-time structures."
+          }
+        ],
+        "not_new_brands_claimed": true
+      }
+    }
+  },
+  "totals": {
+    "local_source_files": 12,
+    "new_source_files": 12,
+    "recovered_and_rechecked_files": 0,
+    "unique_cited_web_urls": 0
+  }
+}

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 445" role="img" aria-labelledby="title desc">
+  <title id="title">同一组颜色的三种区域配置</title>
+  <desc id="desc">青绿、橙黄和浅色组成三种画面。左边为两个大区，中间为青绿区域中的橙色窄带，右边为多次交替的条带。</desc>
+  <rect width="900" height="445" rx="18" fill="#f3f2ee"/>
+  <g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" fill="#252525">
+    <text x="36" y="45" font-size="25" font-weight="700">同一组颜色，怎样承担不同职责？</text>
+    <text x="36" y="76" font-size="16">比较面积、位置和重复；颜色固定，区域配置变化。</text>
+    <rect x="36" y="104" width="260" height="230" fill="#24927f"/>
+    <rect x="36" y="208" width="260" height="22" fill="#e3dfb9"/>
+    <rect x="36" y="230" width="260" height="104" fill="#d58b24"/>
+    <rect x="320" y="104" width="260" height="230" fill="#24927f"/>
+    <rect x="320" y="218" width="260" height="24" fill="#e3dfb9"/>
+    <rect x="320" y="223" width="260" height="14" fill="#d58b24"/>
+    <rect x="604" y="104" width="260" height="230" fill="#24927f"/>
+    <rect x="604" y="143" width="260" height="28" fill="#d58b24"/>
+    <rect x="604" y="171" width="260" height="12" fill="#e3dfb9"/>
+    <rect x="604" y="207" width="260" height="36" fill="#d58b24"/>
+    <rect x="604" y="243" width="260" height="12" fill="#e3dfb9"/>
+    <rect x="604" y="279" width="260" height="43" fill="#d58b24"/>
+    <rect x="604" y="322" width="260" height="12" fill="#e3dfb9"/>
+    <text x="36" y="369" font-size="19">A　两个大区域</text>
+    <text x="320" y="369" font-size="19">B　局部窄带</text>
+    <text x="604" y="369" font-size="19">C　多次交替</text>
+    <text x="36" y="415" font-size="15">本项目平面教学示意；记录个人观察，尚未指定哪种配置更好。</text>
+  </g>
+</svg>

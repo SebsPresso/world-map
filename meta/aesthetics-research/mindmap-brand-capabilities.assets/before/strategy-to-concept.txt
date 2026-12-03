@@ -1,0 +1,37 @@
+---
+title: 品牌策略到创意概念
+type: stub
+layer: aesthetics
+group: aesthetics
+status: stub
+source: 本项目品牌推导能力盘点与用户确认的待补计划
+last_updated: 2026-10-15
+related:
+  - /aesthetics/brand-capabilities/
+  - /aesthetics/brand-vi-thinking-routes
+  - /aesthetics/brand-vi-design-reasoning
+---
+
+# 品牌策略到创意概念
+
+**待补充。**后续完善本项能力的知识、操作与实际验证。补充安排：优先补充。
+
+## 已有基础
+
+已有关系句、动词转换、竞争解释和操作候选；概念的品牌专属性与淘汰依据仍需深化。
+
+## 待补内容
+
+- 从品牌事实和定位提出实质不同的概念路线。
+- 说明概念与品牌的关联、独特性及可扩展性，保留竞争解释。
+- 保存选择和淘汰理由，用真实内容检查概念对资产与应用的约束。
+
+## 补充完成条件
+
+在同一真实简报下形成竞争概念、可比较样稿与取舍记录，并追踪选定概念如何改变下游资产。
+
+## 相关链接
+
+- [品牌推导能力补充计划](./)
+- [思考策略与启发式路由](/aesthetics/brand-vi-thinking-routes)
+- [切入点与方法库](/aesthetics/brand-vi-design-reasoning)

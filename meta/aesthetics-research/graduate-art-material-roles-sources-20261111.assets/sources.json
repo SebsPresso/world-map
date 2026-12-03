@@ -1,0 +1,324 @@
+{
+  "date": "2026-11-11",
+  "batch": 22,
+  "source_url_records": 34,
+  "images_viewed": 29,
+  "new_image_views": 26,
+  "previously_viewed_images": 3,
+  "thesis_pages": 0,
+  "videos_or_audio_reviewed": 0,
+  "counts": {
+    "cases": 74,
+    "institutions": 38,
+    "candidate_records": 87,
+    "linked_case_records": 64,
+    "remaining_candidates": 23
+  },
+  "boundaries": [
+    "Clare的2025为毕业目录年份，不自动为每件制作年份；声音未试听，纸面和颗粒不确认来自水箱",
+    "栗原奈々子8图中5图大图复看；方法板与样片未逐点配准，不升D4",
+    "circulation11图为五组整图/局部加一张六件合照；水循环仅缩图级，合照不代真实展场",
+    "图片仅链接，不复制到仓库；全部替代方案未执行"
+  ],
+  "records": [
+    {
+      "id": "C01",
+      "url": "https://2025.ncad.works/graduates/clare-twomey",
+      "kind": "官方正文及作者陈述",
+      "read": true,
+      "supports": [
+        "作者与题名",
+        "Print类别",
+        "作者声明家庭铜水箱来源及鼓的转化",
+        "作者列明chine collé、胶带转印、雕塑与声音实践"
+      ],
+      "limitations": [
+        "非制作日志",
+        "未提供逐件尺寸／年份／工艺对应",
+        "分类标签不证明已观看音视频或生态绩效"
+      ]
+    },
+    {
+      "id": "C02",
+      "url": "https://2025.ncad.works/media/pages/graduates/clare-twomey/96c3ec6550-1747647842/img_4873-2025-may-19-09-44-01-1500x.webp",
+      "kind": "官方图像",
+      "read": true,
+      "view": "逐张原图检视",
+      "observation": "展场总览：链条悬挂圆形器物，左墙两件装框蓝色纸面，后墙白搁板小件；不证明路线和互动。"
+    },
+    {
+      "id": "C03",
+      "url": "https://2025.ncad.works/media/pages/graduates/clare-twomey/6efbd5b60c-1747647841/img_4874-2025-may-19-09-44-01-1500x.webp",
+      "kind": "官方图像",
+      "read": true,
+      "view": "逐张原图检视",
+      "observation": "两件并排木框纸面，宽浅色边，中心竖向蓝黑图像；图注文字无法可靠辨读。"
+    },
+    {
+      "id": "C04",
+      "url": "https://2025.ncad.works/media/pages/graduates/clare-twomey/157e967489-1747751910/img_2214-2025-may-20-14-38-29-1500x.webp",
+      "kind": "官方图像",
+      "read": true,
+      "view": "逐张原图检视",
+      "observation": "第一张蓝黑画面近图：浅色上缘，颗粒、斑点、弯折线与深色下方；无法定位工艺或地貌。"
+    },
+    {
+      "id": "C05",
+      "url": "https://2025.ncad.works/media/pages/graduates/clare-twomey/bf0a3d4388-1747751910/img_2215-2025-may-20-14-38-30-1500x.webp",
+      "kind": "官方图像",
+      "read": true,
+      "view": "逐张原图检视",
+      "observation": "第二张蓝黑画面近图：上下色阶、竖向痕迹、断续线形；不证明原物接触转印。"
+    },
+    {
+      "id": "C06",
+      "url": "https://2025.ncad.works/media/pages/graduates/clare-twomey/436afbea29-1747647842/img_4886-2025-may-19-09-44-02-1500x.webp",
+      "kind": "官方图像",
+      "read": true,
+      "view": "逐张原图检视",
+      "observation": "圆形金属器物近景及后方悬挂横向框；凹心、环缘、紧固件、链可见；声音未听。"
+    },
+    {
+      "id": "C07",
+      "url": "https://2025.ncad.works/media/pages/graduates/clare-twomey/0c586baf67-1747647842/img_4885-2025-may-19-09-44-02-1500x.webp",
+      "kind": "官方图像",
+      "read": true,
+      "view": "逐张原图检视",
+      "observation": "双链悬挂大横向棕色表面、木色边框与圆形开口；材质和是否印版不明。"
+    },
+    {
+      "id": "C08",
+      "url": "https://2025.ncad.works/media/pages/graduates/clare-twomey/022c54689e-1747647841/img_4878-2025-may-19-09-44-01-1500x.webp",
+      "kind": "官方图像",
+      "read": true,
+      "view": "逐张原图检视",
+      "observation": "木座上平长斑驳金属色表面，有蓝绿斑与不规则痕迹；成分和出处不明。"
+    },
+    {
+      "id": "C09",
+      "url": "https://2025.ncad.works/media/pages/graduates/clare-twomey/383ceab91e-1747647842/img_4881-2025-may-19-09-44-01-1500x.webp",
+      "kind": "官方图像",
+      "read": true,
+      "view": "逐张原图检视",
+      "observation": "木块圆凹处有铜色内面和颗粒堆；颗粒身份和来源未知。"
+    },
+    {
+      "id": "C10",
+      "url": "https://2025.ncad.works/media/pages/graduates/clare-twomey/ae59ce88ba-1747647843/img_4884-2025-may-19-09-44-02-1500x.webp",
+      "kind": "官方图像",
+      "read": true,
+      "view": "逐张原图检视",
+      "observation": "装框小幅黑白图像，宽纸边，细格与暗色起伏；不为其指定chine collé。"
+    },
+    {
+      "id": "C11",
+      "url": "https://2025.ncad.works/media/pages/graduates/clare-twomey/378211d30c-1747647841/img_4882-2025-may-19-09-44-01-1500x.webp",
+      "kind": "官方图像",
+      "read": true,
+      "view": "逐张原图检视",
+      "observation": "悬挂大框另一侧近图：棕色表面、框缘、圆孔及链条；不证明允许绕行或触摸。"
+    },
+    {
+      "id": "T01",
+      "url": "https://tx.tamabi.ac.jp/?graduate_works=2026-12",
+      "kind": "官方正文",
+      "read": true,
+      "scope": "作品、制作机制陈述及八图"
+    },
+    {
+      "id": "T02",
+      "url": "https://tx.tamabi.ac.jp/?graduate_works_year=2026",
+      "kind": "官方正文",
+      "read": true,
+      "scope": "官方2026优秀毕业目录"
+    },
+    {
+      "id": "T03",
+      "url": "https://tx.tamabi.ac.jp/?p=10154",
+      "kind": "官方正文",
+      "read": true,
+      "scope": "校方作者研究背景；后续展讯不代毕业版"
+    },
+    {
+      "id": "T04",
+      "url": "https://tx.tamabi.ac.jp/wp-content/uploads/2026/04/04A3876-590x393.jpg",
+      "kind": "官方图像",
+      "read": true,
+      "view": "contact_sheet_only",
+      "gallery_index": 1
+    },
+    {
+      "id": "T05",
+      "url": "https://tx.tamabi.ac.jp/wp-content/uploads/2026/04/12_01-scaled.jpg",
+      "kind": "官方图像",
+      "read": true,
+      "view": "contact_sheet_and_individual",
+      "gallery_index": 2
+    },
+    {
+      "id": "T06",
+      "url": "https://tx.tamabi.ac.jp/wp-content/uploads/2026/04/12_03-scaled.jpg",
+      "kind": "官方图像",
+      "read": true,
+      "view": "contact_sheet_and_individual",
+      "gallery_index": 3
+    },
+    {
+      "id": "T07",
+      "url": "https://tx.tamabi.ac.jp/wp-content/uploads/2026/04/12_04-scaled.jpg",
+      "kind": "官方图像",
+      "read": true,
+      "view": "contact_sheet_only",
+      "gallery_index": 4
+    },
+    {
+      "id": "T08",
+      "url": "https://tx.tamabi.ac.jp/wp-content/uploads/2026/04/12_05-scaled.jpg",
+      "kind": "官方图像",
+      "read": true,
+      "view": "contact_sheet_only",
+      "gallery_index": 5
+    },
+    {
+      "id": "T09",
+      "url": "https://tx.tamabi.ac.jp/wp-content/uploads/2026/04/12_06-scaled.jpg",
+      "kind": "官方图像",
+      "read": true,
+      "view": "contact_sheet_and_individual",
+      "gallery_index": 6
+    },
+    {
+      "id": "T10",
+      "url": "https://tx.tamabi.ac.jp/wp-content/uploads/2026/04/12_07-scaled.jpg",
+      "kind": "官方图像",
+      "read": true,
+      "view": "contact_sheet_and_individual",
+      "gallery_index": 7
+    },
+    {
+      "id": "T11",
+      "url": "https://tx.tamabi.ac.jp/wp-content/uploads/2026/04/12_02-scaled.jpg",
+      "kind": "官方图像",
+      "read": true,
+      "view": "contact_sheet_and_individual",
+      "gallery_index": 8
+    },
+    {
+      "id": "R01",
+      "url": "https://www.tamabi.ac.jp/works/22000/",
+      "kind": "官方正文及作者/教师分栏",
+      "read": true,
+      "scope": "身份与六件元数据，陈述不当工序日志"
+    },
+    {
+      "id": "R02",
+      "url": "https://www.tamabi.ac.jp/wp-content/uploads/2024/01/img_01-191.jpg",
+      "kind": "官方图像",
+      "read": true,
+      "gallery_index": 1,
+      "view": "联系表",
+      "previously_viewed": true,
+      "scope": "成品整图与局部"
+    },
+    {
+      "id": "R03",
+      "url": "https://www.tamabi.ac.jp/wp-content/uploads/2024/01/img_02-122.jpg",
+      "kind": "官方图像",
+      "read": true,
+      "gallery_index": 2,
+      "view": "联系表",
+      "previously_viewed": true,
+      "scope": "成品整图与局部"
+    },
+    {
+      "id": "R04",
+      "url": "https://www.tamabi.ac.jp/wp-content/uploads/2024/01/img_03-70.jpg",
+      "kind": "官方图像",
+      "read": true,
+      "gallery_index": 3,
+      "view": "联系表加单图",
+      "previously_viewed": false,
+      "scope": "成品整图与局部"
+    },
+    {
+      "id": "R05",
+      "url": "https://www.tamabi.ac.jp/wp-content/uploads/2024/01/img_04-56.jpg",
+      "kind": "官方图像",
+      "read": true,
+      "gallery_index": 4,
+      "view": "联系表",
+      "previously_viewed": false,
+      "scope": "成品整图与局部"
+    },
+    {
+      "id": "R06",
+      "url": "https://www.tamabi.ac.jp/wp-content/uploads/2024/01/img_05-50.jpg",
+      "kind": "官方图像",
+      "read": true,
+      "gallery_index": 5,
+      "view": "联系表加单图",
+      "previously_viewed": false,
+      "scope": "成品整图与局部"
+    },
+    {
+      "id": "R07",
+      "url": "https://www.tamabi.ac.jp/wp-content/uploads/2024/01/img_06-42.jpg",
+      "kind": "官方图像",
+      "read": true,
+      "gallery_index": 6,
+      "view": "联系表",
+      "previously_viewed": false,
+      "scope": "成品整图与局部"
+    },
+    {
+      "id": "R08",
+      "url": "https://www.tamabi.ac.jp/wp-content/uploads/2024/01/img_07-36.jpg",
+      "kind": "官方图像",
+      "read": true,
+      "gallery_index": 7,
+      "view": "联系表",
+      "previously_viewed": true,
+      "scope": "成品整图与局部"
+    },
+    {
+      "id": "R09",
+      "url": "https://www.tamabi.ac.jp/wp-content/uploads/2024/01/img_08-28.jpg",
+      "kind": "官方图像",
+      "read": true,
+      "gallery_index": 8,
+      "view": "联系表",
+      "previously_viewed": false,
+      "scope": "成品整图与局部"
+    },
+    {
+      "id": "R10",
+      "url": "https://www.tamabi.ac.jp/wp-content/uploads/2024/01/img_09-16.jpg",
+      "kind": "官方图像",
+      "read": true,
+      "gallery_index": 9,
+      "view": "联系表加单图",
+      "previously_viewed": false,
+      "scope": "成品整图与局部"
+    },
+    {
+      "id": "R11",
+      "url": "https://www.tamabi.ac.jp/wp-content/uploads/2024/01/img_10-15.jpg",
+      "kind": "官方图像",
+      "read": true,
+      "gallery_index": 10,
+      "view": "联系表",
+      "previously_viewed": false,
+      "scope": "成品整图与局部"
+    },
+    {
+      "id": "R12",
+      "url": "https://www.tamabi.ac.jp/wp-content/uploads/2024/01/img_11-11.jpg",
+      "kind": "官方图像",
+      "read": true,
+      "gallery_index": 11,
+      "view": "联系表加单图",
+      "previously_viewed": false,
+      "scope": "六件合照，水循环只到缩图级"
+    }
+  ]
+}

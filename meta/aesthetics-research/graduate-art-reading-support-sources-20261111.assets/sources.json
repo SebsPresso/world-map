@@ -1,0 +1,238 @@
+{
+  "scope": "第八批三篇新增深读、一篇旧例确认，以及失败和未采用线索；同文转载不算独立证据",
+  "completed_new_cases": 3,
+  "revisited_cases": 1,
+  "cumulative_cases": 35,
+  "cumulative_institutions": 17,
+  "images_visually_reviewed": 2,
+  "source_count": 23,
+  "sources": [
+    {
+      "id": "E01",
+      "url": "https://www.2022.graduateshow.eca.ed.ac.uk/portfolio/rhiannon-ferguson",
+      "title": "Rhiannon Ferguson官方2022毕业档案",
+      "read_scope": "直接正文：身份、作品、作者陈述、图注、前期作品与奖项栏",
+      "supports": [
+        "2022年5月；Fine Art MA (Hons)；185×150×100厘米；钢、再用链条与环甲；作者明确背面焊接挂环、本人阅读表演"
+      ],
+      "limits": "未目视图片；不把2019摄影奖转成本作奖；连接不等于完整支撑",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "E02",
+      "url": "https://www.2022.graduateshow.eca.ed.ac.uk/sites/default/files/styles/carousel_image/public/2022-05/Screenshot%202022-05-30%20at%2013.28.36.png?itok=nZxMr-68",
+      "title": "Abeyance官方整体图",
+      "read_scope": "图像读取502；整体另经直接HTTP及无www域尝试503",
+      "supports": [],
+      "limits": "未获像素，不把替代文字当实际看图",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "E03",
+      "url": "https://www.2022.graduateshow.eca.ed.ac.uk/sites/default/files/styles/carousel_image/public/2022-05/Screenshot%202022-05-30%20at%2013.46.23_0.png?itok=nPP6Yj1J",
+      "title": "Abeyance官方链条局部一图",
+      "read_scope": "图像读取502；整体另经直接HTTP及无www域尝试503",
+      "supports": [],
+      "limits": "未获像素，不把替代文字当实际看图",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "E04",
+      "url": "https://www.2022.graduateshow.eca.ed.ac.uk/sites/default/files/styles/carousel_image/public/2022-05/Screenshot%202022-05-30%20at%2013.46.15_0.png?itok=Dxtdu1he",
+      "title": "Abeyance官方链条局部二图",
+      "read_scope": "图像读取502；整体另经直接HTTP及无www域尝试503",
+      "supports": [],
+      "limits": "未获像素，不把替代文字当实际看图",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "E05",
+      "url": "https://www.2022.graduateshow.eca.ed.ac.uk/sites/default/files/styles/carousel_image/public/2022-05/Screenshot%202022-05-30%20at%2013.46.56_0.png?itok=WIhEbtjn",
+      "title": "Abeyance官方仰视一图",
+      "read_scope": "图像读取502；整体另经直接HTTP及无www域尝试503",
+      "supports": [],
+      "limits": "未获像素，不把替代文字当实际看图",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "E06",
+      "url": "https://www.2022.graduateshow.eca.ed.ac.uk/sites/default/files/styles/carousel_image/public/2022-05/Screenshot%202022-05-30%20at%2013.46.30_0.png?itok=dE8f1LvK",
+      "title": "Abeyance官方仰视二图",
+      "read_scope": "图像读取502；整体另经直接HTTP及无www域尝试503",
+      "supports": [],
+      "limits": "未获像素，不把替代文字当实际看图",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "E07",
+      "url": "https://www.2022.graduateshow.eca.ed.ac.uk/sites/default/files/2022-05/R.%20Ferguson%2C%20Abeyance.pdf",
+      "title": "Abeyance官方附件",
+      "read_scope": "读取502",
+      "supports": [],
+      "limits": "未读附件，不编造其中内容",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "E08",
+      "url": "https://rhiannonferguson.wixsite.com/website",
+      "title": "官方所链作者旧站",
+      "read_scope": "打开404",
+      "supports": [],
+      "limits": "不可用；不构成作者没有作品的证据",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "E09",
+      "url": "https://www.cafamuseum.org/exhibit/newsdetail/3814",
+      "title": "央美2025本科版画专题",
+      "read_scope": "官方搜索索引中杨雯惠与汪沣条目；正文沿既有署名转载读取",
+      "supports": [
+        "存在与剥落材料、尺寸、双联及过程转述；衍仍为拓印拼裱声明"
+      ],
+      "limits": "官方索引不当直接正文；并未找到衍原物—印迹配对",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "E10",
+      "url": "https://www.sohu.com/a/897721374_422774",
+      "title": "央美馆方专题署名转载",
+      "read_scope": "直接正文中杨雯惠与汪沣段，来源标中央美术学院美术馆",
+      "supports": [
+        "存在与剥落的双联、丝网颜料、剥离与干燥解释"
+      ],
+      "limits": "与E09同文，不算独立过程验证或作者访谈",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "E11",
+      "url": "https://q3.itc.cn/q_70/images03/20250522/73e3213344044299b464aa41874f9a84.jpeg",
+      "title": "存在与剥落双联一图",
+      "read_scope": "实际检视两幅同场复制图",
+      "supports": [
+        "面部边界、黑白关系与细碎纹理的差异"
+      ],
+      "limits": "没有左右原层／剥离层标注；不能认定逐颗粒正负配对",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "E12",
+      "url": "https://muzhiart.com/cms/show-4064.html",
+      "title": "国美2025博士毕业展木直转载",
+      "read_scope": "直接正文孙嘉鸿条目，来源写互联网收集",
+      "supports": [
+        "对联题名、248×32cm×2、指导教师、完整释文及纪念解释"
+      ],
+      "limits": "非原公众号；未采用其他作品工序为本联证据",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "E13",
+      "url": "https://fanshouji.com/bi-ye-ji-hua-cai-cun-bian-zhong-guo-mei-shu-xue-yuan-shu-fa",
+      "title": "国美博士展微精选转载",
+      "read_scope": "直接正文，注明转自中国美术学院书法学院公众号",
+      "supports": [
+        "转载链的自报来源、2025博士毕业展、同一对联元数据"
+      ],
+      "limits": "未找到所称原公众号URL；同源转载非独立证明",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "E14",
+      "url": "https://www.sohu.com/a/901503000_121124385",
+      "title": "孙嘉鸿博士毕业展单作者转载",
+      "read_scope": "直接正文对联及相邻作品、简历段",
+      "supports": [
+        "2025届别及相同对联条目；相邻草书工序需要隔离"
+      ],
+      "limits": "2018／2021奖项非2025本作；九分钟及一次完成只关联另件草书，未看视频",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "E15",
+      "url": "https://muzhiart.com/public/uploads/images/20250710/32851752157382.jpg",
+      "title": "甲骨文自撰联双条完整图",
+      "read_scope": "下载后实际检视一张全图，两条均上下完整",
+      "supports": [
+        "各十二大字；淡红格栏；不同字形的伸展与疏密；侧款和印的位置"
+      ],
+      "limits": "未逐字校勘古文字、未全文转录侧款、未核原物笔墨触感；不复制图片入仓库",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "E16",
+      "url": "https://www.cqnews.net/1/detail/1376304045983543296/app/content_1376304045983543296.html",
+      "title": "华龙网2025年5月25日川美毕业展报道",
+      "read_scope": "直接正文中叠愿段；嵌入视频未看",
+      "supports": [
+        "确认三角插和折叠、拼接、造型的过程概述"
+      ],
+      "limits": "未补连接细节或支撑中间态；写有心愿的概括不推翻原采访只说部分有字的范围",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "E17",
+      "url": "https://news.cafa.edu.cn/MobileNews/independenWeixinContent?contentId=225465093",
+      "title": "单俊博官方提名奖索引",
+      "read_scope": "官方索引；正文打开仍超时",
+      "supports": [
+        "2025央美书法本科作者层级提名及作品组"
+      ],
+      "limits": "无单件全图、释文、单件尺寸；待补稿不升级",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "E18",
+      "url": "https://www.cafa.edu.cn/st/2025/90133128.htm",
+      "title": "央美另一官方条目",
+      "read_scope": "HTTP远端连接失败",
+      "supports": [],
+      "limits": "不是权限拒绝；没有取得新单件证据",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "E19",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzA5Njg5MDQxNg==&mid=2650006337&idx=1&sn=3342223922032f4375409951a8001c68&scene=21#wechat_redirect",
+      "title": "转载目录所链央美本科毕业展",
+      "read_scope": "仅发现链接，未读正文",
+      "supports": [],
+      "limits": "仅后续队列，不用于补单俊博图或释文",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "E20",
+      "url": "https://www.2023.graduateshow.eca.ed.ac.uk/portfolio/capucine-leclere",
+      "title": "Capucine Leclere官方2023毕业档案",
+      "read_scope": "直接正文与图注，未采用成文",
+      "supports": [],
+      "limits": "前期作品和终稿的过程对应不足；不计新深读",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "E21",
+      "url": "https://2025.rca.ac.uk/school-of-arts-humanities/print-ma/profile/yixuan-he/",
+      "title": "Yixuan He官方2025学生档案",
+      "read_scope": "正文打开502，官方搜索索引可读，未采用成文",
+      "supports": [],
+      "limits": "方体破碎与拓印实践陈述没有提供原物—印迹配对；不计深读",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "E22",
+      "url": "https://2024.rca.ac.uk/school-of-arts-humanities/print-ma/profile/zhaoxin-zhou/",
+      "title": "Zhaoxin Zhou官方2024学生档案",
+      "read_scope": "直接正文，未采用成文",
+      "supports": [],
+      "limits": "滚动擦墨与叙事材料存在，但并未提供本轮所求原物配对；不计深读",
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "E23",
+      "url": "https://sites.saic.edu/gradshow2023/artists/christian-gutierrez/?ex=grad",
+      "title": "Christian Gutierrez官方2023毕业展",
+      "read_scope": "直接正文，未采用成文",
+      "supports": [],
+      "limits": "材料既可作版也可作参照的陈述不足以核某件原物配对；不计深读或新增院校",
+      "checked_date": "2026-11-11"
+    }
+  ]
+}

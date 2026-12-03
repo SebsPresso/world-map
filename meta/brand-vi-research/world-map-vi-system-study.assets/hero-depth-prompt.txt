@@ -1,0 +1,13 @@
+Mode: built-in image_gen; generate using one reference image.
+Reference: aperture-hero.png (relationship reference, not an edit target).
+Output: hero-depth-background.png
+Stage: grayscale spatial study, 2026-10-12.
+
+Use case: stylized-concept
+Asset type: original full-bleed digital art background for the World Map documentation brand Hero; this is a grayscale spatial study, no lettering.
+Input image 1: reference only. Extract the idea of a controlled curving opening between surfaces. Do not reproduce the UI, text, colored polygon, or isolated-object composition.
+Primary request: transform the opening into a monumental continuous virtual matte surface that fills the entire image and extends beyond all edges. A single broad, gently S-curving aperture flows down the right half of the field, opening a luminous inner plane. Sculpted chamfered lips, a restrained lifted edge, and dark occlusion establish clear thickness and depth. The opening enters the top edge around 72 percent across, curves left at the middle around 60 percent, then exits bottom around 85 percent. Both sides extend outside the frame; no freestanding object, border, pedestal, or visible outer perimeter.
+Composition: wide landscape approximately 3:2. The left 45 percent is a quiet continuous pale gray matte surface for live dark typography, with only broad gentle tonal modulation. A powerful medium-to-dark curved aperture occupies the right, surrounded by pale sculpted planes. Make the gesture structural, confident and spacious. Near frontal view with modest oblique depth, no horizon.
+Lighting: one coherent broad soft light from upper left; smooth rolling gray values, precise contact shadows near the inner edge, brightest restrained inner lip, inner recess darker. Strong macro-scale graphic impact with believable meso-scale depth.
+Materials: dense satin-matte virtual material, subtle wide curvature and thickness, almost no fine grain yet. Grayscale only, charcoal recesses, pearl-gray outer surface. Not visibly paper, stone, concrete, fabric or glass.
+Constraints: purely abstract digital brand art, no real-world scene or photographed location, no UI, text, logo, symbols, books, maps, folds, cracks, distressed damage, ribbons, separate sculpture, chrome, iridescence, busy noise, or ornamental marks. No fake glow. Keep the left reading zone genuinely calm, but connected to the same surface.

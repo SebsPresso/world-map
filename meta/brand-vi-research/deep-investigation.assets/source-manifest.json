@@ -1,0 +1,1456 @@
+{
+  "date": "2026-10-11",
+  "phase": "first detailed investigation after broad scan",
+  "method": "Seven topic reports and two independent audits. This index records source identity and report references; actual reading scopes are stated in the reports. No total pages-read estimate is inferred from extraction or rendering.",
+  "library": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集",
+  "totals": {
+    "local_source_files_referenced_by_topic_reports": 22,
+    "unique_web_urls_cited_by_topic_reports": 69
+  },
+  "topic_reports": [
+    "meta/brand-vi-research/deep-composition.md",
+    "meta/brand-vi-research/deep-objects-space.md",
+    "meta/brand-vi-research/deep-cultural-translation.md",
+    "meta/brand-vi-research/deep-art-production.md",
+    "meta/brand-vi-research/deep-history-media.md",
+    "meta/brand-vi-research/deep-content-media.md",
+    "meta/brand-vi-research/deep-public-content.md"
+  ],
+  "audit_reports": [
+    "meta/brand-vi-research/deep-audit-form-objects.md",
+    "meta/brand-vi-research/deep-audit-culture-history.md"
+  ],
+  "records": [
+    {
+      "file": "【必看001】Blank ME 半分一品牌手册.pdf",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【必看001】Blank ME 半分一品牌手册.pdf",
+      "bytes": 7394433,
+      "source_total_pages": 39,
+      "file_metadata": {
+        "/Author": "林 家顺",
+        "/CreationDate": "D:20230515005919+08'00'",
+        "/Creator": "Acrobat PDFMaker 20 PowerPoint 版",
+        "/ModDate": "D:20230515005929+08'00'",
+        "/Producer": "Adobe PDF Library 20.6.66",
+        "/Title": "PowerPoint 演示文稿"
+      },
+      "scope_reports": [
+        "meta/brand-vi-research/deep-composition.md"
+      ],
+      "prepared_pages_in_identity_linked_folders": [
+        1,
+        2,
+        3,
+        8,
+        12,
+        15,
+        20,
+        26,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39
+      ],
+      "prepared_inventory_note": "Includes reused broad-scan renders; excludes separately named manual renders. Preparation is not reading.",
+      "root_agent_single_page_visual_checks": [
+        20,
+        31,
+        32,
+        33,
+        34
+      ],
+      "extraction_identity_records": [
+        ".tmp/commercial-art-scan/beauty/blank-me/text.json",
+        ".tmp/commercial-art-deep/composition/blank-me/text.json"
+      ]
+    },
+    {
+      "file": "【必看006】闻献DOCUMENTS 品牌手册.pdf",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【必看006】闻献DOCUMENTS 品牌手册.pdf",
+      "bytes": 5354033,
+      "source_total_pages": 65,
+      "file_metadata": {
+        "/CreationDate": "D:20230316180114+08'00'",
+        "/Creator": "Adobe InDesign 16.1 (Macintosh)",
+        "/ModDate": "D:20230417164957+08'00'",
+        "/Producer": "Adobe PDF Library 15.0",
+        "/Trapped": "/False"
+      },
+      "scope_reports": [
+        "meta/brand-vi-research/deep-cultural-translation.md"
+      ],
+      "prepared_pages_in_identity_linked_folders": [
+        3,
+        6,
+        10,
+        15,
+        17,
+        21,
+        23,
+        31,
+        39,
+        52,
+        54,
+        59,
+        61,
+        63
+      ],
+      "prepared_inventory_note": "Includes reused broad-scan renders; excludes separately named manual renders. Preparation is not reading.",
+      "root_agent_single_page_visual_checks": [
+        54
+      ],
+      "extraction_identity_records": [
+        ".tmp/commercial-art-scan/beauty/wenxian/text.json",
+        ".tmp/commercial-art-deep/culture/wenxian/text.json"
+      ]
+    },
+    {
+      "file": "【必看010】观夏品牌介绍.pdf",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【必看010】观夏品牌介绍.pdf",
+      "bytes": 12454037,
+      "source_total_pages": 71,
+      "file_metadata": {
+        "/Producer": "macOS 版本 10.14.6（版号 18G103） Quartz PDFContext",
+        "/CreationDate": "D:20211015063728Z00'00'",
+        "/ModDate": "D:20220730122546+08'00'"
+      },
+      "scope_reports": [
+        "meta/brand-vi-research/deep-cultural-translation.md"
+      ],
+      "prepared_pages_in_identity_linked_folders": [
+        1,
+        2,
+        3,
+        10,
+        11,
+        14,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        35,
+        50,
+        59,
+        64,
+        68
+      ],
+      "prepared_inventory_note": "Includes reused broad-scan renders; excludes separately named manual renders. Preparation is not reading.",
+      "root_agent_single_page_visual_checks": [
+        59
+      ],
+      "extraction_identity_records": [
+        ".tmp/commercial-art-scan/beauty/guansia/text.json",
+        ".tmp/commercial-art-deep/culture/guansia/text.json"
+      ]
+    },
+    {
+      "file": "【必看011】花西子品牌手册.pdf",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【必看011】花西子品牌手册.pdf",
+      "bytes": 87346511,
+      "source_total_pages": 100,
+      "file_metadata": {
+        "/Author": "",
+        "/Comments": "",
+        "/Company": "",
+        "/CreationDate": "D:20230302153659+07'36'",
+        "/Creator": "WPS 演示",
+        "/Keywords": "",
+        "/ModDate": "D:20230302153659+07'36'",
+        "/Producer": "",
+        "/SourceModified": "D:20230302153659+07'36'",
+        "/Subject": "",
+        "/Title": "",
+        "/Trapped": "/False"
+      },
+      "scope_reports": [
+        "meta/brand-vi-research/deep-cultural-translation.md"
+      ],
+      "prepared_pages_in_identity_linked_folders": [
+        1,
+        7,
+        8,
+        23,
+        24,
+        25,
+        26,
+        33,
+        35,
+        37,
+        46,
+        51,
+        61,
+        62,
+        64,
+        67,
+        72,
+        75,
+        84
+      ],
+      "prepared_inventory_note": "Includes reused broad-scan renders; excludes separately named manual renders. Preparation is not reading.",
+      "root_agent_single_page_visual_checks": [
+        62
+      ],
+      "extraction_identity_records": [
+        ".tmp/commercial-art-scan/beauty/florasis/text.json",
+        ".tmp/commercial-art-deep/culture/florasis/text.json"
+      ]
+    },
+    {
+      "file": "【必看024】每日黑巧品牌VI手册.pdf",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【必看024】每日黑巧品牌VI手册.pdf",
+      "bytes": 39429515,
+      "source_total_pages": 87,
+      "file_metadata": {
+        "/Title": "05品牌手册-品牌字体部分1101",
+        "/Producer": "macOS 版本11.3.1（版号20E241） Quartz PDFContext",
+        "/Creator": "Adobe Illustrator 25.3 (Macintosh)",
+        "/CreationDate": "D:20211206022458Z00'00'",
+        "/ModDate": "D:20211206022458Z00'00'"
+      },
+      "scope_reports": [
+        "meta/brand-vi-research/deep-composition.md"
+      ],
+      "prepared_pages_in_identity_linked_folders": [
+        1,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        41,
+        44,
+        57,
+        60,
+        73,
+        74,
+        75,
+        76
+      ],
+      "prepared_inventory_note": "Includes reused broad-scan renders; excludes separately named manual renders. Preparation is not reading.",
+      "root_agent_single_page_visual_checks": [
+        74
+      ],
+      "extraction_identity_records": [
+        ".tmp/commercial-art-scan/food/024-meiri-heiqiao/text.json",
+        ".tmp/commercial-art-deep/composition/chocday/text.json"
+      ]
+    },
+    {
+      "file": "【必看027】三顿半Saturnbird Coffee-刘Sir品牌库独家-咖啡.pdf",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【必看027】三顿半Saturnbird Coffee-刘Sir品牌库独家-咖啡.pdf",
+      "bytes": 152375538,
+      "source_total_pages": 207,
+      "file_metadata": {
+        "/Author": "三顿半Saturnbird Coffee品牌资料全收录-品牌方案库独家出品-会员私享严禁外传",
+        "/CreationDate": "D:20260505134742+08'00'",
+        "/Creator": "Adobe Illustrator 26.4 (Macintosh)",
+        "/Keywords": "三顿半Saturnbird Coffee品牌资料全收录-品牌方案库独家出品-会员私享严禁外传",
+        "/ModDate": "D:20260505134746+08'00'",
+        "/Producer": "Adobe PDF library 16.07",
+        "/Subject": "三顿半Saturnbird Coffee品牌资料全收录-品牌方案库独家出品-会员私享严禁外传",
+        "/Title": "未标题-3"
+      },
+      "scope_reports": [
+        "meta/brand-vi-research/deep-objects-space.md"
+      ],
+      "prepared_pages_in_identity_linked_folders": [
+        1,
+        2,
+        15,
+        30,
+        45,
+        60,
+        75,
+        90,
+        105,
+        120,
+        135,
+        150,
+        165,
+        180,
+        195,
+        207
+      ],
+      "prepared_inventory_note": "Includes reused broad-scan renders; excludes separately named manual renders. Preparation is not reading.",
+      "root_agent_single_page_visual_checks": [],
+      "extraction_identity_records": [
+        ".tmp/commercial-art-scan/food/027-saturnbird/text.json"
+      ]
+    },
+    {
+      "file": "【必看028】凯迪拉克汽车 品牌手册Cadillac.pdf",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【必看028】凯迪拉克汽车 品牌手册Cadillac.pdf",
+      "bytes": 104805137,
+      "source_total_pages": 214,
+      "file_metadata": {
+        "/CreationDate": "D:20220523144236-04'00'",
+        "/Creator": "Adobe InDesign 17.0 (Macintosh)",
+        "/ModDate": "D:20220919121532-04'00'",
+        "/Producer": "Adobe PDF Library 16.0.3",
+        "/Trapped": "/False"
+      },
+      "scope_reports": [
+        "meta/brand-vi-research/deep-history-media.md"
+      ],
+      "prepared_pages_in_identity_linked_folders": [
+        1,
+        5,
+        10,
+        20,
+        21,
+        23,
+        29,
+        30,
+        74,
+        78,
+        85,
+        89,
+        95,
+        109,
+        135,
+        140,
+        157,
+        158,
+        166,
+        168,
+        172,
+        200,
+        205
+      ],
+      "prepared_inventory_note": "Includes reused broad-scan renders; excludes separately named manual renders. Preparation is not reading.",
+      "root_agent_single_page_visual_checks": [
+        29,
+        30
+      ],
+      "extraction_identity_records": [
+        ".tmp/commercial-art-scan/mobility/028/text.json"
+      ]
+    },
+    {
+      "file": "【必看052】Tagi塔皮2026品牌手册VIS规范【品牌定位】【品牌推广策略】.pdf",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【必看052】Tagi塔皮2026品牌手册VIS规范【品牌定位】【品牌推广策略】.pdf",
+      "bytes": 30241109,
+      "source_total_pages": 139,
+      "file_metadata": {
+        "/Author": "",
+        "/Comments": "",
+        "/Company": "",
+        "/CreationDate": "D:20241209120457+08'00'",
+        "/Creator": "WPS 演示",
+        "/Keywords": "",
+        "/ModDate": "D:20260121124618-00'00'",
+        "/Producer": "",
+        "/SourceModified": "D:20241209120457+08'00'",
+        "/Subject": "",
+        "/Title": "",
+        "/Trapped": "/False"
+      },
+      "scope_reports": [
+        "meta/brand-vi-research/deep-objects-space.md"
+      ],
+      "prepared_pages_in_identity_linked_folders": [
+        1,
+        5,
+        10,
+        20,
+        30,
+        40,
+        50,
+        60,
+        70,
+        80,
+        90,
+        100,
+        110,
+        120,
+        130,
+        139
+      ],
+      "prepared_inventory_note": "Includes reused broad-scan renders; excludes separately named manual renders. Preparation is not reading.",
+      "root_agent_single_page_visual_checks": [],
+      "extraction_identity_records": [
+        ".tmp/commercial-art-scan/lifestyle/052-tagi/text.json"
+      ]
+    },
+    {
+      "file": "【必看057】梵几FNJI-刘Sir品牌库独家-家居家具生活方式.pdf",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【必看057】梵几FNJI-刘Sir品牌库独家-家居家具生活方式.pdf",
+      "bytes": 181734847,
+      "source_total_pages": 157,
+      "file_metadata": {
+        "/Author": "梵几FNJI品牌资料全收录-品牌方案库独家出品-会员私享严禁外传",
+        "/CreationDate": "D:20260517203955+08'00'",
+        "/Creator": "Adobe Illustrator 26.4 (Macintosh)",
+        "/Keywords": "梵几FNJI品牌资料全收录-品牌方案库独家出品-会员私享严禁外传",
+        "/ModDate": "D:20260517203958+08'00'",
+        "/Producer": "Adobe PDF library 16.07",
+        "/Subject": "梵几FNJI品牌资料全收录-品牌方案库独家出品-会员私享严禁外传",
+        "/Title": "未标题-3"
+      },
+      "scope_reports": [
+        "meta/brand-vi-research/deep-objects-space.md"
+      ],
+      "prepared_pages_in_identity_linked_folders": [
+        1,
+        5,
+        10,
+        20,
+        30,
+        40,
+        50,
+        60,
+        70,
+        80,
+        90,
+        100,
+        110,
+        120,
+        130,
+        140,
+        150,
+        157
+      ],
+      "prepared_inventory_note": "Includes reused broad-scan renders; excludes separately named manual renders. Preparation is not reading.",
+      "root_agent_single_page_visual_checks": [],
+      "extraction_identity_records": [
+        ".tmp/commercial-art-scan/lifestyle/057-fanji/text.json"
+      ]
+    },
+    {
+      "file": "【必看083】阿那亚+品牌手册2024.pdf",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【必看083】阿那亚+品牌手册2024.pdf",
+      "bytes": 13151788,
+      "source_total_pages": 51,
+      "file_metadata": {
+        "/Title": "PowerPoint 演示文稿",
+        "/Author": "Carrie",
+        "/CreationDate": "D:20221114140121+08'00'",
+        "/ModDate": "D:20221114140121+08'00'",
+        "/Producer": "Microsoft® PowerPoint® 2021",
+        "/Creator": "Microsoft® PowerPoint® 2021"
+      },
+      "scope_reports": [
+        "meta/brand-vi-research/deep-art-production.md"
+      ],
+      "prepared_pages_in_identity_linked_folders": [
+        1,
+        5,
+        10,
+        12,
+        13,
+        15,
+        20,
+        30,
+        34,
+        36,
+        37,
+        38,
+        41
+      ],
+      "prepared_inventory_note": "Includes reused broad-scan renders; excludes separately named manual renders. Preparation is not reading.",
+      "root_agent_single_page_visual_checks": [],
+      "extraction_identity_records": [
+        ".tmp/commercial-art-scan/ecosystems/anaya-2024/text.json",
+        ".tmp/commercial-art-scan/ecosystems/anaya-2024/key-pages/text.json"
+      ]
+    },
+    {
+      "file": "【必看122】蓝瓶咖啡Blue Bottle Coffee品牌资料全收录.pdf",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【必看122】蓝瓶咖啡Blue Bottle Coffee品牌资料全收录.pdf",
+      "bytes": 42378043,
+      "source_total_pages": 139,
+      "file_metadata": {
+        "/Producer": "PyPDF2",
+        "/ModDate": "D:20260121130352-00'00'"
+      },
+      "scope_reports": [
+        "meta/brand-vi-research/deep-objects-space.md"
+      ],
+      "prepared_pages_in_identity_linked_folders": [
+        1,
+        5,
+        10,
+        19,
+        21,
+        22,
+        23,
+        40,
+        43,
+        45,
+        52,
+        60,
+        74,
+        75,
+        77,
+        84,
+        92,
+        102,
+        114,
+        122,
+        129,
+        134
+      ],
+      "prepared_inventory_note": "Includes reused broad-scan renders; excludes separately named manual renders. Preparation is not reading.",
+      "root_agent_single_page_visual_checks": [],
+      "extraction_identity_records": [
+        ".tmp/commercial-art-scan/retail/blue-bottle/text.json"
+      ]
+    },
+    {
+      "file": "【必看125】BBC-Sounds-Image-Guide.pdf",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【必看125】BBC-Sounds-Image-Guide.pdf",
+      "bytes": 2334233,
+      "source_total_pages": 38,
+      "file_metadata": {
+        "/CreationDate": "D:20180907150743+01'00'",
+        "/Creator": "Adobe InDesign CC 13.0 (Macintosh)",
+        "/ModDate": "D:20180907150803+01'00'",
+        "/Producer": "Adobe PDF Library 15.0",
+        "/Trapped": "/False"
+      },
+      "scope_reports": [
+        "meta/brand-vi-research/deep-content-media.md"
+      ],
+      "prepared_pages_in_identity_linked_folders": [
+        6,
+        10,
+        12,
+        23,
+        27
+      ],
+      "prepared_inventory_note": "Includes reused broad-scan renders; excludes separately named manual renders. Preparation is not reading.",
+      "root_agent_single_page_visual_checks": [],
+      "extraction_identity_records": [
+        ".tmp/commercial-art-scan/digital/bbc-sounds/text.json"
+      ]
+    },
+    {
+      "file": "【必看165】摩登天空 生态系统.pdf",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【必看165】摩登天空 生态系统.pdf",
+      "bytes": 6471171,
+      "source_total_pages": 74,
+      "file_metadata": {
+        "/CreationDate": "D:20220214053335Z",
+        "/ModDate": "D:20220725175912+08'00'",
+        "/Producer": "macOS 版本12.0.1（版号21A559） Quartz PDFContext"
+      },
+      "scope_reports": [
+        "meta/brand-vi-research/deep-art-production.md"
+      ],
+      "prepared_pages_in_identity_linked_folders": [
+        1,
+        3,
+        5,
+        10,
+        15,
+        20,
+        21,
+        28,
+        39,
+        41,
+        42,
+        43,
+        53,
+        66,
+        73
+      ],
+      "prepared_inventory_note": "Includes reused broad-scan renders; excludes separately named manual renders. Preparation is not reading.",
+      "root_agent_single_page_visual_checks": [],
+      "extraction_identity_records": [
+        ".tmp/commercial-art-scan/ecosystems/modern-sky/text.json",
+        ".tmp/commercial-art-scan/ecosystems/modern-sky/key-pages/text.json"
+      ]
+    },
+    {
+      "file": "【必看172】乐高品牌VI规范.pdf",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【必看172】乐高品牌VI规范.pdf",
+      "bytes": 6684057,
+      "source_total_pages": 33,
+      "file_metadata": {
+        "/Creator": "Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/86.0.4240.198 Safari/537.36 QIHU 360SE",
+        "/Producer": "Skia/PDF m86",
+        "/CreationDate": "D:20210607021320+00'00'",
+        "/ModDate": "D:20210607021320+00'00'"
+      },
+      "scope_reports": [
+        "meta/brand-vi-research/deep-composition.md"
+      ],
+      "prepared_pages_in_identity_linked_folders": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        24,
+        28,
+        31
+      ],
+      "prepared_inventory_note": "Includes reused broad-scan renders; excludes separately named manual renders. Preparation is not reading.",
+      "root_agent_single_page_visual_checks": [
+        24
+      ],
+      "extraction_identity_records": [
+        ".tmp/commercial-art-scan/retail/lego/text.json",
+        ".tmp/commercial-art-deep/composition/lego/text.json"
+      ]
+    },
+    {
+      "file": "【必看212】方所文化集团品牌手册.pdf",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【必看212】方所文化集团品牌手册.pdf",
+      "bytes": 18853190,
+      "source_total_pages": 54,
+      "file_metadata": {
+        "/CreationDate": "D:20210409181636+08'00'",
+        "/Creator": "Adobe InDesign 16.0 (Macintosh)",
+        "/ModDate": "D:20210409181723+08'00'",
+        "/Producer": "Adobe PDF Library 15.0",
+        "/Trapped": "/False"
+      },
+      "scope_reports": [
+        "meta/brand-vi-research/deep-art-production.md"
+      ],
+      "prepared_pages_in_identity_linked_folders": [
+        1,
+        5,
+        10,
+        15,
+        20,
+        21,
+        35,
+        36,
+        37,
+        39,
+        42,
+        48,
+        50
+      ],
+      "prepared_inventory_note": "Includes reused broad-scan renders; excludes separately named manual renders. Preparation is not reading.",
+      "root_agent_single_page_visual_checks": [],
+      "extraction_identity_records": [
+        ".tmp/commercial-art-scan/ecosystems/fangsuo/text.json",
+        ".tmp/commercial-art-scan/ecosystems/fangsuo/key-pages/text.json"
+      ]
+    },
+    {
+      "file": "【手册VI 265】欧洲博物馆之夜VI手册.pdf",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 265】欧洲博物馆之夜VI手册.pdf",
+      "bytes": 5195049,
+      "source_total_pages": 12,
+      "file_metadata": {
+        "/CreationDate": "D:20220413151039+02'00'",
+        "/Creator": "Adobe InDesign 17.1 (Macintosh)",
+        "/ModDate": "D:20220413151122+02'00'",
+        "/Producer": "Adobe PDF Library 16.0.5",
+        "/Trapped": "/False"
+      },
+      "scope_reports": [
+        "meta/brand-vi-research/deep-public-content.md"
+      ],
+      "prepared_pages_in_identity_linked_folders": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "prepared_inventory_note": "Includes reused broad-scan renders; excludes separately named manual renders. Preparation is not reading.",
+      "root_agent_single_page_visual_checks": [
+        2,
+        6,
+        10,
+        11
+      ],
+      "extraction_identity_records": [
+        ".tmp/commercial-art-scan/culture/265-europe-museum-night/text.json",
+        ".tmp/commercial-art-deep/public-museum-night/text.json"
+      ]
+    },
+    {
+      "file": "【手册VI 278】akbild-A...kademie der bildenden Künste Wien维也纳美术学院品牌VI手册.pdf",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 278】akbild-A...kademie der bildenden Künste Wien维也纳美术学院品牌VI手册.pdf",
+      "bytes": 2666161,
+      "source_total_pages": 32,
+      "file_metadata": {
+        "/CreationDate": "D:20220322161842+01'00'",
+        "/Creator": "Adobe InDesign 17.1 (Macintosh)",
+        "/ModDate": "D:20220322163311+01'00'",
+        "/Producer": "Adobe PDF Library 16.0.5",
+        "/Trapped": "/False"
+      },
+      "scope_reports": [
+        "meta/brand-vi-research/deep-public-content.md"
+      ],
+      "prepared_pages_in_identity_linked_folders": [
+        1,
+        3,
+        4,
+        5,
+        8,
+        9,
+        10,
+        13,
+        14,
+        15,
+        21,
+        22,
+        23,
+        25,
+        28,
+        29,
+        31
+      ],
+      "prepared_inventory_note": "Includes reused broad-scan renders; excludes separately named manual renders. Preparation is not reading.",
+      "root_agent_single_page_visual_checks": [
+        13,
+        25,
+        29,
+        31
+      ],
+      "extraction_identity_records": [
+        ".tmp/commercial-art-scan/culture/278-akbild-vienna/text.json",
+        ".tmp/commercial-art-deep/public-akbild/text.json"
+      ]
+    },
+    {
+      "file": "【手册VI 445】NASA-Launch-America-Broadcast-Graphics.pdf",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 445】NASA-Launch-America-Broadcast-Graphics.pdf",
+      "bytes": 45255839,
+      "source_total_pages": 51,
+      "file_metadata": {
+        "/Title": "042320-LA-33_Rev2_June2020",
+        "/Producer": "macOS Version 10.14 (Build 18A391) Quartz PDFContext",
+        "/Creator": "Keynote",
+        "/CreationDate": "D:20200610211056Z00'00'",
+        "/ModDate": "D:20200610211056Z00'00'"
+      },
+      "scope_reports": [
+        "meta/brand-vi-research/deep-history-media.md"
+      ],
+      "prepared_pages_in_identity_linked_folders": [
+        1,
+        2,
+        3,
+        10
+      ],
+      "prepared_inventory_note": "Includes reused broad-scan renders; excludes separately named manual renders. Preparation is not reading.",
+      "root_agent_single_page_visual_checks": [],
+      "extraction_identity_records": [
+        ".tmp/commercial-art-deep/history-seed/445/text.json"
+      ]
+    },
+    {
+      "file": "【手册VI 446】NASA_美国宇航局图形手册_v2.1.pdf",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 446】NASA_美国宇航局图形手册_v2.1.pdf",
+      "bytes": 5780740,
+      "source_total_pages": 51,
+      "file_metadata": {
+        "/CreationDate": "D:20090127130005-05'00'",
+        "/Creator": "Adobe InDesign CS3 (5.0)",
+        "/Producer": "Adobe PDF Library 8.0",
+        "/ModDate": "D:20090127130035-05'00'",
+        "/Trapped": "/False"
+      },
+      "scope_reports": [
+        "meta/brand-vi-research/deep-history-media.md"
+      ],
+      "prepared_pages_in_identity_linked_folders": [
+        1,
+        2,
+        3,
+        10
+      ],
+      "prepared_inventory_note": "Includes reused broad-scan renders; excludes separately named manual renders. Preparation is not reading.",
+      "root_agent_single_page_visual_checks": [],
+      "extraction_identity_records": [
+        ".tmp/commercial-art-deep/history-seed/446/text.json"
+      ]
+    },
+    {
+      "file": "【手册VI 548】dropbox-logo- 品牌指南.pdf",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 548】dropbox-logo- 品牌指南.pdf",
+      "bytes": 2091226,
+      "source_total_pages": 23,
+      "file_metadata": {
+        "/Creator": "Google"
+      },
+      "scope_reports": [
+        "meta/brand-vi-research/deep-content-media.md"
+      ],
+      "prepared_pages_in_identity_linked_folders": [
+        8,
+        13,
+        18,
+        19,
+        22
+      ],
+      "prepared_inventory_note": "Includes reused broad-scan renders; excludes separately named manual renders. Preparation is not reading.",
+      "root_agent_single_page_visual_checks": [],
+      "extraction_identity_records": [
+        ".tmp/commercial-art-scan/digital/dropbox/text.json"
+      ]
+    },
+    {
+      "file": "【手册VI 552】adobe.pdf",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 552】adobe.pdf",
+      "bytes": 16459506,
+      "source_total_pages": 74,
+      "file_metadata": {
+        "/Author": "MetaDesign",
+        "/CreationDate": "D:20181108114704-08'00'",
+        "/Creator": "Adobe InDesign CC 14.0 (Windows)",
+        "/ModDate": "D:20181108115127-08'00'",
+        "/Producer": "Adobe PDF Library 15.0",
+        "/Subject": "Communications guidelines; last update 24 June 2004",
+        "/Title": "Adobe Brand Guidelines",
+        "/Trapped": "/False"
+      },
+      "scope_reports": [
+        "meta/brand-vi-research/deep-content-media.md"
+      ],
+      "prepared_pages_in_identity_linked_folders": [
+        15,
+        25,
+        29,
+        35,
+        39
+      ],
+      "prepared_inventory_note": "Includes reused broad-scan renders; excludes separately named manual renders. Preparation is not reading.",
+      "root_agent_single_page_visual_checks": [],
+      "extraction_identity_records": [
+        ".tmp/commercial-art-scan/digital/adobe/text.json"
+      ]
+    },
+    {
+      "file": "【手册VI 634】nasa_graphics_manual.pdf",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 634】nasa_graphics_manual.pdf",
+      "bytes": 3525906,
+      "source_total_pages": 60,
+      "file_metadata": {
+        "/CreationDate": "D:20150729144341-04'00'",
+        "/Creator": "Canon DR-7550C TWAIN",
+        "/ModDate": "D:20150908153224-04'00'",
+        "/Producer": "Adobe Acrobat Pro 11.0.0 Paper Capture Plug-in",
+        "/Subject": "Appropriate use of the NASA logotype",
+        "/Title": "NASA Graphics Standards Manual (NHB 1430.2) (January 1976)"
+      },
+      "scope_reports": [
+        "meta/brand-vi-research/deep-history-media.md"
+      ],
+      "prepared_pages_in_identity_linked_folders": [
+        1,
+        2,
+        3,
+        10
+      ],
+      "prepared_inventory_note": "Includes reused broad-scan renders; excludes separately named manual renders. Preparation is not reading.",
+      "root_agent_single_page_visual_checks": [],
+      "extraction_identity_records": [
+        ".tmp/commercial-art-deep/history-seed/634/text.json"
+      ]
+    }
+  ],
+  "web_source_index": [
+    {
+      "url": "https://ablackcover.com/CHOCDAY",
+      "domain": "ablackcover.com",
+      "scope_reports": [
+        "meta/brand-vi-research/deep-composition.md"
+      ],
+      "note": "Cited source, not a certification of every statement on the site; report specifies source role and access limits."
+    },
+    {
+      "url": "https://archive.animade.tv/work/dropbox-brand-designs",
+      "domain": "archive.animade.tv",
+      "scope_reports": [
+        "meta/brand-vi-research/deep-content-media.md"
+      ],
+      "note": "Cited source, not a certification of every statement on the site; report specifies source role and access limits."
+    },
+    {
+      "url": "https://beton.studio/work/academy-of-fine-arts-vienna-introduction-campaign",
+      "domain": "beton.studio",
+      "scope_reports": [
+        "meta/brand-vi-research/deep-public-content.md"
+      ],
+      "note": "Cited source, not a certification of every statement on the site; report specifies source role and access limits."
+    },
+    {
+      "url": "https://beton.studio/work/academy-of-fine-arts-vienna-signage",
+      "domain": "beton.studio",
+      "scope_reports": [
+        "meta/brand-vi-research/deep-public-content.md"
+      ],
+      "note": "Cited source, not a certification of every statement on the site; report specifies source role and access limits."
+    },
+    {
+      "url": "https://blog.adobe.com/en/publish/2018/10/30/creativity-gets-an-ai-powered-boost-in-adobes-latest-remix",
+      "domain": "blog.adobe.com",
+      "scope_reports": [
+        "meta/brand-vi-research/deep-content-media.md"
+      ],
+      "note": "Cited source, not a certification of every statement on the site; report specifies source role and access limits."
+    },
+    {
+      "url": "https://blog.dropbox.com/topics/company/creative-energy-keep-it-flowing",
+      "domain": "blog.dropbox.com",
+      "scope_reports": [
+        "meta/brand-vi-research/deep-content-media.md"
+      ],
+      "note": "Cited source, not a certification of every statement on the site; report specifies source role and access limits."
+    },
+    {
+      "url": "https://bluebottlecoffee.com/us/eng/our-story",
+      "domain": "bluebottlecoffee.com",
+      "scope_reports": [
+        "meta/brand-vi-research/deep-objects-space.md"
+      ],
+      "note": "Cited source, not a certification of every statement on the site; report specifies source role and access limits."
+    },
+    {
+      "url": "https://city.cri.cn/2020-06-19/2543ae32-2418-de4d-5be5-7e92abd8183c.html",
+      "domain": "city.cri.cn",
+      "scope_reports": [
+        "meta/brand-vi-research/deep-art-production.md"
+      ],
+      "note": "Cited source, not a certification of every statement on the site; report specifies source role and access limits."
+    },
+    {
+      "url": "https://design.google/library/expressive-material-design-google-research",
+      "domain": "design.google",
+      "scope_reports": [
+        "meta/brand-vi-research/deep-content-media.md"
+      ],
+      "note": "Cited source, not a certification of every statement on the site; report specifies source role and access limits."
+    },
+    {
+      "url": "https://downloads.bbc.co.uk/radio/commissioning/Guidelines_to_Making_Programmes_for_BBC_World_Service.pdf",
+      "domain": "downloads.bbc.co.uk",
+      "scope_reports": [
+        "meta/brand-vi-research/deep-content-media.md"
+      ],
+      "note": "Cited source, not a certification of every statement on the site; report specifies source role and access limits."
+    },
+    {
+      "url": "https://fangsuo.com/exploring-the-asian-cultures/",
+      "domain": "fangsuo.com",
+      "scope_reports": [
+        "meta/brand-vi-research/deep-art-production.md"
+      ],
+      "note": "Cited source, not a certification of every statement on the site; report specifies source role and access limits."
+    },
+    {
+      "url": "https://florasis.com/fr/blogs/makeup-community/your-florasis-wonderland-welcome-to-our-flagship-store",
+      "domain": "florasis.com",
+      "scope_reports": [
+        "meta/brand-vi-research/deep-cultural-translation.md"
+      ],
+      "note": "Cited source, not a certification of every statement on the site; report specifies source role and access limits."
+    },
+    {
+      "url": "https://florasis.com/pages/about-us",
+      "domain": "florasis.com",
+      "scope_reports": [
+        "meta/brand-vi-research/deep-cultural-translation.md"
+      ],
+      "note": "Cited source, not a certification of every statement on the site; report specifies source role and access limits."
+    },
+    {
+      "url": "https://goldenhorse.org.tw/fpp/completed/detail/7383",
+      "domain": "goldenhorse.org.tw",
+      "scope_reports": [
+        "meta/brand-vi-research/deep-art-production.md"
+      ],
+      "note": "Cited source, not a certification of every statement on the site; report specifies source role and access limits."
+    },
+    {
+      "url": "https://hall.pku.edu.cn/zxdt/jtxw/cee089c573be414692a2b0dd653a3aaf.htm",
+      "domain": "hall.pku.edu.cn",
+      "scope_reports": [
+        "meta/brand-vi-research/deep-art-production.md"
+      ],
+      "note": "Cited source, not a certification of every statement on the site; report specifies source role and access limits."
+    },
+    {
+      "url": "https://k.sina.com.cn/article_1643986137_v61fd3cd901901xwdi.html",
+      "domain": "k.sina.com.cn",
+      "scope_reports": [
+        "meta/brand-vi-research/deep-art-production.md"
+      ],
+      "note": "Cited source, not a certification of every statement on the site; report specifies source role and access limits."
+    },
+    {
+      "url": "https://m.thepaper.cn/newsDetail_forward_10702815",
+      "domain": "m.thepaper.cn",
+      "scope_reports": [
+        "meta/brand-vi-research/deep-objects-space.md"
+      ],
+      "note": "Cited source, not a certification of every statement on the site; report specifies source role and access limits."
+    },
+    {
+      "url": "https://media.cadillac.com/content/dam/Media/images/US/Vehicles/Cadillac/LYRIQ/2023/2023-Cadillac-LYRIQ.pdf",
+      "domain": "media.cadillac.com",
+      "scope_reports": [
+        "meta/brand-vi-research/deep-history-media.md"
+      ],
+      "note": "Cited source, not a certification of every statement on the site; report specifies source role and access limits."
+    },
+    {
+      "url": "https://media.cadillac.com/media/cn/en/cadillac/news.detail.html/content/Pages/news/cn/en/2022/Dec/1221-cadillac.html",
+      "domain": "media.cadillac.com",
+      "scope_reports": [
+        "meta/brand-vi-research/deep-history-media.md"
+      ],
+      "note": "Cited source, not a certification of every statement on the site; report specifies source role and access limits."
+    },
+    {
+      "url": "https://medium.com/bbc-product-technology/how-we-built-bbc-sounds-on-the-web-13dd95862cd7",
+      "domain": "medium.com",
+      "scope_reports": [
+        "meta/brand-vi-research/deep-content-media.md"
+      ],
+      "note": "Cited source, not a certification of every statement on the site; report specifies source role and access limits."
+    },
+    {
+      "url": "https://melodyling.com/odyssey-2020",
+      "domain": "melodyling.com",
+      "scope_reports": [
+        "meta/brand-vi-research/deep-art-production.md"
+      ],
+      "note": "Cited source, not a certification of every statement on the site; report specifies source role and access limits."
+    },
+    {
+      "url": "https://minuitstudio.fr/nuit-europeenne-des-musees-2022/",
+      "domain": "minuitstudio.fr",
+      "scope_reports": [
+        "meta/brand-vi-research/deep-public-content.md"
+      ],
+      "note": "Cited source, not a certification of every statement on the site; report specifies source role and access limits."
+    },
+    {
+      "url": "https://news.sina.com.cn/c/2020-10-10/doc-iivhuipp8819158.shtml",
+      "domain": "news.sina.com.cn",
+      "scope_reports": [
+        "meta/brand-vi-research/deep-art-production.md"
+      ],
+      "note": "Cited source, not a certification of every statement on the site; report specifies source role and access limits."
+    },
+    {
+      "url": "https://radar.brandstar.com.cn/in-depth/1820",
+      "domain": "radar.brandstar.com.cn",
+      "scope_reports": [
+        "meta/brand-vi-research/deep-cultural-translation.md"
+      ],
+      "note": "Cited source, not a certification of every statement on the site; report specifies source role and access limits."
+    },
+    {
+      "url": "https://research.google/pubs/usability-hasnt-peaked-exploring-how-expressive-design-overcomes-the-usability-plateau/",
+      "domain": "research.google",
+      "scope_reports": [
+        "meta/brand-vi-research/deep-content-media.md"
+      ],
+      "note": "Cited source, not a certification of every statement on the site; report specifies source role and access limits."
+    },
+    {
+      "url": "https://saturnbird.cn/h-col-112.html",
+      "domain": "saturnbird.cn",
+      "scope_reports": [
+        "meta/brand-vi-research/deep-objects-space.md"
+      ],
+      "note": "Cited source, not a certification of every statement on the site; report specifies source role and access limits."
+    },
+    {
+      "url": "https://socialbeta.com/article/106480",
+      "domain": "socialbeta.com",
+      "scope_reports": [
+        "meta/brand-vi-research/deep-art-production.md"
+      ],
+      "note": "Cited source, not a certification of every statement on the site; report specifies source role and access limits."
+    },
+    {
+      "url": "https://socialbeta.com/campaign/19080",
+      "domain": "socialbeta.com",
+      "scope_reports": [
+        "meta/brand-vi-research/deep-objects-space.md"
+      ],
+      "note": "Cited source, not a certification of every statement on the site; report specifies source role and access limits."
+    },
+    {
+      "url": "https://tagiofficial.com/products/tagi-apple-cosmetic-bag",
+      "domain": "tagiofficial.com",
+      "scope_reports": [
+        "meta/brand-vi-research/deep-objects-space.md"
+      ],
+      "note": "Cited source, not a certification of every statement on the site; report specifies source role and access limits."
+    },
+    {
+      "url": "https://wearecollins.com/case-studies/dropbox/",
+      "domain": "wearecollins.com",
+      "scope_reports": [
+        "meta/brand-vi-research/deep-content-media.md"
+      ],
+      "note": "Cited source, not a certification of every statement on the site; report specifies source role and access limits."
+    },
+    {
+      "url": "https://weibo.com/7058837445/NwXrfek9C",
+      "domain": "weibo.com",
+      "scope_reports": [
+        "meta/brand-vi-research/deep-objects-space.md"
+      ],
+      "note": "Cited source, not a certification of every statement on the site; report specifies source role and access limits."
+    },
+    {
+      "url": "https://www.21jingji.com/article/20210827/herald/bf75850c49e73bc284ef2e0c9c541cd1.html",
+      "domain": "www.21jingji.com",
+      "scope_reports": [
+        "meta/brand-vi-research/deep-art-production.md"
+      ],
+      "note": "Cited source, not a certification of every statement on the site; report specifies source role and access limits."
+    },
+    {
+      "url": "https://www.akbild.ac.at/de/news/2022/website-der-akademie-im-neuen-visuellen-erscheinungsbild?set_language=de",
+      "domain": "www.akbild.ac.at",
+      "scope_reports": [
+        "meta/brand-vi-research/deep-public-content.md"
+      ],
+      "note": "Cited source, not a certification of every statement on the site; report specifies source role and access limits."
+    },
+    {
+      "url": "https://www.archiposition.com/items/20230206045455",
+      "domain": "www.archiposition.com",
+      "scope_reports": [
+        "meta/brand-vi-research/deep-cultural-translation.md"
+      ],
+      "note": "Cited source, not a certification of every statement on the site; report specifies source role and access limits."
+    },
+    {
+      "url": "https://www.behance.net/gallery/71853837/Adobe-Remix-Vasjen-KatroBaugasm",
+      "domain": "www.behance.net",
+      "scope_reports": [
+        "meta/brand-vi-research/deep-content-media.md"
+      ],
+      "note": "Cited source, not a certification of every statement on the site; report specifies source role and access limits."
+    },
+    {
+      "url": "https://www.burberryplc.com/content/dam/burberryplc/corporate/documents/investors/results-reports/2019/BURBERRY_Annual_Report_2019_Web.pdf.downloadasset.pdf",
+      "domain": "www.burberryplc.com",
+      "scope_reports": [
+        "meta/brand-vi-research/deep-history-media.md"
+      ],
+      "note": "Cited source, not a certification of every statement on the site; report specifies source role and access limits."
+    },
+    {
+      "url": "https://www.burberryplc.com/content/dam/burberryplc/corporate/oar-2022-23/ceos-letter-2022-23.pdf",
+      "domain": "www.burberryplc.com",
+      "scope_reports": [
+        "meta/brand-vi-research/deep-history-media.md"
+      ],
+      "note": "Cited source, not a certification of every statement on the site; report specifies source role and access limits."
+    },
+    {
+      "url": "https://www.burberryplc.com/news/brand/2023/burberry-launches-refreshed-website-to-mark-new-creative-era",
+      "domain": "www.burberryplc.com",
+      "scope_reports": [
+        "meta/brand-vi-research/deep-history-media.md"
+      ],
+      "note": "Cited source, not a certification of every statement on the site; report specifies source role and access limits."
+    },
+    {
+      "url": "https://www.burberryplc.com/news/brand/2023/burberry-streets",
+      "domain": "www.burberryplc.com",
+      "scope_reports": [
+        "meta/brand-vi-research/deep-history-media.md"
+      ],
+      "note": "Cited source, not a certification of every statement on the site; report specifies source role and access limits."
+    },
+    {
+      "url": "https://www.burberryplc.com/news/brand/2023/introducing-the-first-creative-expression-of-burberry-under-dani",
+      "domain": "www.burberryplc.com",
+      "scope_reports": [
+        "meta/brand-vi-research/deep-history-media.md"
+      ],
+      "note": "Cited source, not a certification of every statement on the site; report specifies source role and access limits."
+    },
+    {
+      "url": "https://www.burberryplc.com/news/corporate/2018/b-series",
+      "domain": "www.burberryplc.com",
+      "scope_reports": [
+        "meta/brand-vi-research/deep-history-media.md"
+      ],
+      "note": "Cited source, not a certification of every statement on the site; report specifies source role and access limits."
+    },
+    {
+      "url": "https://www.burberryplc.com/news/corporate/2020/burberry-introduces-its-new-tb-summer-monogram-collection-throug",
+      "domain": "www.burberryplc.com",
+      "scope_reports": [
+        "meta/brand-vi-research/deep-history-media.md"
+      ],
+      "note": "Cited source, not a certification of every statement on the site; report specifies source role and access limits."
+    },
+    {
+      "url": "https://www.chocday.com/brand",
+      "domain": "www.chocday.com",
+      "scope_reports": [
+        "meta/brand-vi-research/deep-composition.md"
+      ],
+      "note": "Cited source, not a certification of every statement on the site; report specifies source role and access limits."
+    },
+    {
+      "url": "https://www.digitaling.com/articles/883273.html",
+      "domain": "www.digitaling.com",
+      "scope_reports": [
+        "meta/brand-vi-research/deep-cultural-translation.md"
+      ],
+      "note": "Cited source, not a certification of every statement on the site; report specifies source role and access limits."
+    },
+    {
+      "url": "https://www.eastgarden.com/worth/",
+      "domain": "www.eastgarden.com",
+      "scope_reports": [
+        "meta/brand-vi-research/deep-cultural-translation.md"
+      ],
+      "note": "Cited source, not a certification of every statement on the site; report specifies source role and access limits."
+    },
+    {
+      "url": "https://www.fnji.com/",
+      "domain": "www.fnji.com",
+      "scope_reports": [
+        "meta/brand-vi-research/deep-objects-space.md"
+      ],
+      "note": "Cited source, not a certification of every statement on the site; report specifies source role and access limits."
+    },
+    {
+      "url": "https://www.foodtalks.cn/fbifwowfoodawards/gallery/wowfood/detail/5482",
+      "domain": "www.foodtalks.cn",
+      "scope_reports": [
+        "meta/brand-vi-research/deep-composition.md"
+      ],
+      "note": "Cited source, not a certification of every statement on the site; report specifies source role and access limits."
+    },
+    {
+      "url": "https://www.gooood.cn/hidden-garden-florasiss-first-global-flagship-store-by-leaping-creative.htm",
+      "domain": "www.gooood.cn",
+      "scope_reports": [
+        "meta/brand-vi-research/deep-cultural-translation.md"
+      ],
+      "note": "Cited source, not a certification of every statement on the site; report specifies source role and access limits."
+    },
+    {
+      "url": "https://www.minhou.gov.cn/xjwz/zwgk/gzdt/mhxw/202112/t20211229_4280351.htm",
+      "domain": "www.minhou.gov.cn",
+      "scope_reports": [
+        "meta/brand-vi-research/deep-art-production.md"
+      ],
+      "note": "Cited source, not a certification of every statement on the site; report specifies source role and access limits."
+    },
+    {
+      "url": "https://www.mjhaf.org/cn/project/%E5%85%A8%E7%90%83%E9%83%BD%E5%B8%821-5-%E5%BB%B6%E5%B1%95%E6%99%BA%E6%85%A7%E6%88%90%E9%83%BD%C2%B7%E8%93%AC%E7%9A%AE%E6%9D%9C%E5%9B%BD%E9%99%85%E8%89%BA%E6%9C%AF%E5%8F%8C%E5%B9%B4%E5%B1%95/",
+      "domain": "www.mjhaf.org",
+      "scope_reports": [
+        "meta/brand-vi-research/deep-art-production.md"
+      ],
+      "note": "Cited source, not a certification of every statement on the site; report specifies source role and access limits."
+    },
+    {
+      "url": "https://www.nasa.gov/general/the-worm-is-back/",
+      "domain": "www.nasa.gov",
+      "scope_reports": [
+        "meta/brand-vi-research/deep-history-media.md"
+      ],
+      "note": "Cited source, not a certification of every statement on the site; report specifies source role and access limits."
+    },
+    {
+      "url": "https://www.nasa.gov/history/historic-personnel/",
+      "domain": "www.nasa.gov",
+      "scope_reports": [
+        "meta/brand-vi-research/deep-history-media.md"
+      ],
+      "note": "Cited source, not a certification of every statement on the site; report specifies source role and access limits."
+    },
+    {
+      "url": "https://www.nasa.gov/history/symbols-of-nasa/",
+      "domain": "www.nasa.gov",
+      "scope_reports": [
+        "meta/brand-vi-research/deep-history-media.md"
+      ],
+      "note": "Cited source, not a certification of every statement on the site; report specifies source role and access limits."
+    },
+    {
+      "url": "https://www.nasa.gov/image-article/nasa-graphics-standards-manual/",
+      "domain": "www.nasa.gov",
+      "scope_reports": [
+        "meta/brand-vi-research/deep-history-media.md"
+      ],
+      "note": "Cited source, not a certification of every statement on the site; report specifies source role and access limits."
+    },
+    {
+      "url": "https://www.nasa.gov/missions/artemis/orion/artemis-i-rocket-and-spacecraft-receive-worm-welcome/",
+      "domain": "www.nasa.gov",
+      "scope_reports": [
+        "meta/brand-vi-research/deep-history-media.md"
+      ],
+      "note": "Cited source, not a certification of every statement on the site; report specifies source role and access limits."
+    },
+    {
+      "url": "https://www.nasa.gov/nasa-brand-center/brand-guidelines/",
+      "domain": "www.nasa.gov",
+      "scope_reports": [
+        "meta/brand-vi-research/deep-history-media.md"
+      ],
+      "note": "Cited source, not a certification of every statement on the site; report specifies source role and access limits."
+    },
+    {
+      "url": "https://www.nasa.gov/news-release/nasas-spacex-demo-2-briefings-events-and-broadcasts/",
+      "domain": "www.nasa.gov",
+      "scope_reports": [
+        "meta/brand-vi-research/deep-history-media.md"
+      ],
+      "note": "Cited source, not a certification of every statement on the site; report specifies source role and access limits."
+    },
+    {
+      "url": "https://www.nasa.gov/wp-content/uploads/2015/01/nasa_graphics_manual_nhb_1430-2_jan_1976.pdf",
+      "domain": "www.nasa.gov",
+      "scope_reports": [
+        "meta/brand-vi-research/deep-history-media.md"
+      ],
+      "note": "Cited source, not a certification of every statement on the site; report specifies source role and access limits."
+    },
+    {
+      "url": "https://www.neriandhu.com/en/works/primitive-shelter-blue-bottle-zhang-yuan-cafe",
+      "domain": "www.neriandhu.com",
+      "scope_reports": [
+        "meta/brand-vi-research/deep-objects-space.md"
+      ],
+      "note": "Cited source, not a certification of every statement on the site; report specifies source role and access limits."
+    },
+    {
+      "url": "https://www.sandunban.com/h-col-113.html",
+      "domain": "www.sandunban.com",
+      "scope_reports": [
+        "meta/brand-vi-research/deep-objects-space.md"
+      ],
+      "note": "Cited source, not a certification of every statement on the site; report specifies source role and access limits."
+    },
+    {
+      "url": "https://www.saturnbird.cn/",
+      "domain": "www.saturnbird.cn",
+      "scope_reports": [
+        "meta/brand-vi-research/deep-objects-space.md"
+      ],
+      "note": "Cited source, not a certification of every statement on the site; report specifies source role and access limits."
+    },
+    {
+      "url": "https://www.siff.com/content?aid=import-cms-3984",
+      "domain": "www.siff.com",
+      "scope_reports": [
+        "meta/brand-vi-research/deep-art-production.md"
+      ],
+      "note": "Cited source, not a certification of every statement on the site; report specifies source role and access limits."
+    },
+    {
+      "url": "https://www.studiopros.design/brand-idenity/blank-me-re-brand",
+      "domain": "www.studiopros.design",
+      "scope_reports": [
+        "meta/brand-vi-research/deep-composition.md"
+      ],
+      "note": "Cited source, not a certification of every statement on the site; report specifies source role and access limits."
+    },
+    {
+      "url": "https://www.studiopros.design/news",
+      "domain": "www.studiopros.design",
+      "scope_reports": [
+        "meta/brand-vi-research/deep-composition.md"
+      ],
+      "note": "Cited source, not a certification of every statement on the site; report specifies source role and access limits."
+    },
+    {
+      "url": "https://www.vectorarchitects.com/en/projects/31",
+      "domain": "www.vectorarchitects.com",
+      "scope_reports": [
+        "meta/brand-vi-research/deep-art-production.md"
+      ],
+      "note": "Cited source, not a certification of every statement on the site; report specifies source role and access limits."
+    },
+    {
+      "url": "https://www.vectorarchitects.com/en/projects/38",
+      "domain": "www.vectorarchitects.com",
+      "scope_reports": [
+        "meta/brand-vi-research/deep-art-production.md"
+      ],
+      "note": "Cited source, not a certification of every statement on the site; report specifies source role and access limits."
+    },
+    {
+      "url": "https://www.vogue.com.cn/beauty/new-in-store/news_1734091e18baa1ec.html",
+      "domain": "www.vogue.com.cn",
+      "scope_reports": [
+        "meta/brand-vi-research/deep-composition.md"
+      ],
+      "note": "Cited source, not a certification of every statement on the site; report specifies source role and access limits."
+    },
+    {
+      "url": "https://www.vogue.com/article/peter-saville-fashion-logo-design-burberry",
+      "domain": "www.vogue.com",
+      "scope_reports": [
+        "meta/brand-vi-research/deep-history-media.md"
+      ],
+      "note": "Cited source, not a certification of every statement on the site; report specifies source role and access limits."
+    },
+    {
+      "url": "https://www.zcool.com.cn/work/ZNTAzMzY4Njg%3D.html",
+      "domain": "www.zcool.com.cn",
+      "scope_reports": [
+        "meta/brand-vi-research/deep-art-production.md"
+      ],
+      "note": "Cited source, not a certification of every statement on the site; report specifies source role and access limits."
+    }
+  ],
+  "root_external_image_visual_checks": [
+    {
+      "source_project": "https://www.studiopros.design/brand-idenity/blank-me-re-brand",
+      "image": "StudioPros_MlankME_3.png",
+      "purpose": "Compare ASIS/TOBE B and wordmark to local handbook; does not establish full handbook revision or author."
+    },
+    {
+      "source_project": "https://www.neriandhu.com/en/works/primitive-shelter-blue-bottle-zhang-yuan-cafe",
+      "images": [
+        1,
+        2
+      ],
+      "purpose": "Confirm Zhang Yuan material and spatial relations using architect project photographs."
+    }
+  ]
+}

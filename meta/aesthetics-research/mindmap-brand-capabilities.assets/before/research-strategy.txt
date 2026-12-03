@@ -1,0 +1,37 @@
+---
+title: 品牌研究与战略定义
+type: stub
+layer: aesthetics
+group: aesthetics
+status: stub
+source: 本项目品牌推导能力盘点与用户确认的待补计划
+last_updated: 2026-10-15
+related:
+  - /aesthetics/brand-capabilities/
+  - /aesthetics/brand-tone-strategy
+  - /aesthetics/brand-vi-framework
+---
+
+# 品牌研究与战略定义
+
+**待补充。**后续完善本项能力的知识、操作与实际验证。补充安排：优先补充。
+
+## 已有基础
+
+调性专题已有品牌依据、用户关系和承诺边界的讨论；需要继续补足依据怎样取得、战略怎样取舍。
+
+## 待补内容
+
+- 业务与产品能力、受众任务、访谈与现场资料的取得及分析。
+- 品类与竞品比较、已有品牌认知、差异与定位选择。
+- 把研究发现转为设计简报、关键触点、约束与判断目标。
+
+## 补充完成条件
+
+形成一份有事实依据、竞争定位与取舍理由的真实品牌简报，并记录它实际改变了哪些设计决定。
+
+## 相关链接
+
+- [品牌推导能力补充计划](./)
+- [品牌调性与推导策略](/aesthetics/brand-tone-strategy)
+- [VI任务范围](/aesthetics/brand-vi-framework)

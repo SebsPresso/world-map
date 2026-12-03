@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 310" role="img" aria-labelledby="title desc">
+  <title id="title">移走以后留下什么</title><desc id="desc">原样与两种规则的候选对照：规则A移走第一条，规则B自选移走最后一条；每份都移走一条，另行保存被移走的部分。</desc>
+  <rect width="840" height="310" rx="16" fill="#f5f2eb"/>
+  <g font-family="system-ui, sans-serif" fill="#263e3c">
+    <text x="30" y="37" font-size="18" font-weight="600">耗损与时间 · 记录动作、残留与去向</text>
+    <rect x="30" y="65" width="240" height="202" rx="10" fill="#fffdfa"/>
+    <rect x="300" y="65" width="240" height="202" rx="10" fill="#fffdfa"/>
+    <rect x="570" y="65" width="240" height="202" rx="10" fill="#fffdfa"/>
+    <text x="50" y="96" font-size="16">初始记录</text><text x="320" y="96" font-size="16">A 按顺序移走</text><text x="590" y="96" font-size="16">B 自选移走</text>
+    <g fill="#dbe8df" stroke="#6a8a79">
+      <rect x="53" y="130" width="62" height="72"/><rect x="119" y="130" width="62" height="72"/><rect x="185" y="130" width="62" height="72"/>
+      <rect x="389" y="130" width="62" height="72"/><rect x="455" y="130" width="62" height="72"/>
+      <rect x="593" y="130" width="62" height="72"/><rect x="659" y="130" width="62" height="72"/>
+    </g>
+    <g fill="none" stroke="#b6ad9b" stroke-dasharray="4 5">
+      <rect x="323" y="130" width="62" height="72"/><rect x="725" y="130" width="62" height="72"/>
+    </g>
+    <g font-size="17" text-anchor="middle">
+      <text x="84" y="173">今天</text><text x="150" y="173">留住</text><text x="216" y="173">什么</text>
+      <text x="420" y="173">留住</text><text x="486" y="173">什么</text><text x="624" y="173">今天</text><text x="690" y="173">留住</text>
+    </g>
+    <text x="50" y="244" font-size="14">动作尚未开始</text><text x="320" y="244" font-size="14">移走的部分另存</text><text x="590" y="244" font-size="14">操作者选择保留内容</text>
+    <text x="30" y="291" font-size="12" fill="#6d716c">本项目原创状态示意 · 两种规则的预设画面，不是同一序列的实测结果</text>
+  </g>
+</svg>

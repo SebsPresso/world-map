@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "date": "2026-10-12",
+  "status": "resumed_incomplete",
+  "branch": "codex/commercial-art-broad-scan",
+  "fetched_base_commit": "6847c84",
+  "totals": {
+    "source_files": 1294,
+    "by_extension": {
+      ".pdf": 1259,
+      ".pptx": 28,
+      ".ppt": 7
+    },
+    "exact_duplicate_groups": 163,
+    "exact_duplicate_alias_files": 171,
+    "independent_byte_distinct_files": 1123,
+    "by_review_status": {
+      "representative_visual_sample_registered": 330,
+      "awaiting_content_and_visual_review": 793,
+      "exact_duplicate_of_visually_sampled_source": 66,
+      "exact_duplicate_waiting_for_canonical_review": 105
+    },
+    "known_total_pdf_pages": 72672,
+    "metadata_errors": 0
+  },
+  "completed_new_batches": [
+    22,
+    23
+  ],
+  "completed_audits": [
+    {
+      "batch": 21,
+      "existing_sources": 12,
+      "independently_opened_pages": 27,
+      "root_confirmation_pages": 5
+    }
+  ],
+  "root_new_batch_audit": {
+    "sources": 7,
+    "pages": 13
+  },
+  "new_source_samples": 24,
+  "new_original_pdf_pages": 1530,
+  "new_batches_contact_sheet_thumbnails": 191,
+  "new_batches_independently_opened_pages": 54,
+  "historical_pause_checkpoint": "meta/brand-vi-research/.assets/research-pause-checkpoint.json",
+  "path_resolution_index": "meta/brand-vi-research/.assets/local-source-resolution.json",
+  "reports": [
+    "meta/brand-vi-research/round22-23-investigation.md",
+    "meta/brand-vi-research/round22-sensorial-breadth.md",
+    "meta/brand-vi-research/round23-information-breadth.md",
+    "meta/brand-vi-research/round21-audit.md"
+  ],
+  "scope": "Representative sampling, not full reading or completed library. No new VI or PDF.",
+  "current_activity": "developing_optional_thinking_routes",
+  "activity_reason": "User requests concrete thinking strategies and derivation logic as optional heuristics.",
+  "pending_investigation_candidates": [
+    "Focused compare Berkeley/Creighton task, voice and graphic branches",
+    "Focused compare COSMO/CPI content and place relationship",
+    "Continue unreviewed independent files, including 18 metadata-only local additions; preparation is not reading",
+    "Preserve proposed later batches as candidates; revalidate identity before counting"
+  ],
+  "next_work": [
+    "Refine optional thinking routes from clues through competing interpretations to candidate operations",
+    "Use hypothetical worked routes as references; preserve case evidence and observed creative sequence separately",
+    "Specify missing evidence before further source investigation"
+  ],
+  "consolidation_outputs": [
+    "aesthetics/brand-vi-working-conclusions.md",
+    "meta/brand-vi-research/conclusion-evidence.md",
+    "aesthetics/brand-vi-operation-library.md",
+    "aesthetics/brand-vi-thinking-routes.md"
+  ]
+}

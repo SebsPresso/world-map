@@ -1,0 +1,79 @@
+---
+title: 观察与比较方法
+type: concept
+layer: aesthetics
+group: aesthetics-methods
+status: mature
+confidence: ★★★☆☆
+source: 明暗 色彩 肌理分析与实际项目比较
+last_updated: 2026-10-14
+related:
+  - /aesthetics/00-structures/experience-question
+  - /aesthetics/00-structures/form-relations
+  - /aesthetics/02-methods/translation-generation
+---
+
+# 观察与比较方法
+
+使感受获得具体对象和条件，通过有目的的比较分辨关系、解释与下一步。
+
+## 先看同一组颜色为何有不同重心
+
+![颜色相同，面积与排列不同的三个教学样稿](../color-relations-perception.assets/area-and-role.svg)
+
+中间的橙色收成窄带，右边反复交替。先记录哪处更容易被注意，再决定比较哪项：面积、重复，还是邻接。这个问题决定取哪件工具。
+
+整体方向未明时，用M02比较整组；已经怀疑面积在起作用，就用M03保留颜色、改变面积。若差别只在靠近时出现，调用M04。下方方法用于分辨当前未知，比较完仍回到完整作品。
+
+想继续推到品牌应用，带着“环境、强调与节奏”的关系进入[字体专题](/aesthetics/brand-vi-typography-system)。
+
+## M01 确定观察边界
+
+适合在这些情况下使用：讨论停在评价词，或作品与照片、装裱、反光混在一起。准备原对象和实际观看条件。
+
+标出对象范围，记录尺寸、距离、光、时长和显示方式，再将可见细节、感受、解释与未知分栏。身份未确认的作品先用临时名称。
+
+做完留下一份条件记录和标注图。复制图支持对应外观，原作材料和物理体验回到资料或现场。依据：[明暗](/aesthetics/value-tonal-structure)、[审美经验](/aesthetics/aesthetic-experience)。
+
+## M02 选择比较尺度
+
+适合在这些情况下使用：有多个方向，或改动很多却不知道所得来自哪里。准备当前问题及候选。
+
+方向未明确时比较整组配置，记录共同变化；局部问题明确时保留基准，主要改变相关关系。比较尺度由当前未知决定。
+
+做完留下整组候选和选择理由，或局部对照和条件。整体选择不单独证明某个元素的因果贡献；局部比较也要返回完整作品。依据：[纸案例](/meta/brand-vi-research/paper-graphic-language)、[Hero入口](/meta/brand-vi-research/world-map-entry-guidance-study)。
+
+## M03 比较相对关系
+
+适合在这些情况下使用：一个颜色、明暗或形状脱离配置评价。准备相同元素与不同邻接或面积条件。
+
+保持中心色、形状或一项关系，改变背景、面积、位置或边缘；分别记录区分、连接、强调与空间的变化。多个属性同时改变时标明共同变化。
+
+做完留下同元素的配置组及实际观察。固定文件数值仅控制部分条件，未观察到差异也保留。依据：[色彩邻接练习](/aesthetics/color-relations-perception)、[明暗关系](/aesthetics/value-tonal-structure)。
+
+## M04 比较尺度与时间
+
+适合在这些情况下使用：细节、结构或表面感随大小、距离、移动或停留改变。准备同一对象及目标条件。
+
+分别记录整体轮廓、中尺度组织与近处细节；时间性或空间性对象补首次、持续或移动后的记录。检查哪些线索承担什么任务。
+
+做完留下多条件记录与失效位置。照片缩放、屏幕显示和原作移动分别说明。依据：[肌理尺度](/aesthetics/texture-material-perception)、[颗粒研究](/meta/brand-vi-research/grain-perception-study)。
+
+## M05 保留竞争解释
+
+适合在这些情况下使用：一种解释很顺，但仍有细节解释不了。准备观察及相关资料。
+
+提出另一种解释，分别指出依据和缺口。问：若其中一项成立，哪次复看、资料对读或小样比较应该出现不同结果？选择能影响下一决定的比较。
+
+做完留下两种解释、区分办法与下一操作。讨论可以保留不同结论，创作意图与观看所得也可不同。依据：[形式与意味](/aesthetics/form-meaning)、[启发式路由](/aesthetics/brand-vi-thinking-routes)。
+
+## 怎样交给下一环节
+
+观察已经具体时进入[转译与生成](/aesthetics/02-methods/translation-generation)做候选；有作品及比较结果时进入[批评与迁移](/aesthetics/02-methods/critique-transfer)。一次调用只选择当前最重要的未知。
+
+## 相关链接
+
+- [方法调用地图](/aesthetics/02-methods/)
+- [经验与问题](/aesthetics/00-structures/experience-question)
+- [形式与关系](/aesthetics/00-structures/form-relations)
+- [从观察到表达](/aesthetics/01-learning/relations-to-expression)

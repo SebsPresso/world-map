@@ -1,0 +1,91 @@
+{
+  "version": "0.2",
+  "status": "owner_feedback_recorded",
+  "brief_version": "0.2",
+  "priority": null,
+  "selection_scope": "三套完整保留；C为用户当前视觉与设计感偏好，整体最终选择尚未确定",
+  "basis": [
+    {
+      "type": "owner_instruction",
+      "record": "用户明确选择公共知识品牌",
+      "effect": "问题入口、首次接触与阅读衔接成为重点"
+    },
+    {
+      "type": "local_content_audit",
+      "record": "世界观共同参照及三个并行领域确实存在",
+      "effect": "B的共同参照与分支可由具体内容约束"
+    },
+    {
+      "type": "author_comparison",
+      "record": "B的标记、分支、章节局部路径与阅读定位形成连续职责",
+      "effect": "优先继续B；其通用知识图谱联想仍需比较"
+    },
+    {
+      "type": "screen_implementation_check",
+      "record": "三候选在相应尺寸、标记、入口及边界检查中通过",
+      "effect": "排除已发现的具体实现问题，不单独用于审美排名"
+    },
+    {
+      "type": "reported_historical_owner_feedback",
+      "record": "A的灰度阈口曾获认可",
+      "effect": "保留其视觉基准，不移用为新公共目标下整套胜出的证明"
+    },
+    {
+      "type": "owner_direct_feedback",
+      "record": "我感觉三个设计都十分成功，持续修订的图谱，这个目前给到我的视觉和设计感是最足的，三个都可以保留，非常好～",
+      "effect": "三套完整保留；更新当前视觉偏好为C；保留B的既有结构判断供后续比较"
+    }
+  ],
+  "actions": {
+    "a": "完整保留当前系统与历史视觉基准",
+    "b": "完整保留当前系统及共同参照、并行关系的结构所得",
+    "c": "完整保留当前系统，记录为用户当前最认可的视觉表达；后续可围绕完整公共品牌应用继续发展"
+  },
+  "not_observed": [
+    "陌生读者第一眼理解",
+    "品牌辨认",
+    "陌生读者的偏好比较",
+    "阅读后实际帮助",
+    "独立agent接手",
+    "实物生产"
+  ],
+  "change_history": [
+    {
+      "from": "个人认知体系与对外表达的假设；A初步优先",
+      "to": "公共知识品牌v0.2；B阶段优先",
+      "trigger": "用户明确目标",
+      "what_changed": "简报、公共入口、比较重点和阶段决定",
+      "what_remains": "A局部历史认可、原有真实内容、三候选完整稿"
+    },
+    {
+      "date": "2026-10-16",
+      "from": "B为作者阶段优先，A/C为备选",
+      "to": "用户认可三套并要求全部保留，C为当前视觉偏好",
+      "trigger": "用户观看实际样稿后的直接反馈",
+      "what_changed": "当前比较页、选择记录与接续范围",
+      "what_remains": "三套完整视觉、既有研究与作者结构判断；正式整体定案未作出"
+    }
+  ],
+  "next_evidence": "后续比较保留三套；沿C当前获认可的表达继续检查公共入口、连续阅读及品牌辨认，结合相同任务下的真实读者观察再决定整体方向",
+  "visual_priority": "c",
+  "previous_author_priority": "b",
+  "retained_candidates": [
+    "a",
+    "b",
+    "c"
+  ],
+  "owner_feedback": {
+    "date": "2026-10-16",
+    "source": "owner_direct_feedback",
+    "quote": "我感觉三个设计都十分成功，持续修订的图谱，这个目前给到我的视觉和设计感是最足的，三个都可以保留，非常好～",
+    "quote_note": "原消息中文章标题的链接转为纯文本，保留评价原意",
+    "retained_candidates": [
+      "a",
+      "b",
+      "c"
+    ],
+    "visual_design_preference": "c",
+    "scope": "用户观看当前三套完整样稿后的评价；三套均认可，C目前视觉与设计感最强",
+    "overall_final_selection": null
+  }
+}

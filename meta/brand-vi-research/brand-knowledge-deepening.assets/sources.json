@@ -1,0 +1,72 @@
+{
+  "retrieved": "2026-10-16",
+  "kind": "primary_source_web_reading",
+  "sources": [
+    {
+      "name": "Design Council",
+      "url": "https://www.designcouncil.org.uk/resources/framework-for-innovation/",
+      "adoption": "问题与解法分别展开，保留往返",
+      "destination": "aesthetics/brand-capabilities/research-strategy.md"
+    },
+    {
+      "name": "GOV.UK research analysis",
+      "url": "https://www.gov.uk/service-manual/user-research/analyse-a-research-session",
+      "adoption": "观察、发现与后续行动分开",
+      "destination": "aesthetics/brand-capabilities/research-strategy.md"
+    },
+    {
+      "name": "GOV.UK prototypes",
+      "url": "https://www.gov.uk/service-manual/design/making-prototypes",
+      "adoption": "原型精细度适合当前问题",
+      "destination": "aesthetics/brand-capabilities/evaluation-selection.md"
+    },
+    {
+      "name": "Glyphs Sketching",
+      "url": "https://glyphsapp.com/learn/sketching",
+      "adoption": "具体字形中的光学补偿",
+      "destination": "aesthetics/brand-capabilities/logo-wordmark-craft.md"
+    },
+    {
+      "name": "Glyphs Spacing",
+      "url": "https://glyphsapp.com/learn/spacing",
+      "adoption": "预期尺寸下的空白与节奏",
+      "destination": "aesthetics/brand-capabilities/logo-wordmark-craft.md"
+    },
+    {
+      "name": "UC Berkeley Signature system",
+      "url": "https://brand.berkeley.edu/visual-identity/signature-system/",
+      "adoption": "单位与大学的关系进入组合",
+      "destination": "aesthetics/brand-architecture.md"
+    },
+    {
+      "name": "UC Berkeley Creative platform",
+      "url": "https://brand.berkeley.edu/strategy/creative-platform-messaging/",
+      "adoption": "定位转译与故事选择相接",
+      "destination": "aesthetics/brand-verbal-identity.md"
+    },
+    {
+      "name": "Mailchimp Voice and Tone",
+      "url": "https://styleguide.mailchimp.com/voice-and-tone/",
+      "adoption": "稳定声音与情境语气分工",
+      "destination": "aesthetics/brand-verbal-identity.md"
+    },
+    {
+      "name": "Adobe Proofing colors",
+      "url": "https://helpx.adobe.com/photoshop/using/proofing-colors.html",
+      "adoption": "模拟受描述文件和观看环境影响",
+      "destination": "aesthetics/brand-capabilities/production-handoff.md"
+    },
+    {
+      "name": "W3C Contrast Minimum",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html",
+      "adoption": "文本对比按对象与条件检查",
+      "destination": "aesthetics/brand-capabilities/production-handoff.md"
+    }
+  ],
+  "use_scope": "机构规定与工具教程提供局部参照；品牌方法、例子和教学比较为本项目综合",
+  "not_claimed": [
+    "重新读完飞书或手册全库",
+    "新增访谈或受众结果",
+    "新agent执行或迁移验证"
+  ]
+}

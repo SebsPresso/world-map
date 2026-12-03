@@ -1,0 +1,53 @@
+---
+title: 品牌推导能力补充计划
+type: overview
+layer: aesthetics
+group: aesthetics
+status: draft
+source: 本项目品牌能力盘点 灵感地图本轮转化与待补计划
+last_updated: 2026-10-15
+related:
+  - /aesthetics/03-applications/brand-vi
+  - /meta/aesthetics-research/open-questions
+---
+
+# 品牌推导能力补充计划
+
+按当前未知选择品牌专项方法，让简报、概念、作品、规格与实际使用形成可回查的依赖。
+
+八项能力均已有方法正文，案例支撑的环节与待完成的实践各有范围。新增材料的实质贡献是把研究输入、条件分支、文件选择、规格与变更写得更具体；方法有效性继续由自己的项目取得。[案例采纳记录](/meta/brand-vi-research/capability-integration)保存来源及本轮订正。
+
+## 从当前产物选择下一项工作
+
+| 能力 | 何时调用 | 要交给下一步的东西 | 主要待补 |
+|---|---|---|---|
+| [研究与战略](./research-strategy) | 只有品牌介绍、感受词或分散资料 | 有来源的解释、重点、简报与关键未知 | 真实研究及其改变设计的记录 |
+| [策略到概念](./strategy-to-concept) | 任务已明确，创意还缺实质差别 | 命题、机制、取舍与联合稿 | 品牌专属性与实际取舍 |
+| [标志与字标精修](./logo-wordmark-craft) | 核心关系需要形成可用标识 | 构造与精修、版本、带对象的尺度约束 | 原创草图到定稿及输出 |
+| [系统与跨题材迁移](./system-transfer) | 新语言、成员、工具或品牌进入 | 保留与改写、真实输入稿及失效 | 跨品牌迁移与多媒介实践 |
+| [评价与选优](./evaluation-selection) | 候选需要比较或已有反馈 | 分项所得、选择理由、范围与下一动作 | 独立比较及相应效果 |
+| [生产与资产交付](./production-handoff) | 需要输出、制作或交接 | 实际资产、规格、参照与确认记录 | 样件和接手制作 |
+| [agent执行接口](./agent-execution) | 当前决定要交给下一次执行 | 实际资源、方法、产物、未决和回返 | 新agent接续与工具运行 |
+| [贯通验证](./end-to-end-validation) | 要判断约定工作链完成到哪里 | 上游实际使用、改写、分项结论与责任 | 同一真实项目的范围内运行 |
+
+这些能力按依赖往返。生产条件可能要求改资产，新事实可能要求改命题，样稿也可以反向提出研究问题。[VI六模块](/aesthetics/brand-vi-framework)检查工作范围，[认知六节点](/aesthetics/00-structures/)帮助定位正在解决的认识问题。
+
+## 方法与案例怎样接入
+
+[八项概念与比较方法](./agent-execution#从概念方法接到选择记录)沿用原ID，并补齐方法版本、接续和异常返回约定。[能力与判据调用关系](/meta/brand-vi-research/capability-wiring)给出适用位置，判据定义与当前限制只在原判据页维护。
+
+从案例取得一种可试方法，从自己的制作取得本次所得；单个案例足以提出候选，案例的规定不能自动成为当前品牌的阈值。知识有所补充、一次工作完成与效果得到支持分别登记。
+
+## 怎样接续补充
+
+优先围绕真实品牌问题补研究与战略、概念取舍、方案评价和agent执行接口。标志精修、迁移及生产交付由项目中的具体困难展开，完整项目验证贯穿各项。
+
+前一轮[占位索引原稿](/meta/aesthetics-research/mindmap-brand-capabilities#修订前文件与阅读索引)保留待补范围；建立占位与取得方法分别登记。
+
+每次补充留下实际依据、操作与产物、所得及失效范围，并回写相关专题和武器库。最小接续记录使用[执行接口](./agent-execution#从一次调用接到下一次使用)，阶段完成由[贯通方法](./end-to-end-validation)按范围判断。
+
+## 相关链接
+
+- [品牌VI设计工作台](/aesthetics/03-applications/brand-vi)
+- [品牌VI六模块](/aesthetics/brand-vi-framework)
+- [问题与证据台账](/meta/aesthetics-research/open-questions)

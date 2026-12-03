@@ -1,0 +1,113 @@
+---
+title: World Map
+type: overview
+layer: meta
+group: home
+status: mature
+last_updated: 2026-10-13
+layout: home
+pageClass: world-map-home
+related:
+  - /worldview/
+  - /aesthetics/
+  - /thought/
+  - /engineering/
+
+worldMapHero:
+  eyebrow: 感知 / 追问 / 实践
+  title:
+    - 建立自己的
+    - 理解。
+  description:
+    - 以世界观为基石，沿美学、思想与工程，
+    - 把知识逐渐组织成自己的体系。
+  action:
+    text: 从基石开始
+    link: /worldview/
+  routes:
+    - text: 美学
+      detail: 感知与判断
+      link: /aesthetics/
+    - text: 思想
+      detail: 追问与论证
+      link: /thought/
+    - text: 工程
+      detail: 实践与演化
+      link: /engineering/
+
+features:
+  - title: 🧭 基石 · 世界观骨架
+    details: 5 种此在的存在样式：涌现视域、涌现作为、涌现之时、照面、隐匿。凌驾于三入口之上，先建模型再谈一切。
+    link: /worldview/
+    linkText: 进入基石
+  - title: 🎨 美学
+    details: 怎么感知、怎么判断"好"。从肌理、明暗结构与色彩关系切入，以形式分析和作品资料支持观察、评价与创作。
+    link: /aesthetics/
+    linkText: 进入美学
+  - title: 💭 思想
+    details: 怎么追问、怎么论证。哲学源典精读（海德格尔/Kant/老子/…）+ 骨架是怎么来的。
+    link: /thought/
+    linkText: 进入思想
+  - title: 🛠️ 工程
+    details: 怎么具体做。工程实践骨架 + 建模/设计/实现/运营/演化五阶段 + 协作 + 业务主题 + 实践指引。
+    link: /engineering/
+    linkText: 进入工程
+---
+
+## 关于这个 Wiki
+
+这不是读书笔记合集，也不是另一本教科书。
+
+这是一个**蒸馏器**——把名家方法论（海德格尔、老子、钱学森《论系统工程》、INCOSE、IDDD、…）拆成零件，重新组装成一套**面向自己的知识体系**。
+
+### 三层结构：基石 - 入口 - 层次
+
+```
+基石（1 个，凌驾于一切之上）
+  世界观骨架（worldview/）：涌现视域 / 涌现作为 / 涌现之时 / 照面 / 隐匿
+
+navbar 入口（3 个并列）
+  美学（aesthetics/）      —— 怎么感知、怎么判断"好"
+  思想（thought/）         —— 怎么追问、怎么论证
+  工程（engineering/ 等）  —— 怎么具体做
+
+sidebar 层次（工程入口下 9 组）
+  工程实践骨架 + 建模 · 设计 · 实现 · 运营 · 演化
+    + 工程协作 + 业务主题 + 实践指引
+```
+
+**基石不是第四个入口**：世界观骨架是成品结论，思想入口是"它怎么来的"过程——过程可追溯，成品可直接用。
+
+### 使用方法
+
+- **想理解世界**：从[基石 · 世界观骨架](/worldview/)开始，先建模型再谈一切。
+- **想审美判断**：从[明度与明暗结构](/aesthetics/value-tonal-structure)建立形式基础，再研究[色彩关系](/aesthetics/color-relations-perception)，结合[肌理与物质感知](/aesthetics/texture-material-perception)学习观察、评价与创作。
+- **想回到第一性原理**：进[思想](/thought/)，看源典精读与骨架演化。
+- **想具体做**：进[工程](/engineering/)，同一 sidebar 下 9 组按需取用。
+- **卡在某个具体问题**：在工程 sidebar 里找对应组（五阶段 / 协作 / 主题 / 指引）。
+- **想看源典**：思想入口的"源典精读"组，或各工程分组末尾的"源典"页。
+
+### 当前状态
+
+- ✅ 基石 · 世界观骨架（5 节点）
+- ✅ 美学入口三篇：[肌理与物质感知](/aesthetics/texture-material-perception)、[明度与明暗结构](/aesthetics/value-tonal-structure)、[色彩关系](/aesthetics/color-relations-perception)；审美经验、形式与意味、境界与意境 3 个方向待蒸馏
+- ✅ 思想入口（源典精读 4+2 + 骨架演化）
+- ✅ 工程入口（实践骨架 5 节点 + 五阶段 ~170 概念页 + 协作 8 篇 + 业务主题 11 篇 + 实践指引 IDDD/EDM）
+
+### 元规则
+
+world-map 不只是你的知识库，也是 AI Agent 的协作记忆。以下文档规定了骨架、文档、git 流程：
+
+- [AI 协作约定](/meta/ai-collaboration/) — AI 在这个项目里能做什么、必须问什么
+- [文档撰写约定](/meta/writing-style/) — 文档的物理形态规范
+- [git 流程规范](/meta/git-workflow/) — 分支策略、commit 粒度、message 格式
+- [骨架演进日志](/meta/evolution-log/) — 骨架本身的变更历史
+
+## 相关链接
+
+- [🧭 基石 · 世界观骨架](/worldview/)
+- [🎨 美学](/aesthetics/)
+- [💭 思想](/thought/)
+- [🛠️ 工程实践骨架](/engineering/)
+- [🎯 业务主题](/themes/)
+- [✍️ 写作范式](/meta/writing-style/)

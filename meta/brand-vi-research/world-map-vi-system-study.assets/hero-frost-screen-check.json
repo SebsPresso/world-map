@@ -1,0 +1,118 @@
+{
+  "cases": [
+    {
+      "width": 1440,
+      "overflow": false,
+      "outside_text": [],
+      "copy_nav_overlap": false,
+      "image_loaded": true,
+      "title_lines": [
+        1,
+        1
+      ],
+      "long": false,
+      "low_contrast_regions": [],
+      "minimum_sampled_ratio": 4.75
+    },
+    {
+      "width": 1440,
+      "overflow": false,
+      "outside_text": [],
+      "copy_nav_overlap": false,
+      "image_loaded": true,
+      "title_lines": [
+        1,
+        1
+      ],
+      "long": true,
+      "low_contrast_regions": [],
+      "minimum_sampled_ratio": 4.75
+    },
+    {
+      "width": 736,
+      "overflow": false,
+      "outside_text": [],
+      "copy_nav_overlap": false,
+      "image_loaded": true,
+      "title_lines": [
+        1,
+        1
+      ],
+      "long": false,
+      "low_contrast_regions": [],
+      "minimum_sampled_ratio": 4.91
+    },
+    {
+      "width": 736,
+      "overflow": false,
+      "outside_text": [],
+      "copy_nav_overlap": false,
+      "image_loaded": true,
+      "title_lines": [
+        1,
+        1
+      ],
+      "long": true,
+      "low_contrast_regions": [],
+      "minimum_sampled_ratio": 4.91
+    },
+    {
+      "width": 390,
+      "overflow": false,
+      "outside_text": [],
+      "copy_nav_overlap": false,
+      "image_loaded": true,
+      "title_lines": [
+        1,
+        1
+      ],
+      "long": false,
+      "low_contrast_regions": [],
+      "minimum_sampled_ratio": 5.59
+    },
+    {
+      "width": 390,
+      "overflow": false,
+      "outside_text": [],
+      "copy_nav_overlap": false,
+      "image_loaded": true,
+      "title_lines": [
+        1,
+        1
+      ],
+      "long": true,
+      "low_contrast_regions": [],
+      "minimum_sampled_ratio": 5.59
+    },
+    {
+      "width": 320,
+      "overflow": false,
+      "outside_text": [],
+      "copy_nav_overlap": false,
+      "image_loaded": true,
+      "title_lines": [
+        1,
+        1
+      ],
+      "long": false,
+      "low_contrast_regions": [],
+      "minimum_sampled_ratio": 6.11
+    },
+    {
+      "width": 320,
+      "overflow": false,
+      "outside_text": [],
+      "copy_nav_overlap": false,
+      "image_loaded": true,
+      "title_lines": [
+        1,
+        1
+      ],
+      "long": true,
+      "low_contrast_regions": [],
+      "minimum_sampled_ratio": 6.11
+    }
+  ],
+  "page_errors": [],
+  "contrast_method": "Approximate: background sampled under text range rectangles; does not measure actual glyph outlines or antialiasing."
+}

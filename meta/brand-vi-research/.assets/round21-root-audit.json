@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "date": "2026-10-12",
+  "local_sources": [
+    {
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 562】Ericsson爱立信视觉VI手册.pdf",
+      "local_absolute_path": "/Users/lisonghao/Downloads/【刘sir】1000+品牌手册阅览室/1.【总包】1000+品牌手册合集/【手册VI 562】Ericsson爱立信视觉VI手册.pdf",
+      "local_sha256": "9c67980e7789099d8c74219d85516ebae8ce1ffec66b84d4dbe1ada04f45ec60",
+      "total_pages": 77,
+      "catalog_id": "VI 562",
+      "visually_checked_pages": {
+        "individually_opened_pages": [
+          31,
+          35
+        ]
+      },
+      "inspection_method": "根代理实际打开独立复核代理的完整2000px长边原页缓存，确认五项措辞修订。",
+      "report": "meta/brand-vi-research/round21-audit.md",
+      "role": "independent_root_review"
+    },
+    {
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 907】凯迪拉克品牌平面应用规范.pdf",
+      "local_absolute_path": "/Users/lisonghao/Downloads/【刘sir】1000+品牌手册阅览室/1.【总包】1000+品牌手册合集/【手册VI 907】凯迪拉克品牌平面应用规范.pdf",
+      "local_sha256": "dc246d04ccaf538a35a9b83cb50414aa6e4a295fc22464c398813dd304471c58",
+      "total_pages": 50,
+      "catalog_id": "VI 907",
+      "visually_checked_pages": {
+        "individually_opened_pages": [
+          14
+        ]
+      },
+      "inspection_method": "根代理实际打开独立复核代理的完整2000px长边原页缓存，确认五项措辞修订。",
+      "report": "meta/brand-vi-research/round21-audit.md",
+      "role": "independent_root_review"
+    },
+    {
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 525】TESCO_VI手册.pdf",
+      "local_absolute_path": "/Users/lisonghao/Downloads/【刘sir】1000+品牌手册阅览室/1.【总包】1000+品牌手册合集/【手册VI 525】TESCO_VI手册.pdf",
+      "local_sha256": "171de0d95c33567b8c7f6985ba1e0d9a9df3032240792639b6c281665f11228a",
+      "total_pages": 71,
+      "catalog_id": "VI 525",
+      "visually_checked_pages": {
+        "individually_opened_pages": [
+          22
+        ]
+      },
+      "inspection_method": "根代理实际打开独立复核代理的完整2000px长边原页缓存，确认五项措辞修订。",
+      "report": "meta/brand-vi-research/round21-audit.md",
+      "role": "independent_root_review"
+    },
+    {
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 822】腾讯优图YouTuLab_Brandbook.pdf",
+      "local_absolute_path": "/Users/lisonghao/Downloads/【刘sir】1000+品牌手册阅览室/1.【总包】1000+品牌手册合集/【手册VI 822】腾讯优图YouTuLab_Brandbook.pdf",
+      "local_sha256": "db6cd11b517d1a2fbe8555b6a2a7cb8b9b86856da26c902b32bde2ca5a5fd1fb",
+      "total_pages": 41,
+      "catalog_id": "VI 822",
+      "visually_checked_pages": {
+        "individually_opened_pages": [
+          24
+        ]
+      },
+      "inspection_method": "根代理实际打开独立复核代理的完整2000px长边原页缓存，确认五项措辞修订。",
+      "report": "meta/brand-vi-research/round21-audit.md",
+      "role": "independent_root_review"
+    }
+  ],
+  "total_independently_opened_pages": 5
+}

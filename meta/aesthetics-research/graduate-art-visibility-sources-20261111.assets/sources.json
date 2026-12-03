@@ -1,0 +1,426 @@
+{
+  "scope": "第十七批新增一篇；孙成岩同作者三作补读不增篇数，郭牧瑟保留候选。",
+  "new_cases": 1,
+  "cumulative_cases": 61,
+  "cumulative_institutions": 35,
+  "source_count": 24,
+  "images_visually_reviewed_this_batch": 17,
+  "visual_scope": "Ruth八项网页图，以缩略图为主且装置52另看大图；国美六张原图；郭牧瑟三张官方图。",
+  "video_sampled_frames": 0,
+  "audio_listened": false,
+  "archive_year_distribution": {
+    "2022": 9,
+    "2023": 10,
+    "2024": 17,
+    "2025": 15,
+    "2026": 6
+  },
+  "unknown_graduation_years": 4,
+  "process_depth": "新例D3限作者造形取向与媒介安排；无可比迭代D4。国美同系列比较不作实验对照；郭牧瑟论文未读。",
+  "sources": [
+    {
+      "id": "R01",
+      "case": "blankets-and-bodies",
+      "url": "https://www.ruthprowse.co.za/pages/graduate-show-2023",
+      "read": "official_body",
+      "supports": [
+        "2023毕业展",
+        "名单包含作者",
+        "8个作品集条目"
+      ],
+      "limits": [
+        "个人奖项",
+        "优秀毕业生排名"
+      ],
+      "quote": "",
+      "quote_words": 0,
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "R02",
+      "case": "blankets-and-bodies",
+      "url": "https://www.ruthprowse.co.za/collections/mbutho-dlambulo",
+      "read": "official_body",
+      "supports": [
+        "毛毯与身份主题",
+        "油画与混合媒介自述",
+        "笔触界定与不界定的作者解释"
+      ],
+      "limits": [
+        "文化用途为作者自述，未作独立民族志核验"
+      ],
+      "quote": "",
+      "quote_words": 0,
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "R03",
+      "case": "blankets-and-bodies",
+      "url": "https://www.ruthprowse.co.za/collections/mbutho-dlambulo/products/copy-of-fine-art-52",
+      "read": "official_metadata_and_collection_thumbnail; installation 52 additionally enlarged",
+      "medium": "Installation",
+      "image_viewed": true,
+      "observation": "梁架展场、垂悬浅色条纹毛毯、旁侧画作",
+      "limits": "缩略图为主；无尺寸、微观笔触、过程或受众记录。原图URL不作公开热链。",
+      "quote": "",
+      "quote_words": 0,
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "R04",
+      "case": "blankets-and-bodies",
+      "url": "https://www.ruthprowse.co.za/collections/mbutho-dlambulo/products/copy-of-fine-art-51",
+      "read": "official_metadata_and_collection_thumbnail; installation 52 additionally enlarged",
+      "medium": "Installation",
+      "image_viewed": true,
+      "observation": "前方横向弯曲彩条毛毯与左侧浅色悬布",
+      "limits": "缩略图为主；无尺寸、微观笔触、过程或受众记录。原图URL不作公开热链。",
+      "quote": "",
+      "quote_words": 0,
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "R05",
+      "case": "blankets-and-bodies",
+      "url": "https://www.ruthprowse.co.za/collections/mbutho-dlambulo/products/copy-of-fine-art-50",
+      "read": "official_metadata_and_collection_thumbnail; installation 52 additionally enlarged",
+      "medium": "Mixed Media on Masonite Board",
+      "image_viewed": true,
+      "observation": "沙发中坐姿人物及条纹覆裹物",
+      "limits": "缩略图为主；无尺寸、微观笔触、过程或受众记录。原图URL不作公开热链。",
+      "quote": "",
+      "quote_words": 0,
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "R06",
+      "case": "blankets-and-bodies",
+      "url": "https://www.ruthprowse.co.za/collections/mbutho-dlambulo/products/copy-of-fine-art-49",
+      "read": "official_metadata_and_collection_thumbnail; installation 52 additionally enlarged",
+      "medium": "Mixed Media on Masonite Board",
+      "image_viewed": true,
+      "observation": "蓝黄覆裹形体、浅褐地面、深色背景",
+      "limits": "缩略图为主；无尺寸、微观笔触、过程或受众记录。原图URL不作公开热链。",
+      "quote": "",
+      "quote_words": 0,
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "R07",
+      "case": "blankets-and-bodies",
+      "url": "https://www.ruthprowse.co.za/collections/mbutho-dlambulo/products/copy-of-fine-art-48",
+      "read": "official_metadata_and_collection_thumbnail; installation 52 additionally enlarged",
+      "medium": "Mixed Media on Masonite Board",
+      "image_viewed": true,
+      "observation": "横向弯曲蓝色条纹形体、红褐背景",
+      "limits": "缩略图为主；无尺寸、微观笔触、过程或受众记录。原图URL不作公开热链。",
+      "quote": "",
+      "quote_words": 0,
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "R08",
+      "case": "blankets-and-bodies",
+      "url": "https://www.ruthprowse.co.za/collections/mbutho-dlambulo/products/copy-of-fine-art-47",
+      "read": "official_metadata_and_collection_thumbnail; installation 52 additionally enlarged",
+      "medium": "Mixed Media on Masonite Board",
+      "image_viewed": true,
+      "observation": "白色深色条纹长形团块、蓝绿地面",
+      "limits": "缩略图为主；无尺寸、微观笔触、过程或受众记录。原图URL不作公开热链。",
+      "quote": "",
+      "quote_words": 0,
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "R09",
+      "case": "blankets-and-bodies",
+      "url": "https://www.ruthprowse.co.za/collections/mbutho-dlambulo/products/copy-of-fine-art-46",
+      "read": "official_metadata_and_collection_thumbnail; installation 52 additionally enlarged",
+      "medium": "Mixed Media on Masonite Board",
+      "image_viewed": true,
+      "observation": "浅色锥形覆裹体、红色局部、地面小植物",
+      "limits": "缩略图为主；无尺寸、微观笔触、过程或受众记录。原图URL不作公开热链。",
+      "quote": "",
+      "quote_words": 0,
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "R10",
+      "case": "blankets-and-bodies",
+      "url": "https://www.ruthprowse.co.za/collections/mbutho-dlambulo/products/copy-of-fine-art-42",
+      "read": "official_metadata_and_collection_thumbnail; installation 52 additionally enlarged",
+      "medium": "Mixed Media on Masonite Board",
+      "image_viewed": true,
+      "observation": "蓝黑白竖向聚合形体、褐色笔迹、边缘分离色块",
+      "limits": "缩略图为主；无尺寸、微观笔触、过程或受众记录。原图URL不作公开热链。",
+      "quote": "",
+      "quote_words": 0,
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "A01",
+      "case": "treasured-attic",
+      "url": "https://fiberartnow.caa.edu.cn/info/1003/1004.htm",
+      "read": "official_body_94_165_and_html_images",
+      "supports": {
+        "year": 2024,
+        "exhibition": "硕士研究生毕业作品展",
+        "award_scope": "三件各标金奖；未独立核评审文件",
+        "attic": {
+          "dimensions_cm": [
+            400,
+            300,
+            360
+          ],
+          "materials": "糖、混凝土、钢筋等"
+        },
+        "palm": {
+          "dimensions_cm": [
+            118,
+            154
+          ],
+          "materials": "缝纫线、金属线、金银线"
+        },
+        "amber": {
+          "dimensions": "32×42×10.5cm×3，27×32×10.5cm×2",
+          "materials": "综合材料"
+        }
+      },
+      "limits": "同源校方释意，未另核评审或作者访谈",
+      "quote": "",
+      "quote_words": 0,
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "A02",
+      "case": "treasured-attic",
+      "url": "https://fiberartnow.caa.edu.cn/virtual_attach_file.vsb?afc=xLNnJ2UNnVL7Mkn0zTfM46RLN7YM8CaaM7UiU4UZnzAfL7U0gihFp2hmCIa0nkhVLYyin1y8U46kMR-4UlLiUlWkUmCZnzT2LmGYL46RUmfFoz-sLmlaU4fFM4QVLSb/v2rjo4OeosAs_5L0qIbtpYyPLRG4g47aLRUJqdPnx&oid=2143313363&tid=1003&nid=1004&e=.jpeg",
+      "read": "image_pixels",
+      "image_viewed": true,
+      "image_index": 11,
+      "observation": "展场：中央柱状构件、左框幅、右五件框盒；支持此次共展，不证明必要共展。",
+      "limits": "静态网页复制图，不代动态、原物或工序",
+      "quote": "",
+      "quote_words": 0,
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "A03",
+      "case": "treasured-attic",
+      "url": "https://fiberartnow.caa.edu.cn/virtual_attach_file.vsb?afc=xnlMJVUl7aLRNsM0mUsnlVRMmTRLmra2L4CPMmWRLzn7MmN0gihFp2hmCIa0LkyYMYy8M1hfolC8Lmf7M7UbozU4oRnRol-iL7WkM7-4MmVFUNUbMRvPnRfFMzT7UYb/v2rjo4OeosAs_5L0qIbtpYyPLRG4g47aLRUJqdPnx&oid=2143313363&tid=1003&nid=1004&e=.jpeg",
+      "read": "image_pixels",
+      "image_viewed": true,
+      "image_index": 13,
+      "observation": "金色弯杆上黑鸟形体；橙色球形与透明垂挂形态；不能由静照确认滴落。",
+      "limits": "静态网页复制图，不代动态、原物或工序",
+      "quote": "",
+      "quote_words": 0,
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "A04",
+      "case": "treasured-attic",
+      "url": "https://fiberartnow.caa.edu.cn/virtual_attach_file.vsb?afc=xMR9JYLlnVUm9DM0lVfL4f2ozTVL49a4n7UZnNMfMRl4nlC0gihFp2hmCIa0nkyYoShVUSy4L8-8nllPn7rfoRV2oRn2ozNbLlLYnRffLmQFnlUDMzQ2LNQFLzlPLRlJqjfTQ4Oeo4xZ6sT4gDTJQty0LzGaLYyPLRG8gtA8pUPcc&oid=2143313363&tid=1003&nid=1004&e=.jpeg",
+      "read": "image_pixels",
+      "image_viewed": true,
+      "image_index": 16,
+      "observation": "银灰密集纹理表面、对置黑桃样轮廓、深色外框；工艺背衬未知。",
+      "limits": "静态网页复制图，不代动态、原物或工序",
+      "quote": "",
+      "quote_words": 0,
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "A05",
+      "case": "treasured-attic",
+      "url": "https://fiberartnow.caa.edu.cn/virtual_attach_file.vsb?afc=xMm6J2Mm9DUmW2n0RLPL7C4nRrRMm-aDozNPnRNsMRCZLml0gihFp2hmCIa0LYyiLYy4M1yPUlQRnzMkMz78UmQfnR7sLz-ZMRUPLNLDMRrFolLPUlLZUlMFL4CiMSb/v2rjo4OeosAs_5L0qIbtpYyPLRG4g47aLRUJqdPnx&oid=2143313363&tid=1003&nid=1004&e=.jpeg",
+      "read": "image_pixels",
+      "image_viewed": true,
+      "image_index": 17,
+      "observation": "五件框盒横列，前三大后二小，亮底与向下细线；照明技术未核。",
+      "limits": "静态网页复制图，不代动态、原物或工序",
+      "quote": "",
+      "quote_words": 0,
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "A06",
+      "case": "treasured-attic",
+      "url": "https://fiberartnow.caa.edu.cn/virtual_attach_file.vsb?afc=xn7-JZLzNbLzl4n0mVVUmCYM4NboRraVL7VRLlC8M4-aL870gihFp2hmCIa0UYybUYyDnkhRMzWkLl-DU4f7nNQfMNWRUz6fnmQ2U4AknzQFMzCYoRGZLRTFnR6kM1b/v2rjo4OeosAs_5L0qIbtpYyPLRG4g47aLRUJqdPnx&oid=2143313363&tid=1003&nid=1004&e=.jpeg",
+      "read": "image_pixels",
+      "image_viewed": true,
+      "image_index": 19,
+      "observation": "透明深框内羽毛、线圈、薄片与弯曲半透明橙褐片，物件间有空隙；未证统一介质包埋。",
+      "limits": "静态网页复制图，不代动态、原物或工序",
+      "quote": "",
+      "quote_words": 0,
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "A07",
+      "case": "treasured-attic",
+      "url": "https://fiberartnow.caa.edu.cn/virtual_attach_file.vsb?afc=xMlrJkMzM2LmfRL08L8U4CDUmV7M4-a4Uzl4U49aUzf7UzL0gihFp2hmCIa0nSyDUShfn1hknR7iMmUinRNZLRLsUzvaL7-PUmfknN-io7QFnmC4ozLaUNWFLzVVMl-JqjfTQ4Oeo4xZ6sT4gDTJQty0LzGaLYyPLRG8gtA8pUPcc&oid=2143313363&tid=1003&nid=1004&e=.jpeg",
+      "read": "image_pixels",
+      "image_viewed": true,
+      "image_index": 23,
+      "observation": "蕾丝样黑色花纹遮盖橙红半透明形体，线头外露；材料来历未核。",
+      "limits": "静态网页复制图，不代动态、原物或工序",
+      "quote": "",
+      "quote_words": 0,
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "M01",
+      "case": "the-drawn-museum-candidate",
+      "url": "https://konstfack2026.se/en/master-en/ma-cg/mu-se-kuo/",
+      "read": "text and image captions",
+      "supports": [
+        "graduate identity",
+        "exhibition title",
+        "subwork titles",
+        "author interpretation"
+      ],
+      "limits": [
+        "specific production processes",
+        "iteration",
+        "work award"
+      ],
+      "redirect_target": null,
+      "quote": "",
+      "quote_words": 0,
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "M02",
+      "case": "the-drawn-museum-candidate",
+      "url": "https://www.musekuo.com/cv",
+      "read": "full extracted text",
+      "supports": [
+        "self-reported MFA graduation",
+        "programme dates",
+        "thesis citation and link"
+      ],
+      "limits": [
+        ""
+      ],
+      "redirect_target": null,
+      "quote": "",
+      "quote_words": 0,
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "M03",
+      "case": "the-drawn-museum-candidate",
+      "url": "https://www.musekuo.com/i-build-a-museum-for-my-grandmother",
+      "read": "returned portfolio overview, not dedicated expanded project",
+      "supports": [
+        "2026 project title",
+        "series ceramics/vinyl sticker/stage tape material list"
+      ],
+      "limits": [
+        "each object material allocation",
+        "detailed process"
+      ],
+      "redirect_target": null,
+      "quote": "",
+      "quote_words": 0,
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "M04",
+      "case": "the-drawn-museum-candidate",
+      "url": "https://urn.kb.se/resolve?urn=urn%3Anbn%3Ase%3Akonstfack%3Adiva-10779",
+      "read": false,
+      "supports": [],
+      "limits": [
+        "Anubis anti-automation challenge; no bypass attempted"
+      ],
+      "redirect_target": "https://konstfack.diva-portal.org/smash/record.jsf?pid=diva2:2066423",
+      "quote": "",
+      "quote_words": 0,
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "M05",
+      "case": "the-drawn-museum-candidate",
+      "url": "https://konstfack2026.se/wp-content/uploads/ma_cg_mu-se_kuo_01.jpg",
+      "read": "image_pixels",
+      "image_viewed": true,
+      "caption": "Folded August 15",
+      "observation": "Origami-crane-like pale sculptural form bearing black newspaper-style typography, transparent supports, floor white lines",
+      "limits": "没有工艺、逐件材料配对或迭代证据",
+      "quote": "",
+      "quote_words": 0,
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "M06",
+      "case": "the-drawn-museum-candidate",
+      "url": "https://konstfack2026.se/wp-content/uploads/ma_cg_mu-se_kuo_02.jpg",
+      "read": "image_pixels",
+      "image_viewed": true,
+      "caption": "Momotaro’s Hacienda",
+      "observation": "Wheelbarrow with peach-like forms, nearby marked box and scattered peach-like forms",
+      "limits": "没有工艺、逐件材料配对或迭代证据",
+      "quote": "",
+      "quote_words": 0,
+      "checked_date": "2026-11-11"
+    },
+    {
+      "id": "M07",
+      "case": "the-drawn-museum-candidate",
+      "url": "https://konstfack2026.se/wp-content/uploads/ma_cg_mu-se_kuo_03.jpg",
+      "read": "image_pixels",
+      "image_viewed": true,
+      "caption": "Momotaro’s Hacienda",
+      "observation": "Peach-like textured forms with pastel gradients and commodity-style stickers",
+      "limits": "没有工艺、逐件材料配对或迭代证据",
+      "quote": "",
+      "quote_words": 0,
+      "checked_date": "2026-11-11"
+    }
+  ],
+  "excluded_image_candidates": [
+    {
+      "image_index": 10,
+      "read": false,
+      "reason": "本轮未取得可读像素，不计检视；首次src或附件返回错误"
+    },
+    {
+      "image_index": 12,
+      "read": false,
+      "reason": "本轮未取得可读像素，不计检视；首次src或附件返回错误"
+    },
+    {
+      "image_index": 14,
+      "read": false,
+      "reason": "本轮未取得可读像素，不计检视；首次src或附件返回错误"
+    },
+    {
+      "image_index": 15,
+      "read": false,
+      "reason": "本轮未取得可读像素，不计检视；首次src或附件返回错误"
+    },
+    {
+      "image_index": 18,
+      "read": false,
+      "reason": "本轮未取得可读像素，不计检视；首次src或附件返回错误"
+    },
+    {
+      "image_index": 20,
+      "read": false,
+      "reason": "本轮未取得可读像素，不计检视；首次src或附件返回错误"
+    },
+    {
+      "image_index": 21,
+      "read": false,
+      "reason": "本轮未取得可读像素，不计检视；首次src或附件返回错误"
+    },
+    {
+      "image_index": 22,
+      "read": false,
+      "reason": "本轮未取得可读像素，不计检视；首次src或附件返回错误"
+    }
+  ],
+  "copyright": "不复制作品图、论文或网页全文入仓库。Ruth明确要求图像再使用获许可，本账仅链接单件网页。无正文直接引文。"
+}

@@ -1,0 +1,16 @@
+{
+  "source_url": "https://www.moma.org/momaorg/shared/pdfs/docs/learn/Make-Art-With-MoMA/2024%20Make%20Art%20with%20MoMA-%20Lygia%20Clark_s%20Sundial.pdf",
+  "source_sha256": "03acfb42995821b5f1b5406e6378abe8033d4539587d8de1fe93d5dfc48a7096",
+  "physical_page": 1,
+  "crop_at_180dpi": [
+    85,
+    596,
+    1365,
+    1040
+  ],
+  "render_dpi": 180,
+  "asset": "clark-sundial.png",
+  "asset_sha256": "f6b5d45c770119a68577d4935b32d7d6474b3608f1bd33d3809b924208132b7f",
+  "checked_at": "2026-10-14",
+  "scope": "MoMA教学材料三页已对读；图片仅截取第一页作品区域，原文与作品身份通过源链接回查；本地不发布原PDF"
+}

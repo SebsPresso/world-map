@@ -1,0 +1,561 @@
+{
+  "states": 24,
+  "passed": true,
+  "errors": [],
+  "failed": [],
+  "records": [
+    {
+      "theme": "light",
+      "width": 736,
+      "notes": false,
+      "open": false,
+      "escaped": [],
+      "textEscapes": [],
+      "scrollOverflow": false,
+      "imageLoads": [
+        true,
+        true
+      ],
+      "fieldCount": 5,
+      "annotationRows": 7,
+      "notesHidden": true,
+      "sceneBounds": {
+        "width": 428.46875,
+        "height": 285.640625
+      },
+      "sourceStatus": true,
+      "planOpen": false,
+      "plan": "PLAN / P-01 · 拟定计划索引材料纸样待确定；来源、规格与制备方式待核实。操作拟观察表面、边缘与透光，安排比较条件。条件尺寸、照明、角度与制样方式待记录。观察尚无实际观察结果，真实样品与照片待补。未决怎样区分材料结构与观看条件的影响？"
+    },
+    {
+      "theme": "light",
+      "width": 736,
+      "notes": false,
+      "open": true,
+      "escaped": [],
+      "textEscapes": [],
+      "scrollOverflow": false,
+      "imageLoads": [
+        true,
+        true
+      ],
+      "fieldCount": 5,
+      "annotationRows": 7,
+      "notesHidden": true,
+      "sceneBounds": {
+        "width": 428.46875,
+        "height": 285.640625
+      },
+      "sourceStatus": true,
+      "planOpen": true,
+      "plan": "PLAN / P-01 · 拟定计划索引材料纸样待确定；来源、规格与制备方式待核实。操作拟观察表面、边缘与透光，安排比较条件。条件尺寸、照明、角度与制样方式待记录。观察尚无实际观察结果，真实样品与照片待补。未决怎样区分材料结构与观看条件的影响？"
+    },
+    {
+      "theme": "light",
+      "width": 736,
+      "notes": true,
+      "open": false,
+      "escaped": [],
+      "textEscapes": [],
+      "scrollOverflow": false,
+      "imageLoads": [
+        true,
+        true
+      ],
+      "fieldCount": 5,
+      "annotationRows": 7,
+      "notesHidden": false,
+      "sceneBounds": {
+        "width": 428.46875,
+        "height": 285.640625
+      },
+      "sourceStatus": true,
+      "planOpen": false,
+      "plan": "PLAN / P-01 · 拟定计划索引材料纸样待确定；来源、规格与制备方式待核实。操作拟观察表面、边缘与透光，安排比较条件。条件尺寸、照明、角度与制样方式待记录。观察尚无实际观察结果，真实样品与照片待补。未决怎样区分材料结构与观看条件的影响？"
+    },
+    {
+      "theme": "light",
+      "width": 736,
+      "notes": true,
+      "open": true,
+      "escaped": [],
+      "textEscapes": [],
+      "scrollOverflow": false,
+      "imageLoads": [
+        true,
+        true
+      ],
+      "fieldCount": 5,
+      "annotationRows": 7,
+      "notesHidden": false,
+      "sceneBounds": {
+        "width": 428.46875,
+        "height": 285.640625
+      },
+      "sourceStatus": true,
+      "planOpen": true,
+      "plan": "PLAN / P-01 · 拟定计划索引材料纸样待确定；来源、规格与制备方式待核实。操作拟观察表面、边缘与透光，安排比较条件。条件尺寸、照明、角度与制样方式待记录。观察尚无实际观察结果，真实样品与照片待补。未决怎样区分材料结构与观看条件的影响？"
+    },
+    {
+      "theme": "light",
+      "width": 460,
+      "notes": false,
+      "open": false,
+      "escaped": [],
+      "textEscapes": [],
+      "scrollOverflow": false,
+      "imageLoads": [
+        true,
+        true
+      ],
+      "fieldCount": 5,
+      "annotationRows": 7,
+      "notesHidden": true,
+      "sceneBounds": {
+        "width": 416,
+        "height": 277.328125
+      },
+      "sourceStatus": true,
+      "planOpen": false,
+      "plan": "PLAN / P-01 · 拟定计划索引材料纸样待确定；来源、规格与制备方式待核实。操作拟观察表面、边缘与透光，安排比较条件。条件尺寸、照明、角度与制样方式待记录。观察尚无实际观察结果，真实样品与照片待补。未决怎样区分材料结构与观看条件的影响？"
+    },
+    {
+      "theme": "light",
+      "width": 460,
+      "notes": false,
+      "open": true,
+      "escaped": [],
+      "textEscapes": [],
+      "scrollOverflow": false,
+      "imageLoads": [
+        true,
+        true
+      ],
+      "fieldCount": 5,
+      "annotationRows": 7,
+      "notesHidden": true,
+      "sceneBounds": {
+        "width": 416,
+        "height": 277.328125
+      },
+      "sourceStatus": true,
+      "planOpen": true,
+      "plan": "PLAN / P-01 · 拟定计划索引材料纸样待确定；来源、规格与制备方式待核实。操作拟观察表面、边缘与透光，安排比较条件。条件尺寸、照明、角度与制样方式待记录。观察尚无实际观察结果，真实样品与照片待补。未决怎样区分材料结构与观看条件的影响？"
+    },
+    {
+      "theme": "light",
+      "width": 460,
+      "notes": true,
+      "open": false,
+      "escaped": [],
+      "textEscapes": [],
+      "scrollOverflow": false,
+      "imageLoads": [
+        true,
+        true
+      ],
+      "fieldCount": 5,
+      "annotationRows": 7,
+      "notesHidden": false,
+      "sceneBounds": {
+        "width": 416,
+        "height": 277.328125
+      },
+      "sourceStatus": true,
+      "planOpen": false,
+      "plan": "PLAN / P-01 · 拟定计划索引材料纸样待确定；来源、规格与制备方式待核实。操作拟观察表面、边缘与透光，安排比较条件。条件尺寸、照明、角度与制样方式待记录。观察尚无实际观察结果，真实样品与照片待补。未决怎样区分材料结构与观看条件的影响？"
+    },
+    {
+      "theme": "light",
+      "width": 460,
+      "notes": true,
+      "open": true,
+      "escaped": [],
+      "textEscapes": [],
+      "scrollOverflow": false,
+      "imageLoads": [
+        true,
+        true
+      ],
+      "fieldCount": 5,
+      "annotationRows": 7,
+      "notesHidden": false,
+      "sceneBounds": {
+        "width": 416,
+        "height": 277.328125
+      },
+      "sourceStatus": true,
+      "planOpen": true,
+      "plan": "PLAN / P-01 · 拟定计划索引材料纸样待确定；来源、规格与制备方式待核实。操作拟观察表面、边缘与透光，安排比较条件。条件尺寸、照明、角度与制样方式待记录。观察尚无实际观察结果，真实样品与照片待补。未决怎样区分材料结构与观看条件的影响？"
+    },
+    {
+      "theme": "light",
+      "width": 320,
+      "notes": false,
+      "open": false,
+      "escaped": [],
+      "textEscapes": [],
+      "scrollOverflow": false,
+      "imageLoads": [
+        true,
+        true
+      ],
+      "fieldCount": 5,
+      "annotationRows": 7,
+      "notesHidden": true,
+      "sceneBounds": {
+        "width": 276,
+        "height": 184
+      },
+      "sourceStatus": true,
+      "planOpen": false,
+      "plan": "PLAN / P-01 · 拟定计划索引材料纸样待确定；来源、规格与制备方式待核实。操作拟观察表面、边缘与透光，安排比较条件。条件尺寸、照明、角度与制样方式待记录。观察尚无实际观察结果，真实样品与照片待补。未决怎样区分材料结构与观看条件的影响？"
+    },
+    {
+      "theme": "light",
+      "width": 320,
+      "notes": false,
+      "open": true,
+      "escaped": [],
+      "textEscapes": [],
+      "scrollOverflow": false,
+      "imageLoads": [
+        true,
+        true
+      ],
+      "fieldCount": 5,
+      "annotationRows": 7,
+      "notesHidden": true,
+      "sceneBounds": {
+        "width": 276,
+        "height": 184
+      },
+      "sourceStatus": true,
+      "planOpen": true,
+      "plan": "PLAN / P-01 · 拟定计划索引材料纸样待确定；来源、规格与制备方式待核实。操作拟观察表面、边缘与透光，安排比较条件。条件尺寸、照明、角度与制样方式待记录。观察尚无实际观察结果，真实样品与照片待补。未决怎样区分材料结构与观看条件的影响？"
+    },
+    {
+      "theme": "light",
+      "width": 320,
+      "notes": true,
+      "open": false,
+      "escaped": [],
+      "textEscapes": [],
+      "scrollOverflow": false,
+      "imageLoads": [
+        true,
+        true
+      ],
+      "fieldCount": 5,
+      "annotationRows": 7,
+      "notesHidden": false,
+      "sceneBounds": {
+        "width": 276,
+        "height": 184
+      },
+      "sourceStatus": true,
+      "planOpen": false,
+      "plan": "PLAN / P-01 · 拟定计划索引材料纸样待确定；来源、规格与制备方式待核实。操作拟观察表面、边缘与透光，安排比较条件。条件尺寸、照明、角度与制样方式待记录。观察尚无实际观察结果，真实样品与照片待补。未决怎样区分材料结构与观看条件的影响？"
+    },
+    {
+      "theme": "light",
+      "width": 320,
+      "notes": true,
+      "open": true,
+      "escaped": [],
+      "textEscapes": [],
+      "scrollOverflow": false,
+      "imageLoads": [
+        true,
+        true
+      ],
+      "fieldCount": 5,
+      "annotationRows": 7,
+      "notesHidden": false,
+      "sceneBounds": {
+        "width": 276,
+        "height": 184
+      },
+      "sourceStatus": true,
+      "planOpen": true,
+      "plan": "PLAN / P-01 · 拟定计划索引材料纸样待确定；来源、规格与制备方式待核实。操作拟观察表面、边缘与透光，安排比较条件。条件尺寸、照明、角度与制样方式待记录。观察尚无实际观察结果，真实样品与照片待补。未决怎样区分材料结构与观看条件的影响？"
+    },
+    {
+      "theme": "dark",
+      "width": 736,
+      "notes": false,
+      "open": false,
+      "escaped": [],
+      "textEscapes": [],
+      "scrollOverflow": false,
+      "imageLoads": [
+        true,
+        true
+      ],
+      "fieldCount": 5,
+      "annotationRows": 7,
+      "notesHidden": true,
+      "sceneBounds": {
+        "width": 428.46875,
+        "height": 285.640625
+      },
+      "sourceStatus": true,
+      "planOpen": false,
+      "plan": "PLAN / P-01 · 拟定计划索引材料纸样待确定；来源、规格与制备方式待核实。操作拟观察表面、边缘与透光，安排比较条件。条件尺寸、照明、角度与制样方式待记录。观察尚无实际观察结果，真实样品与照片待补。未决怎样区分材料结构与观看条件的影响？"
+    },
+    {
+      "theme": "dark",
+      "width": 736,
+      "notes": false,
+      "open": true,
+      "escaped": [],
+      "textEscapes": [],
+      "scrollOverflow": false,
+      "imageLoads": [
+        true,
+        true
+      ],
+      "fieldCount": 5,
+      "annotationRows": 7,
+      "notesHidden": true,
+      "sceneBounds": {
+        "width": 428.46875,
+        "height": 285.640625
+      },
+      "sourceStatus": true,
+      "planOpen": true,
+      "plan": "PLAN / P-01 · 拟定计划索引材料纸样待确定；来源、规格与制备方式待核实。操作拟观察表面、边缘与透光，安排比较条件。条件尺寸、照明、角度与制样方式待记录。观察尚无实际观察结果，真实样品与照片待补。未决怎样区分材料结构与观看条件的影响？"
+    },
+    {
+      "theme": "dark",
+      "width": 736,
+      "notes": true,
+      "open": false,
+      "escaped": [],
+      "textEscapes": [],
+      "scrollOverflow": false,
+      "imageLoads": [
+        true,
+        true
+      ],
+      "fieldCount": 5,
+      "annotationRows": 7,
+      "notesHidden": false,
+      "sceneBounds": {
+        "width": 428.46875,
+        "height": 285.640625
+      },
+      "sourceStatus": true,
+      "planOpen": false,
+      "plan": "PLAN / P-01 · 拟定计划索引材料纸样待确定；来源、规格与制备方式待核实。操作拟观察表面、边缘与透光，安排比较条件。条件尺寸、照明、角度与制样方式待记录。观察尚无实际观察结果，真实样品与照片待补。未决怎样区分材料结构与观看条件的影响？"
+    },
+    {
+      "theme": "dark",
+      "width": 736,
+      "notes": true,
+      "open": true,
+      "escaped": [],
+      "textEscapes": [],
+      "scrollOverflow": false,
+      "imageLoads": [
+        true,
+        true
+      ],
+      "fieldCount": 5,
+      "annotationRows": 7,
+      "notesHidden": false,
+      "sceneBounds": {
+        "width": 428.46875,
+        "height": 285.640625
+      },
+      "sourceStatus": true,
+      "planOpen": true,
+      "plan": "PLAN / P-01 · 拟定计划索引材料纸样待确定；来源、规格与制备方式待核实。操作拟观察表面、边缘与透光，安排比较条件。条件尺寸、照明、角度与制样方式待记录。观察尚无实际观察结果，真实样品与照片待补。未决怎样区分材料结构与观看条件的影响？"
+    },
+    {
+      "theme": "dark",
+      "width": 460,
+      "notes": false,
+      "open": false,
+      "escaped": [],
+      "textEscapes": [],
+      "scrollOverflow": false,
+      "imageLoads": [
+        true,
+        true
+      ],
+      "fieldCount": 5,
+      "annotationRows": 7,
+      "notesHidden": true,
+      "sceneBounds": {
+        "width": 416,
+        "height": 277.328125
+      },
+      "sourceStatus": true,
+      "planOpen": false,
+      "plan": "PLAN / P-01 · 拟定计划索引材料纸样待确定；来源、规格与制备方式待核实。操作拟观察表面、边缘与透光，安排比较条件。条件尺寸、照明、角度与制样方式待记录。观察尚无实际观察结果，真实样品与照片待补。未决怎样区分材料结构与观看条件的影响？"
+    },
+    {
+      "theme": "dark",
+      "width": 460,
+      "notes": false,
+      "open": true,
+      "escaped": [],
+      "textEscapes": [],
+      "scrollOverflow": false,
+      "imageLoads": [
+        true,
+        true
+      ],
+      "fieldCount": 5,
+      "annotationRows": 7,
+      "notesHidden": true,
+      "sceneBounds": {
+        "width": 416,
+        "height": 277.328125
+      },
+      "sourceStatus": true,
+      "planOpen": true,
+      "plan": "PLAN / P-01 · 拟定计划索引材料纸样待确定；来源、规格与制备方式待核实。操作拟观察表面、边缘与透光，安排比较条件。条件尺寸、照明、角度与制样方式待记录。观察尚无实际观察结果，真实样品与照片待补。未决怎样区分材料结构与观看条件的影响？"
+    },
+    {
+      "theme": "dark",
+      "width": 460,
+      "notes": true,
+      "open": false,
+      "escaped": [],
+      "textEscapes": [],
+      "scrollOverflow": false,
+      "imageLoads": [
+        true,
+        true
+      ],
+      "fieldCount": 5,
+      "annotationRows": 7,
+      "notesHidden": false,
+      "sceneBounds": {
+        "width": 416,
+        "height": 277.328125
+      },
+      "sourceStatus": true,
+      "planOpen": false,
+      "plan": "PLAN / P-01 · 拟定计划索引材料纸样待确定；来源、规格与制备方式待核实。操作拟观察表面、边缘与透光，安排比较条件。条件尺寸、照明、角度与制样方式待记录。观察尚无实际观察结果，真实样品与照片待补。未决怎样区分材料结构与观看条件的影响？"
+    },
+    {
+      "theme": "dark",
+      "width": 460,
+      "notes": true,
+      "open": true,
+      "escaped": [],
+      "textEscapes": [],
+      "scrollOverflow": false,
+      "imageLoads": [
+        true,
+        true
+      ],
+      "fieldCount": 5,
+      "annotationRows": 7,
+      "notesHidden": false,
+      "sceneBounds": {
+        "width": 416,
+        "height": 277.328125
+      },
+      "sourceStatus": true,
+      "planOpen": true,
+      "plan": "PLAN / P-01 · 拟定计划索引材料纸样待确定；来源、规格与制备方式待核实。操作拟观察表面、边缘与透光，安排比较条件。条件尺寸、照明、角度与制样方式待记录。观察尚无实际观察结果，真实样品与照片待补。未决怎样区分材料结构与观看条件的影响？"
+    },
+    {
+      "theme": "dark",
+      "width": 320,
+      "notes": false,
+      "open": false,
+      "escaped": [],
+      "textEscapes": [],
+      "scrollOverflow": false,
+      "imageLoads": [
+        true,
+        true
+      ],
+      "fieldCount": 5,
+      "annotationRows": 7,
+      "notesHidden": true,
+      "sceneBounds": {
+        "width": 276,
+        "height": 184
+      },
+      "sourceStatus": true,
+      "planOpen": false,
+      "plan": "PLAN / P-01 · 拟定计划索引材料纸样待确定；来源、规格与制备方式待核实。操作拟观察表面、边缘与透光，安排比较条件。条件尺寸、照明、角度与制样方式待记录。观察尚无实际观察结果，真实样品与照片待补。未决怎样区分材料结构与观看条件的影响？"
+    },
+    {
+      "theme": "dark",
+      "width": 320,
+      "notes": false,
+      "open": true,
+      "escaped": [],
+      "textEscapes": [],
+      "scrollOverflow": false,
+      "imageLoads": [
+        true,
+        true
+      ],
+      "fieldCount": 5,
+      "annotationRows": 7,
+      "notesHidden": true,
+      "sceneBounds": {
+        "width": 276,
+        "height": 184
+      },
+      "sourceStatus": true,
+      "planOpen": true,
+      "plan": "PLAN / P-01 · 拟定计划索引材料纸样待确定；来源、规格与制备方式待核实。操作拟观察表面、边缘与透光，安排比较条件。条件尺寸、照明、角度与制样方式待记录。观察尚无实际观察结果，真实样品与照片待补。未决怎样区分材料结构与观看条件的影响？"
+    },
+    {
+      "theme": "dark",
+      "width": 320,
+      "notes": true,
+      "open": false,
+      "escaped": [],
+      "textEscapes": [],
+      "scrollOverflow": false,
+      "imageLoads": [
+        true,
+        true
+      ],
+      "fieldCount": 5,
+      "annotationRows": 7,
+      "notesHidden": false,
+      "sceneBounds": {
+        "width": 276,
+        "height": 184
+      },
+      "sourceStatus": true,
+      "planOpen": false,
+      "plan": "PLAN / P-01 · 拟定计划索引材料纸样待确定；来源、规格与制备方式待核实。操作拟观察表面、边缘与透光，安排比较条件。条件尺寸、照明、角度与制样方式待记录。观察尚无实际观察结果，真实样品与照片待补。未决怎样区分材料结构与观看条件的影响？"
+    },
+    {
+      "theme": "dark",
+      "width": 320,
+      "notes": true,
+      "open": true,
+      "escaped": [],
+      "textEscapes": [],
+      "scrollOverflow": false,
+      "imageLoads": [
+        true,
+        true
+      ],
+      "fieldCount": 5,
+      "annotationRows": 7,
+      "notesHidden": false,
+      "sceneBounds": {
+        "width": 276,
+        "height": 184
+      },
+      "sourceStatus": true,
+      "planOpen": true,
+      "plan": "PLAN / P-01 · 拟定计划索引材料纸样待确定；来源、规格与制备方式待核实。操作拟观察表面、边缘与透光，安排比较条件。条件尺寸、照明、角度与制样方式待记录。观察尚无实际观察结果，真实样品与照片待补。未决怎样区分材料结构与观看条件的影响？"
+    }
+  ],
+  "scope": "Digital layout, image loading and interactions; not proof of viewer recognition or research capability"
+}

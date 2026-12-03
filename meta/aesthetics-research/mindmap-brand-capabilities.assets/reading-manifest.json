@@ -1,0 +1,268 @@
+{
+  "read_date": "2026-10-15",
+  "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc",
+  "document_id": "RZdQd9RAKoCRcnxIVS1cJO52nge",
+  "revision_id": 5,
+  "content_sha256": "c71e3d06630da7629188673165e47b735775bca8b96782d7df4dc54c7b73c4a6",
+  "scope": {
+    "tools_reread_this_round": 6,
+    "entry_bodies_read_this_round": 18,
+    "original_images_visually_reviewed": false,
+    "all_theory_and_science_claims_verified": false,
+    "real_brand_project_or_new_agent_execution_performed": false
+  },
+  "entry_body_hash_definition": "SHA-256 of UTF-8 lines after each h3 and before next h3 or h2, excluding the h3 line; maintains cache extraction identity only",
+  "tool_hash_definition": "SHA256 of raw UTF-8 cached Markdown from the ## tool heading to the next ## tool heading; final tool ends before # 二、关键词库",
+  "tools": [
+    {
+      "title": "A 变属性",
+      "block_id": "doxcnXhJSww2WHLMO4HX9hLUC9b",
+      "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnXhJSww2WHLMO4HX9hLUC9b",
+      "body_read_this_round": true,
+      "cached_markdown_section_sha256": "e4a7114ff7e783358d3afa4d335f3b34009c7919cd1e48ca6b152e2a80cdd316"
+    },
+    {
+      "title": "B 跨界拼",
+      "block_id": "doxcnq1LQBtDbgdVAUxGo4nm7me",
+      "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnq1LQBtDbgdVAUxGo4nm7me",
+      "body_read_this_round": true,
+      "cached_markdown_section_sha256": "4c2112bbe2f2d972e4d039f80ce2a9ce82c747dfcf979701e2c32b28c8950a4c"
+    },
+    {
+      "title": "C 破常识",
+      "block_id": "doxcnrK6HgglzCCe5s4QPXoKc9d",
+      "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnrK6HgglzCCe5s4QPXoKc9d",
+      "body_read_this_round": true,
+      "cached_markdown_section_sha256": "9031752a319e94334f3db103ae99bc0525d68243605053d5852e764422b37432"
+    },
+    {
+      "title": "D 换感官",
+      "block_id": "doxcnyn3r7A5pFUqw8zSFgD3Drh",
+      "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnyn3r7A5pFUqw8zSFgD3Drh",
+      "body_read_this_round": true,
+      "cached_markdown_section_sha256": "edd3eadc87f221d766a10624ee5f24f6190a34a8352f21b5ea2492749cf45935"
+    },
+    {
+      "title": "E 伴物人",
+      "block_id": "doxcnqkenoWEK8EcUzzBYQG9aWb",
+      "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnqkenoWEK8EcUzzBYQG9aWb",
+      "body_read_this_round": true,
+      "cached_markdown_section_sha256": "8d9d4c971cba912a7f07b9a0869e962c45434d473d7cdb800428151fb7eee62a"
+    },
+    {
+      "title": "F 改规则",
+      "block_id": "doxcno1umhqOExsMzlja0IQt8ym",
+      "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcno1umhqOExsMzlja0IQt8ym",
+      "body_read_this_round": true,
+      "cached_markdown_section_sha256": "858f4ddbf960376d6ee1e55fbbdbfb653c3096a8fc4aa2c77aa6eaeb63d6aea3"
+    }
+  ],
+  "entries": [
+    {
+      "title": "钥匙 Key",
+      "chapter": "Chapter 1.3 | 边界与越界",
+      "block_id": "doxcniOi8X246jrbNBw4FU4cBFc",
+      "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcniOi8X246jrbNBw4FU4cBFc",
+      "source_body_sha256": "acbd4de47887cb47483d095627c0a728a08999a934e3754d6390435dc1e4afdc",
+      "body_read_this_round": true,
+      "also_in_previous_system_round_19": false,
+      "also_in_previous_three_lines_round_23": false
+    },
+    {
+      "title": "锁 Lock",
+      "chapter": "Chapter 1.3 | 边界与越界",
+      "block_id": "doxcnIsWa1XL5QPR8HoXfQ6H4Xc",
+      "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnIsWa1XL5QPR8HoXfQ6H4Xc",
+      "source_body_sha256": "32704e91dc16f152a3b8efda81b8ebf78fba8e62570e9a71c7eb57a876384a5f",
+      "body_read_this_round": true,
+      "also_in_previous_system_round_19": false,
+      "also_in_previous_three_lines_round_23": false
+    },
+    {
+      "title": "路牌 Road sign",
+      "chapter": "Chapter 1.3 | 边界与越界",
+      "block_id": "doxcnyr44DfVqQPBgIzLdcVtQzh",
+      "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnyr44DfVqQPBgIzLdcVtQzh",
+      "source_body_sha256": "e054b1107ee9c20839cd3d5cab0833e62802fdb40f3b679eade0c06efa563e3a",
+      "body_read_this_round": true,
+      "also_in_previous_system_round_19": false,
+      "also_in_previous_three_lines_round_23": false
+    },
+    {
+      "title": "共享单车 Shared Bicycle",
+      "chapter": "Chapter 1.3 | 边界与越界",
+      "block_id": "doxcnRbGOF1JblD4IHxgrTmwMsb",
+      "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnRbGOF1JblD4IHxgrTmwMsb",
+      "source_body_sha256": "3a4c07ba60e56cd5738b3c92c57ecacdde08d71e9a5e197e40bc31b5c81c2daf",
+      "body_read_this_round": true,
+      "also_in_previous_system_round_19": false,
+      "also_in_previous_three_lines_round_23": false
+    },
+    {
+      "title": "口袋 Pocket",
+      "chapter": "Chapter 1.5 | 栖居状态",
+      "block_id": "doxcngRZ0NJ13xbkYk8eLDvTzIe",
+      "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcngRZ0NJ13xbkYk8eLDvTzIe",
+      "source_body_sha256": "2f9e671c09bbdba09f5d84ca6d782eaf764dad477ad3fadc00bc353ec7128d76",
+      "body_read_this_round": true,
+      "also_in_previous_system_round_19": false,
+      "also_in_previous_three_lines_round_23": false
+    },
+    {
+      "title": "计数器 Counter",
+      "chapter": "Chapter 2.3 | 人工循环",
+      "block_id": "doxcnVJOTsYMm3ue5bzpHAkslfb",
+      "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnVJOTsYMm3ue5bzpHAkslfb",
+      "source_body_sha256": "93be3375d334b97a463943084497268ee13042e6018c8ecedc0fb81e921b5c07",
+      "body_read_this_round": true,
+      "also_in_previous_system_round_19": false,
+      "also_in_previous_three_lines_round_23": false
+    },
+    {
+      "title": "卡牌 Playing Card",
+      "chapter": "Chapter 2.3 | 人工循环",
+      "block_id": "doxcnydmikzHAvZwMfN9f7O2nBd",
+      "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnydmikzHAvZwMfN9f7O2nBd",
+      "source_body_sha256": "772e4b58adb4f33ff0214488df2ea306cf5dbcb0722ed2621f65e4d5de97133b",
+      "body_read_this_round": true,
+      "also_in_previous_system_round_19": false,
+      "also_in_previous_three_lines_round_23": false
+    },
+    {
+      "title": "跑步机 Treadmill",
+      "chapter": "Chapter 2.3 | 人工循环",
+      "block_id": "doxcn79FifxaETatgm72BSUEbbf",
+      "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcn79FifxaETatgm72BSUEbbf",
+      "source_body_sha256": "db04de7790a6b8c2f94025cb220cfd092c138c481d9f68a414f22ba80a868b31",
+      "body_read_this_round": true,
+      "also_in_previous_system_round_19": false,
+      "also_in_previous_three_lines_round_23": false
+    },
+    {
+      "title": "日记本 Diary Notebook",
+      "chapter": "Chapter 2.4 | 铭写与信息表层",
+      "block_id": "doxcnq47G0MHVvj0NNYShnTSPpc",
+      "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnq47G0MHVvj0NNYShnTSPpc",
+      "source_body_sha256": "48786572487cec9d03d7ae8a1ec5a9743869212fdc44aad74c060386a621b08f",
+      "body_read_this_round": true,
+      "also_in_previous_system_round_19": false,
+      "also_in_previous_three_lines_round_23": false
+    },
+    {
+      "title": "笔记 Note",
+      "chapter": "Chapter 2.4 | 铭写与信息表层",
+      "block_id": "doxcnqsXpSM6RgCa6W8FUO1Qucg",
+      "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnqsXpSM6RgCa6W8FUO1Qucg",
+      "source_body_sha256": "1942d4e15e2344e88d82a235640aa8c698fe3948e58581b07f413bb9b7e7ec9a",
+      "body_read_this_round": true,
+      "also_in_previous_system_round_19": false,
+      "also_in_previous_three_lines_round_23": false
+    },
+    {
+      "title": "拼图 Jigsaw Puzzle",
+      "chapter": "Chapter 2.5 | 痕迹的断裂与重组",
+      "block_id": "doxcn4i9wEXOA1dGf3K4cQuq7Wg",
+      "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcn4i9wEXOA1dGf3K4cQuq7Wg",
+      "source_body_sha256": "f65ea632ef476a04b3e633106508d12f9094ed35ef331f4acf5e6abc5b72daae",
+      "body_read_this_round": true,
+      "also_in_previous_system_round_19": false,
+      "also_in_previous_three_lines_round_23": false
+    },
+    {
+      "title": "戒指 Ring",
+      "chapter": "Chapter 3.2 | 环绕、支撑与替代",
+      "block_id": "doxcniORHAkzda78UWpbT6IOCJg",
+      "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcniORHAkzda78UWpbT6IOCJg",
+      "source_body_sha256": "37b615f22fdd3b2f35aa6ac43a7242713ace0a8e6018df9787ce1c2348783d65",
+      "body_read_this_round": true,
+      "also_in_previous_system_round_19": false,
+      "also_in_previous_three_lines_round_23": false
+    },
+    {
+      "title": "剪刀 Scissors",
+      "chapter": "Chapter 3.2 | 环绕、支撑与替代",
+      "block_id": "doxcnaoDyiNInCicu7tIHAzd4Qf",
+      "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnaoDyiNInCicu7tIHAzd4Qf",
+      "source_body_sha256": "35edd8e2da1c121bf6234b3e4d86571313082cd589399b9a9bef1d4fce2291d8",
+      "body_read_this_round": true,
+      "also_in_previous_system_round_19": false,
+      "also_in_previous_three_lines_round_23": false
+    },
+    {
+      "title": "手机 Phone",
+      "chapter": "Chapter 3.6 | 社会与连接",
+      "block_id": "doxcnTwby0cnRj28ZUhtgpyBQab",
+      "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnTwby0cnRj28ZUhtgpyBQab",
+      "source_body_sha256": "0329afd56d439ea89c4c2ee5b1fc2fb9a5c3820e3aecd84c56c31e085d2d84b4",
+      "body_read_this_round": true,
+      "also_in_previous_system_round_19": false,
+      "also_in_previous_three_lines_round_23": false
+    },
+    {
+      "title": "键盘 Keyboard",
+      "chapter": "Chapter 3.6 | 社会与连接",
+      "block_id": "doxcnCJqgEUdnANK8JDvl5uSiob",
+      "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnCJqgEUdnANK8JDvl5uSiob",
+      "source_body_sha256": "91d3da4b2aedf3e2623765144b104142a51e1e462ad66c3593a3fee3a1448924",
+      "body_read_this_round": true,
+      "also_in_previous_system_round_19": false,
+      "also_in_previous_three_lines_round_23": false
+    },
+    {
+      "title": "二维码 QR Code",
+      "chapter": "Chapter 3.6 | 社会与连接",
+      "block_id": "doxcn0JmrCOKBQAvIfQMEAWVQJh",
+      "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcn0JmrCOKBQAvIfQMEAWVQJh",
+      "source_body_sha256": "ba5136caad7eb9f5213ea5be4f848583eb99ee85069dd6bb5170729c1831fbab",
+      "body_read_this_round": true,
+      "also_in_previous_system_round_19": false,
+      "also_in_previous_three_lines_round_23": false
+    },
+    {
+      "title": "红包 Red envelope",
+      "chapter": "Chapter 3.6 | 社会与连接",
+      "block_id": "doxcnv5mJK9iVQF6sh8sGucJHwf",
+      "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcnv5mJK9iVQF6sh8sGucJHwf",
+      "source_body_sha256": "00f542a92e4b69b5e905d10a4c3297930d879d9f1e2da1568f79e1598dd94190",
+      "body_read_this_round": true,
+      "also_in_previous_system_round_19": false,
+      "also_in_previous_three_lines_round_23": false
+    },
+    {
+      "title": "自动贩卖机 Vending machine",
+      "chapter": "Chapter 3.6 | 社会与连接",
+      "block_id": "doxcn9jKgcxGQmTNyAtdRIgt2gb",
+      "source_url": "https://w1wpesm40al.feishu.cn/wiki/S8aowZLnFiScgakBo4Zc7Cpznbc#doxcn9jKgcxGQmTNyAtdRIgt2gb",
+      "source_body_sha256": "3733b2c4e2f4d89aec9a94781e279c206c478a22b7ebff1faf2ef6b1f880f65a",
+      "body_read_this_round": true,
+      "also_in_previous_system_round_19": false,
+      "also_in_previous_three_lines_round_23": false
+    }
+  ],
+  "primary_checks": [
+    {
+      "name": "Oblique Strategies",
+      "url": "https://enoshop.co.uk/products/oblique-strategies",
+      "scope": "官方商店说明的提示卡与创作换角度用途；未读整副卡",
+      "adoption": "用提示打开候选；不当作每张卡连接音乐片段的作品机制证明"
+    },
+    {
+      "name": "Dead Drops",
+      "url": "https://arambartholl.com/dead-drops/",
+      "scope": "艺术家项目文字说明",
+      "adoption": "墙内USB接口及文件交换；与飞书二维码词条的扫码提议分别记录"
+    },
+    {
+      "name": "Counter Line",
+      "url": "https://www.sfmoma.org/artwork/97.489.A-F/",
+      "scope": "SFMOMA作品文字和媒介信息",
+      "adoption": "数字显示与时间的作品关系；未找到该页对跟随观众呼吸的机制支持"
+    },
+    {
+      "name": "QR Code area and margin",
+      "url": "https://www.qrcode.com/en/howto/code.html",
+      "scope": "DENSO WAVE QR Code码体空白区说明",
+      "adoption": "四周四模块宽空白区；未据此推断所有尺寸、印材和设备均可读"
+    }
+  ]
+}

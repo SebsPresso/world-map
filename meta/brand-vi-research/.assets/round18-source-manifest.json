@@ -1,0 +1,634 @@
+{
+  "schema_version": 1,
+  "date": "2026-10-11",
+  "round": 18,
+  "completion_status": "stage_results_library_in_progress",
+  "method": "Preserves explicit agent/root actual visual scope declarations. Preparation, source extraction, and validation are not visual reading. Contact-sheet and enlarged scopes remain distinct. Publication of these records does not prove full-document reading or independent outcomes.",
+  "reports": [
+    "meta/brand-vi-research/round18-legacy-presentations.md"
+  ],
+  "local_sources": [
+    {
+      "catalog_id": "VI 220",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 220】台湾奥美公关品牌训练手册：管理品牌之道.ppt",
+      "total_pages": 86,
+      "unit": "slide",
+      "profile": ".tmp/commercial-art-round18/legacy/profiles/68f8e7832e43ae6a.json",
+      "original_extension": ".ppt",
+      "actual_container": "ZIP/XML presentation",
+      "source_identity": "封面管理品牌之道/Brands and Their Stewardship，林友琴、台湾奥美公关品牌训练；讲义有第三方素材库水印及metadata Aspose改存2022，正式发行与编者链未确认。",
+      "file_properties": {
+        "docProps/core.xml": {
+          "title": "管理品牌之道 Brands and Their Stewardship",
+          "creator": "小宇哥",
+          "lastModifiedBy": "xiao yu",
+          "revision": "45",
+          "modified": "2022-09-18T18:39:12Z"
+        },
+        "docProps/app.xml": {
+          "PresentationFormat": "35mm Slides",
+          "Paragraphs": "568",
+          "Slides": "86",
+          "Notes": "19",
+          "TotalTime": "1258484",
+          "HiddenSlides": "10",
+          "MMClips": "0",
+          "ScaleCrop": "0",
+          "LinksUpToDate": "0",
+          "SharedDoc": "0",
+          "HyperlinksChanged": "0",
+          "Application": "Aspose.Slides for Java",
+          "AppVersion": "21.0800"
+        }
+      },
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          1,
+          10,
+          26,
+          44,
+          45,
+          55,
+          76,
+          84
+        ],
+        "enlarged_full_page": [
+          44,
+          45,
+          84
+        ]
+      },
+      "inspection_method": "Actually opened8-slide contact sheet and three imported original-source PNGs; another renderer, visible n bullets may be font-symbol substitution; no animation playback or originalOffice equivalence assumed.",
+      "images_checked": {
+        "contact_sheet": ".tmp/commercial-art-round18/legacy/220/contact-sheet.jpg",
+        "enlarged_files": [
+          ".tmp/commercial-art-round18/legacy/220/slide-044.png",
+          ".tmp/commercial-art-round18/legacy/220/slide-045.png",
+          ".tmp/commercial-art-round18/legacy/220/slide-084.png"
+        ]
+      },
+      "findings": [
+        "s44明确表示七步不是固定不可改变顺序，需了解要寻找什么；s45黄色椭圆通过实线与虚线组成分支/回路，不只是线性七步。",
+        "s84询问消费者/竞争者触点、重要性、期望、实际传达及品牌看法；所列问题不是已经得到研究数据。",
+        "深蓝底、红色左竖条和横线、白色&、黄色标题/流程节点构成重复框架；讲义传播工具不等同于完整企业VI或最新流程。"
+      ],
+      "report": "meta/brand-vi-research/round18-legacy-presentations.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "catalog_id": "VI 223",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 223】北京园博会ppt模板.ppt",
+      "compatibility_copy": "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round18\\legacy\\compatibility\\【手册VI 223】北京园博会ppt模板.pptx",
+      "total_pages": 3,
+      "unit": "slide",
+      "profile": "C:/Users/sebsl/.codex/worktrees/a2fc/world-map/.tmp/commercial-art-round18/legacy/compatibility-profiles/223/ca883abe239404c6.json",
+      "original_ole_metadata": {
+        "title": "幻灯片 1",
+        "author": "zgd",
+        "create_time": "2011-02-11 07:33:36.796000",
+        "last_saved_time": "2012-10-23 03:22:35.433000",
+        "creating_application": "Microsoft Office PowerPoint",
+        "codepage": 936,
+        "slides": 3,
+        "hidden_slides": 0,
+        "notes": 0,
+        "last_saved_by": "武云霞"
+      },
+      "original_ole_streams": [
+        "\u0005DocumentSummaryInformation",
+        "\u0005SummaryInformation",
+        "Current User",
+        "Pictures",
+        "PowerPoint Document"
+      ],
+      "original_sha256": "4a8c8b7ac6b0f705c0e9054691289f0b364f20aad76140109e334e52342c2341",
+      "conversion_original_hash_unchanged": true,
+      "method": "Original binary PPT read through temporary LibreOffice compatibility PPTX and artifact-tool rendering. No Office rendering identity established.",
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          1,
+          2,
+          3
+        ],
+        "enlarged_full_page": [
+          1,
+          3
+        ]
+      },
+      "images_checked": {
+        "contact_sheet": ".tmp/commercial-art-round18/legacy/223/contact-sheet.jpg",
+        "enlarged_files": [
+          ".tmp/commercial-art-round18/legacy/223/slide-001.png",
+          ".tmp/commercial-art-round18/legacy/223/slide-003.png"
+        ]
+      },
+      "inspection_method": "Actually opened selected compatibility-render contact sheet and enlarged full-page PNGs. Original OLE metadata slides count agrees with converted relationship order, but font, symbols, positions and native Office fidelity unverified. Animation/audio not played.",
+      "findings": [
+        "s1左边花叶裁切、右上活动标志和中央标题区域；s2保留顶部绿条/花纹及页脚，s3把植物移到上边与右下角。封面by bge/08/08/2012，未确定个人作者或批准关系。",
+        "s3电话/地址有8888和xx占位；后台抽取另有广东天然气公司文本但可见页没有该段，不将隐藏文本当成视觉内容。"
+      ],
+      "report": "meta/brand-vi-research/round18-legacy-presentations.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "catalog_id": "VI 254",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 254】中国邮政企业文化概述（印）.ppt",
+      "compatibility_copy": "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round18\\legacy\\compatibility\\【手册VI 254】中国邮政企业文化概述（印）.pptx",
+      "total_pages": 31,
+      "unit": "slide",
+      "profile": "C:/Users/sebsl/.codex/worktrees/a2fc/world-map/.tmp/commercial-art-round18/legacy/compatibility-profiles/254/6c07d9e2ce0bb41d.json",
+      "original_ole_metadata": {
+        "title": "PowerPoint 演示文稿",
+        "author": "杨向荣",
+        "create_time": "2015-06-18 06:39:00",
+        "last_saved_time": "2017-05-09 09:47:57.125000",
+        "creating_application": "WPS 演示",
+        "codepage": 936,
+        "slides": 31,
+        "hidden_slides": 0,
+        "notes": 5,
+        "last_saved_by": "张宇"
+      },
+      "original_ole_streams": [
+        "\u0005DocumentSummaryInformation",
+        "\u0005SummaryInformation",
+        "Current User",
+        "Pictures",
+        "PowerPoint Document"
+      ],
+      "original_sha256": "154fcb77304bd48187ee685e1f7e360a2c3da04f7a68e3dcac10f21c234d5a76",
+      "conversion_original_hash_unchanged": true,
+      "method": "Original binary PPT read through temporary LibreOffice compatibility PPTX and artifact-tool rendering. No Office rendering identity established.",
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          1,
+          2,
+          13,
+          16,
+          25,
+          29,
+          31
+        ],
+        "enlarged_full_page": [
+          25,
+          29
+        ]
+      },
+      "images_checked": {
+        "contact_sheet": ".tmp/commercial-art-round18/legacy/254/contact-sheet.jpg",
+        "enlarged_files": [
+          ".tmp/commercial-art-round18/legacy/254/slide-025.png",
+          ".tmp/commercial-art-round18/legacy/254/slide-029.png"
+        ]
+      },
+      "inspection_method": "Actually opened selected compatibility-render contact sheet and enlarged full-page PNGs. Original OLE metadata slides count agrees with converted relationship order, but font, symbols, positions and native Office fidelity unverified. Animation/audio not played.",
+      "findings": [
+        "s25三层理念/行为/视觉体系：连接绿色模块和灰底红色功能标签，视觉层包含静态视觉、动态视听、文化活动、邮政榜样、环境建设。",
+        "s29灰色人形托起研/学/用/点/行五彩块，右栏逐项展开动作；要求落实不等于已经落实。原件2017年5月，实际31页只见综述/第一篇，不等同目录列出的全部详解。"
+      ],
+      "report": "meta/brand-vi-research/round18-legacy-presentations.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "catalog_id": "VI 314",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 314】EVE COLOR品牌手册【品牌手册】.ppt",
+      "compatibility_copy": "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round18\\legacy\\compatibility\\【手册VI 314】EVE COLOR品牌手册【品牌手册】.pptx",
+      "total_pages": 51,
+      "unit": "slide",
+      "profile": "C:/Users/sebsl/.codex/worktrees/a2fc/world-map/.tmp/commercial-art-round18/legacy/compatibility-profiles/314/98859da6a1adca48.json",
+      "original_ole_metadata": {
+        "title": {
+          "status": "malformed_metadata_not_interpreted",
+          "characters": 32503
+        },
+        "author": {
+          "status": "malformed_metadata_not_interpreted",
+          "characters": 32475
+        },
+        "create_time": "2019-04-29 02:43:08",
+        "last_saved_time": "2019-04-29 02:43:32",
+        "creating_application": {
+          "status": "malformed_metadata_not_interpreted",
+          "characters": 28
+        },
+        "codepage": 1200,
+        "slides": 51,
+        "hidden_slides": 0,
+        "notes": 1,
+        "last_saved_by": {
+          "status": "malformed_metadata_not_interpreted",
+          "characters": 32461
+        }
+      },
+      "original_ole_streams": [
+        "\u0005DocumentSummaryInformation",
+        "\u0005SummaryInformation",
+        "Current User",
+        "Pictures",
+        "PowerPoint Document"
+      ],
+      "original_sha256": "b6e3337ca8eb9809166db4de99008aa992a836be6bd6447355e5261070e44bc3",
+      "conversion_original_hash_unchanged": true,
+      "method": "Original binary PPT read through temporary LibreOffice compatibility PPTX and artifact-tool rendering. No Office rendering identity established.",
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          1,
+          5,
+          13,
+          22,
+          34,
+          37,
+          43,
+          50
+        ],
+        "enlarged_full_page": [
+          22,
+          43,
+          50
+        ]
+      },
+      "images_checked": {
+        "contact_sheet": ".tmp/commercial-art-round18/legacy/314/contact-sheet.jpg",
+        "enlarged_files": [
+          ".tmp/commercial-art-round18/legacy/314/slide-022.png",
+          ".tmp/commercial-art-round18/legacy/314/slide-043.png",
+          ".tmp/commercial-art-round18/legacy/314/slide-050.png"
+        ]
+      },
+      "inspection_method": "Actually opened selected compatibility-render contact sheet and enlarged full-page PNGs. Original OLE metadata slides count agrees with converted relationship order, but font, symbols, positions and native Office fidelity unverified. Animation/audio not played.",
+      "findings": [
+        "s22左边刷具/产品静物右边4×4压纹眼影色样，奶油底粉色花角把手册、商品与装饰联系。s50柜台效果图、细节及灯片一页并置。",
+        "s43标题腮红而产品说明讲睫毛、卷翘和刷头，画面是黑色睫毛膏形管；原生文本与可见页均存在不一致，不能统一为已确认产品信息。",
+        "s34–50包含2012计划；2019保存时间不代替发布年。正文功效/法国起源/300柜台都是手册自述，未核实。"
+      ],
+      "report": "meta/brand-vi-research/round18-legacy-presentations.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "catalog_id": "VI 680",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 680】晶稻晶穗品牌设计规划手册-欧赛斯【快消品】.ppt",
+      "compatibility_copy": "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round18\\legacy\\compatibility\\【手册VI 680】晶稻晶穗品牌设计规划手册-欧赛斯【快消品】.pptx",
+      "total_pages": 25,
+      "unit": "slide",
+      "profile": "C:/Users/sebsl/.codex/worktrees/a2fc/world-map/.tmp/commercial-art-round18/legacy/compatibility-profiles/680/3ea2bda3313c9401.json",
+      "original_ole_metadata": {
+        "title": {
+          "status": "malformed_metadata_not_interpreted",
+          "characters": 42231
+        },
+        "author": {
+          "status": "malformed_metadata_not_interpreted",
+          "characters": 42215
+        },
+        "create_time": "2012-11-07 01:44:51",
+        "last_saved_time": "2019-04-29 02:48:31",
+        "creating_application": {
+          "status": "malformed_metadata_not_interpreted",
+          "characters": 32
+        },
+        "codepage": 1200,
+        "slides": 25,
+        "hidden_slides": 0,
+        "notes": 0,
+        "last_saved_by": {
+          "status": "malformed_metadata_not_interpreted",
+          "characters": 42187
+        }
+      },
+      "original_ole_streams": [
+        "\u0005DocumentSummaryInformation",
+        "\u0005SummaryInformation",
+        "Current User",
+        "Pictures",
+        "PowerPoint Document"
+      ],
+      "original_sha256": "e878cc48aef560e591ff2e698f2bc272a2df96fd53cf98573a5c70fd7bb564de",
+      "conversion_original_hash_unchanged": true,
+      "method": "Original binary PPT read through temporary LibreOffice compatibility PPTX and artifact-tool rendering. No Office rendering identity established.",
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          1,
+          3,
+          7,
+          10,
+          14,
+          19,
+          20,
+          24
+        ],
+        "enlarged_full_page": [
+          7,
+          19
+        ]
+      },
+      "images_checked": {
+        "contact_sheet": ".tmp/commercial-art-round18/legacy/680/contact-sheet.jpg",
+        "enlarged_files": [
+          ".tmp/commercial-art-round18/legacy/680/slide-007.png",
+          ".tmp/commercial-art-round18/legacy/680/slide-019.png"
+        ]
+      },
+      "inspection_method": "Actually opened selected compatibility-render contact sheet and enlarged full-page PNGs. Original OLE metadata slides count agrees with converted relationship order, but font, symbols, positions and native Office fidelity unverified. Animation/audio not played.",
+      "findings": [
+        "s7蔬菜静物+迎宾女性和四项品牌个性；s10家庭用餐照片配快捷健康午餐饭主张。白底灰色模块使内容有统一组织。",
+        "s19确实标苏州莱茵电梯/Hübschmann Rhein宣传册，不能当晶稻晶穗已完成应用。s14–18为调研/5W创意方向说明，文件混合品牌策划与代理服务展示。"
+      ],
+      "report": "meta/brand-vi-research/round18-legacy-presentations.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "catalog_id": "VI 777",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 777】光大银行VI.ppt",
+      "compatibility_copy": "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round18\\legacy\\compatibility\\【手册VI 777】光大银行VI.pptx",
+      "total_pages": 55,
+      "unit": "slide",
+      "profile": "C:/Users/sebsl/.codex/worktrees/a2fc/world-map/.tmp/commercial-art-round18/legacy/compatibility-profiles/777/864e4305bcaac3f6.json",
+      "original_ole_metadata": {
+        "title": "幻灯片 1",
+        "author": "User",
+        "create_time": "2010-11-26 07:06:43.515000",
+        "last_saved_time": "2010-11-26 07:07:39.078000",
+        "creating_application": "Microsoft Office PowerPoint",
+        "codepage": 936,
+        "slides": 55,
+        "hidden_slides": 0,
+        "notes": 0,
+        "last_saved_by": "User"
+      },
+      "original_ole_streams": [
+        "\u0005DocumentSummaryInformation",
+        "\u0005SummaryInformation",
+        "Current User",
+        "Pictures",
+        "PowerPoint Document"
+      ],
+      "original_sha256": "e936c02431c60e16aba2692e32e918ba943ee2541a9d237097f6715348b5b0af",
+      "conversion_original_hash_unchanged": true,
+      "method": "Original binary PPT read through temporary LibreOffice compatibility PPTX and artifact-tool rendering. No Office rendering identity established.",
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          1,
+          2,
+          12,
+          25,
+          38,
+          50,
+          55
+        ],
+        "enlarged_full_page": [
+          12,
+          38,
+          50
+        ]
+      },
+      "images_checked": {
+        "contact_sheet": ".tmp/commercial-art-round18/legacy/777/contact-sheet.jpg",
+        "enlarged_files": [
+          ".tmp/commercial-art-round18/legacy/777/slide-012.png",
+          ".tmp/commercial-art-round18/legacy/777/slide-038.png",
+          ".tmp/commercial-art-round18/legacy/777/slide-050.png"
+        ]
+      },
+      "inspection_method": "Actually opened selected compatibility-render contact sheet and enlarged full-page PNGs. Original OLE metadata slides count agrees with converted relationship order, but font, symbols, positions and native Office fidelity unverified. Animation/audio not played.",
+      "findings": [
+        "s38以G为相对标志高度单位，横排正形/网格尺寸/紫底负形并置。s50把组织三级关系和分支名称使用正误示例联系，区分整体形象与机构名。",
+        "s12提供报纸广告定位、尺寸、素材选取和检查的使用路径；图画/照片/文案示例允许按实际创意，但标志/标准字/标准色组合有硬性规范。封面2001版而保存2010，非当前规范。s55仅进入应用系统分章，不证明该55页含全部应用规范。"
+      ],
+      "report": "meta/brand-vi-research/round18-legacy-presentations.md",
+      "round_role": "new_source_sample"
+    },
+    {
+      "catalog_id": "VI 945",
+      "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 945】保丽洁品牌销售手册【家电】.ppt",
+      "compatibility_copy": "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round18\\legacy\\compatibility\\【手册VI 945】保丽洁品牌销售手册【家电】.pptx",
+      "total_pages": 63,
+      "unit": "slide",
+      "profile": "C:/Users/sebsl/.codex/worktrees/a2fc/world-map/.tmp/commercial-art-round18/legacy/compatibility-profiles/945/90b9c1bcd7161984.json",
+      "original_ole_metadata": {
+        "title": {
+          "status": "malformed_metadata_not_interpreted",
+          "characters": 54143
+        },
+        "author": {
+          "status": "malformed_metadata_not_interpreted",
+          "characters": 54117
+        },
+        "create_time": "2013-10-18 12:56:42",
+        "last_saved_time": "2019-04-29 02:45:00",
+        "creating_application": {
+          "status": "malformed_metadata_not_interpreted",
+          "characters": 32
+        },
+        "codepage": 1200,
+        "slides": 63,
+        "hidden_slides": 0,
+        "notes": 46,
+        "last_saved_by": {
+          "status": "malformed_metadata_not_interpreted",
+          "characters": 54087
+        }
+      },
+      "original_ole_streams": [
+        "\u0005DocumentSummaryInformation",
+        "\u0005SummaryInformation",
+        "Current User",
+        "Pictures",
+        "PowerPoint Document"
+      ],
+      "original_sha256": "3819327deb8dd8c244db5e1b7aa1b77f4293f0a50366fa9ff6996181a285d527",
+      "conversion_original_hash_unchanged": true,
+      "method": "Original binary PPT read through temporary LibreOffice compatibility PPTX and artifact-tool rendering. No Office rendering identity established.",
+      "visually_checked_pages": {
+        "contact_sheet_pages": [
+          1,
+          2,
+          21,
+          30,
+          43,
+          52,
+          61,
+          63
+        ],
+        "enlarged_full_page": [
+          21,
+          52
+        ]
+      },
+      "images_checked": {
+        "contact_sheet": ".tmp/commercial-art-round18/legacy/945/contact-sheet.jpg",
+        "enlarged_files": [
+          ".tmp/commercial-art-round18/legacy/945/slide-021.png",
+          ".tmp/commercial-art-round18/legacy/945/slide-052.png"
+        ]
+      },
+      "inspection_method": "Actually opened selected compatibility-render contact sheet and enlarged full-page PNGs. Original OLE metadata slides count agrees with converted relationship order, but font, symbols, positions and native Office fidelity unverified. Animation/audio not played.",
+      "findings": [
+        "s21红色方块拼性格词与卡通销售/营销/战略三剑并置，训练概念用可视化块组织；s30以后固定情景/分析/话术三行表。",
+        "s52含供货边界/安装摩擦分析，提出先处理分内问题再谈尾款；属于培训话术而非已测服务结果或现代可采纳规范。目录止38但实体63页，不能按目录漏读后半。封面上海欧赛斯策划，实际静电式空气净化设备销售培训而非一般消费家电VI。"
+      ],
+      "report": "meta/brand-vi-research/round18-legacy-presentations.md",
+      "round_role": "new_source_sample"
+    }
+  ],
+  "web_sources": [],
+  "topic_evidence": {
+    "legacy-presentations": {
+      "schema_version": 1,
+      "round": 18,
+      "date": "2026-10-11",
+      "group": "legacy-container-reading",
+      "scope": "Seven original .ppt-named files: one ZIP/XML original imported directly; six original OLE binary PPTs read through temporary compatibility copies. Actual visual checks on all seven, limited representative scope.",
+      "compatibility_provenance": {
+        "runtime": "LibreOffice26.8.1.1 temporary administrative extraction, not system installation",
+        "msi_sha256": "c6298b10cfa1748bcbedad94c62ce771e240e5021bfd6d7a967cd571b04b5312",
+        "signature": "Valid Authenticode The Document Foundation",
+        "conversion_original_hashes": "Actual pre/post SHA256 matched all six originals",
+        "limits": "Compatibility conversion and another renderer may alter native Office fonts, layout, symbols; do not equate to original Office appearance."
+      }
+    }
+  },
+  "independent_audits": [
+    {
+      "report": "meta/brand-vi-research/round18-audit.md",
+      "evidence": {
+        "schema_version": 1,
+        "round": "round18-independent-audit",
+        "date": "2026-10-11",
+        "method": "Independently opened one existing enlarged single-slide PNG for each of seven sources. VI220 was parsed from its original ZIP/XML container; six OLE binary .ppt sources (223, 254, 314, 680, 777, 945) were viewed through the prior temporary LibreOffice compatibility-copy rendering. No fresh rendering, PowerPoint/Office visual verification, animation/audio playback, external author/project verification, deployment test, or reader test. Contact sheets and other pages are not claimed as part of this independent pass.",
+        "local_sources": [
+          {
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 220】台湾奥美公关品牌训练手册：管理品牌之道.ppt",
+            "total_pages": 86,
+            "visually_checked_pages": [
+              45
+            ],
+            "inspection_method": "本次以view_image实际打开既有高分辨率PNG；页面由ZIP/XML原件结构解析后渲染。没有重新渲染，也未在PowerPoint/Office原生界面核对。只记录本轮实际打开的物理页。",
+            "findings": [
+              "p45标题为“品牌七步的流程”；七个黄色椭圆在深蓝底上以横向实线、上下箭头与虚线路径连接，底部虚线回路回到Step 1。支持图形有分支/回路、非单向排列的描述。",
+              "左侧红栏和白色&、黄色流程节点构成重复讲义框架；该页未展示受众测试或流程效果数据。"
+            ],
+            "source_identity": "依据round18原件结构筛查：ZIP/XML容器，封面题为《管理品牌之道 Brands and Their Stewardship》，署林友琴、台湾奥美公关品牌训练；其发行与授课链未确认。当前独立图像只复核p45可见内容。",
+            "content_screening": "单页定向独立复核；来源身份和总页数取自round18原件结构筛查，本次没有逐页复读或独立验证属性日期、作者、发行、课程采用及效果。",
+            "rendered_files": [
+              "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round18\\legacy\\220\\slide-045.png"
+            ]
+          },
+          {
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 223】北京园博会ppt模板.ppt",
+            "total_pages": 3,
+            "visually_checked_pages": [
+              3
+            ],
+            "inspection_method": "本次以view_image实际打开已有兼容副本渲染的高分辨率PNG；没有重新渲染，也未在PowerPoint/Office原生界面核对。只记录本轮实际打开的物理页。",
+            "findings": [
+              "p3以大字号绿色“THANKS!”占据右侧留白；左下有活动标志、双语地址/电话，植物装饰分布在上边与右下。",
+              "页内电话为8888占位，地址含xx字段；属于未填完的模板信息，不可作实际公开联系方式。"
+            ],
+            "source_identity": "北京园博会模板；本次图像只复核末页。round18原始检查记录为3页OLE二进制PPT，经临时LibreOffice兼容副本读取，元数据或封面缩写不能据此确认个人作者。",
+            "content_screening": "单页定向独立复核；未逐页复读或核验模板采用、作者、联系方式及活动执行。",
+            "rendered_files": [
+              "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round18\\legacy\\223\\slide-003.png"
+            ]
+          },
+          {
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 254】中国邮政企业文化概述（印）.ppt",
+            "total_pages": 31,
+            "visually_checked_pages": [
+              25
+            ],
+            "inspection_method": "本次以view_image实际打开已有兼容副本渲染的高分辨率PNG；没有重新渲染，也未在PowerPoint/Office原生界面核对。只记录本轮实际打开的物理页。",
+            "findings": [
+              "p25标题为“中国邮政企业文化体系的架构组成”。绿色主干与连线分出理念识别、行为识别和视觉识别三层；浅绿色框列出下级内容，右侧灰底红字为三类功能说明。",
+              "该图呈现文化架构分类，不是对执行情况的记录。"
+            ],
+            "source_identity": "中国邮政企业文化体系综述；round18原件结构记录为31页OLE二进制PPT，封面机构/日期线索指向2017年5月。当前独立图像仅核p25。",
+            "content_screening": "单页定向独立复核；未逐页复读或核实机构、作者、政策落实和文化识别效果。",
+            "rendered_files": [
+              "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round18\\legacy\\254\\slide-025.png"
+            ]
+          },
+          {
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 314】EVE COLOR品牌手册【品牌手册】.ppt",
+            "total_pages": 51,
+            "visually_checked_pages": [
+              43
+            ],
+            "inspection_method": "本次以view_image实际打开已有兼容副本渲染的高分辨率PNG；没有重新渲染，也未在PowerPoint/Office原生界面核对。只记录本轮实际打开的物理页。",
+            "findings": [
+              "p43标题为“焕颜绝色腮红”；正文多次写到纤维刷头、卷翘、睫毛及在睫毛上着色，右侧黑色斜置包装为睫毛膏形管并可见Waterproof字样。标题、正文和商品图在品类指向上不一致，不能替原稿选择正确品类。",
+              "可见价格和上市时间属于页面陈述；本次没有核实销售、上市、功效或渠道。"
+            ],
+            "source_identity": "EVE’COLOR品牌手册；round18原件结构记录为51页OLE二进制PPT，旧属性文本代码页异常，不能由其推定作者。当前独立图像仅核p43。",
+            "content_screening": "单页定向独立复核；未逐页复读、外查商品或验证计划实现；正文与图片冲突保持未决。",
+            "rendered_files": [
+              "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round18\\legacy\\314\\slide-043.png"
+            ]
+          },
+          {
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 680】晶稻晶穗品牌设计规划手册-欧赛斯【快消品】.ppt",
+            "total_pages": 25,
+            "visually_checked_pages": [
+              19
+            ],
+            "inspection_method": "本次以view_image实际打开已有兼容副本渲染的高分辨率PNG；没有重新渲染，也未在PowerPoint/Office原生界面核对。只记录本轮实际打开的物理页。",
+            "findings": [
+              "p19题作“企业（品牌）宣传册”；所示主版及右侧样例可见Hübschmann Rhein、SUZHOU RHINE LIFT MANUFACTURE等字标/公司名，是苏州莱茵电梯品牌宣传册，而不是晶稻晶穗识别应用。",
+              "该页纠正了将代理作品展示直接归为本项目成果的误读；是否由该代理独立制作或客户采用未经核实。"
+            ],
+            "source_identity": "晶稻晶穗品牌设计规划文件中的代理宣传册样例页；round18原件结构记录为25页OLE二进制PPT，源元数据代码页异常，不用来指定作者。该品牌归属判断基于本次可见p19名称与标志。",
+            "content_screening": "单页定向独立复核；只核可见样例身份冲突，不将案例图像外推到项目实施或交付状态。",
+            "rendered_files": [
+              "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round18\\legacy\\680\\slide-019.png"
+            ]
+          },
+          {
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 777】光大银行VI.ppt",
+            "total_pages": 55,
+            "visually_checked_pages": [
+              50
+            ],
+            "inspection_method": "本次以view_image实际打开已有兼容副本渲染的高分辨率PNG；没有重新渲染，也未在PowerPoint/Office原生界面核对。只记录本轮实际打开的物理页。",
+            "findings": [
+              "p50以右侧紫色章节条标明多级管理基本原则；页面上部文字与三层机构关系图，下部横向并列标志组合与带支行名称的示例，组合红色叉线展示不当用法。",
+              "所见是手册中的规则示例，不证明银行当前标准或分支机构实际采用。"
+            ],
+            "source_identity": "中国光大银行识别系统手册片段；round18原件结构记录为55页OLE二进制PPT，封面标2001版、文件保存时间为2010；当前独立图像只核p50，不能用保存时间替代发布/更新日期。",
+            "content_screening": "单页定向独立复核；未逐页复读或核实当前规范、作者、组织名称现况和应用执行。",
+            "rendered_files": [
+              "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round18\\legacy\\777\\slide-050.png"
+            ]
+          },
+          {
+            "absolute_path": "D:\\BaiduNetdiskDownload\\【刘sir】1000+品牌手册阅览室\\1.【总包】1000+品牌手册合集\\【手册VI 945】保丽洁品牌销售手册【家电】.ppt",
+            "total_pages": 63,
+            "visually_checked_pages": [
+              52
+            ],
+            "inspection_method": "本次以view_image实际打开已有兼容副本渲染的高分辨率PNG；没有重新渲染，也未在PowerPoint/Office原生界面核对。只记录本轮实际打开的物理页。",
+            "findings": [
+              "p52标题为“售后及收尾款”，绿色表格分“情景二 / 情景分析 / 销售话术”三行区块；话术建议承认己方责任、解决分内问题后再谈尾款。",
+              "页面将建议写成培训场景，不是经过测试的服务结果或可直接推广的现代服务标准。"
+            ],
+            "source_identity": "保丽洁静电式空气净化设备销售培训资料；round18原件结构记录为63页OLE二进制PPT，封面署上海欧赛斯策划。当前独立图像仅核p52，封面署名不能确认具体撰写/委托链。",
+            "content_screening": "单页定向独立复核；目录止页与文件总页数关系、后半内容边界来自round18原件筛查，本次未逐页复读或核验培训实施与销售结果。",
+            "rendered_files": [
+              "C:\\Users\\sebsl\\.codex\\worktrees\\a2fc\\world-map\\.tmp\\commercial-art-round18\\legacy\\945\\slide-052.png"
+            ]
+          }
+        ],
+        "web_sources": [],
+        "unresolved": [
+          "本次仅独立查看每份一个代表单页，没有逐页复读七份来源；来源身份与文件结构引用round18此前记录。",
+          "未在PowerPoint/Office原生界面重开原件；六个OLE二进制PPT经兼容副本渲染，原件哈希不变及缓存页数匹配都不保证字体、符号、位置、动画或视觉保真。",
+          "未核实作者、委托、正式发行版本、方案采用、指南执行、现场寻路、读者理解/记忆、实际可读性或商业效果；也未验证来源中宣传主张和商品信息。"
+        ]
+      }
+    }
+  ],
+  "totals": {
+    "local_source_files": 7,
+    "new_source_files": 7,
+    "recovered_and_rechecked_files": 0,
+    "unique_cited_web_urls": 0
+  }
+}

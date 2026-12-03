@@ -1,0 +1,552 @@
+{
+  "date": "2026-11-11",
+  "batch": 26,
+  "source_url_records": 33,
+  "core_html_text_records": 6,
+  "pdf_records": 1,
+  "pdf_physical_pages_text_read": [
+    2,
+    3,
+    14
+  ],
+  "pdf_physical_pages_rendered_viewed": [
+    14
+  ],
+  "candidate_check_records": 3,
+  "unheard_audio_link_records": 1,
+  "image_url_records": 22,
+  "embedded_pdf_images": 2,
+  "total_images_viewed": 24,
+  "new_images_viewed": 23,
+  "revisited_images": 1,
+  "individually_viewed_images": 14,
+  "contact_sheet_only_images": 10,
+  "counts": {
+    "cases": 82,
+    "institutions": 41,
+    "candidate_records": 94,
+    "linked_case_records": 72,
+    "remaining_candidates": 22
+  },
+  "year_archive_counts": {
+    "2022": 9,
+    "2023": 14,
+    "2024": 19,
+    "2025": 25,
+    "2026": 11,
+    "year_unknown": 4
+  },
+  "boundaries": [
+    "京都采用2025学年度，不作自然毕业年",
+    "copystates补到本人2026官方毕业目录，非奖项规则推断；作者奖不改为单作奖",
+    "两份copystates照片同组近似构图，不作两个阶段；音频未听",
+    "Reblow补2024前史；12幅同展图库无逐作图注，不配作者与作品",
+    "无全片、原作现场、触摸、运行、受众或D4独立迭代验证",
+    "只保存原图出处，不复制图入仓库"
+  ],
+  "records": [
+    {
+      "id": "K01",
+      "url": "https://www.kyoto-art.ac.jp/t/graduationworks/course/9/page:1/fiscal_year:2025/",
+      "kind": "official_catalogue_or_work_text",
+      "read": true,
+      "scope": "本批实时完整目录文本，逐作对应标题作者与奖项",
+      "supports": [
+        "2025学年度归档",
+        "学科奖",
+        "染织课程毕业制作身份"
+      ],
+      "limitations": [
+        "不推出自然毕业日期或学位名称"
+      ]
+    },
+    {
+      "id": "K02",
+      "url": "https://www.kyoto-art.ac.jp/t/graduationworks/detail/20808/",
+      "kind": "official_catalogue_or_work_text",
+      "read": true,
+      "scope": "本批实时完整正文、材料、四项图注；七原图逐张查看",
+      "supports": [
+        "材料尺寸技法",
+        "四题材及传承致谢意图",
+        "布帘空间目标",
+        "七幅完成状态照片"
+      ],
+      "limitations": [
+        "作者希望不是观众结果",
+        "无完整工序",
+        "不核建筑照片实际展览身份",
+        "不核地点日期"
+      ]
+    },
+    {
+      "id": "K03",
+      "url": "https://www.kyoto-art.ac.jp/_files/GwWork/20808/img_main/32365717_____0098.jpg",
+      "kind": "official_work_image",
+      "read": true,
+      "image_viewed": true,
+      "individually_viewed": true,
+      "new_image_view": false,
+      "scope": "single original file inspected individually on 2026-11-11",
+      "observations": [
+        "四条分开悬挂；橙红、紫蓝、绿、蓝四组色面；纵向重复单元及条间空隙可见。"
+      ],
+      "limitations": [
+        "连续工序",
+        "运动或通行",
+        "独立观众反馈"
+      ]
+    },
+    {
+      "id": "K04",
+      "url": "https://www.kyoto-art.ac.jp/_files/GwWork/20808/img_1/鎖ディティール採用.jpg",
+      "kind": "official_work_image",
+      "read": true,
+      "image_viewed": true,
+      "individually_viewed": true,
+      "new_image_view": true,
+      "scope": "single original file inspected individually on 2026-11-11",
+      "observations": [
+        "鎖局部：白框、黄条与红底；织纹和参差色缘可辨；无实物链环。"
+      ],
+      "limitations": [
+        "连续工序",
+        "运动或通行",
+        "独立观众反馈"
+      ]
+    },
+    {
+      "id": "K05",
+      "url": "https://www.kyoto-art.ac.jp/_files/GwWork/20808/img_2/撚りディティール採用.jpg",
+      "kind": "official_work_image",
+      "read": true,
+      "image_viewed": true,
+      "individually_viewed": true,
+      "new_image_view": true,
+      "scope": "single original file inspected individually on 2026-11-11",
+      "observations": [
+        "撚り局部：白色曲斜带围绕紫蓝色区；平面织纹可见，不证明实物绳捻。"
+      ],
+      "limitations": [
+        "连续工序",
+        "运动或通行",
+        "独立观众反馈"
+      ]
+    },
+    {
+      "id": "K06",
+      "url": "https://www.kyoto-art.ac.jp/_files/GwWork/20808/img_3/網代ディティール採用.jpeg",
+      "kind": "official_work_image",
+      "read": true,
+      "image_viewed": true,
+      "individually_viewed": true,
+      "new_image_view": true,
+      "scope": "single original file inspected individually on 2026-11-11",
+      "observations": [
+        "網代局部：黄、浅绿、白矩形错位；细小竖向色线可见，不是板片接合证据。"
+      ],
+      "limitations": [
+        "连续工序",
+        "运动或通行",
+        "独立观众反馈"
+      ]
+    },
+    {
+      "id": "K07",
+      "url": "https://www.kyoto-art.ac.jp/_files/GwWork/20808/img_4/文字ディティール採用.jpg",
+      "kind": "official_work_image",
+      "read": true,
+      "image_viewed": true,
+      "individually_viewed": true,
+      "new_image_view": true,
+      "scope": "single original file inspected individually on 2026-11-11",
+      "observations": [
+        "文字局部：蓝底白色阶梯状轮廓，小黄块居中；未取得释文，不识定古文字。"
+      ],
+      "limitations": [
+        "连续工序",
+        "运动或通行",
+        "独立观众反馈"
+      ]
+    },
+    {
+      "id": "K08",
+      "url": "https://www.kyoto-art.ac.jp/_files/GwWork/20808/img_5/民俗村斜め採用.jpg",
+      "kind": "official_work_image",
+      "read": true,
+      "image_viewed": true,
+      "individually_viewed": true,
+      "new_image_view": true,
+      "scope": "single original file inspected individually on 2026-11-11",
+      "observations": [
+        "建筑外侧斜视：茅草屋檐、木构开口、四条布；阳光与檐影切过布面。"
+      ],
+      "limitations": [
+        "连续工序",
+        "运动或通行",
+        "独立观众反馈",
+        "拍摄场景并非已核展览现场",
+        "文件名含民俗村但无正文地点证据",
+        "不同视角与照明不是受控透光对比"
+      ]
+    },
+    {
+      "id": "K09",
+      "url": "https://www.kyoto-art.ac.jp/_files/GwWork/20808/img_6/民俗村裏採用.jpg",
+      "kind": "official_work_image",
+      "read": true,
+      "image_viewed": true,
+      "individually_viewed": true,
+      "new_image_view": true,
+      "scope": "single original file inspected individually on 2026-11-11",
+      "observations": [
+        "另一侧斜视：画面中四条次序反向，图案仍可辨；条间与边侧可见植物；不将其记为透过布所见。"
+      ],
+      "limitations": [
+        "连续工序",
+        "运动或通行",
+        "独立观众反馈",
+        "拍摄场景并非已核展览现场",
+        "文件名含民俗村但无正文地点证据",
+        "不同视角与照明不是受控透光对比"
+      ]
+    },
+    {
+      "id": "M01",
+      "url": "https://www.bookarts.uwe.ac.uk/meir-agassi/",
+      "kind": "official_prize_or_graduate_profile",
+      "read": true,
+      "scope": "2026条目、奖项一般规则；其他年度仅用于区分措辞",
+      "supports": [
+        "作者奖2026",
+        "作者署名工序D3",
+        "版本10"
+      ],
+      "limitations": [
+        "个人毕业年单独确认",
+        "copystates单作奖",
+        "运行实证"
+      ]
+    },
+    {
+      "id": "M02",
+      "url": "https://showcase.uwe.ac.uk/2026/multidisciplinary-print-ma/sadie-sharp-3222/",
+      "kind": "official_prize_or_graduate_profile",
+      "read": true,
+      "scope": "个人页正文、课程年份、作品说明、音频源链接、footer；curl成功，web工具两次超时",
+      "supports": [
+        "MA Fine Art: Printmaking 2026官方毕业目录",
+        "copystates归属",
+        "Side A制作说明"
+      ],
+      "limitations": [
+        "全书页序",
+        "音频已听",
+        "单作奖"
+      ]
+    },
+    {
+      "id": "M03",
+      "url": "https://www.bookarts.uwe.ac.uk/image/news/augseptnews26/copystates.jpg",
+      "kind": "official_work_image",
+      "read": true,
+      "image_viewed": true,
+      "individually_viewed": true,
+      "new_image_view": true,
+      "scope": "纸面右部及磁带盒裁切照",
+      "observation": [
+        "浅灰长矩形",
+        "side a标签",
+        "磁带黑白弧形封面"
+      ],
+      "limitations": [
+        "非完整书",
+        "不证过程",
+        "网页alt误写JD de Wit，以2026段落图注和作品题名归属"
+      ]
+    },
+    {
+      "id": "M04",
+      "url": "https://showcase.uwe.ac.uk/wp-content/uploads/2026/07/copyroom30june0007.png",
+      "kind": "official_work_image",
+      "read": true,
+      "image_viewed": true,
+      "individually_viewed": true,
+      "new_image_view": true,
+      "scope": "同组物件更宽图",
+      "observation": [
+        "纸面左侧白装订边",
+        "低对比反向文字",
+        "磁带封面sp sharp署名"
+      ],
+      "limitations": [
+        "与I1近同构图，不是另一个状态",
+        "低对比反向文字未逐字读",
+        "非完整翻书"
+      ]
+    },
+    {
+      "id": "R01",
+      "url": "https://www.artun.ee/en/calendar/reblow-toolset-piiritus-infinite-site-specific-glassblowing-demonstration/",
+      "kind": "official_graduation_event",
+      "read": true,
+      "scope": "全文复核；预告不是发生记录"
+    },
+    {
+      "id": "R02",
+      "url": "https://www.artun.ee/app/uploads/2025/05/reblow_piiritus.png",
+      "kind": "official_event_poster",
+      "read": true,
+      "image_viewed": true,
+      "new_image_view": true,
+      "individually_viewed": true,
+      "scope": "逐张看海报；旧厂墙与管线、蓝字活动信息；无运行证据"
+    },
+    {
+      "id": "R03",
+      "url": "https://admin.etdm.ee/wp-content/uploads/2024/11/CraftStudies_Booklet_pages-2.pdf",
+      "kind": "official_museum_project_booklet",
+      "read": true,
+      "scope": "定点读物理第2、3、14页；仅第14页渲染看其中两幅配图",
+      "embedded_images_viewed": 2,
+      "limitations": [
+        "在读学生2024项目，非毕业版",
+        "档案杯与在制杆端玻璃未作同物配准",
+        "不是完整论文或加工参数"
+      ]
+    },
+    {
+      "id": "R04",
+      "url": "https://www.etdm.ee/en/naitused/selected-interventions",
+      "kind": "official_museum_exhibition",
+      "read": true,
+      "scope": "全文核展期与在读学生展览性质；图库观察另计"
+    },
+    {
+      "id": "R05",
+      "url": "https://admin.etdm.ee/wp-content/uploads/2024/11/2024-12-02_ETDM_taidestuudium_sekkumised_JoosepKivimae-5-1-1024x683.jpg",
+      "kind": "official_exhibition_gallery_unassigned",
+      "read": true,
+      "image_viewed": true,
+      "new_image_view": true,
+      "individually_viewed": false,
+      "scope": "同展图库联系表；第10、11幅玻璃柜另看单图",
+      "limitations": [
+        "无逐作图注，不据材质相似确认作者或作品",
+        "2024展览不代2025毕业版",
+        "不用于填补Reblow同物配准"
+      ]
+    },
+    {
+      "id": "R06",
+      "url": "https://admin.etdm.ee/wp-content/uploads/2024/11/2024-12-02_ETDM_taidestuudium_sekkumised_JoosepKivimae-1-3-1024x683.jpg",
+      "kind": "official_exhibition_gallery_unassigned",
+      "read": true,
+      "image_viewed": true,
+      "new_image_view": true,
+      "individually_viewed": false,
+      "scope": "同展图库联系表；第10、11幅玻璃柜另看单图",
+      "limitations": [
+        "无逐作图注，不据材质相似确认作者或作品",
+        "2024展览不代2025毕业版",
+        "不用于填补Reblow同物配准"
+      ]
+    },
+    {
+      "id": "R07",
+      "url": "https://admin.etdm.ee/wp-content/uploads/2024/11/2024-12-02_ETDM_taidestuudium_sekkumised_JoosepKivimae-20-2-1024x683.jpg",
+      "kind": "official_exhibition_gallery_unassigned",
+      "read": true,
+      "image_viewed": true,
+      "new_image_view": true,
+      "individually_viewed": false,
+      "scope": "同展图库联系表；第10、11幅玻璃柜另看单图",
+      "limitations": [
+        "无逐作图注，不据材质相似确认作者或作品",
+        "2024展览不代2025毕业版",
+        "不用于填补Reblow同物配准"
+      ]
+    },
+    {
+      "id": "R08",
+      "url": "https://admin.etdm.ee/wp-content/uploads/2024/11/2024-12-02_ETDM_taidestuudium_sekkumised_JoosepKivimae-25-1-1024x683.jpg",
+      "kind": "official_exhibition_gallery_unassigned",
+      "read": true,
+      "image_viewed": true,
+      "new_image_view": true,
+      "individually_viewed": false,
+      "scope": "同展图库联系表；第10、11幅玻璃柜另看单图",
+      "limitations": [
+        "无逐作图注，不据材质相似确认作者或作品",
+        "2024展览不代2025毕业版",
+        "不用于填补Reblow同物配准"
+      ]
+    },
+    {
+      "id": "R09",
+      "url": "https://admin.etdm.ee/wp-content/uploads/2024/11/2024-12-02_ETDM_taidestuudium_sekkumised_JoosepKivimae-27-1-1024x683.jpg",
+      "kind": "official_exhibition_gallery_unassigned",
+      "read": true,
+      "image_viewed": true,
+      "new_image_view": true,
+      "individually_viewed": false,
+      "scope": "同展图库联系表；第10、11幅玻璃柜另看单图",
+      "limitations": [
+        "无逐作图注，不据材质相似确认作者或作品",
+        "2024展览不代2025毕业版",
+        "不用于填补Reblow同物配准"
+      ]
+    },
+    {
+      "id": "R10",
+      "url": "https://admin.etdm.ee/wp-content/uploads/2024/11/2024-12-02_ETDM_taidestuudium_sekkumised_JoosepKivimae-11-1-1024x683.jpg",
+      "kind": "official_exhibition_gallery_unassigned",
+      "read": true,
+      "image_viewed": true,
+      "new_image_view": true,
+      "individually_viewed": false,
+      "scope": "同展图库联系表；第10、11幅玻璃柜另看单图",
+      "limitations": [
+        "无逐作图注，不据材质相似确认作者或作品",
+        "2024展览不代2025毕业版",
+        "不用于填补Reblow同物配准"
+      ]
+    },
+    {
+      "id": "R11",
+      "url": "https://admin.etdm.ee/wp-content/uploads/2024/11/2024-12-02_ETDM_taidestuudium_sekkumised_JoosepKivimae-23-2-1024x683.jpg",
+      "kind": "official_exhibition_gallery_unassigned",
+      "read": true,
+      "image_viewed": true,
+      "new_image_view": true,
+      "individually_viewed": false,
+      "scope": "同展图库联系表；第10、11幅玻璃柜另看单图",
+      "limitations": [
+        "无逐作图注，不据材质相似确认作者或作品",
+        "2024展览不代2025毕业版",
+        "不用于填补Reblow同物配准"
+      ]
+    },
+    {
+      "id": "R12",
+      "url": "https://admin.etdm.ee/wp-content/uploads/2024/11/2024-12-02_ETDM_taidestuudium_sekkumised_JoosepKivimae-30-1-1024x683.jpg",
+      "kind": "official_exhibition_gallery_unassigned",
+      "read": true,
+      "image_viewed": true,
+      "new_image_view": true,
+      "individually_viewed": false,
+      "scope": "同展图库联系表；第10、11幅玻璃柜另看单图",
+      "limitations": [
+        "无逐作图注，不据材质相似确认作者或作品",
+        "2024展览不代2025毕业版",
+        "不用于填补Reblow同物配准"
+      ]
+    },
+    {
+      "id": "R13",
+      "url": "https://admin.etdm.ee/wp-content/uploads/2024/11/2024-12-02_ETDM_taidestuudium_sekkumised_JoosepKivimae-35-1-1024x683.jpg",
+      "kind": "official_exhibition_gallery_unassigned",
+      "read": true,
+      "image_viewed": true,
+      "new_image_view": true,
+      "individually_viewed": false,
+      "scope": "同展图库联系表；第10、11幅玻璃柜另看单图",
+      "limitations": [
+        "无逐作图注，不据材质相似确认作者或作品",
+        "2024展览不代2025毕业版",
+        "不用于填补Reblow同物配准"
+      ]
+    },
+    {
+      "id": "R14",
+      "url": "https://admin.etdm.ee/wp-content/uploads/2024/11/2024-12-02_ETDM_taidestuudium_sekkumised_JoosepKivimae-39-2-1024x683.jpg",
+      "kind": "official_exhibition_gallery_unassigned",
+      "read": true,
+      "image_viewed": true,
+      "new_image_view": true,
+      "individually_viewed": true,
+      "scope": "同展图库联系表；第10、11幅玻璃柜另看单图",
+      "limitations": [
+        "无逐作图注，不据材质相似确认作者或作品",
+        "2024展览不代2025毕业版",
+        "不用于填补Reblow同物配准"
+      ]
+    },
+    {
+      "id": "R15",
+      "url": "https://admin.etdm.ee/wp-content/uploads/2024/11/2024-12-02_ETDM_taidestuudium_sekkumised_JoosepKivimae-42-2-1024x683.jpg",
+      "kind": "official_exhibition_gallery_unassigned",
+      "read": true,
+      "image_viewed": true,
+      "new_image_view": true,
+      "individually_viewed": true,
+      "scope": "同展图库联系表；第10、11幅玻璃柜另看单图",
+      "limitations": [
+        "无逐作图注，不据材质相似确认作者或作品",
+        "2024展览不代2025毕业版",
+        "不用于填补Reblow同物配准"
+      ]
+    },
+    {
+      "id": "R16",
+      "url": "https://admin.etdm.ee/wp-content/uploads/2024/11/2024-12-02_ETDM_taidestuudium_sekkumised_JoosepKivimae-14-2-1024x683.jpg",
+      "kind": "official_exhibition_gallery_unassigned",
+      "read": true,
+      "image_viewed": true,
+      "new_image_view": true,
+      "individually_viewed": false,
+      "scope": "同展图库联系表；第10、11幅玻璃柜另看单图",
+      "limitations": [
+        "无逐作图注，不据材质相似确认作者或作品",
+        "2024展览不代2025毕业版",
+        "不用于填补Reblow同物配准"
+      ]
+    },
+    {
+      "id": "U01",
+      "url": "https://www.2023.graduateshow.eca.ed.ac.uk/portfolio/owen-mcdonnell",
+      "kind": "candidate_check_not_adopted",
+      "read": false,
+      "scope": "Account Suspended redirect; not chosen",
+      "limitations": [
+        "未用于完成新案例或效果判断"
+      ]
+    },
+    {
+      "id": "U02",
+      "url": "https://konstfack2026.se/en/master-en/ma-cg/ricardo-lima/",
+      "kind": "candidate_check_not_adopted",
+      "read": true,
+      "scope": "read text; no stronger process information; not chosen",
+      "limitations": [
+        "未用于完成新案例或效果判断"
+      ]
+    },
+    {
+      "id": "U03",
+      "url": "https://www.instagram.com/spsharpart/",
+      "kind": "candidate_check_not_adopted",
+      "read": false,
+      "scope": "fetch throttled; no claims derived",
+      "limitations": [
+        "未用于完成新案例或效果判断"
+      ]
+    },
+    {
+      "id": "A01",
+      "url": "https://showcase.uwe.ac.uk/wp-content/uploads/2026/07/balibcontact-take1-2026-06-01-1734.mp3",
+      "kind": "audio_link_only",
+      "read": false,
+      "downloaded": false,
+      "listened": false,
+      "scope": "Side A链接已定位；未试听，不作声音质量判断"
+    }
+  ],
+  "_recovery": {
+    "date": "2026-11-12",
+    "method": "从现存历史中的完整字段和值重建；序列化和少量键名不能证明与原文件字节相同",
+    "read_flags_mean": "2026-11-11历史读取状态，不代表2026-11-12重新读取",
+    "counts_scope": "未合并PR44研究分支，不是已合并主树",
+    "unverified_source_bytes": true
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "references": {
+    "aesthetics/03-applications/brand-vi.md": {
+      "path": "meta/brand-vi-research/capability-integration.assets/before/aesthetics/03-applications/brand-vi.md.txt",
+      "sha256": "a8c2bc33810359692ad71a029102cffc38f03fa104f67a370a22175c0a6095e1"
+    }
+  },
+  "hash_normalization": "utf8_lf"
+}

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="720" viewBox="0 0 1100 720" role="img" aria-labelledby="title desc">
+  <title id="title">邻修的顺序机制与交接机制教学对照</title>
+  <desc id="desc">两份静态稿使用相同服务内容。甲按检查、报价、确认、维修排列，乙以示例报价记录呈现确认条件。两者均给出预约到店入口，未进行使用测试。</desc>
+  <rect width="1100" height="720" fill="#f3efe7"/>
+  <g font-family="Microsoft YaHei, PingFang SC, sans-serif" fill="#263a35">
+    <text x="34" y="40" font-size="23" font-weight="700">同一任务，两种作用机制</text>
+    <text x="34" y="68" font-size="15" fill="#5c655e">虚构品牌 · 静态教学小稿 · 内容相同 · 尚未取得读者反馈</text>
+    <rect x="28" y="96" width="510" height="591" rx="12" fill="#fffdf7" stroke="#b9c5bd"/>
+    <rect x="562" y="96" width="510" height="591" rx="12" fill="#fffdf7" stroke="#b9c5bd"/>
+    <text x="52" y="130" font-size="15" fill="#657168">甲 / 顺序机制</text>
+    <text x="586" y="130" font-size="15" fill="#657168">乙 / 交接机制</text>
+    <text x="52" y="180" font-size="32" font-weight="700">邻修</text>
+    <text x="586" y="180" font-size="32" font-weight="700">邻修</text>
+    <text x="52" y="221" font-size="23" font-weight="700">先说清楚，再动手。</text>
+    <text x="586" y="221" font-size="23" font-weight="700">先说清楚，再动手。</text>
+    <text x="52" y="253" font-size="16">到店检查后，您确认报价再维修。</text>
+    <text x="586" y="253" font-size="16">到店检查后，您确认报价再维修。</text>
+    <text x="52" y="279" font-size="16">预约不代表同意维修。</text>
+    <text x="586" y="279" font-size="16">预约不代表同意维修。</text>
+    <path d="M80 323V509" stroke="#7c9c8d" stroke-width="3"/>
+    <g fill="#fffdf7" stroke="#527662" stroke-width="2">
+      <circle cx="80" cy="329" r="17"/><circle cx="80" cy="389" r="17"/>
+      <circle cx="80" cy="449" r="17"/><circle cx="80" cy="509" r="17"/>
+    </g>
+    <g font-size="15" text-anchor="middle">
+      <text x="80" y="335">1</text><text x="80" y="395">2</text>
+      <text x="80" y="455">3</text><text x="80" y="515">4</text>
+    </g>
+    <g font-size="18" font-weight="700">
+      <text x="114" y="335">检查</text><text x="114" y="395">报价</text>
+      <text x="114" y="455">确认</text><text x="114" y="515">维修</text>
+    </g>
+    <g font-size="15" fill="#58675e">
+      <text x="190" y="335">查看车辆情况</text><text x="190" y="395">说明维修项目与价格</text>
+      <text x="190" y="455">由您决定是否接受</text><text x="190" y="515">接受后开始维修</text>
+    </g>
+    <rect x="586" y="306" width="462" height="240" rx="5" fill="#edf2ec" stroke="#b9c5bd"/>
+    <text x="604" y="335" font-size="15" fill="#58675e">示例记录 / 仅说明流程</text>
+    <path d="M604 349H1030" stroke="#b9c5bd"/>
+    <text x="604" y="377" font-size="17" font-weight="700">检查</text>
+    <text x="681" y="377" font-size="15">查看车辆情况</text>
+    <text x="604" y="414" font-size="17" font-weight="700">报价</text>
+    <text x="681" y="414" font-size="15">说明维修项目与价格</text>
+    <rect x="604" y="433" width="426" height="49" fill="#fffdf7" stroke="#527662"/>
+    <text x="619" y="464" font-size="17" font-weight="700">确认</text>
+    <text x="691" y="464" font-size="15">由您决定是否接受</text>
+    <text x="604" y="518" font-size="17" font-weight="700">维修</text>
+    <text x="681" y="518" font-size="15">接受后开始维修</text>
+    <rect x="52" y="568" width="462" height="49" rx="5" fill="#355f4b"/>
+    <rect x="586" y="568" width="462" height="49" rx="5" fill="#355f4b"/>
+    <g fill="#fffdf7" font-size="18" font-weight="700" text-anchor="middle">
+      <text x="283" y="599">预约到店</text><text x="817" y="599">预约到店</text>
+    </g>
+    <g font-size="15" fill="#58675e">
+      <text x="52" y="649">比较点：整体次序能否被追踪？</text>
+      <text x="586" y="649">比较点：是否把示例误认成自己的状态？</text>
+    </g>
+  </g>
+</svg>
