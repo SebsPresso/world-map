@@ -6,8 +6,8 @@ group: cicd
 status: mature
 last_updated: 2026-11-11
 related:
-  - /meta/versioning
-  - /meta/cicd
+  - /meta/versioning/
+  - /meta/cicd/
   - /meta/git-workflow/
   - /meta/writing-style/
 ---
@@ -40,7 +40,7 @@ related:
 
 ## 发布一个版本
 
-先按[版本约定](/meta/versioning)选择版本号，更新 `package.json`，经 PR 合入 main。`X.Y.Z` 分别表示体系边界、能力增量、内容修订；当前艺术方法与毕业作品深读版本为 `v0.4.0`。
+先按[版本约定](/meta/versioning/)选择版本号，更新 `package.json`，经 PR 合入 main。`X.Y.Z` 分别表示体系边界、能力增量、内容修订；当前艺术方法与毕业作品深读版本为 `v0.4.0`。
 
 1. 确认 main 对应提交的 **Check documentation** 已通过，记录完整提交 SHA。
 2. 在 GitHub **Releases → Draft a new release** 选择该精确提交，新建与 `package.json` 一致的 tag（如 `v0.4.0`），填写版本说明。发布前再次核对 tag 指向；若 main 已移动，先检查新变更与对应 CI，不把未验证提交带入版本。
@@ -55,7 +55,7 @@ related:
 
 Pages 构建从 `configure-pages` 取得 `base_path`，通过 `pnpm run docs:build --base "${PAGES_BASE_PATH}/"` 传给 VitePress。项目站点使用 `/world-map/`；自定义域名使用 `/`。本地开发与 Gitee Go 的默认根路径配置保持不变。
 
-Pages 只上传 `.vitepress/dist`，不复制服务器用的 `deploy.sh`，不向 `gh-pages` 分支写入构建产物。现有 `.workflow/` 和 Gitee Go 的 master 自动部署仍是独立链路（该链路分支名保持 master 不变），详见 [Gitee Go 流水线](/meta/cicd)。
+Pages 只上传 `.vitepress/dist`，不复制服务器用的 `deploy.sh`，不向 `gh-pages` 分支写入构建产物。现有 `.workflow/` 和 Gitee Go 的 master 自动部署仍是独立链路（该链路分支名保持 master 不变），详见 [Gitee Go 流水线](/meta/cicd/)。
 
 本地验证 Pages 构建：
 
@@ -78,8 +78,8 @@ pnpm run docs:preview --base /world-map/
 
 ## 相关链接
 
-- [版本约定](/meta/versioning)
-- [Gitee Go 流水线](/meta/cicd)
+- [版本约定](/meta/versioning/)
+- [Gitee Go 流水线](/meta/cicd/)
 - [Git 流程规范](/meta/git-workflow/)
 - [GitHub Pages 发布源设置](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
 - [GitHub Actions Release 事件](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#release)

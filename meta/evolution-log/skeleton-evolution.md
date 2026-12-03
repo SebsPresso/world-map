@@ -80,7 +80,7 @@ last_updated: 2026-06-23
   - 5 个 Reading Path 文件
   - 2 个 Translation 文件
   - 23 个 source/cases/overview
-- 范本：见 `meta/l-fill-standard.md`（公开名是"L 层填坑标准"，不带阶段编号）
+- 范本：见 `meta/proposals/l-fill-standard.md`（公开名是"L 层填坑标准"，不带阶段编号）
 - 每个 L 层概念都标 V2 节点映射（related 字段）
 
 ### 阶段 5：第 5 本原书 Clean Coder 灌注（2026-06-23）

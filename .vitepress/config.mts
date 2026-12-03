@@ -247,10 +247,10 @@ export default defineConfig({
           text: '元文档区', collapsed: false, items: [
             { text: 'AI 协作约定', link: '/meta/ai-collaboration/' },
             { text: 'Git 流程规范', link: '/meta/git-workflow/' },
-            { text: '版本约定', link: '/meta/versioning' },
-            { text: 'GitHub Pages 发布', link: '/meta/github-pages' },
+            { text: '版本约定', link: '/meta/versioning/' },
+            { text: 'GitHub Pages 发布', link: '/meta/github-pages/' },
             { text: '骨架演进日志', link: '/meta/evolution-log/' },
-            { text: 'CI/CD 流水线', link: '/meta/cicd' },
+            { text: 'CI/CD 流水线', link: '/meta/cicd/' },
           ],
         },
       ],

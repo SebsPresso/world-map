@@ -224,9 +224,9 @@ npm run docs:preview         # 预览构建产物
 
 ## CI/CD
 
-公开版本采用 `X.Y.Z`：**X 为体系边界，Y 为能力增量，Z 为内容修订**。高位增加时低位归零；`0.x` 仍在演进，`1.0` 表示声明稳定核心。当前 `v0.2.0` 对应品牌设计系统初版，详见 [版本约定](./meta/versioning.md)。
+公开版本采用 `X.Y.Z`：**X 为体系边界，Y 为能力增量，Z 为内容修订**。高位增加时低位归零；`0.x` 仍在演进，`1.0` 表示声明稳定核心。当前 `v0.2.0` 对应品牌设计系统初版，详见 [版本约定](./meta/versioning/index.md)。
 
-**GitHub Actions + Pages**：PR 和 main push 运行检查与构建；发布 GitHub Release（含 Pre-release）后，部署该版本的静态站点。单独推送 tag 不部署。首次使用需在仓库 Settings → Pages 中选择 GitHub Actions，并允许发布 tag 进入 github-pages 环境。详见 [GitHub Pages 发布](./meta/github-pages.md)。
+**GitHub Actions + Pages**：PR 和 main push 运行检查与构建；发布 GitHub Release（含 Pre-release）后，部署该版本的静态站点。单独推送 tag 不部署。首次使用需在仓库 Settings → Pages 中选择 GitHub Actions，并允许发布 tag 进入 github-pages 环境。详见 [GitHub Pages 发布](./meta/github-pages/index.md)。
 
 原有 **Gitee Go**（与 pig-wiki 一致）链路保留，3 个 stage：
 
@@ -236,7 +236,7 @@ npm run docs:preview         # 预览构建产物
 | **构建** | npm install + vitepress build | 每次 push / PR |
 | **部署** | 解压 → 原子切换 → nginx reload | 仅 master push |
 
-详细见 [CI/CD 流水线文档](./meta/cicd.md)。
+详细见 [CI/CD 流水线文档](./meta/cicd/index.md)。
 
 ## 设计原则
 

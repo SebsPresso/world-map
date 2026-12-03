@@ -164,7 +164,7 @@ git commit -m "fix: 修复 <具体死链描述>"
 
 ## 相关链接
 
-- [版本约定与发布流程](/meta/versioning)
+- [版本约定与发布流程](/meta/versioning/)
 - [2026年10月17日分支整理记录](/meta/git-workflow/branch-organization-20261017)
 - [meta/ai-collaboration.md](/meta/ai-collaboration/)
 - [meta/conventions.md](/meta/conventions/)

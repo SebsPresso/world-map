@@ -12,7 +12,7 @@ related:
 
 # CI/CD 流水线（Gitee Go）
 
-GitHub 仓库另有 [GitHub Actions + Pages 发布链路](/meta/github-pages)：仅发布 Release 时部署 Pages。本文描述保留的 Gitee Go / nginx 链路，两者触发方式独立。
+GitHub 仓库另有 [GitHub Actions + Pages 发布链路](/meta/github-pages/)：仅发布 Release 时部署 Pages。本文描述保留的 Gitee Go / nginx 链路，两者触发方式独立。
 
 > 解决什么问题：每次 push / PR 都自动跑**静态检查 + 构建**，master 分支额外自动**部署到 Web 服务器**，保证线上 wiki 始终是高质量、可访问的。
 

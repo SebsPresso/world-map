@@ -6,7 +6,7 @@ group: release
 status: mature
 last_updated: 2026-11-11
 related:
-  - /meta/github-pages
+  - /meta/github-pages/
   - /meta/git-workflow/
   - /meta/evolution-log/
 ---
@@ -60,12 +60,12 @@ Git tag 使用 `vX.Y.Z`，`package.json` 的 `version` 使用同一组数字。�
 2. 在独立分支更新 `package.json` 和相关文档，通过 PR 纳入 `main`。保留其他未合入工作，不为凑版本而扩大范围。
 3. 运行文档检查、语义检查器自测和 Pages 子路径构建；合并后确认 **该 main 提交**的 `Check documentation` 成功。
 4. 将 `vX.Y.Z` 指向刚验证的精确提交，发布同版本的 GitHub Release。若 main 已变化，重新核对，不把移动中的分支当作已验证版本。
-5. 确认 Release 的构建、Pages 部署和线上入口成功。已发布的 tag 保持不动；修订用新版本，站点回退按[发布文档](/meta/github-pages#失败与回退)执行。
+5. 确认 Release 的构建、Pages 部署和线上入口成功。已发布的 tag 保持不动；修订用新版本，站点回退按[发布文档](/meta/github-pages/#失败与回退)执行。
 
 版本说明至少包含：版本主题、变化范围、兼容或迁移说明、仍待验证项、对应提交与检查结果。历史文档里的 V2、V3 等方案编号继续保留为当时的结构迭代记录，不自动等同于 GitHub 的 `vX.Y.Z` 发布号。
 
 ## 相关链接
 
-- [GitHub Pages 发布](/meta/github-pages)
+- [GitHub Pages 发布](/meta/github-pages/)
 - [Git 流程规范](/meta/git-workflow/)
 - [骨架演进日志](/meta/evolution-log/)
