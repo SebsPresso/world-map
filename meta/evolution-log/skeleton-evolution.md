@@ -24,7 +24,7 @@ last_updated: 2026-06-23
 | 主题投影 | `modeling/`, `design/`, `implementation/`, `operation/`, `evolution/` | 按软件工程生命周期 5 阶段切，是骨架的"主题案例库" |
 | 业务主题 | `themes/` | 双轨综合：跨主题域快速入口 |
 | 元层 | `meta/` | AI 协作记忆、范本、源料索引 |
-| 源料（不暴露） | `book/`, `meta/source/`, `notes/`, `reports/` | 原书 / 蒸馏笔记 / AI 草稿，不入 build |
+| 源料（不暴露） | `book/`, `meta/source-engineering/`, `notes/`, `reports/` | 原书 / 蒸馏笔记 / AI 草稿，不入 build |
 
 ---
 

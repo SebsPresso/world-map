@@ -180,7 +180,7 @@ IDDD（Vernon 2013）作为**业务方向延伸**的源典，与工程控制论�
 | L3 代码 | [应用服务 vs 领域服务](/implementation/02-code/application-vs-domain-service.md) | IDDD Ch 14 |
 | L3 代码 | [用例编排](/implementation/02-code/use-case-orchestration.md) | IDDD Ch 14 |
 
-**IDDD 完整工作台**：`meta/source/iddd/`（14 章 draft + 索引，不展示在 wiki）
+**IDDD 完整工作台**：`meta/source-engineering/iddd/`（14 章 draft + 索引，不展示在 wiki）
 
 ## 三源对位索引
 

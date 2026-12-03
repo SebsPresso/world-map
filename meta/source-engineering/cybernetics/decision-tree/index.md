@@ -7,7 +7,7 @@ status: mature
 confidence: ★★★★★
 source: 工程控制论蒸馏综合
 last_updated: 2026-06-22
-related: /meta/source/cybernetics/
+related: /meta/source-engineering/cybernetics/
 ---
 
 # 方法论选择决策树

@@ -182,7 +182,7 @@ export default defineConfig({
     '**/AGENTS.md',
     '**/.tmp/**',
     '**/meta/ai-collaboration/drafts/**',
-    '**/meta/source/**',
+    '**/meta/source-engineering/**',
     '**/meta/proposals/**',
     '**/notes/**',
   ],

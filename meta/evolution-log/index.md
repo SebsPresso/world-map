@@ -24,6 +24,14 @@
 
 ## 骨架变更记录
 
+### 2026-12-03 — `meta/source/` 更名为 `meta/source-engineering/`
+
+- **范围：**仅路径改名，内容一字未动。`meta/source/` 下 4 本工程方法论源典（cybernetics／event-driven／iddd／se-google）的 AI 蒸馏工作台整体迁至 `meta/source-engineering/`。
+- **背景：**`distillation/源典精读/` 与改名前的 `meta/source/` 同为"源典"目录且形态相同（每本一个目录 + 逐章 md + index），但分类轴不同——前者是思想与系统观源典，后者是工程方法论源典，且发布状态相反（前者发布、后者 srcExclude）。同名易混。
+- **决策：**工程侧改名以自带分类轴，`meta/source-engineering/`；思想侧 `distillation/源典精读/` 不动（已发布，改名会动 URL）。另补 `meta/source-engineering/index.md` 说明工作台定位，两处索引互相指认。
+- **影响：**全库约 40 处路径引用同步；srcExclude 与两个检查器的排除项同步更新。2026-06-22 条目保留原始路径不改写。
+- **回退：**revert 本次提交即可恢复原路径与全部引用。
+
 ### 2026-11-11 — 分开输入资格、播放状态与身体接收
 
 - **范围：**第十九批新增夏至概念深读与楼梯声音两篇，累计65篇／36校；候选81条、接线55条、余26条。西美两旧例补原图，Phonotriene与未竟之跃继续候选。

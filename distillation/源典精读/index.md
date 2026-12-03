@@ -4,7 +4,7 @@ type: structure
 layer: meta
 group: distillation
 status: stub
-last_updated: 2026-06-27
+last_updated: 2026-12-03
 related:
   - /distillation/
 ---
@@ -12,6 +12,11 @@ related:
 # 源典精读索引
 
 > V4 阶段已精读的源典笔记
+
+**范围**：本目录是**思想与系统观源典**的精读成稿（对外正文）。**工程方法论源典**的
+AI 蒸馏工作台是另一处——`meta/source-engineering/`（工程控制论、IDDD、Event-Driven
+Microservices、Software Engineering at Google），形态相同但分类轴不同，且在
+`srcExclude` 内、不进 build。两处索引互指，别混。
 
 ## 已精读
 
@@ -41,6 +46,9 @@ related:
 
 ### 其他 7 本原书
 IDDD / SE@Google / EDM / Clean Coder / Berkeley / Linear Algebra / INCOSE SE Handbook / Dawson Thinking in Systems — 都有 notes/ 的精读笔记，但 V4 视角重读未做
+
+其中 IDDD / SE@Google / EDM 三本的逐章蒸馏稿已在工程侧工作台
+`meta/source-engineering/` 下（该目录不进 build）；其余几本仍只有 `notes/` 的阅读笔记。
 
 ## 相关链接
 

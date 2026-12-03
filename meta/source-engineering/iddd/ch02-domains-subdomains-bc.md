@@ -8,9 +8,9 @@ confidence: ★★★★★
 source: Implementing Domain-Driven Design Ch 2
 last_updated: 2026-06-22
 related:
-  - /meta/source/cybernetics/non-interaction
+  - /meta/source-engineering/cybernetics/non-interaction
   - /l1-modeling/02-strategic/bounded-context
-  - /meta/source/iddd/ch01-getting-started
+  - /meta/source-engineering/iddd/ch01-getting-started
 ---
 
 # IDDD Ch 2 - 域、子域、限界上下文
@@ -240,4 +240,4 @@ N:1（多个 Subdomain 共享一个 BC）：
 **关键发现**：**子域分类**是 IDDD 战略层的核心方法论，**目前 L 层没有专门文档**。
 **下一步**：Ch 3（Context Map）+ 评估升格。
 
-**注意**：本稿是 AI 工作台（meta/source/iddd/），不入 wiki 展示。
+**注意**：本稿是 AI 工作台（meta/source-engineering/iddd/），不入 wiki 展示。

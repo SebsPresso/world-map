@@ -7,7 +7,7 @@ status: mature
 confidence: ★★★★★
 source: Implementing Domain-Driven Design (Vaughn Vernon)
 last_updated: 2026-06-22
-related: /meta/source/cybernetics/index
+related: /meta/source-engineering/cybernetics/index
 ---
 
 # IDDD 蒸馏索引 - 14 章全图汇总

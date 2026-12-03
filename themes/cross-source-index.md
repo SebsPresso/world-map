@@ -721,7 +721,7 @@ LLM 应用上线           → /themes/ai-engineering
 
 ```
 新书加入时：
-  1. 在 meta/source/<书名>/ 建立工作台
+  1. 在 meta/source-engineering/<书名>/ 建立工作台
   2. N 章 draft → M 篇升格候选
   3. 一次性升格到 L 层
   4. 在本索引添加新书贡献（更新元发现 4-5）
@@ -741,10 +741,10 @@ LLM 应用上线           → /themes/ai-engineering
 - [AI 工程化](/themes/ai-engineering.md)
 
 ### 四源工作台（AI 工作台，不展示）
-  - meta/source/cybernetics/
-  - meta/source/iddd/
-  - meta/source/event-driven/
-  - meta/source/se-google/
+  - meta/source-engineering/cybernetics/
+  - meta/source-engineering/iddd/
+  - meta/source-engineering/event-driven/
+  - meta/source-engineering/se-google/
 - [业务主题索引](/themes/)
 - [L1 建模层](/modeling/) | [L2 设计层](/design/) | [L3 实现层](/implementation/) | [L4 运营层](/operation/) | [L5 演化层](/evolution/)
 

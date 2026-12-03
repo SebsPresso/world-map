@@ -116,7 +116,7 @@ EDM（事件驱动基础设施）
 
 ## 七、与 V2 EDM 实践指引的关系
 
-V2 时期（meta/source/event-driven/）按章节顺序写，每章 70-120 行。
+V2 时期（meta/source-engineering/event-driven/）按章节顺序写，每章 70-120 行。
 
 **V4 概念递进 vs V2**：
 - V2 = 17 文件 / 1688 行 = 平均 99 行/章

@@ -7,8 +7,8 @@ confidence: ★★★☆☆
 created: 2026-06-23
 last_updated: 2026-06-23
 related:
-  - /meta/source/cybernetics/worldview/
-  - /meta/source/cybernetics/index/
+  - /meta/source-engineering/cybernetics/worldview/
+  - /meta/source-engineering/cybernetics/index/
 ---
 
 # V2 重构快照
@@ -37,7 +37,7 @@ V1 失败的原因（事后分析）：
 
 V1 的可保留部分：
 - 181 个文件的内容本身（事实/方法论/案例）
-- meta/source/ 下的蒸馏笔记（特别是 worldview）
+- meta/source-engineering/ 下的蒸馏笔记（特别是 worldview）
 - themes/ 双轨综合模式
 - 已有的导航/侧边栏/build 配置
 

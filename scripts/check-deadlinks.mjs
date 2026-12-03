@@ -12,7 +12,7 @@
  *   - # 锚点
  *   - meta/ai-collaboration/drafts/
  *   - notes/
- *   - meta/source/（V2 时期的"AI 蒸馏器"产物，srcExclude，本身不入 build）
+ *   - meta/source-engineering/（V2 时期的"AI 蒸馏器"产物，srcExclude，本身不入 build）
  *   - v1-classic/（V1 阶段的"经典控制论层"，V2.0 决策已被 v2-principles/ 替代）
  *
  * 退出码：
@@ -41,7 +41,7 @@ function walk(dir, fileList = []) {
     if (full.includes('node_modules') || full.includes('.git')) continue
     if (full.includes(`${sep}drafts${sep}`)) continue
     if (full.includes(`${sep}notes${sep}`)) continue
-    if (full.includes(`${sep}meta${sep}source${sep}`)) continue
+    if (full.includes(`${sep}meta${sep}source-engineering${sep}`)) continue
     const stat = statSync(full)
     if (stat.isDirectory()) {
       walk(full, fileList)

@@ -52,7 +52,7 @@ related:
 | 1 | **只在站点里读**（绝大多数页面） | 站内页面 | `[文字](/path/)`——根绝对式，**不带 `.md`、不带 `.html`** | 3,905 条 |
 | 2 | 同一页内跳转 | 本页小节 | `[文字](#小节名)`；回页首用 `[↑](#)` | 122 条真锚点 ＋ 59 条裸 `#` |
 | 3 | **会脱离站点被读**（仓库首页 `README.md`、被粘进 issue/PR 的片段、被人 `cat` 出来看） | 站内页面 | `[文字](./相对路径)` 或 `[文字](https://本站域名/path/)`——**二选一** | ~~README 现存 1 条根绝对式~~ ✅ **已修**：`README.md:239` 的 `/meta/cicd/index.md` → `./meta/cicd/index.md`，**README 现存 0 条根绝对链接** |
-| 4 | 站内，但**不在 build 里**（`srcExclude` 的目录：`meta/source/`、`meta/proposals/`、`notes/`、`drafts/`、`.tmp/`、`reports/`、`book/`） | 站内文件 | **不写链接**，写字面路径：`meta/source/...` | — |
+| 4 | 站内，但**不在 build 里**（`srcExclude` 的目录：`meta/source-engineering/`、`meta/proposals/`、`notes/`、`drafts/`、`.tmp/`、`reports/`、`book/`） | 站内文件 | **不写链接**，写字面路径：`meta/source-engineering/...` | — |
 | 5 | 站外 | 外部资源 | `[文字](https://…)`，必带协议 | 739 条 |
 | 6 | 图片与资产 | 站内文件 | 相对式或根绝对式**均可**（见代价⑤），**但全库必须统一** | 87 条相对 ＋ 1 条外链 |
 

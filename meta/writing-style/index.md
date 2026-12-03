@@ -28,7 +28,7 @@ Content 才能开始写
 | Type | 用途 | 典型例子 | 篇幅 |
 |---|---|---|---|
 | **A 概览页** | L 层入口、meta 分区索引 | `modeling/01-overview/` | 50-80 行 |
-| **B 概念页** | 解释"是什么 + 怎么做" | `meta/source/cybernetics/trilemma/` | 60-100 行 |
+| **B 概念页** | 解释"是什么 + 怎么做" | `meta/source-engineering/cybernetics/trilemma/` | 60-100 行 |
 | **C 案例页** | 端到端贯通的真实场景 | `design/06-cases/`（待写） | 80-150 行 |
 | **D stub** | 待填充的占位文档 | 所有 `02-X/` 等 group 入口 | 4 行 |
 

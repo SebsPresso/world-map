@@ -18,7 +18,7 @@ related: /meta/writing-style/
 **Type B 文档是 wiki 的"知识单元"**——每篇聚焦一个概念、一组方法、一个原则。
 
 **典型例子**：
-- `meta/source/cybernetics/trilemma/` （三难困境）
+- `meta/source-engineering/cybernetics/trilemma/` （三难困境）
 - `modeling/02-strategic/bounded-context/` （限界上下文，未来）
 - `meta/writing-style/frontmatter-schema/` （frontmatter 规范）
 
@@ -127,4 +127,4 @@ related: /path/to/related-1/
 - [Type A 概览页](/meta/writing-style/type-a-overview/)
 - [Type C 案例页](/meta/writing-style/type-c-case/)
 - [Type D stub 占位](/meta/writing-style/type-d-stub/)
-- meta/source/cybernetics/trilemma/（示范文档）
+- meta/source-engineering/cybernetics/trilemma/（示范文档）

@@ -85,7 +85,7 @@ pnpm run stats
 - frontmatter title 与正文 H1 不一致 → **error**
 - 仅 emoji 差异 → **warning**（不阻断构建）
 - 无 frontmatter 的 index.md → **warning**（概览页可豁免）
-- meta/ai-collaboration/drafts/ 和 meta/source/ → **跳过**
+- meta/ai-collaboration/drafts/ 和 meta/source-engineering/ → **跳过**
 
 ### 死链扫描
 

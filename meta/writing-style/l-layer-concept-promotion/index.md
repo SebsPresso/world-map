@@ -238,13 +238,13 @@ related 至少 3 条：
 - L 概览（让读者随时回到上一层）
 ```
 
-## 与 meta/source/ 的关系
+## 与 meta/source-engineering/ 的关系
 
-L 层概念页**不直接引用** meta/source/cybernetics/。
+L 层概念页**不直接引用** meta/source-engineering/cybernetics/。
 
 **原因**：
 
-- meta/source/ 是 AI 工作台，不在 wiki 上
+- meta/source-engineering/ 是 AI 工作台，不在 wiki 上
 - 读者看到的 L 层概念页是"业务语言版"
 - 控制论引用可以放在 L 层概念页的"控制论视角"小节中，**但用"钱学森 Ch X §Y"形式，不是链接**
 
@@ -269,7 +269,7 @@ L 层概念页**不直接引用** meta/source/cybernetics/。
 **绝对不要**：
 
 ```markdown
-✗ 详见 [互不影响](/meta/source/cybernetics/non-interaction/)
+✗ 详见 [互不影响](/meta/source-engineering/cybernetics/non-interaction/)
 ```
 
 ## 升格 checklist

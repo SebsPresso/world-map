@@ -160,7 +160,8 @@ world-map/
 | **meta/writing-style** | 写作范式 | 写作者（AI） | ✓ |
 | **meta/git-workflow** | commit 规范 | 协作者 | ✓ |
 | **meta/ai-collaboration/drafts** | AI 工作底稿 | AI | ✗ |
-| **meta/source** | AI 蒸馏工作台 | AI | ✗ |
+| **meta/source-engineering** | AI 蒸馏工作台（工程源典） | AI | ✗ |
+| **meta/proposals** | 骨架设计提案史 | AI | ✗ |
 | **book** | 原始 PDF/EPUB | AI + 用户 | ✗ |
 
 ## 工作流程
@@ -177,7 +178,7 @@ world-map/
 ### 给写作者（AI 协作）
 
 ```
-1. 在 meta/source/<书名>/ 写 N 章 draft（不入 git）
+1. 在 meta/source-engineering/<书名>/ 写 N 章 draft（不入 git）
 2. AI 总结每章核心方法论
 3. 业务语言重写 → L 层对应 group/<概念>.md（6 段范式）
 4. 更新 themes/cross-source-index.md
@@ -242,7 +243,7 @@ npm run docs:preview         # 预览构建产物
 
 1. **骨架先于内容**：先把架构立起来，再随阅读与实践"长出来"
 2. **蒸馏而不堆砌**：每篇文档对应一个被辨识清楚的概念节点；不复制原文
-3. **双向可追溯**：L 层 ↔ AI 工作台（meta/source/）↔ 原始书库
+3. **双向可追溯**：L 层 ↔ AI 工作台（meta/source-engineering/）↔ 原始书库
 4. **网络效应**：每篇文档末尾"相关链接"至少 3 条（related 反向链接）
 5. **写入谨慎可回滚**：git commit 粒度细，每个 phase 单独 commit
 

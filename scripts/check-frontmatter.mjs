@@ -15,7 +15,7 @@
  *
  * 排除：
  *   - meta/ai-collaboration/drafts/（草稿区）
- *   - meta/source/（AI 工作台）
+ *   - meta/source-engineering/（AI 工作台）
  *   - meta/proposals/（骨架设计提案史，v2–v4 迭代留痕，非正文）
  *   - notes/（原书解析笔记）
  *   - book/（原始书库）
@@ -203,7 +203,7 @@ function walk(dir, fileList = []) {
     // 跳过排除目录
 if (full.includes('node_modules') || full.includes('.git')) continue
     if (full.includes(`${sep}drafts${sep}`)) continue
-    if (full.includes(`${sep}meta${sep}source${sep}`)) continue
+    if (full.includes(`${sep}meta${sep}source-engineering${sep}`)) continue
     if (full.includes(`${sep}meta${sep}proposals${sep}`)) continue
     if (full.includes(`${sep}notes${sep}`)) continue
     if (full.includes(`${sep}book${sep}`)) continue

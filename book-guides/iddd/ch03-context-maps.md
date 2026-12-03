@@ -335,7 +335,7 @@ Vernon 在 Ch 3 列出 9 种关系，按"协作紧密程度"排序：
 **关键发现**：**9 种关系**是 IDDD 战略层的核心方法论，**目前 L 层只有 3 种**（ACL/Shared Kernel/Customer-Publisher）。
 **下一步**：评估升格 + Ch 4-14 精读。
 
-**注意**：本稿是 AI 工作台（meta/source/iddd/），不入 wiki 展示。
+**注意**：本稿是 AI 工作台（meta/source-engineering/iddd/），不入 wiki 展示。
 
 ## 看不见的地方
 

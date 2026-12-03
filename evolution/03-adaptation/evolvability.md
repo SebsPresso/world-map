@@ -187,6 +187,6 @@ related:
 - [Learning Org](/evolution/03-adaptation/learning-org.md)——可演化性的组织维度
 - [[V3 涌现之时] · 演化](/worldview/wonder-03-emergence-time.md)——可演化性的主节点
 - [[V3 涌现作为] · 抽象](/worldview/wonder-02-emergence-action.md)——可演化性的边界
-- [SE@G Ch 1 可持续性](https://abseil.io/resources/swe-book/html/ch01.html)——可演化性的精确定义（外部链接，meta/source/ 在 vitepress srcExclude 内）
+- [SE@G Ch 1 可持续性](https://abseil.io/resources/swe-book/html/ch01.html)——可演化性的精确定义（外部链接，meta/source-engineering/ 在 vitepress srcExclude 内）
 - [IDDD Ch 3 Context Map](https://vaughnvernon.com/?page_id=33)——BC 边界与可演化性
 - [EDM Ch 17 自然演化](https://www.confluent.io/resources/event-driven-microservices/)——可演化性的应用形态

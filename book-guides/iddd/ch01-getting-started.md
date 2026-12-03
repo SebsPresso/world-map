@@ -190,7 +190,7 @@ Vernon 给出 4 个问题评估项目是否值得 DDD：
 **当前状态**：Ch 1 draft 已完成。
 **下一步**：Ch 2 + Ch 3 精读。
 
-**注意**：本稿是 AI 工作台（meta/source/iddd/），不入 wiki 展示。
+**注意**：本稿是 AI 工作台（meta/source-engineering/iddd/），不入 wiki 展示。
 
 ## 看不见的地方
 

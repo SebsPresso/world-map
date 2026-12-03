@@ -19,7 +19,7 @@ related: /meta/writing-style/
 
 **典型例子**：
 - `modeling/01-overview/` （L1 入口）
-- `meta/source/cybernetics/` （源典分区索引）
+- `meta/source-engineering/cybernetics/` （源典分区索引）
 - `meta/writing-style/` （写作范式总览）
 
 **特征**：

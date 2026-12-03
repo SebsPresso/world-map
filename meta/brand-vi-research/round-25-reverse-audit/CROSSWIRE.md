@@ -158,7 +158,7 @@ Error: 2 dead link(s) found.
 | 1 | `meta/brand-vi-research/round-24-evidence/gap1-whole-system.md:229` | `#武器五栏表8-条` | `#_2-武器五栏表-8-条` | 🔴 **真断链**。同页另一处（L~232 区块）**已用正确形式** `#_2-武器五栏表-8-条`，同页自相矛盾；漏掉 `②` 前缀 |
 | 2 | `meta/writing-style/visual-rules/index.md:53` | `#小节名` | — | ⚪ **非缺陷**。该行是「写作约定表」里的**格式示例**（`[文字](#小节名)`），非导航链接 |
 
-其余 101 条 bad-anchor 全部落在 `notes/`、`meta/source/`、`meta/ai-collaboration/drafts/`——均为
+其余 101 条 bad-anchor 全部落在 `notes/`、`meta/source-engineering/`、`meta/ai-collaboration/drafts/`——均为
 `.vitepress/config.mts:317` `srcExclude` 排除的目录，不进构建，**不构成站内断链**。
 
 **no-page（非锚点）：0 条真实缺陷。** 初筛 163 条经三轮降噪后归零：
