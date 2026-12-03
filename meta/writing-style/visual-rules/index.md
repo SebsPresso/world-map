@@ -51,7 +51,7 @@ related:
 |---|---|---|---|---:|
 | 1 | **只在站点里读**（绝大多数页面） | 站内页面 | `[文字](/path/)`——根绝对式，**不带 `.md`、不带 `.html`** | 3,905 条 |
 | 2 | 同一页内跳转 | 本页小节 | `[文字](#小节名)`；回页首用 `[↑](#)` | 122 条真锚点 ＋ 59 条裸 `#` |
-| 3 | **会脱离站点被读**（仓库首页 `README.md`、被粘进 issue/PR 的片段、被人 `cat` 出来看） | 站内页面 | `[文字](./相对路径)` 或 `[文字](https://本站域名/path/)`——**二选一** | ~~README 现存 1 条根绝对式~~ ✅ **已修**：`README.md:239` 的 `/meta/cicd/index.md` → `./meta/cicd/index.md`，**README 现存 0 条根绝对链接** |
+| 3 | **会脱离站点被读**（仓库首页 `README.md`、被粘进 issue/PR 的片段、被人 `cat` 出来看） | 站内页面 | `[文字](./相对路径)` 或 `[文字](https://本站域名/path/)`——**二选一** | ~~README 现存 1 条根绝对式~~ ✅ **已修**：`README.md:227` 的 `/meta/versioning/index.md` → `./meta/versioning/index.md`，**README 现存 0 条根绝对链接** |
 | 4 | 站内，但**不在 build 里**（`srcExclude` 的目录：`meta/source-engineering/`、`meta/proposals/`、`notes/`、`drafts/`、`.tmp/`、`reports/`、`book/`） | 站内文件 | **不写链接**，写字面路径：`meta/source-engineering/...` | — |
 | 5 | 站外 | 外部资源 | `[文字](https://…)`，必带协议 | 739 条 |
 | 6 | 图片与资产 | 站内文件 | 相对式或根绝对式**均可**（见代价⑤），**但全库必须统一** | 87 条相对 ＋ 1 条外链 |
@@ -80,8 +80,8 @@ related:
   如果本库的目录比文件更稳定，这笔交易划算；**如果哪天开始频繁改文件，这笔交易就亏了。**
 - **③ 相对式的代价正好相反**：改文件名＝改全部引用点，且 `./` 链条跨多层目录时最易错。
 - **④ 第 3 行是本条规则里唯一有真实存量冲突的一行**：`README.md` 同时是**站点页面**
-  （实测 `.vitepress/dist/README.html` 存在）与**仓库首页**（`git remote` = `git@gitee.com:sebslee/world-map.git`）。
-  在 Gitee 上渲染时，`/meta/cicd/index.md` 会解析成 `https://gitee.com/meta/cicd/index.md` → 死链。
+  （实测 `.vitepress/dist/README.html` 存在）与**仓库首页**（`git remote` = `git@github.com:SebsPresso/world-map.git`）。
+  在 GitHub 上渲染时，`/meta/versioning/index.md` 会解析成 `https://github.com/meta/versioning/index.md` → 死链。
   **而本仓库至今没有声明过公共站点 URL（实测全库 0 命中），所以「写本站绝对 URL」这个选项当前不可用。**
   → 按【模式三十九】第 ③ 行「遇到本版没写的情况怎么办——记入待定区，不写进正文」：
   **「本站公共 URL」是待定项，不是规则。** 在它被声明之前，第 3 行的合规写法只有 `./` 相对式。

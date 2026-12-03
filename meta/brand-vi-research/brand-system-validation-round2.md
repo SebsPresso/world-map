@@ -15,7 +15,7 @@ next: false
 
 ## 基线、范围与完成口径
 
-本轮以[PR #3 的已验证 head](https://github.com/Sebs-Lee/world-map/tree/93b9909e209b3589ad6023591680a85a6b315c9b/brand-design/system)为基线，作为独立增量审阅，不覆盖首轮研究快照，不合并原PR。
+本轮以 PR #3 的已验证 head `93b9909e209b3589ad6023591680a85a6b315c9b` 为基线，作为独立增量审阅，不覆盖首轮研究快照，不合并原PR。
 
 第二批新增25项概念卡及1张理解补充卡，按六组放入[概念入口](/brand-design/system/concepts/)，34项来源分别登记[实际读取范围](/meta/brand-vi-research/brand-system-sources-round2)。原始36词全部有逐项入口与剩余工作；这是记录覆盖，不等于全部原典已全文阅读、所有量表可直接采用或品牌效果已验证。
 

@@ -20,7 +20,7 @@ related:
 
 ## 依赖、范围与结构
 
-这是已批准顺序的第三步，依赖[第二步 PR #10](https://github.com/Sebs-Lee/world-map/pull/10)的 head `caef5b4ce277c835e22680fca8e9d19040a4caaf`；#10又依赖[规则清理 PR #9](https://github.com/Sebs-Lee/world-map/pull/9)。独立分支和堆叠 Draft PR，base 为 `docs/brand-material-derivation`，本轮不合并、不发布。
+这是已批准顺序的第三步，依赖第二步 PR #10 的 head `caef5b4ce277c835e22680fca8e9d19040a4caaf`；#10 又依赖规则清理 PR #9。独立分支和堆叠 Draft PR，base 为 `docs/brand-material-derivation`，本轮不合并、不发布。
 
 已读调性、语言、视觉组合、系统规则、体验、表达／经历概念卡、方法入口、工作协议、启用治理和邻修推演。这里不新增品牌层级、工作域、模板体系或导航节点，只补既有页面之间的判断接口。
 
@@ -121,6 +121,6 @@ related:
 
 frontmatter、死链、语义检查、自测、完整构建、项目路径构建及变更正文片段链接的最终结果记录于本轮PR。检查只能说明文档与相应逻辑边界，不能认证整个品牌方法有效。
 
-现有 `docs-ci.yml` 只监听目标为master的PR和master push；本轮堆叠base为#10分支，不会自动触发该流程。远端检查需据准确head报告，不能把无workflow运行写成CI通过。后续按依赖顺序审阅；改目标或整合时仍需核对最终内容与检查。
+现有 `docs-ci.yml` 只监听目标为main的PR和main push；本轮堆叠base为#10分支，不会自动触发该流程。远端检查需据准确head报告，不能把无workflow运行写成CI通过。后续按依赖顺序审阅；改目标或整合时仍需核对最终内容与检查。
 
 下一步在既有语言与体验专题中深化信息、语气、编辑和行为方法；保留本轮共同约束，不新建并列骨架。回退可revert本轮提交，保留#9与#10。

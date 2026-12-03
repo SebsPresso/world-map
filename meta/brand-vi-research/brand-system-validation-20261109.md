@@ -15,7 +15,7 @@ next: false
 
 ## 校验对象与结论
 
-对照[初版工作骨架提交](https://github.com/Sebs-Lee/world-map/tree/1b5f79a52f03a6a738e39c382a3bbbf8ca9e4f67/brand-design/system)的七页。首轮研究形成15张核心概念卡和25张方法卡，本次选择与当前模型边界、实际调用直接相关的内容接入[概念边界](/brand-design/system/concept-boundaries)、[方法入口](/brand-design/toolkit)及[来源账本](/meta/brand-vi-research/brand-system-sources)，没有整包复制或声称所有条目已完成深研。
+对照初版工作骨架提交 `1b5f79a52f03a6a738e39c382a3bbbf8ca9e4f67` 的七页。首轮研究形成15张核心概念卡和25张方法卡，本次选择与当前模型边界、实际调用直接相关的内容接入[概念边界](/brand-design/system/concept-boundaries)、[方法入口](/brand-design/toolkit)及[来源账本](/meta/brand-vi-research/brand-system-sources)，没有整包复制或声称所有条目已完成深研。
 
 **当前结论：保留六组、八工作域和七项协议作为可修订的问题地图，修正六处易导致误用的边界。** 来源能支持一些概念和操作，尚不能证明该划分唯一、最优、完备，或整套方法已改善真实项目表现。
 

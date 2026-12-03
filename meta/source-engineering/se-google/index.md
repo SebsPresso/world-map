@@ -4,7 +4,7 @@ type: overview
 layer: meta-source
 group: se-google
 status: reading
-source: Software Engineering at Google Lessons Learned from Programming Over Time (Titus Winters Tom Manshreck Hyrum Wright) (z-library.sk, 1lib.sk, z-lib.sk).epub
+source: Software Engineering at Google: Lessons Learned from Programming Over Time (Titus Winters, Tom Manshreck, Hyrum Wright; O'Reilly 2020)
 last_updated: 2026-06-22
 ---
 

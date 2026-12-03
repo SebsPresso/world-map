@@ -21,7 +21,7 @@ related:
 
 ## 依赖与整体设计
 
-精确基线是[第三步PR #11](https://github.com/Sebs-Lee/world-map/pull/11)的head `42dbf54d83af8f0969fdff4d20085beca22742c8`。本轮独立分支 `docs/brand-language-behavior`，堆叠Draft PR以 `docs/brand-expression-calibration` 为base。创建本轮时，#9与#10已合入master，#11仍未合并；本轮不合并、不发布，不启动真实品牌项目测试。
+精确基线是第三步 PR #11 的 head `42dbf54d83af8f0969fdff4d20085beca22742c8`。本轮独立分支 `docs/brand-language-behavior`，堆叠Draft PR以 `docs/brand-expression-calibration` 为base。创建本轮时，#9与#10已合入main，#11仍未合并；本轮不合并、不发布，不启动真实品牌项目测试。
 
 已读语言、品牌架构、调性、体验维护、经历概念、方法入口、系统规则、七项协议、启用治理和邻修推演。保留六组领域概念、八工作域与七项协议；不新设方法编号、导航、审批层级或“语言／行为系统”骨架。
 
@@ -119,6 +119,6 @@ related:
 
 最终frontmatter、死链、语义检查、自测、完整构建、项目路径构建与变更正文片段链接结果记录在本轮PR。静态检查支持文档实现与可回查性，不认证方法有效、法律合规或真实服务已经能执行。
 
-远端 `docs-ci.yml` 仍只监听目标master的PR与master push，本轮堆叠base不会触发该流程。应按准确head检查并报告无运行或实际结论，不把没有检查写成通过。后续合入、改目标或解决冲突后，应对最终内容重新核查；本轮不改工作流以制造通过状态。
+远端 `docs-ci.yml` 仍只监听目标main的PR与main push，本轮堆叠base不会触发该流程。应按准确head检查并报告无运行或实际结论，不把没有检查写成通过。后续合入、改目标或解决冲突后，应对最终内容重新核查；本轮不改工作流以制造通过状态。
 
 本轮回退可revert自身提交，保留前三步。后续按需要继续补目标读者、语言地区、角色权限和服务环境材料；没有这些材料时仍可发展有边界的知识推导，不能用虚构结果填补。其他未完研究沿原[研究清单](/meta/brand-vi-research/research-backlog)维护。

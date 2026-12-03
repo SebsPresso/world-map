@@ -52,8 +52,8 @@ related:
 
 ## 历史工程记录
 
-历史PR为[PR #43](https://github.com/Sebs-Lee/world-map/pull/43)，合并master提交29b225e9504f233d9d3ffa89ce749f18348e06ca，树50544094dc3ffff306854730ba975e2099659e94；没有发版。本次未访问该链接或核对远端。
+历史PR为PR #43，合并main提交29b225e9504f233d9d3ffa89ce749f18348e06ca，树50544094dc3ffff306854730ba975e2099659e94；没有发版。本次未核对远端。
 
-历史全量检查包括frontmatter 734文件（25项既有豁免）、deadlinks 7274、语义检查（16项歧义跳过）、22/22 selftest、/world-map/构建及生成HTML表格/资产核验。PR与master CI曾通过。原浏览器本地预览连接被拒，不能补称像素或交互验收通过。
+历史全量检查包括frontmatter 734文件（25项既有豁免）、deadlinks 7274、语义检查（16项歧义跳过）、22/22 selftest、/world-map/构建及生成HTML表格/资产核验。PR与main CI曾通过。原浏览器本地预览连接被拒，不能补称像素或交互验收通过。
 
 本次只做恢复包完整性检查，不构建全站，也未改主树。

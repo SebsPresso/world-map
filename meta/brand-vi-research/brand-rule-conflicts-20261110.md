@@ -19,7 +19,7 @@ related:
 
 ## 本轮范围与依据
 
-以[PR #8](https://github.com/Sebs-Lee/world-map/pull/8)合并后的master提交`818bf278e52662e27593e2186db9efc3e78ea0c0`为基线。先做新旧规则冲突清理；原始材料到方向的进一步推导、跨语言视觉行为校准及语言行为方法深化留到后续。
+以PR #8合并后的main提交`818bf278e52662e27593e2186db9efc3e78ea0c0` 为基线。先做新旧规则冲突清理；原始材料到方向的进一步推导、跨语言视觉行为校准及语言行为方法深化留到后续。
 
 本轮对读`brand-design`、品牌专项及其直接引用的媒介、色彩和第24轮记录。采用已有[推导与未知管理](/brand-design/diagnose)、[四类判断](/brand-design/system/feedback-and-judgment#judgment-types)、[识别与记忆](/brand-design/capabilities/recognition-learning)和[诊断比较](/brand-design/capabilities/diagnosis)的边界：事实、意图、候选、采用与效果分别登记；观察未解释原因时保留竞争解释。
 

@@ -4,7 +4,7 @@ type: overview
 layer: meta-source
 group: event-driven
 status: reading
-source: Building Event-Driven Microservices (Adam Bellemare) (z-library.sk, 1lib.sk, z-lib.sk).epub
+source: Building Event-Driven Microservices (Adam Bellemare; O'Reilly 2019)
 last_updated: 2026-06-22
 ---
 

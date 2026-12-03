@@ -1,18 +1,17 @@
 ---
-title: GitHub Pages 发布
+title: CI/CD 与 GitHub Pages 发布
 type: overview
 layer: meta
 group: cicd
 status: mature
-last_updated: 2026-11-11
+last_updated: 2026-12-03
 related:
   - /meta/versioning/
-  - /meta/cicd/
   - /meta/git-workflow/
   - /meta/writing-style/
 ---
 
-# GitHub Pages 发布
+# CI/CD 与 GitHub Pages 发布
 
 将已发布的 GitHub Release 构建成静态站点；日常 push 和 PR 只验证，不更新 Pages。
 
@@ -51,11 +50,11 @@ related:
 
 同一时间只允许一条 Pages 工作流运行，后续 Release 不会中断正在部署的版本。GitHub concurrency 只保留一个待执行任务，连续发布多个版本时，中间尚未开始的版本可能被最新版本替换。
 
-## 路径与现有部署
+## 路径与部署形态
 
-Pages 构建从 `configure-pages` 取得 `base_path`，通过 `pnpm run docs:build --base "${PAGES_BASE_PATH}/"` 传给 VitePress。项目站点使用 `/world-map/`；自定义域名使用 `/`。本地开发与 Gitee Go 的默认根路径配置保持不变。
+Pages 构建从 `configure-pages` 取得 `base_path`，通过 `pnpm run docs:build --base "${PAGES_BASE_PATH}/"` 传给 VitePress。项目站点使用 `/world-map/`；自定义域名使用 `/`。
 
-Pages 只上传 `.vitepress/dist`，不复制服务器用的 `deploy.sh`，不向 `gh-pages` 分支写入构建产物。现有 `.workflow/` 和 Gitee Go 的 master 自动部署仍是独立链路（该链路分支名保持 master 不变），详见 [Gitee Go 流水线](/meta/cicd/)。
+Pages 只上传 `.vitepress/dist`，不向 `gh-pages` 分支写入构建产物。仓库不保留服务器侧部署脚本或自建流水线配置——部署形态只有这一条：GitHub Actions 构建 → GitHub Pages。
 
 本地验证 Pages 构建：
 
@@ -79,7 +78,6 @@ pnpm run docs:preview --base /world-map/
 ## 相关链接
 
 - [版本约定](/meta/versioning/)
-- [Gitee Go 流水线](/meta/cicd/)
 - [Git 流程规范](/meta/git-workflow/)
 - [GitHub Pages 发布源设置](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
 - [GitHub Actions Release 事件](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#release)

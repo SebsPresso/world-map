@@ -20,7 +20,7 @@ related:
 
 ## 接续范围
 
-本轮接续[新旧规则冲突清理 PR #9](https://github.com/Sebs-Lee/world-map/pull/9)，以其 head `e93fb5b769cba614d4f59c32be14faedc9d7364a` 为依赖基线；独立后续分支和 Draft PR，不合并、不发布。跨语言、视觉和行为的共同校准，以及语言／行为方法的进一步深化仍留在后续，不在这里扩展新工作域。
+本轮接续新旧规则冲突清理 PR #9，以其 head `e93fb5b769cba614d4f59c32be14faedc9d7364a` 为依赖基线；独立后续分支和 Draft PR，不合并、不发布。跨语言、视觉和行为的共同校准，以及语言／行为方法的进一步深化仍留在后续，不在这里扩展新工作域。
 
 已读既有 research-strategy、meaning、walkthrough、strategy-to-concept、methods、推导／反馈／协议与两批来源账本。旧页已有研究问题、方向取舍与机制候选，但邻修前半段直接给定了简报，本轮补“这些决定怎样由不整齐的材料得来”。历史World Map案例和第24轮归档材料不改写为本轮研究。
 

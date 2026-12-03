@@ -19,7 +19,7 @@ related:
 
 | 分支或引用 | 核对时提交 | 职责与处理 |
 |---|---|---|
-| `origin/master` | `757b520` | 主干发布基线；本次保持 |
+| `origin/main` | `757b520` | 主干发布基线；本次保持 |
 | `origin/codex/aesthetics-brand-system` | `c751df8` | 在主干后追加两个提交，包含品牌能力、C站点与反向审计；作为整理的输入 |
 | `codex/brand-learning-path` | 与上一行相同 | 当前工作分支，从主干快进接入上述成果；解除原先对远端主干的默认跟踪 |
 | `codex/commercial-art-broad-scan` | `2b289f6` | 研究来源分支，内容已由主干整合提交接收，保留回查 |
@@ -31,7 +31,7 @@ related:
 
 研究来源分支与主干中的`cc7c012`有完全相同的Git tree对象；Hero来源分支与主干中的`fe8f4d1`亦有完全相同的tree对象。它们的提交身份不同，但对应整合时的完整文件内容相同，因此不按提交图上的分叉再次合并。
 
-`codex/aesthetics-texture`和`codex/aesthetics-value-structure`的本地分支尖端均为主干祖先。它们与本地`master`各在其他worktree中检出；核对时工作区干净，本次保持其分支及工作区。
+`codex/aesthetics-texture`和`codex/aesthetics-value-structure`的本地分支尖端均为主干祖先。它们与本地`main`各在其他worktree中检出；核对时工作区干净，本次保持其分支及工作区。
 
 ## 教学草稿的保存
 

@@ -227,17 +227,14 @@ npm run docs:preview         # 预览构建产物
 
 公开版本采用 `X.Y.Z`：**X 为体系边界，Y 为能力增量，Z 为内容修订**。高位增加时低位归零；`0.x` 仍在演进，`1.0` 表示声明稳定核心。当前 `v0.2.0` 对应品牌设计系统初版，详见 [版本约定](./meta/versioning/index.md)。
 
-**GitHub Actions + Pages**：PR 和 main push 运行检查与构建；发布 GitHub Release（含 Pre-release）后，部署该版本的静态站点。单独推送 tag 不部署。首次使用需在仓库 Settings → Pages 中选择 GitHub Actions，并允许发布 tag 进入 github-pages 环境。详见 [GitHub Pages 发布](./meta/github-pages/index.md)。
+**GitHub Actions + Pages**：PR 和 main push 运行检查与构建；发布 GitHub Release（含 Pre-release）后，部署该版本的静态站点。单独推送 tag 不部署。首次使用需在仓库 Settings → Pages 中选择 GitHub Actions，并允许发布 tag 进入 github-pages 环境。
 
-原有 **Gitee Go**（与 pig-wiki 一致）链路保留，3 个 stage：
-
-| Stage | 内容 | 触发 |
+| 工作流 | 内容 | 触发 |
 |---|---|---|
-| **静态检查** | frontmatter 校验 + 死链扫描 + 文档统计 | 每次 push / PR |
-| **构建** | npm install + vitepress build | 每次 push / PR |
-| **部署** | 解压 → 原子切换 → nginx reload | 仅 master push |
+| **Check documentation** | 冻结安装依赖、lint（frontmatter + 死链 + 语义）、语义检查器自测、子路径构建 | 每次 push / PR |
+| **Deploy release to GitHub Pages** | 检查并构建已发布 Release 对应提交，上传产物并部署 | Release published |
 
-详细见 [CI/CD 流水线文档](./meta/cicd/index.md)。
+详细见 [CI/CD 与 GitHub Pages 发布](./meta/github-pages/index.md)。
 
 ## 设计原则
 
@@ -252,6 +249,12 @@ npm run docs:preview         # 预览构建产物
 - [VitePress](https://vitepress.dev/) — 静态站点生成器
 - [Conventional Commits](https://www.conventionalcommits.org/) — commit message 规范
 - [工程控制论 Wiki](https://baike.baidu.com/item/工程控制论) — 源典背景
+
+## 许可
+
+本仓库自有内容以 [MIT](https://github.com/SebsPresso/world-map/blob/main/LICENSE) 授权。`notes/` 下收录的公有领域原文（老子《道德经》、
+康德《纯粹理性批判》、维特根斯坦《逻辑哲学论》、James《实用主义》、Berkeley 课程讲义）
+不受版权约束，随仓库一并提供。
 
 ---
 
