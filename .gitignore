@@ -37,9 +37,9 @@ book/
 
 # === 版权书稿原文（不入 git） ===
 # 与上方「原始书库」同一原则：原文留在本地，仓库只留蒸馏产物。
-# notes/ 仍保留公有领域原文（老子 / 康德 / 维特根斯坦 / 实用主义 / Berkeley）
-# 与全部蒸馏笔记（*reading-notes.md / round1-theses-*.md / analysis-*.md），
-# 只排除以下商业出版物的逐字原文。
+# notes/ 仍保留公有领域原文（康德 / 维特根斯坦 / 实用主义）与全部蒸馏笔记
+# （*reading-notes.md / round1-theses-*.md / analysis-*.md），
+# 只排除以下受版权保护的原文。
 # 注意：.gitignore 只认行首 #，行尾 # 是字面量，注释必须另起一行。
 #
 # 《Software Engineering at Google》O'Reilly
@@ -57,6 +57,14 @@ notes/thinking-in-systems/
 notes/qian-system-engineering/
 # 海德格尔《存在与时间》陈嘉映译本
 notes/heidegger/full-dump.md
+
+# notes/laozi/ 不是《道德经》原文，是一部现代解读书的章节 dump——
+# 文件头「来源：老子《道德经》」的标注有误，正文为现代解读与当代史例。
+# 《道德经》原文本身公有领域，但此目录内的实际内容受版权保护。
+notes/laozi/
+# 关文运译本（商务印书馆 2010）——译本受版权保护，原著 1710 年公有领域
+notes/berkeley/introduction.md
+notes/berkeley/part1.md
 
 # === 环境变量 / 本地凭证（不入 git） ===
 .env
